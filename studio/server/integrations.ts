@@ -160,7 +160,7 @@ export function runOpenCodeStage(params: {
       bin: "opencode",
       args,
       cwd: REPO_ROOT,
-      timeoutMs: 10 * 60 * 1000,
+      timeoutMs: params.stage === "remotion_implementation" ? 60 * 60 * 1000 : 10 * 60 * 1000,
     })
     .then(({ code }) => {
       const m = getEpisodeMeta(params.slug);

@@ -9,7 +9,7 @@
   "status": "in_progress",
   "archived": false,
   "createdAt": "2026-12-08T17:17:33.909Z",
-  "updatedAt": "2026-12-08T21:03:47.190Z",
+  "updatedAt": "2026-12-08T21:15:29.542Z",
   "stages": {
     "topic_input": "completed",
     "research": "completed",
@@ -18,9 +18,9 @@
     "visual_direction": "completed",
     "scene_generation": "completed",
     "tts_generation": "completed",
-    "remotion_implementation": "failed",
-    "video_rendering": "pending",
-    "quality_assurance": "pending",
+    "remotion_implementation": "completed",
+    "video_rendering": "completed",
+    "quality_assurance": "failed",
     "seo_generation": "pending",
     "completed": "pending"
   }

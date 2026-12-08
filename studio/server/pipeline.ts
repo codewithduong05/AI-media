@@ -93,9 +93,9 @@ function jobFailureDetail(job: JobRecord): string {
   return job.error ?? job.status;
 }
 
-async function executePipeline(slug: string, parent: JobRecord) {
+async function executePipeline(slug: string, parent: JobRecord, remainingStages: readonly PipelineStageId[]) {
   try {
-    for (const stage of AUTOMATED_STAGES) {
+    for (const stage of remainingStages) {
       if (jobManager.getJob(parent.id)?.status !== "running") return;
 
       const label = stage.replace(/_/g, " ");
@@ -166,6 +166,8 @@ export function runProductionPipeline(slug: string) {
   const meta = getEpisodeMeta(slug);
   if (!meta) throw new Error(`Episode '${slug}' not found`);
   if (activeEpisodes.has(slug)) throw new Error(`Production is already running for '${slug}'`);
+  const remainingStages = AUTOMATED_STAGES.filter((stage) => meta.stages[stage] !== "completed");
+  if (remainingStages.length === 0) throw new Error(`Production is already complete for '${slug}'`);
   activeEpisodes.add(slug);
 
   let parent: JobRecord | undefined;
@@ -175,11 +177,9 @@ export function runProductionPipeline(slug: string) {
       category: "pipeline",
       title: `${slug}: automated production`,
     });
-    const resetStages = { ...meta.stages, completed: "pending" as const };
-    for (const stage of AUTOMATED_STAGES) resetStages[stage] = "pending";
-    updateEpisodeMeta(slug, { status: "in_progress", stages: resetStages });
-    jobManager.appendLog(parent.id, `[pipeline] Queued ${AUTOMATED_STAGES.length} production stages`);
-    void executePipeline(slug, parent);
+    updateEpisodeMeta(slug, { status: "in_progress", stages: { ...meta.stages, completed: "pending" } });
+    jobManager.appendLog(parent.id, `[pipeline] Queued ${remainingStages.length} remaining production stages`);
+    void executePipeline(slug, parent, remainingStages);
     return parent;
   } catch (error) {
     activeEpisodes.delete(slug);

@@ -135,8 +135,10 @@ class JobManager extends EventEmitter {
       this.activeProcesses.set(params.jobId, child);
 
       let timer: NodeJS.Timeout | undefined;
+      let timedOut = false;
       if (params.timeoutMs) {
         timer = setTimeout(() => {
+          timedOut = true;
           this.appendLog(params.jobId, `[timeout] Process exceeded ${params.timeoutMs}ms, terminating...`);
           child.kill("SIGTERM");
         }, params.timeoutMs);
@@ -172,6 +174,8 @@ class JobManager extends EventEmitter {
           } catch (e) {
             this.finishJob(params.jobId, "failed", e instanceof Error ? e.message : String(e));
           }
+        } else if (timedOut) {
+          this.finishJob(params.jobId, "failed", `Timed out after ${params.timeoutMs}ms`);
         } else {
           this.finishJob(
             params.jobId,
