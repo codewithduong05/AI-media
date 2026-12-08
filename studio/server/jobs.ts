@@ -26,9 +26,50 @@ function loadAuthEnv(): Record<string, string> {
 
 const ALLOWED_BINARIES = new Set(["opencode", "edge-tts", "node", "ffmpeg", "ffprobe"]);
 
+function signalProcessTree(child: ChildProcess, signal: NodeJS.Signals) {
+  if (process.platform !== "win32" && child.pid) {
+    try {
+      process.kill(-child.pid, signal);
+      return;
+    } catch {
+      // The process group may already have exited; fall back to the direct child.
+    }
+  }
+  try {
+    child.kill(signal);
+  } catch {
+    // The process exited between the status check and signal delivery.
+  }
+}
+
 class JobManager extends EventEmitter {
   private activeProcesses = new Map<string, ChildProcess>();
   private pipelineChildren = new Map<string, string>();
+  private pendingLogs = new Map<string, string[]>();
+  private persistTimer: NodeJS.Timeout | undefined;
+
+  private flushPendingLogs() {
+    if (this.persistTimer) clearTimeout(this.persistTimer);
+    this.persistTimer = undefined;
+    if (this.pendingLogs.size === 0) return;
+
+    const pending = this.pendingLogs;
+    this.pendingLogs = new Map();
+    const state = loadState();
+    for (const [jobId, lines] of pending) {
+      const job = state.jobs.find((item) => item.id === jobId);
+      if (!job) continue;
+      job.logs.push(...lines);
+      if (job.logs.length > 1000) job.logs = job.logs.slice(-1000);
+    }
+    saveState(state);
+  }
+
+  private scheduleLogFlush() {
+    if (this.persistTimer) return;
+    this.persistTimer = setTimeout(() => this.flushPendingLogs(), 250);
+    this.persistTimer.unref?.();
+  }
 
   listJobs(): JobRecord[] {
     return loadState().jobs.slice().reverse();
@@ -39,6 +80,7 @@ class JobManager extends EventEmitter {
   }
 
   updateJob(id: string, patch: Partial<Pick<JobRecord, "stage" | "title">>) {
+    this.flushPendingLogs();
     const state = loadState();
     const job = state.jobs.find((j) => j.id === id);
     if (!job) return;
@@ -63,6 +105,7 @@ class JobManager extends EventEmitter {
     category: JobCategory;
     title: string;
   }): JobRecord {
+    this.flushPendingLogs();
     const state = loadState();
     const job: JobRecord = {
       id: crypto.randomUUID(),
@@ -85,18 +128,16 @@ class JobManager extends EventEmitter {
 
   appendLog(jobId: string, line: string) {
     const clean = redactSecrets(line);
-    const state = loadState();
-    const job = state.jobs.find((j) => j.id === jobId);
-    if (!job) return;
-    job.logs.push(clean);
-    if (job.logs.length > 1000) {
-      job.logs = job.logs.slice(-1000);
-    }
-    saveState(state);
+    if (!this.getJob(jobId)) return;
+    const pending = this.pendingLogs.get(jobId) ?? [];
+    pending.push(clean);
+    this.pendingLogs.set(jobId, pending);
+    this.scheduleLogFlush();
     this.emit("job:log", { jobId, line: clean });
   }
 
   finishJob(jobId: string, status: "completed" | "failed" | "cancelled", error?: string, outputFiles?: string[]) {
+    this.flushPendingLogs();
     const state = loadState();
     const job = state.jobs.find((j) => j.id === jobId);
     if (!job) return;
@@ -117,6 +158,7 @@ class JobManager extends EventEmitter {
     args: string[];
     cwd: string;
     timeoutMs?: number;
+    killGraceMs?: number;
     onSuccess?: () => string[] | Promise<string[]>;
   }): Promise<{ code: number | null }> {
     if (!ALLOWED_BINARIES.has(params.bin)) {
@@ -126,42 +168,76 @@ class JobManager extends EventEmitter {
 
     return new Promise((resolve) => {
       this.appendLog(params.jobId, `$ ${params.bin} ${params.args.join(" ")}`);
-      const child = spawn(params.bin, params.args, {
-        cwd: params.cwd,
-        env: { ...process.env, ...loadAuthEnv() },
-        stdio: ["ignore", "pipe", "pipe"],
-      });
-
-      this.activeProcesses.set(params.jobId, child);
-
-      let timer: NodeJS.Timeout | undefined;
-      let timedOut = false;
-      if (params.timeoutMs) {
-        timer = setTimeout(() => {
-          timedOut = true;
-          this.appendLog(params.jobId, `[timeout] Process exceeded ${params.timeoutMs}ms, terminating...`);
-          child.kill("SIGTERM");
-        }, params.timeoutMs);
+      let child: ChildProcess;
+      try {
+        child = spawn(params.bin, params.args, {
+          cwd: params.cwd,
+          env: { ...process.env, ...loadAuthEnv() },
+          stdio: ["ignore", "pipe", "pipe"],
+          detached: process.platform !== "win32",
+        });
+      } catch (err) {
+        const message = err instanceof Error ? err.message : String(err);
+        this.finishJob(params.jobId, "failed", message);
+        resolve({ code: 1 });
+        return;
       }
 
-      const handleData = (chunk: Buffer) => {
-        const lines = chunk.toString("utf-8").split(/\r?\n/);
-        for (const l of lines) {
-          if (l.trim()) this.appendLog(params.jobId, l);
+      this.activeProcesses.set(params.jobId, child);
+      if (child.pid) this.updateJob(params.jobId, { pid: child.pid });
+
+      let timer: NodeJS.Timeout | undefined;
+      let killTimer: NodeJS.Timeout | undefined;
+      let timedOut = false;
+      let settled = false;
+      const buffers: Record<"stdout" | "stderr", string> = { stdout: "", stderr: "" };
+      const flushStream = (stream: "stdout" | "stderr", final = false) => {
+        const lines = buffers[stream].split(/\r?\n/);
+        buffers[stream] = final ? "" : (lines.pop() ?? "");
+        for (const value of final ? lines.concat(buffers[stream]) : lines) {
+          if (value.trim()) this.appendLog(params.jobId, value);
         }
       };
+      if (params.timeoutMs) {
+        timer = setTimeout(() => {
+          if (settled) return;
+          timedOut = true;
+          this.appendLog(params.jobId, `[timeout] Process exceeded ${params.timeoutMs}ms; sending SIGTERM to its process group.`);
+          signalProcessTree(child, "SIGTERM");
+          killTimer = setTimeout(() => {
+            if (child.exitCode === null && child.signalCode === null) {
+              this.appendLog(params.jobId, "[timeout] Process did not stop after SIGTERM; sending SIGKILL.");
+              signalProcessTree(child, "SIGKILL");
+            }
+          }, params.killGraceMs ?? 5000);
+        }, params.timeoutMs);
+        timer.unref?.();
+      }
 
-      child.stdout?.on("data", handleData);
-      child.stderr?.on("data", handleData);
+      const handleData = (stream: "stdout" | "stderr") => (chunk: Buffer) => {
+        buffers[stream] += chunk.toString("utf-8");
+        flushStream(stream);
+      };
+
+      child.stdout?.on("data", handleData("stdout"));
+      child.stderr?.on("data", handleData("stderr"));
 
       child.on("error", (err) => {
+        if (settled) return;
+        settled = true;
         if (timer) clearTimeout(timer);
+        if (killTimer) clearTimeout(killTimer);
         this.finishJob(params.jobId, "failed", err.message);
         resolve({ code: 1 });
       });
 
       child.on("close", async (code, signal) => {
         if (timer) clearTimeout(timer);
+        if (killTimer) clearTimeout(killTimer);
+        flushStream("stdout", true);
+        flushStream("stderr", true);
+        if (settled) return;
+        settled = true;
         const current = this.getJob(params.jobId);
         if (current?.status === "cancelled") {
           resolve({ code });
@@ -199,10 +275,10 @@ class JobManager extends EventEmitter {
 
     const child = this.activeProcesses.get(jobId);
     if (!child) return false;
-    this.appendLog(jobId, "[cancelled] Sending SIGTERM...");
-    child.kill("SIGTERM");
+    this.appendLog(jobId, "[cancelled] Sending SIGTERM to the process group...");
+    signalProcessTree(child, "SIGTERM");
     setTimeout(() => {
-      if (child.exitCode === null && child.signalCode === null) child.kill("SIGKILL");
+      if (child.exitCode === null && child.signalCode === null) signalProcessTree(child, "SIGKILL");
     }, 3000);
     this.finishJob(jobId, "cancelled", "Cancelled by user");
     return true;
