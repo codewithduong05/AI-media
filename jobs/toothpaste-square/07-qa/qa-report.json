@@ -1,0 +1,33 @@
+{
+  "job": "toothpaste-square",
+  "gate1_technical": "PASS",
+  "gate2_frame_extraction": "PASS",
+  "gate3_visual": {
+    "status": "PASS",
+    "method": "Hy4 Flash Vision inspection of actual contact-sheet.jpg frames extracted from the rendered MP4 at 1s intervals",
+    "evidence": [
+      "Frame 0.0s: hook title 'THE COLORED SQUARE?' with kicker 'IS IT A SECRET CODE?' fully composed; the toothpaste tube with its colored registration mark is visible immediately.",
+      "Frames 5-10s: red 'NOT AN INGREDIENT CODE' stamp and the 'THE INGREDIENT CHART / GREEN MEANS NATURAL... / IS WRONG' animation clearly show the viral myth being crossed out \u2014 matches the fact-check debunking.",
+      "Frames 11-12s: teal 'A MACHINE EYE MARK' kicker with the printed strip and sensor line appearing \u2014 the registration/cut-and-seal mechanism is shown visually as required.",
+      "All sampled frames: tube geometry, label, and colors stay consistent; captions in bottom safe area with no overflow; no black frames or missing assets."
+    ],
+    "findings": [],
+    "limitations": "Still frames cannot prove smooth animation; Gate 5 covers motion defects deterministically."
+  },
+  "gate4_audio": "PASS",
+  "gate4_details": {
+    "mean_volume": "[Parsed_volumedetect_0 @ 0x95b049680] mean_volume: -29.9 dB",
+    "max_volume": "[Parsed_volumedetect_0 @ 0x95b049680] max_volume: -6.6 dB",
+    "long_silences": [],
+    "asr_ratio_mp4": 0.911,
+    "asr_ratio_primary_per_line": 1.0,
+    "asr_excerpt": "The colored square on your toothpaste tube is in a secret coat you've seen the chart. Green means natural, black means chemicals. The chart is wrong. It starts as one long printed strip. A sensor finds the square, then cuts and seals the tube that the color is chosen for contrast against that tube's"
+  },
+  "gate5_temporal": "PASS",
+  "gate5_details": {
+    "black_segments": [],
+    "freezes": []
+  },
+  "final_decision": "QA_PASSED",
+  "notes": "Visual motion cannot be fully verified from still frames; Gate 3 is explicit."
+}

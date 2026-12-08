@@ -1,0 +1,14 @@
+{
+  "visual_qa": {
+    "status": "PASS",
+    "method": "Hy4 Flash Vision inspection of actual contact-sheet.jpg frames extracted from the rendered MP4 at 1s intervals",
+    "evidence": [
+      "Frame 0.0s: hook title 'WHY FIVE LITTLE FEET?' with kicker 'A FIVE-PETAL BASE' fully composed; the sparkling-water bottle and its five-lobed base inset are visible immediately.",
+      "Frames 5-10s: 'NOT A GRIP' kicker and inset cross-section of the petaloid base stay consistent; label 'THE BUMPS ARE NOT, NOT A PATTERN' aligns with the narration about decoration/grip.",
+      "Frames 11-12s: red 'CARBONATION PRESSURE' kicker with 'FLAT = BULGE / PUSHES ON EVERY SQUARE INCH' diagram — the pressure mechanism is visually demonstrated, matching the storyboard.",
+      "All sampled frames: bottle geometry, label, and color palette remain consistent; captions in bottom safe area with no overflow; no black frames or missing assets."
+    ],
+    "findings": [],
+    "limitations": "Still frames cannot prove smooth animation; Gate 5 covers motion-related defects deterministically."
+  }
+}

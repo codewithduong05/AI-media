@@ -1,0 +1,1052 @@
+{
+  "id": "why-don-t-soda-can-tabs-come-off-anymore",
+  "slug": "why-don-t-soda-can-tabs-come-off-anymore",
+  "title": "Why Don't Soda Can Tabs Come Off Anymore?",
+  "topic": "Did you know soda can tabs used to come completely off?",
+  "composition": "why-don-t-soda-can-tabs-come-off-anymore",
+  "series": "minddo",
+  "subtype": "tsx-2d-explainer",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "durationSec": 40
+  },
+  "voiceStatus": "pending-tts",
+  "voiceEngine": "to be verified in tts_generation; prefer a genuinely local/offline engine",
+  "timingBasis": "Estimated from storyboard.md timed beat map; 106 spoken words at ~2.65 wps. Every vo[].start/end/words value and every beats[].frames boundary is a placeholder until tts_generation writes real alignment.",
+  "frameRule": "F(s) = Math.round(s * 30); 40s -> 1200 frames",
+  "claimLedger": [
+    "C1",
+    "C2",
+    "C3",
+    "C5",
+    "C7",
+    "C8 (mechanism simplification only, per storyboard scene 6)"
+  ],
+  "notes": "Visual scene contract for scene_generation. All artwork is original vector/TSX; text stays in editable React layers. tools/gen_voice.py reads vo[] + format.durationSec; tools/auto_sfx.py reads beats[] (id/start/visual). No recycle-law cause, no 'always dips' absolute, no CTA.",
+  "vo": [
+    {
+      "id": "L1",
+      "scene": "s1-hook-tab",
+      "text": "In the early 1960s, this little tab didn't just pop open a soda can.",
+      "tts": "In the early 1960s, this little tab didn't just pop open a soda can.",
+      "start": 0.0,
+      "end": 2.8,
+      "timing": "estimated",
+      "words": [
+        {
+          "w": "In",
+          "start": 0.06,
+          "end": 0.234
+        },
+        {
+          "w": "the",
+          "start": 0.254,
+          "end": 0.427
+        },
+        {
+          "w": "early",
+          "start": 0.447,
+          "end": 0.621
+        },
+        {
+          "w": "1960s,",
+          "start": 0.641,
+          "end": 0.814
+        },
+        {
+          "w": "this",
+          "start": 0.834,
+          "end": 1.008
+        },
+        {
+          "w": "little",
+          "start": 1.028,
+          "end": 1.201
+        },
+        {
+          "w": "tab",
+          "start": 1.221,
+          "end": 1.395
+        },
+        {
+          "w": "didn't",
+          "start": 1.415,
+          "end": 1.589
+        },
+        {
+          "w": "just",
+          "start": 1.609,
+          "end": 1.782
+        },
+        {
+          "w": "pop",
+          "start": 1.802,
+          "end": 1.976
+        },
+        {
+          "w": "open",
+          "start": 1.996,
+          "end": 2.169
+        },
+        {
+          "w": "a",
+          "start": 2.189,
+          "end": 2.363
+        },
+        {
+          "w": "soda",
+          "start": 2.383,
+          "end": 2.556
+        },
+        {
+          "w": "can.",
+          "start": 2.576,
+          "end": 2.75
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "scene": "s2-ripped-off",
+      "text": "It ripped completely off and went into the trash.",
+      "tts": "It ripped completely off and went into the trash.",
+      "start": 2.8,
+      "end": 5.0,
+      "timing": "estimated",
+      "words": [
+        {
+          "w": "It",
+          "start": 2.86,
+          "end": 3.074
+        },
+        {
+          "w": "ripped",
+          "start": 3.094,
+          "end": 3.309
+        },
+        {
+          "w": "completely",
+          "start": 3.329,
+          "end": 3.543
+        },
+        {
+          "w": "off",
+          "start": 3.563,
+          "end": 3.778
+        },
+        {
+          "w": "and",
+          "start": 3.798,
+          "end": 4.012
+        },
+        {
+          "w": "went",
+          "start": 4.032,
+          "end": 4.247
+        },
+        {
+          "w": "into",
+          "start": 4.267,
+          "end": 4.481
+        },
+        {
+          "w": "the",
+          "start": 4.501,
+          "end": 4.716
+        },
+        {
+          "w": "trash.",
+          "start": 4.736,
+          "end": 4.95
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "scene": "s3-beaches",
+      "text": "Then it started showing up on beaches, cutting bare feet and confusing animals.",
+      "tts": "Then it started showing up on beaches, cutting bare feet and confusing animals.",
+      "start": 5.0,
+      "end": 11.0,
+      "timing": "estimated",
+      "words": [
+        {
+          "w": "Then",
+          "start": 5.06,
+          "end": 5.495
+        },
+        {
+          "w": "it",
+          "start": 5.515,
+          "end": 5.949
+        },
+        {
+          "w": "started",
+          "start": 5.969,
+          "end": 6.404
+        },
+        {
+          "w": "showing",
+          "start": 6.424,
+          "end": 6.858
+        },
+        {
+          "w": "up",
+          "start": 6.878,
+          "end": 7.313
+        },
+        {
+          "w": "on",
+          "start": 7.333,
+          "end": 7.768
+        },
+        {
+          "w": "beaches,",
+          "start": 7.788,
+          "end": 8.222
+        },
+        {
+          "w": "cutting",
+          "start": 8.242,
+          "end": 8.677
+        },
+        {
+          "w": "bare",
+          "start": 8.697,
+          "end": 9.132
+        },
+        {
+          "w": "feet",
+          "start": 9.152,
+          "end": 9.586
+        },
+        {
+          "w": "and",
+          "start": 9.606,
+          "end": 10.041
+        },
+        {
+          "w": "confusing",
+          "start": 10.061,
+          "end": 10.495
+        },
+        {
+          "w": "animals.",
+          "start": 10.515,
+          "end": 10.95
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "scene": "s4-ingestion",
+      "text": "Doctors reported kids swallowing pieces that broke off and fell into drinks.",
+      "tts": "Doctors reported kids swallowing pieces that broke off and fell into drinks.",
+      "start": 11.0,
+      "end": 15.0,
+      "timing": "estimated",
+      "words": [
+        {
+          "w": "Doctors",
+          "start": 11.06,
+          "end": 11.366
+        },
+        {
+          "w": "reported",
+          "start": 11.386,
+          "end": 11.692
+        },
+        {
+          "w": "kids",
+          "start": 11.712,
+          "end": 12.018
+        },
+        {
+          "w": "swallowing",
+          "start": 12.038,
+          "end": 12.343
+        },
+        {
+          "w": "pieces",
+          "start": 12.363,
+          "end": 12.669
+        },
+        {
+          "w": "that",
+          "start": 12.689,
+          "end": 12.995
+        },
+        {
+          "w": "broke",
+          "start": 13.015,
+          "end": 13.321
+        },
+        {
+          "w": "off",
+          "start": 13.341,
+          "end": 13.647
+        },
+        {
+          "w": "and",
+          "start": 13.667,
+          "end": 13.973
+        },
+        {
+          "w": "fell",
+          "start": 13.992,
+          "end": 14.298
+        },
+        {
+          "w": "into",
+          "start": 14.318,
+          "end": 14.624
+        },
+        {
+          "w": "drinks.",
+          "start": 14.644,
+          "end": 14.95
+        }
+      ]
+    },
+    {
+      "id": "L5",
+      "scene": "s5-1975-redesign",
+      "text": "So in 1975, engineers introduced a stay-on tab.",
+      "tts": "So in 1975, engineers introduced a stay-on tab.",
+      "start": 15.0,
+      "end": 18.5,
+      "timing": "estimated",
+      "words": [
+        {
+          "w": "So",
+          "start": 15.06,
+          "end": 15.466
+        },
+        {
+          "w": "in",
+          "start": 15.486,
+          "end": 15.893
+        },
+        {
+          "w": "1975,",
+          "start": 15.913,
+          "end": 16.319
+        },
+        {
+          "w": "engineers",
+          "start": 16.339,
+          "end": 16.745
+        },
+        {
+          "w": "introduced",
+          "start": 16.765,
+          "end": 17.171
+        },
+        {
+          "w": "a",
+          "start": 17.191,
+          "end": 17.598
+        },
+        {
+          "w": "stay-on",
+          "start": 17.617,
+          "end": 18.024
+        },
+        {
+          "w": "tab.",
+          "start": 18.044,
+          "end": 18.45
+        }
+      ]
+    },
+    {
+      "id": "L6",
+      "scene": "s6-tiny-hinge",
+      "text": "Now, instead of coming away, the tab works like a tiny hinge.",
+      "tts": "Now, instead of coming away, the tab works like a tiny hinge.",
+      "start": 18.5,
+      "end": 23.5,
+      "timing": "estimated",
+      "words": [
+        {
+          "w": "Now,",
+          "start": 18.56,
+          "end": 18.949
+        },
+        {
+          "w": "instead",
+          "start": 18.969,
+          "end": 19.358
+        },
+        {
+          "w": "of",
+          "start": 19.378,
+          "end": 19.767
+        },
+        {
+          "w": "coming",
+          "start": 19.787,
+          "end": 20.177
+        },
+        {
+          "w": "away,",
+          "start": 20.197,
+          "end": 20.586
+        },
+        {
+          "w": "the",
+          "start": 20.606,
+          "end": 20.995
+        },
+        {
+          "w": "tab",
+          "start": 21.015,
+          "end": 21.404
+        },
+        {
+          "w": "works",
+          "start": 21.424,
+          "end": 21.813
+        },
+        {
+          "w": "like",
+          "start": 21.833,
+          "end": 22.223
+        },
+        {
+          "w": "a",
+          "start": 22.242,
+          "end": 22.632
+        },
+        {
+          "w": "tiny",
+          "start": 22.652,
+          "end": 23.041
+        },
+        {
+          "w": "hinge.",
+          "start": 23.061,
+          "end": 23.45
+        }
+      ]
+    },
+    {
+      "id": "L7",
+      "scene": "s7-scored-lid",
+      "text": "It lifts the scored lid, tucks the opening under the top, and stays attached.",
+      "tts": "It lifts the scored lid, tucks the opening under the top, and stays attached.",
+      "start": 23.5,
+      "end": 32.0,
+      "timing": "estimated",
+      "words": [
+        {
+          "w": "It",
+          "start": 23.56,
+          "end": 24.141
+        },
+        {
+          "w": "lifts",
+          "start": 24.161,
+          "end": 24.741
+        },
+        {
+          "w": "the",
+          "start": 24.761,
+          "end": 25.342
+        },
+        {
+          "w": "scored",
+          "start": 25.362,
+          "end": 25.943
+        },
+        {
+          "w": "lid,",
+          "start": 25.963,
+          "end": 26.544
+        },
+        {
+          "w": "tucks",
+          "start": 26.564,
+          "end": 27.144
+        },
+        {
+          "w": "the",
+          "start": 27.164,
+          "end": 27.745
+        },
+        {
+          "w": "opening",
+          "start": 27.765,
+          "end": 28.346
+        },
+        {
+          "w": "under",
+          "start": 28.366,
+          "end": 28.946
+        },
+        {
+          "w": "the",
+          "start": 28.966,
+          "end": 29.547
+        },
+        {
+          "w": "top,",
+          "start": 29.567,
+          "end": 30.148
+        },
+        {
+          "w": "and",
+          "start": 30.168,
+          "end": 30.749
+        },
+        {
+          "w": "stays",
+          "start": 30.769,
+          "end": 31.349
+        },
+        {
+          "w": "attached.",
+          "start": 31.369,
+          "end": 31.95
+        }
+      ]
+    },
+    {
+      "id": "L8",
+      "scene": "s9-litter-gone",
+      "text": "The litter disappeared.",
+      "tts": "The litter disappeared.",
+      "start": 32.0,
+      "end": 34.5,
+      "timing": "estimated",
+      "words": [
+        {
+          "w": "The",
+          "start": 32.06,
+          "end": 32.843
+        },
+        {
+          "w": "litter",
+          "start": 32.863,
+          "end": 33.647
+        },
+        {
+          "w": "disappeared.",
+          "start": 33.667,
+          "end": 34.45
+        }
+      ]
+    },
+    {
+      "id": "L9",
+      "scene": "s10-trade-off",
+      "text": "But the fix traded one problem for another.",
+      "tts": "But the fix traded one problem for another.",
+      "start": 34.5,
+      "end": 37.0,
+      "timing": "estimated",
+      "words": [
+        {
+          "w": "But",
+          "start": 34.56,
+          "end": 34.841
+        },
+        {
+          "w": "the",
+          "start": 34.861,
+          "end": 35.142
+        },
+        {
+          "w": "fix",
+          "start": 35.163,
+          "end": 35.444
+        },
+        {
+          "w": "traded",
+          "start": 35.464,
+          "end": 35.745
+        },
+        {
+          "w": "one",
+          "start": 35.765,
+          "end": 36.046
+        },
+        {
+          "w": "problem",
+          "start": 36.066,
+          "end": 36.347
+        },
+        {
+          "w": "for",
+          "start": 36.367,
+          "end": 36.649
+        },
+        {
+          "w": "another.",
+          "start": 36.669,
+          "end": 36.95
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "scene": "s11-twist-can-dip",
+      "text": "Today, that outside tab can dip into the very drink you're sipping from.",
+      "tts": "Today, that outside tab can dip into the very drink you're sipping from.",
+      "start": 37.0,
+      "end": 40.0,
+      "timing": "estimated",
+      "words": [
+        {
+          "w": "Today,",
+          "start": 37.06,
+          "end": 37.264
+        },
+        {
+          "w": "that",
+          "start": 37.284,
+          "end": 37.488
+        },
+        {
+          "w": "outside",
+          "start": 37.508,
+          "end": 37.712
+        },
+        {
+          "w": "tab",
+          "start": 37.732,
+          "end": 37.935
+        },
+        {
+          "w": "can",
+          "start": 37.955,
+          "end": 38.159
+        },
+        {
+          "w": "dip",
+          "start": 38.179,
+          "end": 38.383
+        },
+        {
+          "w": "into",
+          "start": 38.403,
+          "end": 38.607
+        },
+        {
+          "w": "the",
+          "start": 38.627,
+          "end": 38.831
+        },
+        {
+          "w": "very",
+          "start": 38.851,
+          "end": 39.055
+        },
+        {
+          "w": "drink",
+          "start": 39.075,
+          "end": 39.278
+        },
+        {
+          "w": "you're",
+          "start": 39.298,
+          "end": 39.502
+        },
+        {
+          "w": "sipping",
+          "start": 39.522,
+          "end": 39.726
+        },
+        {
+          "w": "from.",
+          "start": 39.746,
+          "end": 39.95
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "s1-hook-tab",
+      "start": 0.0,
+      "end": 2.8,
+      "frames": [
+        0,
+        84
+      ],
+      "visual": "Vintage can close-up with dot-eyed detachable ring tab straining up",
+      "composition": "three-quarter close-up, can fills lower two-thirds, tab on top third",
+      "camera": "slow push-in <=2px/frame; frame 0 fully composed as thumbnail",
+      "action": "Tab shows anticipation squash, rivet stretches a fraction; no reveal yet",
+      "layers": {
+        "bg": "dark gradient bg #0d1117->#161b22 + 8-20s particle flecks",
+        "mg": "vintage can + label",
+        "fg": "detachable tab, yellow rivet glow, 1960s kicker"
+      },
+      "transition": "fade/rise in 7 frames ease-out from composed frame 0",
+      "text": [
+        "1960s"
+      ],
+      "assetRefs": [
+        "vintage-can",
+        "detachable-tab",
+        "rivet-glow",
+        "kicker-1960s"
+      ],
+      "claims": [
+        "C1"
+      ],
+      "voLines": [
+        "L1"
+      ]
+    },
+    {
+      "id": "s2-ripped-off",
+      "start": 2.8,
+      "end": 5.0,
+      "frames": [
+        84,
+        150
+      ],
+      "visual": "Ring tab tears free, arcs into bin, empty rivet circled in pink",
+      "composition": "medium close-up on can top, bin at frame bottom",
+      "camera": "follow tab arc with slight tilt, settle on empty rivet",
+      "action": "Anticipation squash, tear/stretch/snap, follow-through into bin; tab eyes look back",
+      "layers": {
+        "bg": "dark gradient bg #0d1117->#161b22 + 8-20s particle flecks",
+        "mg": "can + trash bin",
+        "fg": "flying tab, pink trail, expanding circle on hole"
+      },
+      "transition": "follow-through cut; hold on empty hole",
+      "text": [
+        "RIPPED OFF"
+      ],
+      "assetRefs": [
+        "vintage-can",
+        "detachable-tab",
+        "trash-bin",
+        "pink-circle"
+      ],
+      "claims": [
+        "C1"
+      ],
+      "voLines": [
+        "L2"
+      ]
+    },
+    {
+      "id": "s3-beaches",
+      "start": 5.0,
+      "end": 9.0,
+      "frames": [
+        150,
+        270
+      ],
+      "visual": "Dark shoreline scattered with tiny tabs, bare foot stops short, animal pokes a tab",
+      "composition": "wide beach establishing, low horizon, tabs in sand",
+      "camera": "slow horizontal pan; FG grains parallax ~1px/frame faster",
+      "action": "Foot enters and halts beside a sharp tab; bird-like silhouette tilts head in confusion",
+      "layers": {
+        "bg": "dark sand gradient + flecks",
+        "mg": "sand, footprints, tabs, foot, animal",
+        "fg": "clean yellow ! marker, highlight"
+      },
+      "transition": "hard cut from can scene (new environment = new problem)",
+      "text": [
+        "ON BEACHES"
+      ],
+      "assetRefs": [
+        "beach",
+        "tab-silhouettes",
+        "bare-foot",
+        "animal-silhouette",
+        "attention-mark"
+      ],
+      "claims": [
+        "C2"
+      ],
+      "voLines": [
+        "L3"
+      ]
+    },
+    {
+      "id": "s4-ingestion",
+      "start": 9.0,
+      "end": 15.0,
+      "frames": [
+        270,
+        450
+      ],
+      "visual": "X-ray can cross-section; broken piece drops through opening into liquid",
+      "composition": "tight on foot-side cut dissolving to transparent can cross-section",
+      "camera": "push into cross-section, hold on sinking piece",
+      "action": "Broken tab piece separates and follows dotted path into drink; medical badge pulses once; rim tab looks worried",
+      "layers": {
+        "bg": "dark gradient bg #0d1117->#161b22 + 8-20s particle flecks",
+        "mg": "transparent can body + liquid + bubbles",
+        "fg": "dotted fall path, medical-cross badge, sinking piece"
+      },
+      "transition": "cut + x-ray dissolve; liquid ripple leads into era wipe",
+      "text": [
+        "IN DRINKS"
+      ],
+      "assetRefs": [
+        "xray-can",
+        "broken-piece",
+        "dotted-path",
+        "medical-badge"
+      ],
+      "claims": [
+        "C3"
+      ],
+      "voLines": [
+        "L3",
+        "L4"
+      ]
+    },
+    {
+      "id": "s5-1975-redesign",
+      "start": 15.0,
+      "end": 18.5,
+      "frames": [
+        450,
+        555
+      ],
+      "visual": "Era wipe brings modern can; blueprint lines assemble tab that locks on with check",
+      "composition": "medium whole-can view, gentle pull-back",
+      "camera": "pull-back to reveal assembled can",
+      "action": "Vintage can wiped off, modern can in; teal tab locks with click, pink ghost fades",
+      "layers": {
+        "bg": "indigo->teal gradient shift",
+        "mg": "modern can",
+        "fg": "blueprint lines, lock click, green check, 1975 badge"
+      },
+      "transition": "motivated era wipe 1960s->1975, then fade/rise",
+      "text": [
+        "1975",
+        "STAYS ON"
+      ],
+      "assetRefs": [
+        "modern-can",
+        "stay-on-tab",
+        "blueprint-lines",
+        "check-badge",
+        "kicker-1975"
+      ],
+      "claims": [
+        "C5"
+      ],
+      "voLines": [
+        "L5"
+      ]
+    },
+    {
+      "id": "s6-tiny-hinge",
+      "start": 18.5,
+      "end": 23.5,
+      "frames": [
+        555,
+        705
+      ],
+      "visual": "Macro rivet reads as hinge pivot; tab rotates along yellow arc arrow",
+      "composition": "macro on rivet, then fractional pull to keep arc readable",
+      "camera": "macro push-in then tiny pull-back",
+      "action": "Tab rotates around pivot; ghost of old tab tries to lift and is held by short tether",
+      "layers": {
+        "bg": "dark gradient bg #0d1117->#161b22 + 8-20s particle flecks",
+        "mg": "rivet + tab",
+        "fg": "yellow arc arrow, pivot circle, ghost tab, TINY HINGE label"
+      },
+      "transition": "fade/rise from s5; hold on rotating tab",
+      "text": [
+        "TINY HINGE"
+      ],
+      "assetRefs": [
+        "rivet-pivot",
+        "arc-arrow",
+        "ghost-tab",
+        "kicker-tiny-hinge"
+      ],
+      "claims": [
+        "C5",
+        "C8"
+      ],
+      "voLines": [
+        "L6"
+      ]
+    },
+    {
+      "id": "s7-scored-lid",
+      "start": 23.5,
+      "end": 27.5,
+      "frames": [
+        705,
+        825
+      ],
+      "visual": "Tab nose lifts glowing pre-cut score panel with rising motion lines",
+      "composition": "tight push on score line as panel starts to rise",
+      "camera": "push in on glowing score line",
+      "action": "Tab nose presses down, far end lifts panel; indigo score glow builds ~15 frames before it parts",
+      "layers": {
+        "bg": "dark gradient bg #0d1117->#161b22 + 8-20s particle flecks",
+        "mg": "tab + lid panel",
+        "fg": "indigo score glow, lift motion lines, SCORED LID label"
+      },
+      "transition": "fade/rise into mechanism; glow ramps up",
+      "text": [
+        "SCORED LID"
+      ],
+      "assetRefs": [
+        "score-glow",
+        "lift-panel",
+        "kicker-scored-lid"
+      ],
+      "claims": [
+        "C5"
+      ],
+      "voLines": [
+        "L7"
+      ]
+    },
+    {
+      "id": "s8-folds-under",
+      "start": 27.5,
+      "end": 32.0,
+      "frames": [
+        825,
+        960
+      ],
+      "visual": "Opened panel folds under top while tab stays pinned at rivet; lock circle closes",
+      "composition": "pull back from score close-up to whole can top",
+      "camera": "pull-back + fold reveal",
+      "action": "Panel folds down and under, tab remains attached; teal lock circle closes, check lands, tab nods",
+      "layers": {
+        "bg": "dark gradient bg #0d1117->#161b22 + 8-20s particle flecks",
+        "mg": "can top + folding panel + tab",
+        "fg": "teal lock circle, checkmark, STILL ON label"
+      },
+      "transition": "fold resolves into lock reveal; dissolve toward beach match cut",
+      "text": [
+        "FOLDS UNDER",
+        "STILL ON"
+      ],
+      "assetRefs": [
+        "lift-panel",
+        "lock-badge",
+        "stay-on-tab",
+        "kicker-still-on"
+      ],
+      "claims": [
+        "C5"
+      ],
+      "voLines": [
+        "L7"
+      ]
+    },
+    {
+      "id": "s9-litter-gone",
+      "start": 32.0,
+      "end": 34.5,
+      "frames": [
+        960,
+        1035
+      ],
+      "visual": "Same beach framing as s3, now clean; teal check draws over sand",
+      "composition": "match-cut to original beach framing, slow push on clean sand",
+      "camera": "slow push, mirroring s3 pan direction",
+      "action": "Scattered tabs gone, footprints lead to bin, old ! spot is empty sand",
+      "layers": {
+        "bg": "same dark beach gradient",
+        "mg": "clean sand + bin",
+        "fg": "teal checkmark, soft light lift"
+      },
+      "transition": "match cut on fold shape; hold on clean result",
+      "text": [
+        "LITTER GONE"
+      ],
+      "assetRefs": [
+        "beach-clean",
+        "check-badge",
+        "kicker-litter-gone"
+      ],
+      "claims": [
+        "C7"
+      ],
+      "voLines": [
+        "L8"
+      ]
+    },
+    {
+      "id": "s10-trade-off",
+      "start": 34.5,
+      "end": 37.0,
+      "frames": [
+        1035,
+        1110
+      ],
+      "visual": "Balance scale: litter pan rises with teal check, other pan dips with yellow question",
+      "composition": "hold on scale, very slow push <=1px/frame",
+      "camera": "near-static hold with minimal push",
+      "action": "Scale tips as one problem is solved and a new concern appears",
+      "layers": {
+        "bg": "dark gradient bg #0d1117->#161b22 + 8-20s particle flecks",
+        "mg": "balance scale",
+        "fg": "teal check, yellow ? marker, TRADE-OFF label"
+      },
+      "transition": "hard cut from clean beach; scale tip leads into reveal",
+      "text": [
+        "TRADE-OFF"
+      ],
+      "assetRefs": [
+        "balance-scale",
+        "check-badge",
+        "question-mark",
+        "kicker-trade-off"
+      ],
+      "claims": [
+        "C7"
+      ],
+      "voLines": [
+        "L9"
+      ]
+    },
+    {
+      "id": "s11-twist-can-dip",
+      "start": 37.0,
+      "end": 40.0,
+      "frames": [
+        1110,
+        1200
+      ],
+      "visual": "Strongest push into opening; x-ray shows outside tab panel dipping into drink",
+      "composition": "extreme close-up on opening, transparent can in depth",
+      "camera": "continuous strong push-in, then final hold",
+      "action": "Outer tab panel dips into liquid, ripple spreads; tab dot eyes look surprised",
+      "layers": {
+        "bg": "dark gradient bg #0d1117->#161b22 + 8-20s particle flecks",
+        "mg": "transparent can + liquid",
+        "fg": "dipping tab panel, ripple rings, CAN DIP label"
+      },
+      "transition": "cross-section reveal; hold ending, no subscribe CTA",
+      "text": [
+        "CAN DIP"
+      ],
+      "assetRefs": [
+        "xray-can",
+        "dipping-tab",
+        "ripple-rings",
+        "surprised-eyes",
+        "kicker-can-dip"
+      ],
+      "claims": [
+        "C7"
+      ],
+      "voLines": [
+        "L10"
+      ]
+    }
+  ]
+}

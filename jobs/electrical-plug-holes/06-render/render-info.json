@@ -1,0 +1,11 @@
+{
+  "composition_id": "MinddoPlugHoles",
+  "rendition": "jobs/electrical-plug-holes/06-render/MinddoPlugHoles.mp4",
+  "duration_seconds": 41.745079,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "narration": "jobs/electrical-plug-holes/03-tts/narration.wav",
+  "render_status": "rendered"
+}

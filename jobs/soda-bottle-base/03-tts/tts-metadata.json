@@ -1,0 +1,579 @@
+{
+  "engine": "kokoro-82m",
+  "engine_version": "kokoro>=0.9.4",
+  "weights": "hexgrad/Kokoro-82M (Apache-2.0, cached locally)",
+  "voice": "am_michael",
+  "speed": 0.82,
+  "language": "en-US",
+  "network_used_for_synthesis": false,
+  "alignment": "faster-whisper-base word timestamps",
+  "format": "WAV 44100Hz stereo",
+  "narration_wav": "jobs/soda-bottle-base/03-tts/narration.wav",
+  "duration_seconds": 43.52,
+  "segments": [
+    {
+      "index": 0,
+      "text": "Those five bumps under your soda bottle are doing real engineering.",
+      "start": 0.3,
+      "end": 4.776984,
+      "duration": 4.476984,
+      "words": [
+        {
+          "w": "Those",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "w": "five",
+          "start": 0.18,
+          "end": 0.62
+        },
+        {
+          "w": "bumps",
+          "start": 0.62,
+          "end": 0.98
+        },
+        {
+          "w": "under",
+          "start": 0.98,
+          "end": 1.26
+        },
+        {
+          "w": "your",
+          "start": 1.26,
+          "end": 1.46
+        },
+        {
+          "w": "soda",
+          "start": 1.46,
+          "end": 1.8
+        },
+        {
+          "w": "bottle",
+          "start": 1.8,
+          "end": 2.28
+        },
+        {
+          "w": "are",
+          "start": 2.28,
+          "end": 2.84
+        },
+        {
+          "w": "doing",
+          "start": 2.84,
+          "end": 3.18
+        },
+        {
+          "w": "real",
+          "start": 3.18,
+          "end": 3.66
+        },
+        {
+          "w": "engineering.",
+          "start": 3.66,
+          "end": 3.96
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Not decoration, not a grip. Flip the bottle over and the shape starts to make sense.",
+      "start": 5.077,
+      "end": 10.62641,
+      "duration": 5.54941,
+      "words": [
+        {
+          "w": "Not",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "w": "decoration,",
+          "start": 0.14,
+          "end": 0.84
+        },
+        {
+          "w": "not",
+          "start": 1.32,
+          "end": 1.52
+        },
+        {
+          "w": "a",
+          "start": 1.52,
+          "end": 1.66
+        },
+        {
+          "w": "grip.",
+          "start": 1.66,
+          "end": 1.96
+        },
+        {
+          "w": "Flip",
+          "start": 2.48,
+          "end": 2.62
+        },
+        {
+          "w": "the",
+          "start": 2.62,
+          "end": 2.84
+        },
+        {
+          "w": "bottle",
+          "start": 2.84,
+          "end": 3.18
+        },
+        {
+          "w": "over",
+          "start": 3.18,
+          "end": 3.6
+        },
+        {
+          "w": "and",
+          "start": 3.6,
+          "end": 3.84
+        },
+        {
+          "w": "the",
+          "start": 3.84,
+          "end": 3.96
+        },
+        {
+          "w": "shape",
+          "start": 3.96,
+          "end": 4.26
+        },
+        {
+          "w": "starts",
+          "start": 4.26,
+          "end": 4.6
+        },
+        {
+          "w": "to",
+          "start": 4.6,
+          "end": 4.84
+        },
+        {
+          "w": "make",
+          "start": 4.84,
+          "end": 5.02
+        },
+        {
+          "w": "sense.",
+          "start": 5.02,
+          "end": 5.32
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Carbonation pushes outward on every square inch. A flat plastic bottom would bulge, wobble, and eventually give up.",
+      "start": 10.926,
+      "end": 19.511034000000002,
+      "duration": 8.585034,
+      "words": [
+        {
+          "w": "Carbonation",
+          "start": 0.26,
+          "end": 0.56
+        },
+        {
+          "w": "pushes",
+          "start": 0.56,
+          "end": 1.02
+        },
+        {
+          "w": "outward",
+          "start": 1.02,
+          "end": 1.6
+        },
+        {
+          "w": "on",
+          "start": 1.6,
+          "end": 1.86
+        },
+        {
+          "w": "every",
+          "start": 1.86,
+          "end": 2.2
+        },
+        {
+          "w": "square",
+          "start": 2.2,
+          "end": 2.56
+        },
+        {
+          "w": "inch.",
+          "start": 2.56,
+          "end": 3.16
+        },
+        {
+          "w": "A",
+          "start": 3.54,
+          "end": 3.74
+        },
+        {
+          "w": "flat",
+          "start": 3.74,
+          "end": 4.08
+        },
+        {
+          "w": "plastic",
+          "start": 4.08,
+          "end": 4.76
+        },
+        {
+          "w": "bottom",
+          "start": 4.76,
+          "end": 5.24
+        },
+        {
+          "w": "would",
+          "start": 5.24,
+          "end": 5.5
+        },
+        {
+          "w": "bulge,",
+          "start": 5.5,
+          "end": 6.16
+        },
+        {
+          "w": "wobble,",
+          "start": 6.4,
+          "end": 7.06
+        },
+        {
+          "w": "and",
+          "start": 7.32,
+          "end": 7.6
+        },
+        {
+          "w": "eventually",
+          "start": 7.6,
+          "end": 8.1
+        },
+        {
+          "w": "give",
+          "start": 8.1,
+          "end": 8.44
+        },
+        {
+          "w": "up.",
+          "start": 8.44,
+          "end": 8.585
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Five curved feet spread that load through arches. The center stays pushed up, so it stands on five small points.",
+      "start": 19.811,
+      "end": 27.898142999999997,
+      "duration": 8.087143,
+      "words": [
+        {
+          "w": "Five",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "w": "curved",
+          "start": 0.3,
+          "end": 0.72
+        },
+        {
+          "w": "feet",
+          "start": 0.72,
+          "end": 1.02
+        },
+        {
+          "w": "spread",
+          "start": 1.02,
+          "end": 1.46
+        },
+        {
+          "w": "that",
+          "start": 1.46,
+          "end": 1.74
+        },
+        {
+          "w": "load",
+          "start": 1.74,
+          "end": 2.02
+        },
+        {
+          "w": "through",
+          "start": 2.02,
+          "end": 2.38
+        },
+        {
+          "w": "arches.",
+          "start": 2.38,
+          "end": 2.9
+        },
+        {
+          "w": "The",
+          "start": 3.4,
+          "end": 3.64
+        },
+        {
+          "w": "center",
+          "start": 3.64,
+          "end": 3.96
+        },
+        {
+          "w": "stays",
+          "start": 3.96,
+          "end": 4.4
+        },
+        {
+          "w": "pushed",
+          "start": 4.4,
+          "end": 4.8
+        },
+        {
+          "w": "up,",
+          "start": 4.8,
+          "end": 5.16
+        },
+        {
+          "w": "so",
+          "start": 5.16,
+          "end": 5.72
+        },
+        {
+          "w": "it",
+          "start": 5.72,
+          "end": 5.9
+        },
+        {
+          "w": "stands",
+          "start": 5.9,
+          "end": 6.2
+        },
+        {
+          "w": "on",
+          "start": 6.2,
+          "end": 6.46
+        },
+        {
+          "w": "five",
+          "start": 6.46,
+          "end": 6.9
+        },
+        {
+          "w": "small",
+          "start": 6.9,
+          "end": 7.4
+        },
+        {
+          "w": "points.",
+          "start": 7.4,
+          "end": 7.88
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Early plastic bottles needed a separate cup glued on just to stand. This shape molded that cup away in one piece.",
+      "start": 28.199,
+      "end": 36.345327,
+      "duration": 8.146327,
+      "words": [
+        {
+          "w": "Early",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "w": "plastic",
+          "start": 0.2,
+          "end": 0.74
+        },
+        {
+          "w": "bottles",
+          "start": 0.74,
+          "end": 1.3
+        },
+        {
+          "w": "needed",
+          "start": 1.3,
+          "end": 1.66
+        },
+        {
+          "w": "a",
+          "start": 1.66,
+          "end": 1.88
+        },
+        {
+          "w": "separate",
+          "start": 1.88,
+          "end": 2.26
+        },
+        {
+          "w": "cup",
+          "start": 2.26,
+          "end": 2.54
+        },
+        {
+          "w": "glued",
+          "start": 2.54,
+          "end": 2.94
+        },
+        {
+          "w": "on",
+          "start": 2.94,
+          "end": 3.42
+        },
+        {
+          "w": "just",
+          "start": 3.42,
+          "end": 3.66
+        },
+        {
+          "w": "to",
+          "start": 3.66,
+          "end": 3.88
+        },
+        {
+          "w": "stand.",
+          "start": 3.88,
+          "end": 4.3
+        },
+        {
+          "w": "This",
+          "start": 4.74,
+          "end": 5.0
+        },
+        {
+          "w": "shape",
+          "start": 5.0,
+          "end": 5.44
+        },
+        {
+          "w": "molded",
+          "start": 5.44,
+          "end": 6.22
+        },
+        {
+          "w": "that",
+          "start": 6.22,
+          "end": 6.44
+        },
+        {
+          "w": "cup",
+          "start": 6.44,
+          "end": 6.72
+        },
+        {
+          "w": "away",
+          "start": 6.72,
+          "end": 7.06
+        },
+        {
+          "w": "in",
+          "start": 7.06,
+          "end": 7.36
+        },
+        {
+          "w": "one",
+          "start": 7.36,
+          "end": 7.6
+        },
+        {
+          "w": "piece.",
+          "start": 7.6,
+          "end": 8.0
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Pressure in, strength out. Five little feet holding two liters of fizz. That's the whole trick.",
+      "start": 36.645,
+      "end": 42.520011000000004,
+      "duration": 5.875011,
+      "words": [
+        {
+          "w": "Pressure",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "w": "in,",
+          "start": 0.24,
+          "end": 0.5
+        },
+        {
+          "w": "strength",
+          "start": 0.64,
+          "end": 0.98
+        },
+        {
+          "w": "out.",
+          "start": 0.98,
+          "end": 1.24
+        },
+        {
+          "w": "Five",
+          "start": 1.66,
+          "end": 2.0
+        },
+        {
+          "w": "little",
+          "start": 2.0,
+          "end": 2.28
+        },
+        {
+          "w": "feet",
+          "start": 2.28,
+          "end": 2.62
+        },
+        {
+          "w": "holding",
+          "start": 2.62,
+          "end": 3.0
+        },
+        {
+          "w": "two",
+          "start": 3.0,
+          "end": 3.38
+        },
+        {
+          "w": "liters",
+          "start": 3.38,
+          "end": 3.7
+        },
+        {
+          "w": "of",
+          "start": 3.7,
+          "end": 3.92
+        },
+        {
+          "w": "fizz.",
+          "start": 3.92,
+          "end": 4.3
+        },
+        {
+          "w": "That's",
+          "start": 4.76,
+          "end": 5.24
+        },
+        {
+          "w": "the",
+          "start": 5.24,
+          "end": 5.36
+        },
+        {
+          "w": "whole",
+          "start": 5.36,
+          "end": 5.58
+        },
+        {
+          "w": "trick.",
+          "start": 5.58,
+          "end": 5.875
+        }
+      ]
+    }
+  ]
+}

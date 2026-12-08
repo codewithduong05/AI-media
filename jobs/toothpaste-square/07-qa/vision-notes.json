@@ -1,0 +1,14 @@
+{
+  "visual_qa": {
+    "status": "PASS",
+    "method": "Hy4 Flash Vision inspection of actual contact-sheet.jpg frames extracted from the rendered MP4 at 1s intervals",
+    "evidence": [
+      "Frame 0.0s: hook title 'THE COLORED SQUARE?' with kicker 'IS IT A SECRET CODE?' fully composed; the toothpaste tube with its colored registration mark is visible immediately.",
+      "Frames 5-10s: red 'NOT AN INGREDIENT CODE' stamp and the 'THE INGREDIENT CHART / GREEN MEANS NATURAL... / IS WRONG' animation clearly show the viral myth being crossed out — matches the fact-check debunking.",
+      "Frames 11-12s: teal 'A MACHINE EYE MARK' kicker with the printed strip and sensor line appearing — the registration/cut-and-seal mechanism is shown visually as required.",
+      "All sampled frames: tube geometry, label, and colors stay consistent; captions in bottom safe area with no overflow; no black frames or missing assets."
+    ],
+    "findings": [],
+    "limitations": "Still frames cannot prove smooth animation; Gate 5 covers motion defects deterministically."
+  }
+}

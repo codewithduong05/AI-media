@@ -1,0 +1,73 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "composition_id": "MinddoSodaBase",
+  "duration_seconds": 44,
+  "duration_frames": 1320,
+  "audio_source": "jobs/soda-bottle-base/03-tts/narration.wav",
+  "audio_duration_seconds": 42.52,
+  "timing_source": "faster-whisper word alignment of locally generated Kokoro-82M narration",
+  "scenes": [
+    {
+      "id": "scene-01",
+      "startFrame": 9,
+      "durationFrames": 136,
+      "component": "ObjectReveal",
+      "narration": "Those five bumps under your soda bottle are doing real engineering.",
+      "narration_segment": "vo[0]",
+      "startSeconds": 0.3,
+      "endSeconds": 4.777
+    },
+    {
+      "id": "scene-02",
+      "startFrame": 152,
+      "durationFrames": 168,
+      "component": "ScienceDiagram",
+      "narration": "Not decoration, not a grip. Flip the bottle over and the shape starts to make sense.",
+      "narration_segment": "vo[1]",
+      "startSeconds": 5.077,
+      "endSeconds": 10.626
+    },
+    {
+      "id": "scene-03",
+      "startFrame": 327,
+      "durationFrames": 260,
+      "component": "ScienceDiagram",
+      "narration": "Carbonation pushes outward on every square inch. A flat plastic bottom would bulge, wobble, and eventually give up.",
+      "narration_segment": "vo[2]",
+      "startSeconds": 10.926,
+      "endSeconds": 19.511
+    },
+    {
+      "id": "scene-04",
+      "startFrame": 594,
+      "durationFrames": 244,
+      "component": "ScienceDiagram",
+      "narration": "Five curved feet spread that load through arches. The center stays pushed up, so it stands on five small points.",
+      "narration_segment": "vo[3]",
+      "startSeconds": 19.811,
+      "endSeconds": 27.898
+    },
+    {
+      "id": "scene-05",
+      "startFrame": 845,
+      "durationFrames": 247,
+      "component": "ScienceDiagram",
+      "narration": "Early plastic bottles needed a separate cup glued on just to stand. This shape molded that cup away in one piece.",
+      "narration_segment": "vo[4]",
+      "startSeconds": 28.199,
+      "endSeconds": 36.345
+    },
+    {
+      "id": "scene-06",
+      "startFrame": 1099,
+      "durationFrames": 191,
+      "component": "ObjectReveal",
+      "narration": "Pressure in, strength out. Five little feet holding two liters of fizz. That's the whole trick.",
+      "narration_segment": "vo[5]",
+      "startSeconds": 36.645,
+      "endSeconds": 42.52
+    }
+  ]
+}

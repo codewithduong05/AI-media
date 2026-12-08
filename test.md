@@ -1,0 +1,2 @@
+/Users/duongdev/Desktop/yt/claude-faceless-shorts-creator-main use this skill and create a 40 sec Why Does Metal Feel Colder Than Wood?-> Hook:These two objects are the same temperature. So why does one feel colder? ( tiếng anh)
+/Users/duongdev/Desktop/yt/claude-faceless-shorts-creator-vietnam dùng skill này và tạo video 30 giây và phân tích kĩ lại audio khớp với remotion về chủ đề: Tại Sao Một Giọt Nước Có Hình Gần Như Hình Cầu? ( tiếng việt)

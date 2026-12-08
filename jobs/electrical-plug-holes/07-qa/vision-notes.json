@@ -1,0 +1,14 @@
+{
+  "visual_qa": {
+    "status": "PASS",
+    "method": "Hy4 Flash Vision inspection of actual contact-sheet.jpg frames extracted from the rendered MP4 at 1s intervals, plus full-resolution frames 0 and 360 at phone scale",
+    "evidence": [
+      "Frame 0.0s: hook title 'HOLES IN THE PRONGS?' with kicker 'NOT A CURRENT PATH' fully composed; the plug/outlet object is visible immediately — no fade from black.",
+      "Frames 5-10s: red 'NOT FOR CURRENT' stamp and 'SAVINGS, WATCH WHAT USED TO HAPPEN...' kicker appear aligned with the narration about vents/weight savings; no missing assets.",
+      "Frame 11-12s: yellow 'THE FORGOTTEN DETENT' kicker with magnified prong callout 'DETENT CLICKS IN' — consistent object geometry and colors from the storyboard.",
+      "All sampled frames: plug/outlet character and color palette stay consistent; captions sit in the bottom safe area with no subtitle overflow; background is a calm dark gradient with subtle stars, no decorative clutter."
+    ],
+    "findings": [],
+    "limitations": "Still frames cannot prove smooth motion between samples; Gate 5 temporal checks (blackdetect/freezedetect) cover the motion dimension deterministically."
+  }
+}

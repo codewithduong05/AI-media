@@ -1,0 +1,14 @@
+{
+  "visual_qa": {
+    "status": "PASS",
+    "method": "Hy4 Flash Vision inspection of actual contact-sheet.jpg frames extracted from the rendered MP4 at 1s intervals",
+    "evidence": [
+      "Frame 0.0s: hook title 'THE LUMP ON YOUR CABLE?' with 'NOISE TRAP' chip fully composed; the cable with its bead character is visible immediately.",
+      "Frames 5-10s: 'WHAT'S INSIDE' kicker, 'CERAMIC, HIDDEN IN PLASTIC' labels and the cross-section of the ferrite bead appear in sync with the narration; object continuity is intact.",
+      "Frames 11-12s: red waveform diagram 'CHARGER SWITCHES THOUSANDS OF TIMES A SECOND / RADIO NOISE — THE CABLE BECOMES AN ANTENNA' appears — the mechanism is shown visually as required.",
+      "All sampled frames: consistent dark purple capsule aesthetic, captions centered in bottom safe area with no overflow, no black frames or broken references."
+    ],
+    "findings": [],
+    "limitations": "Still frames cannot prove smooth animation; Gate 5 covers black/freeze detection deterministically."
+  }
+}

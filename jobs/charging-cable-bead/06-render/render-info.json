@@ -1,0 +1,11 @@
+{
+  "composition_id": "MinddoCableBead",
+  "rendition": "jobs/charging-cable-bead/06-render/MinddoCableBead.mp4",
+  "duration_seconds": 45.0,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "narration": "jobs/charging-cable-bead/03-tts/narration.wav",
+  "render_status": "rendered"
+}

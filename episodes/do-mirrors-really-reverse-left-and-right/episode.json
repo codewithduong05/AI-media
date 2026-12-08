@@ -1,0 +1,27 @@
+{
+  "slug": "do-mirrors-really-reverse-left-and-right",
+  "title": "Do Mirrors Really Reverse Left and Right?",
+  "topic": "Do Mirrors Really Reverse Left and Right? The Physics of Mirror Images Explained",
+  "description": "",
+  "targetRuntime": 40,
+  "language": "en-US",
+  "compositionId": "do-mirrors-really-reverse-left-and-right",
+  "status": "draft",
+  "archived": false,
+  "createdAt": "2026-12-08T16:31:03.327Z",
+  "updatedAt": "2026-12-08T16:49:19.213Z",
+  "stages": {
+    "topic_input": "completed",
+    "research": "completed",
+    "script_writing": "completed",
+    "script_review": "completed",
+    "visual_direction": "completed",
+    "scene_generation": "failed",
+    "tts_generation": "pending",
+    "remotion_implementation": "pending",
+    "video_rendering": "pending",
+    "quality_assurance": "pending",
+    "seo_generation": "pending",
+    "completed": "pending"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "master": "output/final/earth-rings-fixed-review.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "output/final/earth-rings-fixed-review.mp4",
+    "out": "output/final/earth-rings-sfx-mixed.mp4",
+    "end_s": 39.375,
+    "duck": true
+  },
+  "generated_by": "manual plan for Earth Rings episode",
+  "note": "SFX timed to narration beats and visual events per storyboard.md",
+  "events": [
+    {
+      "at_s": 0.5,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -6,
+      "cue": "Earth character emerges from deep space",
+      "note": "Scene 1 open"
+    },
+    {
+      "at_s": 1.5,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -7,
+      "cue": "Ring concept enters from side",
+      "note": "Scene 1 transition"
+    },
+    {
+      "at_s": 4.5,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -7,
+      "cue": "Ring formation begins",
+      "note": "Start of Scene 2"
+    },
+    {
+      "at_s": 8.5,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -6,
+      "cue": "Ring fully forms around equator",
+      "note": "Mid Scene 2"
+    },
+    {
+      "at_s": 14.5,
+      "sfx_id": "chime-reward",
+      "gain_db": -8,
+      "cue": "Ring reflects sunlight, night glow begins",
+      "note": "Scene 3 start"
+    },
+    {
+      "at_s": 22.0,
+      "sfx_id": "impact-soft",
+      "gain_db": -6,
+      "cue": "Model-dependent climate impact mentioned",
+      "note": "Scene 4 key moment"
+    },
+    {
+      "at_s": 27.0,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -7,
+      "cue": "Fade to darkness begins",
+      "note": "Scene 5 start"
+    },
+    {
+      "at_s": 35.0,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -6,
+      "cue": "Ring fades, starfield sharpens",
+      "note": "Scene 5 end"
+    },
+    {
+      "at_s": 37.5,
+      "sfx_id": "chime-reward",
+      "gain_db": -8,
+      "cue": "Final narration lands",
+      "note": "Video end"
+    }
+  ]
+}

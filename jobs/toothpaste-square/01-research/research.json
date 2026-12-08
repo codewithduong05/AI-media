@@ -1,0 +1,187 @@
+{
+  "topic": "What Does the Colored Square on Toothpaste Tubes Mean? (packaging registration mark / color mark)",
+  "main_explanation": "That little colored square (or bar) at the crimped end of a toothpaste tube is a machine-readable 'eye mark' — also called a color mark, print mark, or registration mark. A light sensor on the packaging line detects it so the machine knows exactly where each tube ends and can fill, cut, fold, and heat-seal it in the right spot. The color is picked only for contrast against the tube background so the sensor can see it; it is NOT a secret code for the ingredients.",
+  "important_facts": [
+    {
+      "claim": "The colored square is an 'eye mark' / 'color mark' / 'registration mark' used by packaging machinery.",
+      "verified": true,
+      "evidence": "Snopes (2013) identifies the marks as manufacturing artifacts known as 'eye marks' or 'color marks' that can be read by light beam sensors. SICK's technical guide says registration marks are 'also called eyemarks or contrast marks' and are 'the cue to the production machine to cut, print, count, or position each label or bottle.' Flexible Packaging Solutions notes that in packaging-machinery contexts an eye mark is sometimes called a registration mark because it registers film position, while warning not to confuse it with printer crosshair registration marks.",
+      "sources": [
+        "https://www.snopes.com/fact-check/false-tube-stakes/",
+        "https://sickconnect.com/design-registration-marks/",
+        "https://flexiblepouches.com/blog/eye-marks-what-are-they-and-when-do-you-need-one/"
+      ]
+    },
+    {
+      "claim": "A sensor on the tube-filling/cutting/sealing machine detects the mark to know where to cut and seal the tube, keeping the printed design aligned.",
+      "verified": true,
+      "evidence": "Colgate's oral-health page states the markings 'help in the manufacturing of the toothpaste tubes by telling light sensors where the end of the tube is so that it can be cut and sealed properly.' Banner Engineering explicitly lists 'Toothpaste Registration Mark Verification' as an application: 'As empty tubes go down the manufacturing line, a visible light sensor can verify a toothpaste tube's registration mark before being filled and sealed.' Viking Masek's VFFS guide explains the marks 'tell the packaging machine where to cut the bags,' control film position, and communicate bag length. Banner notes registration marks are 'used for position control and to coordinate the separation and cutting of webs of packaging material.'",
+      "sources": [
+        "https://www.colgate.com/en-us/oral-health/selecting-dental-products/what-is-a-toothpaste-color-code",
+        "https://www.bannerengineering.com/us/en/products/sensors/registration-mark-color-and-luminescence-sensors/registration-mark-sensors-r58-series.html",
+        "https://www.bannerengineering.com/us/en/company/expert-insights/registration-mark-detection-why-rgb.html",
+        "https://vikingmasek.com/blog/video-vffs-machine-maintenance-how-set-film-registration-photo-eye-sensor"
+      ]
+    },
+    {
+      "claim": "The mark's color is chosen for contrast against the tube background so the sensor can see it — not as a universal color code. Black is common but not required; dark marks on light backgrounds (or white on dark) are typical.",
+      "verified": true,
+      "evidence": "Flexible Packaging Solutions: 'The sensor isn't identifying a colour. It's detecting a difference between the mark and everything around it'; 'Black is the default because it usually gives the strongest contrast, but the actual requirement depends on your film background, the surrounding artwork colours, the sensor and the machine specification.' BN Pack's eye-mark design guide advises 'Pick a color that is very different from the background. For example, use black on light or white on dark.' SICK explains contrast sensors convert colors to grayscale and switch on a taught-in threshold, so black/white extremes can actually cause false trips depending on surrounding artwork. Snopes states eye-mark colors 'are not limited to' the four viral colors and 'simply signify different types of packaging or different types of sensors.' Banner notes RGB color-mark sensors automatically choose the LED color giving the best mark/background contrast.",
+      "sources": [
+        "https://flexiblepouches.com/blog/eye-marks-what-are-they-and-when-do-you-need-one/",
+        "https://bnpack.com/eye-mark-design-precise-cutting-tracking-roll-stock-printing/",
+        "https://sickconnect.com/design-registration-marks/",
+        "https://www.snopes.com/fact-check/false-tube-stakes/",
+        "https://www.bannerengineering.com/us/en/company/expert-insights/registration-mark-detection-why-rgb.html"
+      ]
+    },
+    {
+      "claim": "The viral ingredient code (green=natural, blue=natural+medicine, red=natural+chemical, black=pure chemical) is FALSE.",
+      "verified": false,
+      "evidence": "Snopes rates the claim 'completely wrong' and concludes 'the colored squares on toothpaste tubes do not identify the composition of the toothpaste enclosed therein.' Colgate states 'the toothpaste color-coding system simply doesn't exist' and that oral-care companies don't use the squares to hide ingredients. Misbar fact-check labeled the viral claim 'Fake' and reported it as a recurring myth. HuffPost UK (2026) notes a 2024 viral podcast clip pushing the claim 'has since been thoroughly debunked.'",
+      "sources": [
+        "https://www.snopes.com/fact-check/false-tube-stakes/",
+        "https://www.colgate.com/en-us/oral-health/selecting-dental-products/what-is-a-toothpaste-color-code",
+        "https://misbar.com/en/factcheck/2022/01/22/toothpaste-color-codes-are-for-manufacturing-purposes-only",
+        "https://www.huffingtonpost.co.uk/entry/colour-square-meaning-toothpaste_uk_6a8d5abfe4b004726c0a3913"
+      ]
+    },
+    {
+      "claim": "Real ingredient information comes from the printed ingredient list on the tube or box, not the square.",
+      "verified": true,
+      "evidence": "Snopes: 'The best way to ascertain the composition of a given brand of toothpaste is by reading the ingredients information printed on the toothpaste box and/or tube.' Colgate: 'The ingredients are usually printed on the packaging, either on the tube itself or on the box it came in.' HuffPost UK cites the NHS advice to check the packaging for a fluoride level of at least 1,350 ppm rather than the color of the block.",
+      "sources": [
+        "https://www.snopes.com/fact-check/false-tube-stakes/",
+        "https://www.colgate.com/en-us/oral-health/selecting-dental-products/what-is-a-toothpaste-color-code",
+        "https://www.huffingtonpost.co.uk/entry/colour-square-meaning-toothpaste_uk_6a8d5abfe4b004726c0a3913"
+      ]
+    },
+    {
+      "claim": "Nuance: eye marks can be rectangles/bars or other shapes and are placed at the crimp/tail end; packaging is fed as a continuous web/roll and the mark repeats at each print repeat.",
+      "verified": true,
+      "evidence": "Snopes describes the marks as 'colored squares or rectangular bars found on the crimp at the closed end of toothpaste tubes' and defines an eye mark as 'a printed rectangular mark most often found along the edge of webstock.' Flexible Packaging Solutions explains rollstock is 'continuous printed film rather than a finished bag,' the design repeats at a set repeat length, and 'the eye mark gives compatible equipment a dependable point for keeping that repeated artwork aligned with the production cycle' across forming, filling, sealing and cutting. Discus Packaging describes laminate toothpaste tubes beginning as a 'multilayer laminate web,' printed before forming into a sleeve, then filled through the open tail and sealed. Pepperl+Fuchs' packaging brochure lists 'Web Eye Mark Verification' for form/fill/seal machines.",
+      "sources": [
+        "https://www.snopes.com/fact-check/false-tube-stakes/",
+        "https://flexiblepouches.com/blog/eye-marks-what-are-they-and-when-do-you-need-one/",
+        "https://www.discuspackaging.com/blog/how-are-toothpaste-tubes-made-412656.html",
+        "https://files.pepperl-fuchs.com/selector_files/navi/productInfo/doct/tdoctb016__usa.pdf"
+      ]
+    },
+    {
+      "claim": "Not every tube/package needs an eye mark, and the mark's size/color/position depend on the specific machine and sensor — there is no universal standard.",
+      "verified": true,
+      "evidence": "Flexible Packaging Solutions: 'Whether you need an eye mark is decided by the equipment running your packaging, not by your artwork, your product, or what a competitor's bag looks like'; 'There is no single eye mark size that suits every packaging machine.' SICK emphasizes the mark color must be chosen relative to surrounding artwork colors to avoid false trips. This nuance supports avoiding any claim that all toothpaste tubes use one standard mark.",
+      "sources": [
+        "https://flexiblepouches.com/blog/eye-marks-what-are-they-and-when-do-you-need-one/",
+        "https://sickconnect.com/design-registration-marks/"
+      ]
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception": "The square's color reveals ingredients: green = natural, blue = natural + medicine, red = natural + chemicals, black = pure chemicals (choose green/blue, avoid red/black).",
+      "reality": "This is an old viral hoax. Snopes calls it 'completely wrong'; Colgate says the color-coding system 'simply doesn't exist'; Misbar labels it 'Fake.' The mark is a manufacturing registration mark with no ingredient meaning. Ingredient details are on the printed ingredient list.",
+      "sources": [
+        "https://www.snopes.com/fact-check/false-tube-stakes/",
+        "https://www.colgate.com/en-us/oral-health/selecting-dental-products/what-is-a-toothpaste-color-code",
+        "https://misbar.com/en/factcheck/2022/01/22/toothpaste-color-codes-are-for-manufacturing-purposes-only"
+      ]
+    },
+    {
+      "misconception": "Black always means 'pure chemicals' / harmful toothpaste, so a black square is a warning sign.",
+      "reality": "Black is simply a common high-contrast ink choice for optical sensors; it has no compositional meaning. SICK notes black-on-white can even be problematic depending on surrounding artwork. HuffPost notes the 'black = pure chemical' claim was part of the disproven conspiracy theory.",
+      "sources": [
+        "https://flexiblepouches.com/blog/eye-marks-what-are-they-and-when-do-you-need-one/",
+        "https://sickconnect.com/design-registration-marks/",
+        "https://www.huffingtonpost.co.uk/entry/colour-square-meaning-toothpaste_uk_6a8d5abfe4b004726c0a3913"
+      ]
+    },
+    {
+      "misconception": "'Registration mark' here means the printer's crosshair marks used to align colors on a press.",
+      "reality": "In packaging machinery, 'registration mark' is used loosely for an eye mark that registers film/tube position for cutting and sealing. Printer registration marks are separate crosshair targets used during printing. Flexible Packaging Solutions explicitly warns not to conflate the two.",
+      "sources": [
+        "https://flexiblepouches.com/blog/eye-marks-what-are-they-and-when-do-you-need-one/"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "FACT CHECK: Do Color Codes on Toothpaste Tubes Identify Their Ingredients?",
+      "url": "https://www.snopes.com/fact-check/false-tube-stakes/",
+      "type": "fact-check",
+      "key_points": "Published 2013. Rates the viral green/blue/red/black ingredient-code claim 'completely wrong.' Defines eye/color marks as printed marks read by light beam sensors that identify where packaging is cut or folded, found on the crimp at the closed end. Colors vary and reflect packaging/sensor types, not ingredients. Recommends reading the printed ingredient list."
+    },
+    {
+      "title": "What is a Toothpaste Color Code? (Colgate Oral Health)",
+      "url": "https://www.colgate.com/en-us/oral-health/selecting-dental-products/what-is-a-toothpaste-color-code",
+      "type": "publication",
+      "key_points": "Manufacturer source. States the color-coding system 'simply doesn't exist' and the markings are not about ingredients. Says the blocks tell light sensors where the end of the tube is so it can be cut and sealed properly during manufacturing. Ingredients are printed on the tube or box."
+    },
+    {
+      "title": "Toothpaste Color Codes Are For Manufacturing Purposes Only (Misbar)",
+      "url": "https://misbar.com/en/factcheck/2022/01/22/toothpaste-color-codes-are-for-manufacturing-purposes-only",
+      "type": "fact-check",
+      "key_points": "Fact-check rating: Fake. Describes the recurring viral myth and notes color codes do not indicate toothpaste ingredients; manufacturing purposes only."
+    },
+    {
+      "title": "I Just Learned What Those Colour Blocks On Toothpaste Blocks Are Really For (HuffPost UK)",
+      "url": "https://www.huffingtonpost.co.uk/entry/colour-square-meaning-toothpaste_uk_6a8d5abfe4b004726c0a3913",
+      "type": "publication",
+      "key_points": "Reports the 2024 viral podcast ingredient claim was thoroughly debunked; cites Colgate that blocks tell light sensors where the tube end is for cutting/sealing; notes tubes are filled at up to ~200 containers a minute and recommends checking the packaging ingredient list / fluoride level."
+    },
+    {
+      "title": "Registration Mark Detection: Why Use a Color Mark Sensor with RGB Technology (Banner Engineering)",
+      "url": "https://www.bannerengineering.com/us/en/company/expert-insights/registration-mark-detection-why-rgb.html",
+      "type": "packaging-engineering",
+      "key_points": "Technical sensor reference. Registration marks coordinate separation/cutting of webs at high speed. Color mark sensors detect grayscale contrast; RGB LEDs auto-select the color with best contrast. R58 does 10,000 actuations/sec, 50 microsecond response."
+    },
+    {
+      "title": "Registration Mark Sensor – R58 Series (Banner Engineering)",
+      "url": "https://www.bannerengineering.com/us/en/products/sensors/registration-mark-color-and-luminescence-sensors/registration-mark-sensors-r58-series.html",
+      "type": "packaging-engineering",
+      "key_points": "Explicitly lists 'Toothpaste Registration Mark Verification': a visible light sensor verifies a toothpaste tube's registration mark before filling and sealing. Detects contrasts as low as 2% on high-gloss/low-contrast surfaces. Also lists tube positioning applications."
+    },
+    {
+      "title": "How to Design Registration Marks that can be Read by a Contrast Sensor (SICK)",
+      "url": "https://sickconnect.com/design-registration-marks/",
+      "type": "packaging-engineering",
+      "key_points": "Registration marks = eyemarks/contrast marks; cue machines to cut, print, count or position labels. Contrast sensors use grayscale thresholds; mark color must differ from surrounding artwork or false trips occur; black/white extremes can be problematic."
+    },
+    {
+      "title": "Eye Marks: What are they, and when do you need one? (Flexible Packaging Solutions)",
+      "url": "https://flexiblepouches.com/blog/eye-marks-what-are-they-and-when-do-you-need-one/",
+      "type": "printing-industry",
+      "key_points": "Converter reference. Eye mark is a small high-contrast printed mark; sensor detects it once per print repeat so forming/filling/sealing/cutting stay synchronized on continuous rollstock. Color: 'The sensor isn't identifying a colour. It's detecting a difference'; black is default but not a rule. No universal size/color/placement; depends on machine. Warns eye mark ≠ printer crosshair registration mark."
+    },
+    {
+      "title": "Designing For The Eye Mark: Precise Cutting And Tracking In Roll Stock Printing (BN Pack)",
+      "url": "https://bnpack.com/eye-mark-design-precise-cutting-tracking-roll-stock-printing/",
+      "type": "printing-industry",
+      "key_points": "Eye marks are small rectangles near the film edge; choose high-contrast color (black on light, white on dark), keep clear space around the mark, place it aligned with the cut/seal point; machines need it to know where to cut and seal."
+    },
+    {
+      "title": "[VIDEO] VFFS machine maintenance: How to set up film registration & photo-eye sensor (Viking Masek)",
+      "url": "https://vikingmasek.com/blog/video-vffs-machine-maintenance-how-set-film-registration-photo-eye-sensor",
+      "type": "packaging-engineering",
+      "key_points": "Machine-builder guide. Rollstock film has rectangular photo-eye marks at the web edge providing contrast; photo-eye sensor tells machine where to cut, controls film position, communicates bag length, identifies material. Operator trains sensor on the mark; weak contrast or shiny film causes faults."
+    },
+    {
+      "title": "How Are Toothpaste Tubes Made? (Discus Packaging)",
+      "url": "https://www.discuspackaging.com/blog/how-are-toothpaste-tubes-made-412656.html",
+      "type": "printing-industry",
+      "key_points": "Tube manufacturing reference. Laminated tubes start as a multilayer web, printed before forming into a sleeve; empty finished tubes are filled through the open tail and then tail-sealed (usually by heat). Confirms continuous web/tail-seal context for the mark's placement."
+    },
+    {
+      "title": "Sensors for the Packaging Industry brochure (Pepperl+Fuchs)",
+      "url": "https://files.pepperl-fuchs.com/selector_files/navi/productInfo/doct/tdoctb016__usa.pdf",
+      "type": "packaging-engineering",
+      "key_points": "Sensor manufacturer brochure lists 'Web Eye Mark Verification' for form/fill/seal machines: precise detection of low-contrast eye marks, fast changeover, fast response. Confirms eye-mark sensing is standard on packaging lines."
+    }
+  ],
+  "confidence": "high",
+  "unresolved": [
+    "No primary patent or toothpaste-manufacturer engineering spec was located that documents the exact day-to-day cut/seal sequence on a modern high-speed tube filler with this specific mark; the claim is nonetheless corroborated by a manufacturer (Colgate), sensor vendors (Banner, SICK, Pepperl+Fuchs), and machine/converter references.",
+    "The precise color of any individual tube's mark depends on its specific line and sensor; no source supports a universal color-to-meaning mapping, which is consistent with the debunking."
+  ],
+  "script_notes": "All claims in the provided script are supported: 'registration mark/eye mark/color mark,' sensor reads it to cut/seal and keep the design aligned, contrast-based color choice (not a code), and the ingredient-code myth being false. Wording refinements for a 44s narration: (1) Say 'eye mark or registration mark' rather than implying a single official name — terms vary by industry. (2) 'Cut and seal' is correct for the tube's crimp/tail end; you can add 'fold and heat-seal' for accuracy. (3) Avoid saying the mark is always black or always a square — say 'usually a small dark rectangle or bar at the sealed end.' (4) The myth is specifically green=natural, blue=natural+medicine, red=natural+chemical, black=pure chemical; attribute it to a viral hoax debunked by Snopes and Colgate. (5) Close with 'check the printed ingredient list on the tube or box' rather than claiming the mark tells you anything about safety. (6) Optional nuance if time allows: the printed film/tube material is fed continuously, so the mark repeats and tells the machine where one tube ends and the next begins."
+}

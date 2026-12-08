@@ -1,0 +1,11 @@
+{
+  "composition_id": "MinddoToothpasteSquare",
+  "rendition": "jobs/toothpaste-square/06-render/MinddoToothpasteSquare.mp4",
+  "duration_seconds": 44.0,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "narration": "jobs/toothpaste-square/03-tts/narration.wav",
+  "render_status": "rendered"
+}

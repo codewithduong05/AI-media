@@ -1,0 +1,33 @@
+{
+  "job": "soda-bottle-base",
+  "gate1_technical": "PASS",
+  "gate2_frame_extraction": "PASS",
+  "gate3_visual": {
+    "status": "PASS",
+    "method": "Hy4 Flash Vision inspection of actual contact-sheet.jpg frames extracted from the rendered MP4 at 1s intervals",
+    "evidence": [
+      "Frame 0.0s: hook title 'WHY FIVE LITTLE FEET?' with kicker 'A FIVE-PETAL BASE' fully composed; the sparkling-water bottle and its five-lobed base inset are visible immediately.",
+      "Frames 5-10s: 'NOT A GRIP' kicker and inset cross-section of the petaloid base stay consistent; label 'THE BUMPS ARE NOT, NOT A PATTERN' aligns with the narration about decoration/grip.",
+      "Frames 11-12s: red 'CARBONATION PRESSURE' kicker with 'FLAT = BULGE / PUSHES ON EVERY SQUARE INCH' diagram \u2014 the pressure mechanism is visually demonstrated, matching the storyboard.",
+      "All sampled frames: bottle geometry, label, and color palette remain consistent; captions in bottom safe area with no overflow; no black frames or missing assets."
+    ],
+    "findings": [],
+    "limitations": "Still frames cannot prove smooth animation; Gate 5 covers motion-related defects deterministically."
+  },
+  "gate4_audio": "PASS",
+  "gate4_details": {
+    "mean_volume": "[Parsed_volumedetect_0 @ 0xadf049680] mean_volume: -30.1 dB",
+    "max_volume": "[Parsed_volumedetect_0 @ 0xadf049680] max_volume: -7.6 dB",
+    "long_silences": [],
+    "asr_ratio_mp4": 0.959,
+    "asr_ratio_primary_per_line": 1.0,
+    "asr_excerpt": "Those five bumps under your soda bottle are doing real engineer, not decoration, not a grip. Flip the bottle over and the shape starts to make sense. Arbination pushes outward on every square inch. A flat plastic bottom would bulge, wobble, and eventually give a five curved feet spread that load thr"
+  },
+  "gate5_temporal": "PASS",
+  "gate5_details": {
+    "black_segments": [],
+    "freezes": []
+  },
+  "final_decision": "QA_PASSED",
+  "notes": "Visual motion cannot be fully verified from still frames; Gate 3 is explicit."
+}

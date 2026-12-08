@@ -1,0 +1,67 @@
+{
+  "video_title": "Why Do Electrical Plug Prongs Have Holes?",
+  "seo_working_title": "The Real Reason Plug Prongs Have Holes (It's Not Electricity)",
+  "platform": "YouTube Shorts",
+  "language": "American English",
+  "target_duration_seconds": 44,
+  "duration_limits_seconds": [
+    30,
+    60
+  ],
+  "format": "9:16 vertical, 1080x1920, 30fps",
+  "full_narration": "Those holes in your plug prongs aren't there for electricity. Not vents. Not weight savings. Watch what used to happen inside the wall. Old outlets had a bump that clicked into each hole. It held the plug so it couldn't slip out. That detent is mostly gone. Modern outlets grip the blades on their own. Yet most plugs still have the holes. Now the holes earn their keep at the factory. A rod holds the blades while plastic molds around them. They're also lockout points. A century-old grip fix, still stamped into most plugs. Not for current. Just a really good idea that stuck.",
+  "word_count": 104,
+  "narration_segments": [
+    {
+      "id": "scene-01",
+      "text": "Those holes in your plug prongs aren't there for electricity.",
+      "start": 0.3,
+      "end": 3.49,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-02",
+      "text": "Not vents. Not weight savings. Watch what used to happen inside the wall.",
+      "start": 4.5,
+      "end": 9.47,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-03",
+      "text": "Old outlets had a bump that clicked into each hole. It held the plug so it couldn't slip out.",
+      "start": 10.7,
+      "end": 16.41,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-04",
+      "text": "That detent is mostly gone. Modern outlets grip the blades on their own. Yet most plugs still have the holes.",
+      "start": 17.9,
+      "end": 25.44,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-05",
+      "text": "Now the holes earn their keep at the factory. A rod holds the blades while plastic molds around them. They're also lockout points.",
+      "start": 26.2,
+      "end": 33.81,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-06",
+      "text": "A century-old grip fix, still stamped into most plugs. Not for current. Just a really good idea that stuck.",
+      "start": 35.0,
+      "end": 42.44,
+      "on_screen_text": []
+    }
+  ],
+  "pronunciation_notes": [],
+  "intended_emotional_tone": "curious, matter-of-fact, lightly surprised",
+  "estimated_duration": 44.0,
+  "source_references": "jobs/electrical-plug-holes/01-research/research.json",
+  "composition": "remotion/src/shots/short-33/",
+  "accuracy_edits_applied": [
+    3,
+    5
+  ]
+}

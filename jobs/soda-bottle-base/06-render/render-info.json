@@ -1,0 +1,11 @@
+{
+  "composition_id": "MinddoSodaBase",
+  "rendition": "jobs/soda-bottle-base/06-render/MinddoSodaBase.mp4",
+  "duration_seconds": 43.52,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "narration": "jobs/soda-bottle-base/03-tts/narration.wav",
+  "render_status": "rendered"
+}

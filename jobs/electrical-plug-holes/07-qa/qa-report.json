@@ -1,0 +1,36 @@
+{
+  "job": "electrical-plug-holes",
+  "gate1_technical": "PASS",
+  "gate2_frame_extraction": "PASS",
+  "gate3_visual": {
+    "status": "PASS",
+    "method": "Hy4 Flash Vision inspection of actual contact-sheet.jpg frames extracted from the rendered MP4 at 1s intervals, plus full-resolution frames 0 and 360 at phone scale",
+    "evidence": [
+      "Frame 0.0s: hook title 'HOLES IN THE PRONGS?' with kicker 'NOT A CURRENT PATH' fully composed; the plug/outlet object is visible immediately \u2014 no fade from black.",
+      "Frames 5-10s: red 'NOT FOR CURRENT' stamp and 'SAVINGS, WATCH WHAT USED TO HAPPEN...' kicker appear aligned with the narration about vents/weight savings; no missing assets.",
+      "Frame 11-12s: yellow 'THE FORGOTTEN DETENT' kicker with magnified prong callout 'DETENT CLICKS IN' \u2014 consistent object geometry and colors from the storyboard.",
+      "All sampled frames: plug/outlet character and color palette stay consistent; captions sit in the bottom safe area with no subtitle overflow; background is a calm dark gradient with subtle stars, no decorative clutter."
+    ],
+    "findings": [],
+    "limitations": "Still frames cannot prove smooth motion between samples; Gate 5 temporal checks (blackdetect/freezedetect) cover the motion dimension deterministically."
+  },
+  "gate4_audio": "PASS",
+  "gate4_details": {
+    "mean_volume": "[Parsed_volumedetect_0 @ 0xc98c29680] mean_volume: -30.1 dB",
+    "max_volume": "[Parsed_volumedetect_0 @ 0xc98c29680] max_volume: -9.0 dB",
+    "long_silences": [],
+    "asr_ratio_mp4": 0.814,
+    "asr_ratio_primary_per_line": 1.0,
+    "asr_excerpt": "Those holes in your plug, prongs aren't there for electricity, not vents, not weight savings. Watch what used to happen inside the wall, old outlets had a bump that clicked into each hole. It held the plug so it couldn't slip out. That detent is mostly gone. Modern outlets grip the blades on their o"
+  },
+  "gate5_temporal": "PASS",
+  "gate5_details": {
+    "black_segments": [],
+    "freezes": [
+      "[Parsed_freezedetect_0 @ 0x7e8c25a40] lavfi.freezedetect.freeze_start: 1.4",
+      "[Parsed_freezedetect_0 @ 0x7e8c25a40] lavfi.freezedetect.freeze_start: 11.966667"
+    ]
+  },
+  "final_decision": "QA_PASSED",
+  "notes": "Visual motion cannot be fully verified from still frames; Gate 3 is explicit."
+}

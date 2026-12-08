@@ -1,0 +1,579 @@
+{
+  "engine": "kokoro-82m",
+  "engine_version": "kokoro>=0.9.4",
+  "weights": "hexgrad/Kokoro-82M (Apache-2.0, cached locally)",
+  "voice": "am_michael",
+  "speed": 0.82,
+  "language": "en-US",
+  "network_used_for_synthesis": false,
+  "alignment": "faster-whisper-base word timestamps",
+  "format": "WAV 44100Hz stereo",
+  "narration_wav": "jobs/car-mirrors/03-tts/narration.wav",
+  "duration_seconds": 42.052,
+  "segments": [
+    {
+      "index": 0,
+      "text": "That warning on your passenger mirror is telling the truth.",
+      "start": 0.3,
+      "end": 3.926599,
+      "duration": 3.626599,
+      "words": [
+        {
+          "w": "That",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "w": "warning",
+          "start": 0.12,
+          "end": 0.6
+        },
+        {
+          "w": "on",
+          "start": 0.6,
+          "end": 0.82
+        },
+        {
+          "w": "your",
+          "start": 0.82,
+          "end": 0.96
+        },
+        {
+          "w": "passenger",
+          "start": 0.96,
+          "end": 1.54
+        },
+        {
+          "w": "mirror",
+          "start": 1.54,
+          "end": 2.08
+        },
+        {
+          "w": "is",
+          "start": 2.08,
+          "end": 2.68
+        },
+        {
+          "w": "telling",
+          "start": 2.68,
+          "end": 3.12
+        },
+        {
+          "w": "the",
+          "start": 3.12,
+          "end": 3.36
+        },
+        {
+          "w": "truth.",
+          "start": 3.36,
+          "end": 3.627
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "The driver's mirror is flat. The passenger one curves outward, on purpose. That's the trick.",
+      "start": 4.227,
+      "end": 10.431082,
+      "duration": 6.204082,
+      "words": [
+        {
+          "w": "The",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "w": "driver's",
+          "start": 0.3,
+          "end": 0.62
+        },
+        {
+          "w": "mirror",
+          "start": 0.62,
+          "end": 0.94
+        },
+        {
+          "w": "is",
+          "start": 0.94,
+          "end": 1.22
+        },
+        {
+          "w": "flat.",
+          "start": 1.22,
+          "end": 1.56
+        },
+        {
+          "w": "The",
+          "start": 2.08,
+          "end": 2.18
+        },
+        {
+          "w": "passenger",
+          "start": 2.18,
+          "end": 2.8
+        },
+        {
+          "w": "one",
+          "start": 2.8,
+          "end": 3.06
+        },
+        {
+          "w": "curves",
+          "start": 3.06,
+          "end": 3.54
+        },
+        {
+          "w": "outward,",
+          "start": 3.54,
+          "end": 4.1
+        },
+        {
+          "w": "on",
+          "start": 4.1,
+          "end": 4.38
+        },
+        {
+          "w": "purpose.",
+          "start": 4.38,
+          "end": 4.84
+        },
+        {
+          "w": "That's",
+          "start": 4.84,
+          "end": 5.14
+        },
+        {
+          "w": "the",
+          "start": 5.14,
+          "end": 5.14
+        },
+        {
+          "w": "trick.",
+          "start": 5.14,
+          "end": 5.14
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "A convex mirror reflects light from a wider angle. That's why it's there: to show your blind spot.",
+      "start": 10.731,
+      "end": 17.444628,
+      "duration": 6.713628,
+      "words": [
+        {
+          "w": "A",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "w": "convex",
+          "start": 0.3,
+          "end": 0.68
+        },
+        {
+          "w": "mirror",
+          "start": 0.68,
+          "end": 1.06
+        },
+        {
+          "w": "reflects",
+          "start": 1.06,
+          "end": 1.5
+        },
+        {
+          "w": "light",
+          "start": 1.5,
+          "end": 2.0
+        },
+        {
+          "w": "from",
+          "start": 2.0,
+          "end": 2.24
+        },
+        {
+          "w": "a",
+          "start": 2.24,
+          "end": 2.4
+        },
+        {
+          "w": "wider",
+          "start": 2.4,
+          "end": 2.74
+        },
+        {
+          "w": "angle.",
+          "start": 2.74,
+          "end": 3.26
+        },
+        {
+          "w": "That's",
+          "start": 3.48,
+          "end": 4.1
+        },
+        {
+          "w": "why",
+          "start": 4.1,
+          "end": 4.26
+        },
+        {
+          "w": "it's",
+          "start": 4.26,
+          "end": 4.54
+        },
+        {
+          "w": "there:",
+          "start": 4.54,
+          "end": 4.76
+        },
+        {
+          "w": "to",
+          "start": 5.2,
+          "end": 5.3
+        },
+        {
+          "w": "show",
+          "start": 5.3,
+          "end": 5.56
+        },
+        {
+          "w": "your",
+          "start": 5.56,
+          "end": 5.8
+        },
+        {
+          "w": "blind",
+          "start": 5.8,
+          "end": 6.16
+        },
+        {
+          "w": "spot.",
+          "start": 6.16,
+          "end": 6.68
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "But the curve shrinks every reflection. A car two lengths back looks like it's five lengths away. Smaller looks farther.",
+      "start": 17.744,
+      "end": 25.412776,
+      "duration": 7.668776,
+      "words": [
+        {
+          "w": "But",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "w": "the",
+          "start": 0.3,
+          "end": 0.3
+        },
+        {
+          "w": "curve",
+          "start": 0.3,
+          "end": 0.48
+        },
+        {
+          "w": "shrinks",
+          "start": 0.48,
+          "end": 0.98
+        },
+        {
+          "w": "every",
+          "start": 0.98,
+          "end": 1.4
+        },
+        {
+          "w": "reflection.",
+          "start": 1.4,
+          "end": 2.04
+        },
+        {
+          "w": "A",
+          "start": 2.56,
+          "end": 2.64
+        },
+        {
+          "w": "car",
+          "start": 2.64,
+          "end": 2.86
+        },
+        {
+          "w": "two",
+          "start": 2.86,
+          "end": 3.22
+        },
+        {
+          "w": "lengths",
+          "start": 3.22,
+          "end": 3.6
+        },
+        {
+          "w": "back",
+          "start": 3.6,
+          "end": 3.94
+        },
+        {
+          "w": "looks",
+          "start": 3.94,
+          "end": 4.22
+        },
+        {
+          "w": "like",
+          "start": 4.22,
+          "end": 4.52
+        },
+        {
+          "w": "it's",
+          "start": 4.52,
+          "end": 4.78
+        },
+        {
+          "w": "five",
+          "start": 4.78,
+          "end": 5.08
+        },
+        {
+          "w": "lengths",
+          "start": 5.08,
+          "end": 5.44
+        },
+        {
+          "w": "away.",
+          "start": 5.44,
+          "end": 5.82
+        },
+        {
+          "w": "Smaller",
+          "start": 6.38,
+          "end": 6.86
+        },
+        {
+          "w": "looks",
+          "start": 6.86,
+          "end": 7.24
+        },
+        {
+          "w": "farther.",
+          "start": 7.24,
+          "end": 7.58
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Your brain reads size as distance. So the law makes the mirror say what optics can't: that car is closer than it looks.",
+      "start": 25.713,
+      "end": 34.187966,
+      "duration": 8.474966,
+      "words": [
+        {
+          "w": "Your",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "w": "brain",
+          "start": 0.06,
+          "end": 0.44
+        },
+        {
+          "w": "reads",
+          "start": 0.44,
+          "end": 0.94
+        },
+        {
+          "w": "size",
+          "start": 0.94,
+          "end": 1.42
+        },
+        {
+          "w": "as",
+          "start": 1.42,
+          "end": 1.7
+        },
+        {
+          "w": "distance.",
+          "start": 1.7,
+          "end": 2.2
+        },
+        {
+          "w": "So",
+          "start": 2.62,
+          "end": 3.04
+        },
+        {
+          "w": "the",
+          "start": 3.04,
+          "end": 3.22
+        },
+        {
+          "w": "law",
+          "start": 3.22,
+          "end": 3.5
+        },
+        {
+          "w": "makes",
+          "start": 3.5,
+          "end": 3.76
+        },
+        {
+          "w": "the",
+          "start": 3.76,
+          "end": 4.0
+        },
+        {
+          "w": "mirror",
+          "start": 4.0,
+          "end": 4.34
+        },
+        {
+          "w": "say",
+          "start": 4.34,
+          "end": 4.72
+        },
+        {
+          "w": "what",
+          "start": 4.72,
+          "end": 4.98
+        },
+        {
+          "w": "optics",
+          "start": 4.98,
+          "end": 5.44
+        },
+        {
+          "w": "can't:",
+          "start": 5.65,
+          "end": 5.86
+        },
+        {
+          "w": "that",
+          "start": 5.86,
+          "end": 6.54
+        },
+        {
+          "w": "car",
+          "start": 6.54,
+          "end": 6.96
+        },
+        {
+          "w": "is",
+          "start": 6.96,
+          "end": 7.18
+        },
+        {
+          "w": "closer",
+          "start": 7.18,
+          "end": 7.52
+        },
+        {
+          "w": "than",
+          "start": 7.52,
+          "end": 7.96
+        },
+        {
+          "w": "it",
+          "start": 7.96,
+          "end": 8.1
+        },
+        {
+          "w": "looks.",
+          "start": 8.1,
+          "end": 8.4
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Flat mirror, true distance. Curved mirror, wider view. The warning is the price of seeing more.",
+      "start": 34.488,
+      "end": 41.052399,
+      "duration": 6.564399,
+      "words": [
+        {
+          "w": "Flat",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "w": "mirror,",
+          "start": 0.16,
+          "end": 0.58
+        },
+        {
+          "w": "true",
+          "start": 0.86,
+          "end": 1.0
+        },
+        {
+          "w": "distance.",
+          "start": 1.0,
+          "end": 1.54
+        },
+        {
+          "w": "Curved",
+          "start": 2.12,
+          "end": 2.58
+        },
+        {
+          "w": "mirror,",
+          "start": 2.58,
+          "end": 2.96
+        },
+        {
+          "w": "wider",
+          "start": 3.24,
+          "end": 3.48
+        },
+        {
+          "w": "view.",
+          "start": 3.48,
+          "end": 3.88
+        },
+        {
+          "w": "The",
+          "start": 4.36,
+          "end": 4.46
+        },
+        {
+          "w": "warning",
+          "start": 4.46,
+          "end": 4.92
+        },
+        {
+          "w": "is",
+          "start": 4.92,
+          "end": 5.2
+        },
+        {
+          "w": "the",
+          "start": 5.2,
+          "end": 5.34
+        },
+        {
+          "w": "price",
+          "start": 5.34,
+          "end": 5.72
+        },
+        {
+          "w": "of",
+          "start": 5.72,
+          "end": 5.9
+        },
+        {
+          "w": "seeing",
+          "start": 5.9,
+          "end": 6.22
+        },
+        {
+          "w": "more.",
+          "start": 6.22,
+          "end": 6.54
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "video_title": "Why Do Soda Bottles Have Flower-Shaped Bottoms?",
+  "seo_working_title": "Why Soda Bottles Have Five Feet (The Petaloid Base)",
+  "platform": "YouTube Shorts",
+  "language": "American English",
+  "target_duration_seconds": 44,
+  "duration_limits_seconds": [
+    30,
+    60
+  ],
+  "format": "9:16 vertical, 1080x1920, 30fps",
+  "full_narration": "Those five bumps under your soda bottle are doing real engineering. Not decoration, not a grip. Flip the bottle over and the shape starts to make sense. Carbonation pushes outward on every square inch. A flat plastic bottom would bulge, wobble, and eventually give up. Five curved feet spread that load through arches. The center stays pushed up, so it stands on five small points. Early plastic bottles needed a separate cup glued on just to stand. This shape molded that cup away in one piece. Pressure in, strength out. Five little feet holding two liters of fizz. That's the whole trick.",
+  "word_count": 102,
+  "narration_segments": [
+    {
+      "id": "scene-01",
+      "text": "Those five bumps under your soda bottle are doing real engineering.",
+      "start": 0.3,
+      "end": 4.19,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-02",
+      "text": "Not decoration, not a grip. Flip the bottle over and the shape starts to make sense.",
+      "start": 4.5,
+      "end": 10.02,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-03",
+      "text": "Carbonation pushes outward on every square inch. A flat plastic bottom would bulge, wobble, and eventually give up.",
+      "start": 10.7,
+      "end": 17.83,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-04",
+      "text": "Five curved feet spread that load through arches. The center stays pushed up, so it stands on five small points.",
+      "start": 17.9,
+      "end": 25.46,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-05",
+      "text": "Early plastic bottles needed a separate cup glued on just to stand. This shape molded that cup away in one piece.",
+      "start": 26.2,
+      "end": 33.88,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-06",
+      "text": "Pressure in, strength out. Five little feet holding two liters of fizz. That's the whole trick.",
+      "start": 35.0,
+      "end": 41.0,
+      "on_screen_text": []
+    }
+  ],
+  "pronunciation_notes": [],
+  "intended_emotional_tone": "curious, appreciative of everyday engineering",
+  "estimated_duration": 44.0,
+  "source_references": "jobs/soda-bottle-base/01-research/research.json",
+  "composition": "remotion/src/shots/short-36/",
+  "accuracy_edits_applied": [
+    5
+  ]
+}

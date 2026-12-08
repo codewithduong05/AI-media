@@ -1,0 +1,14 @@
+{
+  "visual_qa": {
+    "status": "PASS",
+    "method": "Hy4 Flash Vision inspection of actual contact-sheet.jpg frames extracted from the rendered MP4 at 1s intervals",
+    "evidence": [
+      "Frame 0.0s: hook title 'CLOSER THAN THEY APPEAR?' with kicker 'A WARNING IN EVERY CAR' fully composed; the convex passenger mirror with the mandatory warning strip is visible immediately.",
+      "Frames 5-10s: yellow 'ONE MIRROR IS DIFFERENT' kicker; the flat driver's mirror comparison card appears beside the convex mirror — the two mirror geometries are clearly distinguished as required by the fact-check.",
+      "Frames 11-12s: teal 'CONVEX = WIDE ANGLE' kicker with light-ray diagram 'WIDER ANGLE IN / BLIND SPOT, NOW VISIBLE' — the mechanism is shown visually and matches the storyboard.",
+      "All sampled frames: car geometry, mirror gradient, and warning strip remain consistent; captions stay in the bottom safe area with no overflow; no black frames or missing assets."
+    ],
+    "findings": [],
+    "limitations": "Still frames cannot prove smooth animation; Gate 5 covers motion defects deterministically."
+  }
+}

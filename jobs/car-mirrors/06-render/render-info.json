@@ -1,0 +1,11 @@
+{
+  "composition_id": "MinddoCarMirrors",
+  "rendition": "jobs/car-mirrors/06-render/MinddoCarMirrors.mp4",
+  "duration_seconds": 42.052381,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "narration": "jobs/car-mirrors/03-tts/narration.wav",
+  "render_status": "rendered"
+}

@@ -1,0 +1,33 @@
+{
+  "job": "car-mirrors",
+  "gate1_technical": "PASS",
+  "gate2_frame_extraction": "PASS",
+  "gate3_visual": {
+    "status": "PASS",
+    "method": "Hy4 Flash Vision inspection of actual contact-sheet.jpg frames extracted from the rendered MP4 at 1s intervals",
+    "evidence": [
+      "Frame 0.0s: hook title 'CLOSER THAN THEY APPEAR?' with kicker 'A WARNING IN EVERY CAR' fully composed; the convex passenger mirror with the mandatory warning strip is visible immediately.",
+      "Frames 5-10s: yellow 'ONE MIRROR IS DIFFERENT' kicker; the flat driver's mirror comparison card appears beside the convex mirror \u2014 the two mirror geometries are clearly distinguished as required by the fact-check.",
+      "Frames 11-12s: teal 'CONVEX = WIDE ANGLE' kicker with light-ray diagram 'WIDER ANGLE IN / BLIND SPOT, NOW VISIBLE' \u2014 the mechanism is shown visually and matches the storyboard.",
+      "All sampled frames: car geometry, mirror gradient, and warning strip remain consistent; captions stay in the bottom safe area with no overflow; no black frames or missing assets."
+    ],
+    "findings": [],
+    "limitations": "Still frames cannot prove smooth animation; Gate 5 covers motion defects deterministically."
+  },
+  "gate4_audio": "PASS",
+  "gate4_details": {
+    "mean_volume": "[Parsed_volumedetect_0 @ 0x707049680] mean_volume: -30.1 dB",
+    "max_volume": "[Parsed_volumedetect_0 @ 0x707049680] max_volume: -9.2 dB",
+    "long_silences": [],
+    "asr_ratio_mp4": 0.533,
+    "asr_ratio_primary_per_line": 1.0,
+    "asr_excerpt": "At warning on your passenger mirror is telling the driver's mirror is flat, the passenger one curves outward on purpose. That's the Trink convex mirror reflects light from a wider angle. That's why it's there. To show your blind spot, the curve shrinks every reflection. A car two lengths back looks "
+  },
+  "gate5_temporal": "PASS",
+  "gate5_details": {
+    "black_segments": [],
+    "freezes": []
+  },
+  "final_decision": "QA_PASSED",
+  "notes": "Visual motion cannot be fully verified from still frames; Gate 3 is explicit."
+}

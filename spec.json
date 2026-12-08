@@ -1,0 +1,33 @@
+{
+  "project": "gas-explosion",
+  "out_dir": "media/projects/gas-explosion/images",
+  "manifest": "media/projects/gas-explosion/assets_manifest.json",
+  "assets": [
+    {
+      "beat": "REVEAL 1 — gas cylinder cross-section",
+      "review": "metadata-only",
+      "filename": "propane-tank-20lb.jpg",
+      "result": {
+        "caption": "Propane tank 20lb",
+        "description": "A 20 lb (9.1 kg) steel propane cylinder. This cylinder is fitted with an overfill protection device (OPD) valve, as evidenced by the trilobular handwheel. This cylinder has a water capacity specification of 1,318 in 3 (21.60 liter, 5.71 U.S. gallons). Propane capacity is is specified as approximately 82% of that (17.8 liter, 4.70 U.S. gallons), to provide space for liquid expansion at higher ambient temperature. The valve assembly is equipped with an automatic pressure relief valve, to allow propane to vent and prevent the cylinder from rupturing.",
+        "descriptionurl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/6863615",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Propane_tank_20lb.jpg/330px-Propane_tank_20lb.jpg?utm_source=commons.wikimedia.org",
+        "width": 1973, "height": 2575, "artist": "Hustvedt", "credit": "Own work",
+        "license": {"name": "Attribution-Share Alike", "usageTerms": "Creative Commons Attribution-Share Alike 4.0 International", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}
+      }
+    },
+    {
+      "beat": "REVEAL 1 — vapor density diagram",
+      "review": "metadata-only",
+      "filename": "propane-butane-liquid-vapor-density-zivenko.png",
+      "result": {
+        "caption": "Propane butane liquid vapor density zivenko.png",
+        "description": "Data about density of liquid and vapor phases of gases undes various temperatures for propane and n-butane.",
+        "descriptionurl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/6863615",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Propane_butane_liquid_vapor_density_zivenko.png/330px-Propane_butane_liquid_vapor_density_zivenko.png?utm_source=commons.wikimedia.org",
+        "width": 1102, "height": 753, "artist": "Zivenko Oleksii", "credit": "Own work",
+        "license": {"name": "Creative Commons Attribution-Share Alike", "usageTerms": "Creative Commons Attribution-Share Alike 4.0 International", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}
+      }
+    }
+  ]
+}

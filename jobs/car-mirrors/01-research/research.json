@@ -1,0 +1,160 @@
+{
+  "topic": "Why Do Car Mirrors Say Objects Are Closer Than They Appear?",
+  "main_explanation": "The passenger-side exterior mirror on most cars is convex, curving outward like the outside of a bowl. That curvature compresses a wide scene into a small mirror, giving a much wider field of view that helps reveal the blind spot, but it also makes reflected objects look smaller. Because our brains judge distance partly by apparent size, smaller-looking cars seem farther away than they really are, so the warning reminds drivers not to misjudge a lane change.",
+  "important_facts": [
+    {
+      "claim": "The driver's-side exterior mirror is flat/planar (unit magnification); the passenger-side exterior mirror is typically convex.",
+      "verified": true,
+      "evidence": "49 CFR 571.111 S5.2 requires a driver's-side outside mirror 'of unit magnification' (defined as a plane or flat mirror); S5.3 permits the passenger side to be either unit magnification or convex. NHTSA's 2013 Magna interpretation confirms FMVSS 111 'does not allow convex mirrors as drivers side outside rearview mirrors.' Educational optics sources note the driver's-side and interior mirrors are usually plane while the passenger-side mirror is usually convex.",
+      "sources": [
+        "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.111",
+        "https://www.nhtsa.gov/es/interpretations/571-111-driver-mirror-flat-or-convex-magna-mirrors-13-001216",
+        "https://phys.libretexts.org/Bookshelves/Optics/Geometric_Optics_(Tatum)/03%3A_Optical_Instruments/3.01%3A_The_Driving_Mirror"
+      ]
+    },
+    {
+      "claim": "Convex mirrors provide a wider field of view and help show the blind spot.",
+      "verified": true,
+      "evidence": "eCFR S4 defines a convex mirror as a curved reflective surface shaped like the exterior of a section of a sphere. NHTSA's 2003 Federal Register notice says convex mirrors have a wider field of view than flat mirrors of the same size; its 2006 notice says flat mirrors have a narrower field of view and larger blind spot, while convex mirrors reduce the need to turn around. University of Illinois Physics Van: because the image is smaller, more of the scene fits on the mirror, so a convex mirror gives a larger field of view.",
+      "sources": [
+        "https://federalregister.gov/documents/2003/01/22/03-1353/new-rearview-technology-and-federal-motor-vehicle-safety-standard-no-111-rearview-mirrors",
+        "https://www.federalregister.gov/documents/2006/02/09/E6-1739/federal-motor-vehicle-safety-standards-no-111-rearview-mirrors",
+        "https://van.physics.illinois.edu/ask/listing/16564"
+      ]
+    },
+    {
+      "claim": "A convex mirror forms a smaller (diminished) upright virtual image behind the mirror, so objects appear smaller and therefore seem farther away than they really are.",
+      "verified": true,
+      "evidence": "LibreTexts optics text: the passenger convex mirror forms an 'erect, diminished, virtual image' appearing a few inches behind the mirror, though the object is much farther away. FSU/Molecular Expressions: convex mirror images are always virtual, upright, and reduced; parallel rays diverge as if from a focal point behind the mirror. NHTSA's 2003 Federal Register notice: an object's image is distorted and smaller than in a flat mirror, so it appears farther away. Physics Van explicitly links the smaller image to the 'closer than they appear' warning.",
+      "sources": [
+        "https://phys.libretexts.org/Bookshelves/Optics/Geometric_Optics_(Tatum)/03%3A_Optical_Instruments/3.01%3A_The_Driving_Mirror",
+        "https://micro.magnet.fsu.edu/primer/java/mirrors/convexmirrors/",
+        "https://federalregister.gov/documents/2003/01/22/03-1353/new-rearview-technology-and-federal-motor-vehicle-safety-standard-no-111-rearview-mirrors",
+        "https://van.physics.illinois.edu/ask/listing/16564"
+      ]
+    },
+    {
+      "claim": "US FMVSS 111 (49 CFR 571.111 S5.4.2) requires the exact words 'Objects in Mirror Are Closer Than They Appear' permanently and indelibly marked at the lower edge of the reflective surface, in letters 4.8-6.4 mm high, on convex mirrors used to meet the passenger-side requirement.",
+      "verified": true,
+      "evidence": "Current eCFR S5.4.2 states exactly: 'Each convex mirror shall have permanently and indelibly marked at the lower edge of the mirror's reflective surface, in letters not less than 4.8 mm nor more than 6.4 mm high the words \"Objects in Mirror Are Closer Than They Appear.\"' Cornell LII's copy matches. The duty attaches via S5.4 to convex mirrors used to meet S5.3 (passenger side); FMVSS 111 forbids convex driver-side mirrors. Note the regulation requires the label on any covered convex mirror, not explicitly 'passenger side' in the S5.4.2 sentence itself.",
+      "sources": [
+        "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.111",
+        "https://www.law.cornell.edu/cfr/text/49/571.111",
+        "https://www.nhtsa.gov/es/interpretations/571-111-driver-mirror-flat-or-convex-magna-mirrors-13-001216"
+      ]
+    },
+    {
+      "claim": "Regulation constrains curvature: average radius 889-1,651 mm (about 35-65 inches), with individual readings within +/-12.5% of average.",
+      "verified": true,
+      "evidence": "49 CFR 571.111 S5.4.1 and S5.4.3 give those numbers. NHTSA interpretation letters likewise cite a 35-to-65-inch radius range for passenger-side convex mirrors and the required warning.",
+      "sources": [
+        "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.111",
+        "https://nhtsa.gov/interpretations/kesler23584"
+      ]
+    },
+    {
+      "claim": "Mirror designs vary: aspheric mirrors and camera/rearview systems exist; FMVSS 111 has been revisited to accommodate new technology.",
+      "verified": true,
+      "evidence": "NHTSA's 2003 Federal Register notice describes aspheric mirrors (large-radius relatively flat main area transitioning to a more curved outer section) that allow more accurate distance judgments and a larger field of view, plus camera-based video systems offering views mirrors cannot. It notes amendments would permit, not require, new technology. FMVSS 111 now also contains rearview-image (backup camera) requirements in S5.5/S6.2.",
+      "sources": [
+        "https://federalregister.gov/documents/2003/01/22/03-1353/new-rearview-technology-and-federal-motor-vehicle-safety-standard-no-111-rearview-mirrors",
+        "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.111"
+      ]
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception": "The warning means the mirror physically brings the other car closer, or its reflection is nearer than it looks.",
+      "reality": "The real car's distance is unchanged. The convex mirror creates a reduced upright virtual image close behind the mirror; the brain uses smaller apparent size as a cue for greater distance, so the car looks farther away than it is.",
+      "sources": [
+        "https://phys.libretexts.org/Bookshelves/Optics/Geometric_Optics_(Tatum)/03%3A_Optical_Instruments/3.01%3A_The_Driving_Mirror",
+        "https://micro.magnet.fsu.edu/primer/java/mirrors/convexmirrors/",
+        "https://van.physics.illinois.edu/ask/listing/16564"
+      ]
+    },
+    {
+      "misconception": "Both outside mirrors are convex, or the warning should appear on both.",
+      "reality": "US FMVSS 111 requires a flat (unit magnification) driver's-side mirror and prohibits convex driver-side mirrors; the convex mirror and its mandatory warning apply to the passenger side.",
+      "sources": [
+        "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.111",
+        "https://www.nhtsa.gov/es/interpretations/571-111-driver-mirror-flat-or-convex-magna-mirrors-13-001216"
+      ]
+    },
+    {
+      "misconception": "The extra distance illusion comes only from light traveling mirror-to-eye (which a flat mirror also does).",
+      "reality": "That path length is tiny and applies to any mirror; the large, practically important distortion is the convex mirror's reduced image and wider field of view.",
+      "sources": [
+        "https://van.physics.illinois.edu/ask/listing/16564",
+        "https://federalregister.gov/documents/2003/01/22/03-1353/new-rearview-technology-and-federal-motor-vehicle-safety-standard-no-111-rearview-mirrors"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "49 CFR 571.111 — Standard No. 111; Rear visibility (eCFR)",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.111",
+      "type": "regulation",
+      "key_points": "S5.2 driver's-side unit magnification mirror; S5.3 passenger-side flat or convex; S5.4.2 exact warning wording and letter size; S5.4.3 radius 889-1651 mm; S5.5 rearview-image requirements."
+    },
+    {
+      "title": "49 CFR 571.111 — Standard No. 111; Rear visibility (Cornell LII copy)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.111",
+      "type": "regulation",
+      "key_points": "Independent copy confirming the same S5.2/S5.3/S5.4 wording; useful cross-check of the exact label text."
+    },
+    {
+      "title": "NHTSA interpretation 571-111 — Driver Mirror Flat or Convex (Magna Mirrors, 2013)",
+      "url": "https://www.nhtsa.gov/es/interpretations/571-111-driver-mirror-flat-or-convex-magna-mirrors-13-001216",
+      "type": "regulation",
+      "key_points": "Chief Counsel: FMVSS 111 does not allow convex driver-side outside mirrors; a flat/plane mirror must be used."
+    },
+    {
+      "title": "NHTSA interpretation — Kesler (radius range and warning)",
+      "url": "https://nhtsa.gov/interpretations/kesler23584",
+      "type": "regulation",
+      "key_points": "States passenger-side convex mirrors must have radius of curvature between 35 and 65 inches and carry the warning."
+    },
+    {
+      "title": "New Rearview Technology and FMVSS 111 (Federal Register, 68 FR 2993, 2003)",
+      "url": "https://federalregister.gov/documents/2003/01/22/03-1353/new-rearview-technology-and-federal-motor-vehicle-safety-standard-no-111-rearview-mirrors",
+      "type": "automotive-engineering",
+      "key_points": "Convex mirrors widen field of view; images appear smaller and farther; describes aspheric mirrors and camera/video systems; 889-1651 mm radius range."
+    },
+    {
+      "title": "Federal Motor Vehicle Safety Standards No. 111 Rearview Mirrors (Federal Register, 2006 denial)",
+      "url": "https://www.federalregister.gov/documents/2006/02/09/E6-1739/federal-motor-vehicle-safety-standards-no-111-rearview-mirrors",
+      "type": "regulation",
+      "key_points": "Convex = wider field of view but objects seem farther and moving slower; flat = realistic distance, narrower view and larger blind spot."
+    },
+    {
+      "title": "3.1: The Driving Mirror — LibreTexts / Geometric Optics (Tatum)",
+      "url": "https://phys.libretexts.org/Bookshelves/Optics/Geometric_Optics_(Tatum)/03%3A_Optical_Instruments/3.01%3A_The_Driving_Mirror",
+      "type": "optics-education",
+      "key_points": "Interior and driver's-side mirrors are usually plane; passenger side is usually convex; image is erect, diminished, virtual; reason is large field of view."
+    },
+    {
+      "title": "Concave and Convex Mirrors — Physics Van, University of Illinois",
+      "url": "https://van.physics.illinois.edu/ask/listing/16564",
+      "type": "optics-education",
+      "key_points": "Smaller image fits more of the scene, giving a larger field of view; the passenger-side car mirror is convex, making objects look smaller and thus farther away."
+    },
+    {
+      "title": "Convex Spherical Mirrors — Molecular Expressions, Florida State University",
+      "url": "https://micro.magnet.fsu.edu/primer/java/mirrors/convexmirrors/",
+      "type": "optics-education",
+      "key_points": "Convex mirror images always virtual, upright, reduced; rays diverge as if from behind the mirror; used for right-hand rear-view panoramic view."
+    },
+    {
+      "title": "Objects in mirror are closer than they appear — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Objects_in_mirror_are_closer_than_they_appear",
+      "type": "publication",
+      "key_points": "Secondary overview: warning required on passenger-side mirrors in the US, Canada, India, South Korea and elsewhere; cites FMVSS 111 S5.4.2."
+    }
+  ],
+  "confidence": "high",
+  "unresolved": [
+    "Exact origin year of the US warning requirement was not pinned down in this pass (1982 rulemaking allowed convex mirrors; earlier NHTSA letters reference section 5.4.2). Not needed for a 44s short.",
+    "Current fleet prevalence of aspheric mirrors and camera-based side-view systems was not quantified; only NHTSA's 2003 discussion of available designs was verified."
+  ],
+  "script_notes": "Keep the core explanation: passenger mirror is convex, gives a wider view/shows the blind spot, makes objects look smaller so they seem farther away, hence the legally required US warning. Do NOT say both outside mirrors are convex: US FMVSS 111 requires a flat driver's-side mirror and prohibits convex there. Do NOT say the other car is physically closer. If quoting the label, use the exact wording 'Objects in Mirror Are Closer Than They Appear.' Optional nuance for 44s: regulation sets radius 889-1651 mm (~35-65 in); some newer designs use aspheric mirrors or cameras. Avoid claiming the warning is universal worldwide; verify country-specific rules before saying 'required by law everywhere.'"
+}

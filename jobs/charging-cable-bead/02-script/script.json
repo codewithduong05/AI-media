@@ -1,0 +1,64 @@
+{
+  "video_title": "What's That Cylinder on Your Charging Cable?",
+  "seo_working_title": "The Bump on Your Charging Cable Explained (It's Not a Magnet)",
+  "platform": "YouTube Shorts",
+  "language": "American English",
+  "target_duration_seconds": 44,
+  "duration_limits_seconds": [
+    30,
+    60
+  ],
+  "format": "9:16 vertical, 1080x1920, 30fps",
+  "full_narration": "That lump on your charging cable is a tiny noise trap. It's not a weight. It's not a magnet. There's a piece of ceramic hiding inside that plastic. Your charger switches power thousands of times a second. That makes radio noise. The cable becomes an antenna. The bead wraps the wire and turns that high-frequency noise into a tiny bit of heat. Your five volts pass straight through. It works both ways. It also blocks outside interference from riding into your device. Some cables need it just to pass regulations. No battery in there. No magic. Just a ceramic speed bump for noise. Now you know what the lump is for.",
+  "word_count": 111,
+  "narration_segments": [
+    {
+      "id": "scene-01",
+      "text": "That lump on your charging cable is a tiny noise trap.",
+      "start": 0.3,
+      "end": 3.69,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-02",
+      "text": "It's not a weight. It's not a magnet. There's a piece of ceramic hiding inside that plastic.",
+      "start": 4.5,
+      "end": 10.14,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-03",
+      "text": "Your charger switches power thousands of times a second. That makes radio noise. The cable becomes an antenna.",
+      "start": 10.7,
+      "end": 17.76,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-04",
+      "text": "The bead wraps the wire and turns that high-frequency noise into a tiny bit of heat. Your five volts pass straight through.",
+      "start": 17.9,
+      "end": 25.49,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-05",
+      "text": "It works both ways. It also blocks outside interference from riding into your device. Some cables need it just to pass regulations.",
+      "start": 26.2,
+      "end": 34.72,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-06",
+      "text": "No battery in there. No magic. Just a ceramic speed bump for noise. Now you know what the lump is for.",
+      "start": 35.0,
+      "end": 41.84,
+      "on_screen_text": []
+    }
+  ],
+  "pronunciation_notes": [],
+  "intended_emotional_tone": "curious, technical but plain",
+  "estimated_duration": 44.0,
+  "source_references": "jobs/charging-cable-bead/01-research/research.json",
+  "composition": "remotion/src/shots/short-35/",
+  "accuracy_edits_applied": []
+}

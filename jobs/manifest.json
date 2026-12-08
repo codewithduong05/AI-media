@@ -1,0 +1,150 @@
+{
+  "generated_at": "2026-11-30T18:26:38.738904+00:00",
+  "pipeline": "MindoMation v1 (Kokoro-82M local TTS + Remotion 4.0.486)",
+  "jobs": {
+    "electrical-plug-holes": {
+      "status": "completed",
+      "research": "verified",
+      "script": "jobs/electrical-plug-holes/02-script/script.json",
+      "tts": {
+        "engine": "kokoro-82m",
+        "voice": "am_michael",
+        "duration_seconds": 41.745
+      },
+      "timeline": "jobs/electrical-plug-holes/05-timeline/timeline.json",
+      "qa_decision": "QA_PASSED",
+      "qa_report": "jobs/electrical-plug-holes/07-qa/qa-report.md",
+      "final_file": "output/final/why-electrical-plug-prongs-have-holes.mp4",
+      "delivery_verification": {
+        "size_bytes": 5071470,
+        "sha256": "8c119f0d3455adb6b9ca0372ebb47abf0a04384a4574be6799e1a116905aa4d0",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_seconds": 41.745079,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      }
+    },
+    "charging-cable-bead": {
+      "status": "completed",
+      "research": "verified",
+      "script": "jobs/charging-cable-bead/02-script/script.json",
+      "tts": {
+        "engine": "kokoro-82m",
+        "voice": "am_michael",
+        "duration_seconds": 45.586
+      },
+      "timeline": "jobs/charging-cable-bead/05-timeline/timeline.json",
+      "qa_decision": "QA_PASSED",
+      "qa_report": "jobs/charging-cable-bead/07-qa/qa-report.md",
+      "final_file": "output/final/what-the-cylinder-on-charging-cables-does.mp4",
+      "delivery_verification": {
+        "size_bytes": 6426430,
+        "sha256": "e7d6407b2d2b8fcfb176678dd4ee876880cb3386a9a35cadd5d53b9ab20367c7",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_seconds": 45.0,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      }
+    },
+    "soda-bottle-base": {
+      "status": "completed",
+      "research": "verified",
+      "script": "jobs/soda-bottle-base/02-script/script.json",
+      "tts": {
+        "engine": "kokoro-82m",
+        "voice": "am_michael",
+        "duration_seconds": 43.52
+      },
+      "timeline": "jobs/soda-bottle-base/05-timeline/timeline.json",
+      "qa_decision": "QA_PASSED",
+      "qa_report": "jobs/soda-bottle-base/07-qa/qa-report.md",
+      "final_file": "output/final/why-soda-bottles-have-flower-shaped-bottoms.mp4",
+      "delivery_verification": {
+        "size_bytes": 8131302,
+        "sha256": "5b5d6632f2b0fd329a65e7441dd5a840400cf64c6e65aa800dcf7ae5a98ab203",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_seconds": 43.52,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      }
+    },
+    "car-mirrors": {
+      "status": "completed",
+      "research": "verified",
+      "script": "jobs/car-mirrors/02-script/script.json",
+      "tts": {
+        "engine": "kokoro-82m",
+        "voice": "am_michael",
+        "duration_seconds": 42.052
+      },
+      "timeline": "jobs/car-mirrors/05-timeline/timeline.json",
+      "qa_decision": "QA_PASSED",
+      "qa_report": "jobs/car-mirrors/07-qa/qa-report.md",
+      "final_file": "output/final/why-car-mirrors-say-objects-are-closer.mp4",
+      "delivery_verification": {
+        "size_bytes": 6472352,
+        "sha256": "16944d5a4e4e5db8d1e23f9e859860b4abda1b735f5de8ca26509a56cdf1ebcb",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_seconds": 42.052381,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      }
+    },
+    "toothpaste-square": {
+      "status": "completed",
+      "research": "verified",
+      "script": "jobs/toothpaste-square/02-script/script.json",
+      "tts": {
+        "engine": "kokoro-82m",
+        "voice": "am_michael",
+        "duration_seconds": 44.572
+      },
+      "timeline": "jobs/toothpaste-square/05-timeline/timeline.json",
+      "qa_decision": "QA_PASSED",
+      "qa_report": "jobs/toothpaste-square/07-qa/qa-report.md",
+      "final_file": "output/final/what-colored-squares-on-toothpaste-tubes-mean.mp4",
+      "delivery_verification": {
+        "size_bytes": 8229031,
+        "sha256": "b4e5c4de867512d53e2b8c76bcf6a89c0d130c4566e7c35c1031f116543ffd9e",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_seconds": 44.0,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      }
+    },
+    "earth-rings": {
+      "status": "completed",
+      "research": "verified",
+      "script": "jobs/earth-rings/02-script/script.json",
+      "tts": {
+        "engine": "kokoro-82m",
+        "voice": "am_michael",
+        "duration_seconds": 39.375
+      },
+      "timeline": "jobs/earth-rings/05-timeline/timeline.json",
+      "qa_decision": "QA_PASSED",
+      "qa_report": "episodes/earth-rings/qa-report.md",
+      "final_file": "what-if-earth-had-rings-like-saturn.mp4",
+      "delivery_verification": {
+        "size_bytes": 3705683,
+        "sha256": "475d2f2a7b31c0c784cd4baf6a99780f29ce3b56f22fa143a468a83a1018d9d8",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_seconds": 39.366667,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      }
+    }
+  }
+}

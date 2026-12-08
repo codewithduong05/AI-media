@@ -1,0 +1,73 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "composition_id": "MinddoCarMirrors",
+  "duration_seconds": 44,
+  "duration_frames": 1320,
+  "audio_source": "jobs/car-mirrors/03-tts/narration.wav",
+  "audio_duration_seconds": 41.052,
+  "timing_source": "faster-whisper word alignment of locally generated Kokoro-82M narration",
+  "scenes": [
+    {
+      "id": "scene-01",
+      "startFrame": 9,
+      "durationFrames": 110,
+      "component": "ObjectReveal",
+      "narration": "That warning on your passenger mirror is telling the truth.",
+      "narration_segment": "vo[0]",
+      "startSeconds": 0.3,
+      "endSeconds": 3.927
+    },
+    {
+      "id": "scene-02",
+      "startFrame": 126,
+      "durationFrames": 188,
+      "component": "ScienceDiagram",
+      "narration": "The driver's mirror is flat. The passenger one curves outward, on purpose. That's the trick.",
+      "narration_segment": "vo[1]",
+      "startSeconds": 4.227,
+      "endSeconds": 10.431
+    },
+    {
+      "id": "scene-03",
+      "startFrame": 321,
+      "durationFrames": 204,
+      "component": "ScienceDiagram",
+      "narration": "A convex mirror reflects light from a wider angle. That's why it's there: to show your blind spot.",
+      "narration_segment": "vo[2]",
+      "startSeconds": 10.731,
+      "endSeconds": 17.445
+    },
+    {
+      "id": "scene-04",
+      "startFrame": 532,
+      "durationFrames": 232,
+      "component": "ScienceDiagram",
+      "narration": "But the curve shrinks every reflection. A car two lengths back looks like it's five lengths away. Smaller looks farther.",
+      "narration_segment": "vo[3]",
+      "startSeconds": 17.744,
+      "endSeconds": 25.413
+    },
+    {
+      "id": "scene-05",
+      "startFrame": 771,
+      "durationFrames": 256,
+      "component": "ScienceDiagram",
+      "narration": "Your brain reads size as distance. So the law makes the mirror say what optics can't: that car is closer than it looks.",
+      "narration_segment": "vo[4]",
+      "startSeconds": 25.713,
+      "endSeconds": 34.188
+    },
+    {
+      "id": "scene-06",
+      "startFrame": 1034,
+      "durationFrames": 212,
+      "component": "ObjectReveal",
+      "narration": "Flat mirror, true distance. Curved mirror, wider view. The warning is the price of seeing more.",
+      "narration_segment": "vo[5]",
+      "startSeconds": 34.488,
+      "endSeconds": 41.052
+    }
+  ]
+}

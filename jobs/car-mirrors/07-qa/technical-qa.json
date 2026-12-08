@@ -1,0 +1,24 @@
+{
+  "job": "car-mirrors",
+  "file": "jobs/car-mirrors/06-render/MinddoCarMirrors.mp4",
+  "size_bytes": 6472352,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration_seconds": 42.052381,
+  "stream_count": 2,
+  "checks": {
+    "file_exists": true,
+    "size_bytes": 6472352,
+    "resolution_1080x1920": true,
+    "fps_30": true,
+    "mp4_valid": true,
+    "duration_30_to_60": true,
+    "video_stream": true,
+    "audio_stream": true,
+    "stream_count": 2
+  },
+  "gate": "PASS"
+}

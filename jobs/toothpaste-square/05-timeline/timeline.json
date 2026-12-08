@@ -1,0 +1,73 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "composition_id": "MinddoToothpasteSquare",
+  "duration_seconds": 44,
+  "duration_frames": 1320,
+  "audio_source": "jobs/toothpaste-square/03-tts/narration.wav",
+  "audio_duration_seconds": 43.572,
+  "timing_source": "faster-whisper word alignment of locally generated Kokoro-82M narration",
+  "scenes": [
+    {
+      "id": "scene-01",
+      "startFrame": 9,
+      "durationFrames": 115,
+      "component": "ObjectReveal",
+      "narration": "The colored square on your toothpaste tube isn't a secret code.",
+      "narration_segment": "vo[0]",
+      "startSeconds": 0.3,
+      "endSeconds": 4.105
+    },
+    {
+      "id": "scene-02",
+      "startFrame": 132,
+      "durationFrames": 170,
+      "component": "ScienceDiagram",
+      "narration": "You've seen the chart. Green means natural, black means chemicals. The chart is wrong.",
+      "narration_segment": "vo[1]",
+      "startSeconds": 4.405,
+      "endSeconds": 10.028
+    },
+    {
+      "id": "scene-03",
+      "startFrame": 309,
+      "durationFrames": 211,
+      "component": "ScienceDiagram",
+      "narration": "It starts as one long printed strip. A sensor finds the square, then cuts and seals the tube there.",
+      "narration_segment": "vo[2]",
+      "startSeconds": 10.328,
+      "endSeconds": 17.297
+    },
+    {
+      "id": "scene-04",
+      "startFrame": 527,
+      "durationFrames": 327,
+      "component": "ScienceDiagram",
+      "narration": "The color is chosen for contrast against that tube's artwork. Same brand, different colors, identical toothpaste. Nothing about ingredients at all.",
+      "narration_segment": "vo[3]",
+      "startSeconds": 17.597,
+      "endSeconds": 28.433
+    },
+    {
+      "id": "scene-05",
+      "startFrame": 861,
+      "durationFrames": 246,
+      "component": "ScienceDiagram",
+      "narration": "The real code is printed on the tube: the ingredient list, in words you can read. The square is just a machine's bookmark.",
+      "narration_segment": "vo[4]",
+      "startSeconds": 28.733,
+      "endSeconds": 36.873
+    },
+    {
+      "id": "scene-06",
+      "startFrame": 1115,
+      "durationFrames": 207,
+      "component": "ObjectReveal",
+      "narration": "Not natural, not chemical. Just a little bullseye for a robot, doing its job on every tube.",
+      "narration_segment": "vo[5]",
+      "startSeconds": 37.173,
+      "endSeconds": 43.572
+    }
+  ]
+}

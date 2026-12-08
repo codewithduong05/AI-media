@@ -1,0 +1,27 @@
+{
+  "slug": "why-don-t-soda-can-tabs-come-off-anymore",
+  "title": "Why Don't Soda Can Tabs Come Off Anymore?",
+  "topic": "Did you know soda can tabs used to come completely off?",
+  "description": "",
+  "targetRuntime": 40,
+  "language": "en-US",
+  "compositionId": "why-don-t-soda-can-tabs-come-off-anymore",
+  "status": "in_progress",
+  "archived": false,
+  "createdAt": "2026-12-08T17:17:33.909Z",
+  "updatedAt": "2026-12-08T21:03:47.190Z",
+  "stages": {
+    "topic_input": "completed",
+    "research": "completed",
+    "script_writing": "completed",
+    "script_review": "completed",
+    "visual_direction": "completed",
+    "scene_generation": "completed",
+    "tts_generation": "completed",
+    "remotion_implementation": "failed",
+    "video_rendering": "pending",
+    "quality_assurance": "pending",
+    "seo_generation": "pending",
+    "completed": "pending"
+  }
+}

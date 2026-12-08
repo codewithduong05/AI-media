@@ -1,0 +1,64 @@
+{
+  "video_title": "Why Car Mirrors Say Objects Are Closer Than They Appear",
+  "seo_working_title": "The Real Reason Your Passenger mirror Says Objects Are Closer",
+  "platform": "YouTube Shorts",
+  "language": "American English",
+  "target_duration_seconds": 44,
+  "duration_limits_seconds": [
+    30,
+    60
+  ],
+  "format": "9:16 vertical, 1080x1920, 30fps",
+  "full_narration": "That warning on your passenger mirror is telling the truth. The driver's mirror is flat. The passenger one curves outward, on purpose. That's the trick. A convex mirror reflects light from a wider angle. That's why it's there: to show your blind spot. But the curve shrinks every reflection. A car two lengths back looks like it's five lengths away. Smaller looks farther. Your brain reads size as distance. So the law makes the mirror say what optics can't: that car is closer than it looks. Flat mirror, true distance. Curved mirror, wider view. The warning is the price of seeing more.",
+  "word_count": 102,
+  "narration_segments": [
+    {
+      "id": "scene-01",
+      "text": "That warning on your passenger mirror is telling the truth.",
+      "start": 0.3,
+      "end": 3.57,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-02",
+      "text": "The driver's mirror is flat. The passenger one curves outward, on purpose. That's the trick.",
+      "start": 4.5,
+      "end": 10.38,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-03",
+      "text": "A convex mirror reflects light from a wider angle. That's why it's there: to show your blind spot.",
+      "start": 10.7,
+      "end": 16.92,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-04",
+      "text": "But the curve shrinks every reflection. A car two lengths back looks like it's five lengths away. Smaller looks farther.",
+      "start": 17.9,
+      "end": 25.01,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-05",
+      "text": "Your brain reads size as distance. So the law makes the mirror say what optics can't: that car is closer than it looks.",
+      "start": 26.2,
+      "end": 34.03,
+      "on_screen_text": []
+    },
+    {
+      "id": "scene-06",
+      "text": "Flat mirror, true distance. Curved mirror, wider view. The warning is the price of seeing more.",
+      "start": 35.0,
+      "end": 41.99,
+      "on_screen_text": []
+    }
+  ],
+  "pronunciation_notes": [],
+  "intended_emotional_tone": "confident, explanatory",
+  "estimated_duration": 44.0,
+  "source_references": "jobs/car-mirrors/01-research/research.json",
+  "composition": "remotion/src/shots/short-32/",
+  "accuracy_edits_applied": []
+}

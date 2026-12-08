@@ -1,0 +1,64 @@
+{
+  "master": "output/final/two-moons-base.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "output/final/two-moons-base.mp4",
+    "out": "output/final/two-moons-sfx-mixed.mp4",
+    "end_s": 38.112,
+    "duck": true
+  },
+  "generated_by": "manual plan for Two Moons episode",
+  "note": "SFX timed to narration beats per beats.json and two-moons-narration.wav",
+  "events": [
+    {
+      "at_s": 0.5,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -6,
+      "cue": "Earth character emerges from deep space",
+      "note": "Scene 1 open"
+    },
+    {
+      "at_s": 2.5,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -7,
+      "cue": "Gravitational forces, pair unstable",
+      "note": "Scene 2 start"
+    },
+    {
+      "at_s": 5.5,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -6,
+      "cue": "Stronger tides begin",
+      "note": "Scene 3 start"
+    },
+    {
+      "at_s": 9.0,
+      "sfx_id": "chime-reward",
+      "gain_db": -8,
+      "cue": "Earth rotation slowing",
+      "note": "Scene 4 key moment"
+    },
+    {
+      "at_s": 14.5,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -7,
+      "cue": "Night sky changes",
+      "note": "Scene 5 start"
+    },
+    {
+      "at_s": 22.0,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -6,
+      "cue": "Moons at different speeds",
+      "note": "Mid Scene 5"
+    },
+    {
+      "at_s": 30.0,
+      "sfx_id": "chime-reward",
+      "gain_db": -8,
+      "cue": "Final narration lands",
+      "note": "Video end"
+    }
+  ]
+}

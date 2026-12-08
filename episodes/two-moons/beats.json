@@ -1,0 +1,324 @@
+{
+  "lines": [
+    {
+      "text": "What if Earth had a second moon?",
+      "start": 0.0,
+      "end": 2.0,
+      "words": [
+        {
+          "w": "What",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "w": "if",
+          "start": 0.3,
+          "end": 0.55
+        },
+        {
+          "w": "Earth",
+          "start": 0.8,
+          "end": 1.05
+        },
+        {
+          "w": "had",
+          "start": 1.05,
+          "end": 1.25
+        },
+        {
+          "w": "a",
+          "start": 1.25,
+          "end": 1.5
+        },
+        {
+          "w": "second",
+          "start": 1.5,
+          "end": 1.8
+        },
+        {
+          "w": "moon?",
+          "start": 1.8,
+          "end": 2.0
+        }
+      ]
+    },
+    {
+      "text": "Gravitational forces would make the pair unstable\u2014they'd eventually collide or one get ejected into space.",
+      "start": 2.0,
+      "end": 5.0,
+      "words": [
+        {
+          "w": "Gravitational",
+          "start": 2.0,
+          "end": 2.4
+        },
+        {
+          "w": "forces",
+          "start": 2.4,
+          "end": 2.75
+        },
+        {
+          "w": "would",
+          "start": 2.75,
+          "end": 3.0
+        },
+        {
+          "w": "make",
+          "start": 3.0,
+          "end": 3.3
+        },
+        {
+          "w": "the",
+          "start": 3.3,
+          "end": 3.55
+        },
+        {
+          "w": "pair",
+          "start": 3.55,
+          "end": 3.8
+        },
+        {
+          "w": "unstable\u2014they'd",
+          "start": 3.8,
+          "end": 4.2
+        },
+        {
+          "w": "eventually",
+          "start": 4.2,
+          "end": 4.55
+        },
+        {
+          "w": "collide",
+          "start": 4.55,
+          "end": 4.8
+        },
+        {
+          "w": "or",
+          "start": 4.8,
+          "end": 5.0
+        }
+      ]
+    },
+    {
+      "text": "The extra tug would create vastly stronger tides\u2014coastlines could see tides twice as high.",
+      "start": 5.0,
+      "end": 10.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 5.0,
+          "end": 5.3
+        },
+        {
+          "w": "extra",
+          "start": 5.3,
+          "end": 5.6
+        },
+        {
+          "w": "tug",
+          "start": 5.6,
+          "end": 5.9
+        },
+        {
+          "w": "would",
+          "start": 5.9,
+          "end": 6.2
+        },
+        {
+          "w": "create",
+          "start": 6.2,
+          "end": 6.55
+        },
+        {
+          "w": "vastly",
+          "start": 6.55,
+          "end": 6.9
+        },
+        {
+          "w": "stronger",
+          "start": 6.9,
+          "end": 7.3
+        },
+        {
+          "w": "tides\u2014coastlines",
+          "start": 7.3,
+          "end": 7.7
+        },
+        {
+          "w": "could",
+          "start": 7.7,
+          "end": 8.0
+        },
+        {
+          "w": "see",
+          "start": 8.0,
+          "end": 8.3
+        },
+        {
+          "w": "tides",
+          "start": 8.3,
+          "end": 8.65
+        },
+        {
+          "w": "twice",
+          "start": 8.65,
+          "end": 8.9
+        },
+        {
+          "w": "as",
+          "start": 8.9,
+          "end": 9.15
+        },
+        {
+          "w": "high.",
+          "start": 9.15,
+          "end": 9.5
+        }
+      ]
+    },
+    {
+      "text": "Earth's rotation would slow faster, making days shorten over millions of years.",
+      "start": 10.0,
+      "end": 15.0,
+      "words": [
+        {
+          "w": "Earth's",
+          "start": 10.0,
+          "end": 10.35
+        },
+        {
+          "w": "rotation",
+          "start": 10.35,
+          "end": 10.7
+        },
+        {
+          "w": "would",
+          "start": 10.7,
+          "end": 11.0
+        },
+        {
+          "w": "slow",
+          "start": 11.0,
+          "end": 11.35
+        },
+        {
+          "w": "faster",
+          "start": 11.35,
+          "end": 11.7
+        },
+        {
+          "w": "making",
+          "start": 11.7,
+          "end": 12.1
+        },
+        {
+          "w": "days",
+          "start": 12.1,
+          "end": 12.45
+        },
+        {
+          "w": "shorten",
+          "start": 12.45,
+          "end": 12.8
+        },
+        {
+          "w": "over",
+          "start": 12.8,
+          "end": 13.1
+        },
+        {
+          "w": "millions",
+          "start": 13.1,
+          "end": 13.45
+        },
+        {
+          "w": "of",
+          "start": 13.45,
+          "end": 13.7
+        },
+        {
+          "w": "years.",
+          "start": 13.7,
+          "end": 14.1
+        }
+      ]
+    },
+    {
+      "text": "And the night sky would never look the same\u2014two moons moving at different speeds.",
+      "start": 15.0,
+      "end": 20.0,
+      "words": [
+        {
+          "w": "And",
+          "start": 15.0,
+          "end": 15.3
+        },
+        {
+          "w": "the",
+          "start": 15.3,
+          "end": 15.6
+        },
+        {
+          "w": "night",
+          "start": 15.6,
+          "end": 15.9
+        },
+        {
+          "w": "sky",
+          "start": 15.9,
+          "end": 16.2
+        },
+        {
+          "w": "would",
+          "start": 16.2,
+          "end": 16.5
+        },
+        {
+          "w": "never",
+          "start": 16.5,
+          "end": 16.8
+        },
+        {
+          "w": "look",
+          "start": 16.8,
+          "end": 17.1
+        },
+        {
+          "w": "the",
+          "start": 17.1,
+          "end": 17.4
+        },
+        {
+          "w": "same\u2014two",
+          "start": 17.4,
+          "end": 17.75
+        },
+        {
+          "w": "moons",
+          "start": 17.75,
+          "end": 18.1
+        },
+        {
+          "w": "moving",
+          "start": 18.1,
+          "end": 18.45
+        },
+        {
+          "w": "at",
+          "start": 18.45,
+          "end": 18.7
+        },
+        {
+          "w": "different",
+          "start": 19.0,
+          "end": 19.5
+        },
+        {
+          "w": "speeds.",
+          "start": 19.0,
+          "end": 19.5
+        }
+      ]
+    }
+  ]
+}

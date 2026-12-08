@@ -1,0 +1,219 @@
+{
+  "topic": "Why Do Electrical Plugs Have Holes in Their Prongs?",
+  "main_explanation": "The holes in North American plug blades are a leftover from an early retention system: old outlets had a small bump (a detent) that clicked into the hole to keep the plug from slipping out. Modern outlets grip the flat blades by spring friction instead, so that job is obsolete; today the holes are optional and used mainly at the factory, where a rod or pins pass through them to hold the blades aligned while the plastic plug body is molded around the metal.",
+  "important_facts": [
+    {
+      "claim": "The holes are NOT for electrical current flow (and NEMA states the hole has no electrical, mechanical retention, or thermal function in modern straight-blade plugs).",
+      "verified": true,
+      "evidence": "Primary source: NEMA WD 11-2023 'Wiring Devices: Frequently Asked Questions', section 'Holes in Blades', states verbatim: 'The hole has no other mechanical, electrical, or thermal function.' Engadget (2026) confirms: 'they aren't openings for electrical current.' Family Handyman (2026): 'They don't help electricity flow through the plug' and 'have nothing to do with grounding.'",
+      "sources": [
+        "https://www.nemawiringdevices.org/wp-content/uploads/2023/04/Wiring-Devices-Frequently-Asked-Questions.pdf",
+        "https://www.engadget.com/2300248/reason-most-electrical-plug-prongs-have-holes/",
+        "https://www.familyhandyman.com/article/holes-electrical-plug-prongs/"
+      ]
+    },
+    {
+      "claim": "Old outlets had a bump/detent that clicked into the hole to hold the plug in place (antislip / friction grip).",
+      "verified": true,
+      "evidence": "NEMA WD 11-2023: 'The holes were originally intended to be a detent to help retain the plugs in the receptacle contacts. The female contacts would have a mating nib or feature that would click into the hole.' This design still exists in NEMA locking products. The Straight Dope (Cecil Adams) quoted an electrical-manufacturer engineer describing little nubbins inside the socket that clicked into the holes; HowStuffWorks describes bumps on the contact wipers that fit into the holes.",
+      "sources": [
+        "https://www.nemawiringdevices.org/wp-content/uploads/2023/04/Wiring-Devices-Frequently-Asked-Questions.pdf",
+        "https://www.straightdope.com/21341752/why-are-there-holes-in-the-prongs-of-electrical-plugs",
+        "https://home.howstuffworks.com/two-flat-prong-plug-holes.htm"
+      ]
+    },
+    {
+      "claim": "Modern outlets mostly grip blades on their own, so the detent purpose is largely obsolete.",
+      "verified": true,
+      "evidence": "NEMA WD 11-2023: 'UL eventually revised their standards for straight blade devices to require that receptacles and connectors meet minimum retention values without the use of these detents. The minimum test gages have no holes. They also specified a maximum value to be sure the plug could be disengaged... Most manufacturers stopped putting the detent nibs on the female contacts, as it made it much harder to meet the maximum force to withdraw and did nothing for the minimum requirement.' Engadget: 'Outlets are now designed to hold the blades in place.' The Technology Connections video tested multiple real receptacles and found blade retention relies on spring friction, not the holes.",
+      "sources": [
+        "https://www.nemawiringdevices.org/wp-content/uploads/2023/04/Wiring-Devices-Frequently-Asked-Questions.pdf",
+        "https://www.engadget.com/2300248/reason-most-electrical-plug-prongs-have-holes/",
+        "https://www.youtube.com/watch?v=udNXMAflbU8"
+      ]
+    },
+    {
+      "claim": "The holes are optional in the standard; if present, size, location and chamfered lead-in are specified for compatibility with older receptacles.",
+      "verified": true,
+      "evidence": "NEMA WD 11-2023: 'The standard for plug design still includes the holes but they are optional. If used, they must be of the specified size, location, and chamfered lead-in to ensure proper function with older receptacles and connectors.' ANSI/NEMA WD 6-2002 (p.17) states: 'Hole in flat blade is optional, and it is intended for manufacturing purposes only. However if used it must be located as per dimensions shown above.' Mental Floss, SlashGear, and Family Handyman all quote this.",
+      "sources": [
+        "https://www.nemawiringdevices.org/wp-content/uploads/2023/04/Wiring-Devices-Frequently-Asked-Questions.pdf",
+        "https://electronics.stackexchange.com/questions/11495/nema-5-15p-blade-holes",
+        "https://www.mentalfloss.com/culture/design/why-do-electrical-plugs-have-holes-in-the-prongs",
+        "https://www.slashgear.com/1850521/electrical-plug-prongs-holes-use-explained-what-for/"
+      ]
+    },
+    {
+      "claim": "Modern plugs still have holes because they are used in manufacturing: a rod/pin holds the blades in position while plastic is molded around them.",
+      "verified": true,
+      "evidence": "NEMA WD 6 calls the hole 'intended for manufacturing purposes only' (quoted in ANSI/NEMA WD 6-2002, StackExchange, Mike Holt forum). The Straight Dope: an Underwriters Laboratories expert said holes are 'needed to hold the prongs in place while the plastic part of the plug is molded around them' — corroborated by a second engineer at an electrical manufacturing firm. Engadget: 'a worker passes an alignment rod through the holes to hold the blades in position before plastic is molded around the assembly.' Mental Floss describes inserting a rod through a line of prongs before encasing them in plastic; Technology Connections shows factory footage of an alignment rod being threaded through blades before overmolding.",
+      "sources": [
+        "https://www.straightdope.com/21341752/why-are-there-holes-in-the-prongs-of-electrical-plugs",
+        "https://www.engadget.com/2300248/reason-most-electrical-plug-prongs-have-holes/",
+        "https://www.mentalfloss.com/culture/design/why-do-electrical-plugs-have-holes-in-the-prongs",
+        "https://www.youtube.com/watch?v=udNXMAflbU8",
+        "https://electronics.stackexchange.com/questions/11495/nema-5-15p-blade-holes"
+      ]
+    },
+    {
+      "claim": "The holes also serve as lockout/tagout and tag-attachment points (padlocks, zip ties, warning tags threaded through the holes).",
+      "verified": true,
+      "evidence": "Engadget: 'The holes also serve as lockout tags, a necessary safety mechanism.' Mental Floss: cautionary messages can be threaded through the holes, and small locks or zip-ties can factory-seal a plug; you can put a small padlock through a hole to prevent use. Family Handyman cites OSHA lockout/tagout rules. Wikipedia-style engineering reference (via StackExchange): 'Small specialized padlocks are available to fit these holes, allowing lockout of hazardous equipment by physically preventing insertion of locked plugs.'",
+      "sources": [
+        "https://www.engadget.com/2300248/reason-most-electrical-plug-prongs-have-holes/",
+        "https://www.mentalfloss.com/culture/design/why-do-electrical-plugs-have-holes-in-the-prongs",
+        "https://www.familyhandyman.com/article/holes-electrical-plug-prongs/",
+        "https://electronics.stackexchange.com/questions/122730/why-do-some-power-plugs-have-holes-in-them"
+      ]
+    },
+    {
+      "claim": "Harvey Hubbell patented early separable attachment plugs in 1904; his 1916 polarized plug patent (US 1,180,648) used recesses/indentations in the blades that engaged lugs/indentations in the socket contacts — the conceptual ancestor of the hole-and-bump retention system.",
+      "verified": true,
+      "evidence": "Museum of Plugs and Sockets: Hubbell's separable attachment plugs patented 1904 (US 774,251 and 774,250); parallel blades around 1911-1913; polarized patent granted 1916 (drawing D). Google Patents US 1,180,648 (filed 1915-03-15, granted 1916-04-25) describes contact blades 'provided on opposite edges with recesses 20' and base contacts having 'lugs or indentations 21 adapted to engage the recesses 20 in the corresponding contact blade' — i.e., bump-into-notch retention. Note: the script should NOT say Hubbell's 1904 patent itself had the modern round hole; the 1904 patents used recesses/locking springs, and the round-hole/blade-retention form is documented in later patents (e.g., Kenney US 1,341,468, 1920) and museum exhibits.",
+      "sources": [
+        "https://plugsocketmuseum.nl/NorthAm3.html",
+        "https://patents.google.com/patent/US774251A/en",
+        "https://patents.google.com/patent/US1180648A/en",
+        "https://electronics.stackexchange.com/questions/11495/nema-5-15p-blade-holes"
+      ]
+    },
+    {
+      "claim": "Holes allow inspection/visual confirmation that blades are correctly seated in the mold.",
+      "verified": false,
+      "evidence": "No authoritative source found states that visual inspection of blade seating is a recognized purpose. Factory footage (Technology Connections) shows a worker threading an alignment rod through the holes and 'giv[ing] a tug to ensure it's aligned' — that is an alignment check during assembly, not a finished-product inspection function. NEMA says the hole has 'no other mechanical, electrical, or thermal function.' Recommend omitting or heavily softening any 'visual inspection' claim in the narration.",
+      "sources": [
+        "https://www.nemawiringdevices.org/wp-content/uploads/2023/04/Wiring-Devices-Frequently-Asked-Questions.pdf",
+        "https://www.youtube.com/watch?v=udNXMAflbU8"
+      ]
+    },
+    {
+      "claim": "Historically the holes reduced brass material (cost/weight savings).",
+      "verified": false,
+      "evidence": "This is a widely repeated but unsupported folklore claim. Mental Floss calls it 'another popular theory' without endorsing it; a StackExchange answer labels a WWII-era brass-saving story an 'urban myth.' NEMA's authoritative FAQ names only the detent origin and says there is no other function; ANSI/NEMA WD 6 says 'manufacturing purposes only.' No primary standard or manufacturer source supports material savings as a design reason. The script is correct to cross out 'weight savings' but should not present cost-saving as the hidden 'real' reason.",
+      "sources": [
+        "https://www.mentalfloss.com/culture/design/why-do-electrical-plugs-have-holes-in-the-prongs",
+        "https://electronics.stackexchange.com/questions/11495/nema-5-15p-blade-holes",
+        "https://www.nemawiringdevices.org/wp-content/uploads/2023/04/Wiring-Devices-Frequently-Asked-Questions.pdf"
+      ]
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception": "The holes are vents / let heat escape / improve electrical contact or current flow.",
+      "reality": "False. NEMA states the hole has no electrical or thermal function. A 1950s-era GE engineer quoted in The Straight Dope claimed heat dissipation, but UL and other engineers rejected that; it is not supported by the standards. Technology Connections notes a hole in the blade would if anything slightly worsen the contact patch, and the hole sits past the contact point when fully inserted.",
+      "sources": [
+        "https://www.nemawiringdevices.org/wp-content/uploads/2023/04/Wiring-Devices-Frequently-Asked-Questions.pdf",
+        "https://www.straightdope.com/21341752/why-are-there-holes-in-the-prongs-of-electrical-plugs",
+        "https://www.youtube.com/watch?v=udNXMAflbU8"
+      ]
+    },
+    {
+      "misconception": "The holes exist to save metal / reduce weight / cut manufacturing cost.",
+      "reality": "Folklore, not a documented design purpose. NEMA and ANSI/NEMA WD 6 cite only the historical detent and modern manufacturing alignment; no standard or primary technical source lists material savings. The tiny amount of brass removed is negligible and would not justify a standardized feature with specified dimensions.",
+      "sources": [
+        "https://www.mentalfloss.com/culture/design/why-do-electrical-plugs-have-holes-in-the-prongs",
+        "https://electronics.stackexchange.com/questions/11495/nema-5-15p-blade-holes",
+        "https://www.nemawiringdevices.org/wp-content/uploads/2023/04/Wiring-Devices-Frequently-Asked-Questions.pdf"
+      ]
+    },
+    {
+      "misconception": "The holes are required by safety standards / a plug without holes is defective.",
+      "reality": "False. NEMA WD 11-2023 and WD 6 state the hole is optional. Hole-free plugs work fine in modern receptacles (and remain compatible with older ones); if a manufacturer includes holes, dimensions and lead-in shape are specified.",
+      "sources": [
+        "https://www.nemawiringdevices.org/wp-content/uploads/2023/04/Wiring-Devices-Frequently-Asked-Questions.pdf",
+        "https://www.engadget.com/2300248/reason-most-electrical-plug-prongs-have-holes/"
+      ]
+    },
+    {
+      "misconception": "Modern wall outlets still use the holes to grip the plug.",
+      "reality": "Mostly false for ordinary straight-blade outlets. The detent nib design was dropped by most manufacturers after UL required retention without it; modern receptacles hold plugs by spring friction on the flat blade. Some specialized NEMA locking devices still use a nib-and-hole feature, which is why the standard keeps the hole's location specified.",
+      "sources": [
+        "https://www.nemawiringdevices.org/wp-content/uploads/2023/04/Wiring-Devices-Frequently-Asked-Questions.pdf",
+        "https://www.engadget.com/2300248/reason-most-electrical-plug-prongs-have-holes/",
+        "https://www.youtube.com/watch?v=udNXMAflbU8"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wiring Devices: Frequently Asked Questions (NEMA WD 11-2023), section 'Holes in Blades'",
+      "url": "https://www.nemawiringdevices.org/wp-content/uploads/2023/04/Wiring-Devices-Frequently-Asked-Questions.pdf",
+      "type": "safety-org",
+      "key_points": "PRIMARY STANDARD-BODY SOURCE. Holes originally a detent: female contacts had a mating nib that clicked into the hole. UL revised standards requiring retention without detents; minimum test gages have no holes, maximum-withdrawal gage has holes, so manufacturers dropped the nibs. Holes are now optional but must have specified size, location and chamfered lead-in for older receptacles. 'The hole has no other mechanical, electrical, or thermal function.' Locking NEMA products still use the nib feature."
+    },
+    {
+      "title": "ANSI/NEMA WD 6-2002 dimensional standard (quoted on page 17 and in multiple technical forums)",
+      "url": "https://electronics.stackexchange.com/questions/11495/nema-5-15p-blade-holes",
+      "type": "engineering",
+      "key_points": "Standard text: 'The hole in flat blade is optional, and it is intended for manufacturing purposes only. However if used it must be located as per dimensions shown above.' Corroborated in Mike Holt forum and Garage Journal. This is the definitive statement of current purpose."
+    },
+    {
+      "title": "The Straight Dope: 'Why are there holes in the prongs of electrical plugs?' (Cecil Adams)",
+      "url": "https://www.straightdope.com/21341752/why-are-there-holes-in-the-prongs-of-electrical-plugs",
+      "type": "publication",
+      "key_points": "Long-running newspaper column (archived). An Underwriters Laboratories expert says holes are a by-product of manufacturing: 'needed to hold the prongs in place while the plastic part of the plug is molded around them.' A second engineer at an electrical manufacturer confirms the original nubbins-in-the-socket detent story and says nubbins are no longer needed due to improved socket design. A GE engineer's heat-dissipation claim is explicitly rejected by the UL expert."
+    },
+    {
+      "title": "Engadget: 'The reason most electrical plug prongs have holes in them' (Oct 31, 2026)",
+      "url": "https://www.engadget.com/2300248/reason-most-electrical-plug-prongs-have-holes/",
+      "type": "publication",
+      "key_points": "Recent reputable tech publication citing NEMA directly. Alignment rod holds blades during molding; not electrical current. Explains detent history, UL standards change, why manufacturers stopped adding nibs, hole-free plugs are fine, holes also serve lockout-tag function."
+    },
+    {
+      "title": "Mental Floss: 'Why Do Electrical Plugs Have Holes in the Prongs?' (updated 2025)",
+      "url": "https://www.mentalfloss.com/culture/design/why-do-electrical-plugs-have-holes-in-the-prongs",
+      "type": "publication",
+      "key_points": "Hubbell history (first detachable plug 1904; indents aligned with bumps in sockets), modern rods-through-holes manufacturing, warning tags/locks, and notes cost-saving theory as an unendorsed 'popular theory.' Quotes ANSI/NEMA 'optional' and 'manufacturing purposes only.'"
+    },
+    {
+      "title": "Museum of Plugs and Sockets: 'Origin of US plug' (Hubbell patents)",
+      "url": "https://plugsocketmuseum.nl/NorthAm3.html",
+      "type": "museum",
+      "key_points": "Specialist museum documenting Harvey Hubbell's five plug patents: separable attachment plugs patented 1904 (US 774,251 tandem flat blades; US 774,250); parallel blades ~1911-1913; polarized plug patent 1916. Clarifies that the 1904 patents used locking springs/recesses, not the modern round hole."
+    },
+    {
+      "title": "US Patent 1,180,648 — Attachment-plug (Harvey Hubbell, granted 1916)",
+      "url": "https://patents.google.com/patent/US1180648A/en",
+      "type": "patent",
+      "key_points": "Primary patent text: contact blades 'provided on opposite edges with recesses 20'; base contacts have 'lugs or indentations 21 adapted to engage the recesses 20 in the corresponding contact blade' to retain plug. Also the origin of polarization (one blade longer/wider). Direct evidence for bump-and-notch retention ancestry."
+    },
+    {
+      "title": "US Patent 774,251 — Separable attachment-plug (Harvey Hubbell, 1904)",
+      "url": "https://patents.google.com/patent/US774251A/en",
+      "type": "patent",
+      "key_points": "Primary patent text for the 1904 plug: knife-blade contacts with 'recess 27' engaged by locking-spring projections 33; frictional engagement of contact plates can suffice. Shows retention-by-recess concept predates the round hole."
+    },
+    {
+      "title": "Technology Connections: 'Holey Plugs, Batman! But... what are they for?'",
+      "url": "https://www.youtube.com/watch?v=udNXMAflbU8",
+      "type": "engineering",
+      "key_points": "Hands-on engineering investigation: disassembled multiple modern receptacles (cheap, heavy-duty, commercial, old) and found no intentional hole-engaging feature — retention is friction. Shows real factory footage of an alignment rod threaded through blades before overmolding. Notes holes are optional and appear far past the contact patch when fully inserted; some plugs have no holes at all."
+    },
+    {
+      "title": "Electronics StackExchange: 'Why do some power plugs have holes in them?'",
+      "url": "https://electronics.stackexchange.com/questions/122730/why-do-some-power-plugs-have-holes-in-them",
+      "type": "engineering",
+      "key_points": "Engineering Q&A: spring-loaded ball detent explanation; notes holes have no safety/electrical function and are used for manufacturing convenience and small specialized padlocks for lockout. Also notes Australian pins with holes are an American-style artifact (relevant caveat: holes are a North American design feature, not universal)."
+    },
+    {
+      "title": "Family Handyman: 'What Those Little Holes in Your Plug Prongs Are Actually For' (Nov 2026)",
+      "url": "https://www.familyhandyman.com/article/holes-electrical-plug-prongs/",
+      "type": "publication",
+      "key_points": "Consumer-facing, cites NEMA FAQ and OSHA. Confirms detent history, modern manufacturing alignment use, no electrical/grounding function, optional status, lockout/tag use."
+    },
+    {
+      "title": "HowStuffWorks: 'Why do the two flat prongs on the plugs for electrical appliances have holes in them?'",
+      "url": "https://home.howstuffworks.com/two-flat-prong-plug-holes.htm",
+      "type": "publication",
+      "key_points": "Classic explanation: bumps on the contact wipers inside the outlet fit into the holes so the outlet grips the prongs and prevents the plug from being pulled out. Used by Mental Floss as corroboration of the detent mechanism (note: describes the historical mechanism, not modern outlets)."
+    }
+  ],
+  "confidence": "high",
+  "unresolved": [
+    "The exact year/first patent in which the round hole replaced Hubbell's earlier edge-recess notch is not established by sources; early patents (1904, 1916) use recesses on blade edges, and later patents (e.g., Kenney US 1,341,468, 1920) show holes. Do not assert a precise '1904 hole' origin on camera.",
+    "No authoritative source supports 'visual inspection of blade seating' as an intended purpose. Factory footage shows alignment verification during assembly, but NEMA explicitly states no other function. Recommend omitting this claim.",
+    "No primary source supports material/cost savings as a design motive; treat as folklore.",
+    "Exact current ANSI/NEMA WD 6 page number varies by edition (2002 ed. p.17; 2016 ed. cited by ANSI webstore); the quoted wording is stable across editions."
+  ],
+  "script_notes": "The existing 44s VO is largely accurate and should keep its structure. Specific corrections/notes: (1) 'Those holes in your plug prongs aren't there for electricity' — correct; NEMA says no electrical function. (2) 'Not vents. Not weight savings.' — correct to reject both; NEMA names no thermal/material-saving function. (3) 'Old outlets had a bump that clicked into each hole. It held the plug so it couldn't slip out.' — correct per NEMA ('mating nib or feature that would click into the hole'); keep. (4) 'That detent is mostly gone. Modern outlets grip the blades on their own.' — correct; optionally say 'UL changed the standards' for extra authority, but 'mostly gone' is appropriately hedged since NEMA locking plugs still use nibs. (5) 'Yet every plug still has the holes.' — OVERSTATEMENT: NEMA says holes are optional and some plugs (and many non-US plugs) have none; change to 'Yet most plugs still have the holes' or 'Yet manufacturers kept the holes.' (6) 'Now the holes earn their keep at the factory. A rod holds the blades while plastic molds around them.' — correct and well supported by NEMA/WD 6, UL expert via Straight Dope, and factory footage. (7) 'They're also lockout points.' — correct (padlock/tag/lockout), though secondary to manufacturing; fine as written. (8) Final line 'A century-old grip fix, still stamped into every plug' — again 'every' should be 'most'; and 'stamped' is imprecise since holes are punched into stamped blades — acceptable poetically, but 'still punched into most plugs' is more literally accurate. (9) Do NOT add claims about heat dissipation, cost/weight savings, visual inspection, or a 1904 Hubbell 'hole' patent — none are supported; if a history beat is wanted, say 'early 1900s plug patents used bumps and notches to keep plugs from falling out' and cite Hubbell's 1916 polarized patent's blade recesses. (10) Visuals in Short33PlugHoles.tsx (detent bump, spring grip, alignment rod, lockout card) align with verified facts — no scene rework needed beyond swapping any 'every plug' wording."
+}

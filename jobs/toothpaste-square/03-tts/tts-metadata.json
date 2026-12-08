@@ -1,0 +1,594 @@
+{
+  "engine": "kokoro-82m",
+  "engine_version": "kokoro>=0.9.4",
+  "weights": "hexgrad/Kokoro-82M (Apache-2.0, cached locally)",
+  "voice": "am_michael",
+  "speed": 0.82,
+  "language": "en-US",
+  "network_used_for_synthesis": false,
+  "alignment": "faster-whisper-base word timestamps",
+  "format": "WAV 44100Hz stereo",
+  "narration_wav": "jobs/toothpaste-square/03-tts/narration.wav",
+  "duration_seconds": 44.572,
+  "segments": [
+    {
+      "index": 0,
+      "text": "The colored square on your toothpaste tube isn't a secret code.",
+      "start": 0.3,
+      "end": 4.105306,
+      "duration": 3.805306,
+      "words": [
+        {
+          "w": "The",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "w": "colored",
+          "start": 0.08,
+          "end": 0.34
+        },
+        {
+          "w": "square",
+          "start": 0.34,
+          "end": 0.76
+        },
+        {
+          "w": "on",
+          "start": 0.76,
+          "end": 0.98
+        },
+        {
+          "w": "your",
+          "start": 0.98,
+          "end": 1.12
+        },
+        {
+          "w": "toothpaste",
+          "start": 1.12,
+          "end": 1.52
+        },
+        {
+          "w": "tube",
+          "start": 1.52,
+          "end": 2.26
+        },
+        {
+          "w": "isn't",
+          "start": 2.61,
+          "end": 2.96
+        },
+        {
+          "w": "a",
+          "start": 2.96,
+          "end": 3.04
+        },
+        {
+          "w": "secret",
+          "start": 3.04,
+          "end": 3.42
+        },
+        {
+          "w": "code.",
+          "start": 3.42,
+          "end": 3.72
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "You've seen the chart. Green means natural, black means chemicals. The chart is wrong.",
+      "start": 4.405,
+      "end": 10.027676,
+      "duration": 5.622676,
+      "words": [
+        {
+          "w": "You've",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "w": "seen",
+          "start": 0.14,
+          "end": 0.38
+        },
+        {
+          "w": "the",
+          "start": 0.38,
+          "end": 0.58
+        },
+        {
+          "w": "chart.",
+          "start": 0.58,
+          "end": 0.88
+        },
+        {
+          "w": "Green",
+          "start": 1.46,
+          "end": 1.68
+        },
+        {
+          "w": "means",
+          "start": 1.68,
+          "end": 2.06
+        },
+        {
+          "w": "natural,",
+          "start": 2.06,
+          "end": 2.64
+        },
+        {
+          "w": "black",
+          "start": 2.9,
+          "end": 3.04
+        },
+        {
+          "w": "means",
+          "start": 3.04,
+          "end": 3.4
+        },
+        {
+          "w": "chemicals.",
+          "start": 3.4,
+          "end": 3.9
+        },
+        {
+          "w": "The",
+          "start": 4.6,
+          "end": 4.7
+        },
+        {
+          "w": "chart",
+          "start": 4.7,
+          "end": 5.02
+        },
+        {
+          "w": "is",
+          "start": 5.02,
+          "end": 5.26
+        },
+        {
+          "w": "wrong.",
+          "start": 5.26,
+          "end": 5.56
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "It starts as one long printed strip. A sensor finds the square, then cuts and seals the tube there.",
+      "start": 10.328,
+      "end": 17.296957,
+      "duration": 6.968957,
+      "words": [
+        {
+          "w": "It",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "w": "starts",
+          "start": 0.06,
+          "end": 0.3
+        },
+        {
+          "w": "as",
+          "start": 0.3,
+          "end": 0.56
+        },
+        {
+          "w": "one",
+          "start": 0.56,
+          "end": 0.94
+        },
+        {
+          "w": "long",
+          "start": 0.94,
+          "end": 1.32
+        },
+        {
+          "w": "printed",
+          "start": 1.32,
+          "end": 1.76
+        },
+        {
+          "w": "strip.",
+          "start": 1.76,
+          "end": 2.2
+        },
+        {
+          "w": "A",
+          "start": 2.68,
+          "end": 2.76
+        },
+        {
+          "w": "sensor",
+          "start": 2.76,
+          "end": 3.18
+        },
+        {
+          "w": "finds",
+          "start": 3.18,
+          "end": 3.62
+        },
+        {
+          "w": "the",
+          "start": 3.62,
+          "end": 3.84
+        },
+        {
+          "w": "square,",
+          "start": 3.84,
+          "end": 4.3
+        },
+        {
+          "w": "then",
+          "start": 4.74,
+          "end": 4.96
+        },
+        {
+          "w": "cuts",
+          "start": 4.96,
+          "end": 5.34
+        },
+        {
+          "w": "and",
+          "start": 5.34,
+          "end": 5.74
+        },
+        {
+          "w": "seals",
+          "start": 5.74,
+          "end": 6.14
+        },
+        {
+          "w": "the",
+          "start": 6.14,
+          "end": 6.42
+        },
+        {
+          "w": "tube",
+          "start": 6.42,
+          "end": 6.78
+        },
+        {
+          "w": "there.",
+          "start": 6.78,
+          "end": 6.969
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "The color is chosen for contrast against that tube's artwork. Same brand, different colors, identical toothpaste. Nothing about ingredients at all.",
+      "start": 17.597,
+      "end": 28.432918,
+      "duration": 10.835918,
+      "words": [
+        {
+          "w": "The",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "w": "color",
+          "start": 0.3,
+          "end": 0.34
+        },
+        {
+          "w": "is",
+          "start": 0.34,
+          "end": 0.6
+        },
+        {
+          "w": "chosen",
+          "start": 0.6,
+          "end": 1.16
+        },
+        {
+          "w": "for",
+          "start": 1.16,
+          "end": 1.42
+        },
+        {
+          "w": "contrast",
+          "start": 1.42,
+          "end": 2.06
+        },
+        {
+          "w": "against",
+          "start": 2.06,
+          "end": 2.5
+        },
+        {
+          "w": "that",
+          "start": 2.5,
+          "end": 2.9
+        },
+        {
+          "w": "tube's",
+          "start": 2.9,
+          "end": 3.56
+        },
+        {
+          "w": "artwork.",
+          "start": 3.56,
+          "end": 3.86
+        },
+        {
+          "w": "Same",
+          "start": 4.52,
+          "end": 4.74
+        },
+        {
+          "w": "brand,",
+          "start": 4.74,
+          "end": 5.34
+        },
+        {
+          "w": "different",
+          "start": 5.7,
+          "end": 5.94
+        },
+        {
+          "w": "colors,",
+          "start": 5.94,
+          "end": 6.4
+        },
+        {
+          "w": "identical",
+          "start": 6.98,
+          "end": 7.48
+        },
+        {
+          "w": "toothpaste.",
+          "start": 7.48,
+          "end": 8.08
+        },
+        {
+          "w": "Nothing",
+          "start": 8.88,
+          "end": 9.26
+        },
+        {
+          "w": "about",
+          "start": 9.26,
+          "end": 9.64
+        },
+        {
+          "w": "ingredients",
+          "start": 9.64,
+          "end": 10.3
+        },
+        {
+          "w": "at",
+          "start": 10.3,
+          "end": 10.62
+        },
+        {
+          "w": "all.",
+          "start": 10.62,
+          "end": 10.8
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "The real code is printed on the tube: the ingredient list, in words you can read. The square is just a machine's bookmark.",
+      "start": 28.733,
+      "end": 36.873431,
+      "duration": 8.140431,
+      "words": [
+        {
+          "w": "The",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "w": "real",
+          "start": 0.3,
+          "end": 0.3
+        },
+        {
+          "w": "code",
+          "start": 0.3,
+          "end": 0.74
+        },
+        {
+          "w": "is",
+          "start": 0.74,
+          "end": 0.98
+        },
+        {
+          "w": "printed",
+          "start": 0.98,
+          "end": 1.28
+        },
+        {
+          "w": "on",
+          "start": 1.28,
+          "end": 1.48
+        },
+        {
+          "w": "the",
+          "start": 1.48,
+          "end": 1.62
+        },
+        {
+          "w": "tube:",
+          "start": 2.06,
+          "end": 2.5
+        },
+        {
+          "w": "the",
+          "start": 2.5,
+          "end": 2.58
+        },
+        {
+          "w": "ingredient",
+          "start": 2.58,
+          "end": 3.16
+        },
+        {
+          "w": "list,",
+          "start": 3.16,
+          "end": 3.74
+        },
+        {
+          "w": "in",
+          "start": 4.02,
+          "end": 4.12
+        },
+        {
+          "w": "words",
+          "start": 4.12,
+          "end": 4.42
+        },
+        {
+          "w": "you",
+          "start": 4.42,
+          "end": 4.7
+        },
+        {
+          "w": "can",
+          "start": 4.7,
+          "end": 4.88
+        },
+        {
+          "w": "read.",
+          "start": 4.88,
+          "end": 5.18
+        },
+        {
+          "w": "The",
+          "start": 5.72,
+          "end": 5.84
+        },
+        {
+          "w": "square",
+          "start": 5.84,
+          "end": 6.32
+        },
+        {
+          "w": "is",
+          "start": 6.32,
+          "end": 6.58
+        },
+        {
+          "w": "just",
+          "start": 6.58,
+          "end": 6.76
+        },
+        {
+          "w": "a",
+          "start": 6.76,
+          "end": 6.96
+        },
+        {
+          "w": "machine's",
+          "start": 6.96,
+          "end": 7.76
+        },
+        {
+          "w": "bookmark.",
+          "start": 7.76,
+          "end": 8.12
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Not natural, not chemical. Just a little bullseye for a robot, doing its job on every tube.",
+      "start": 37.173,
+      "end": 43.572297,
+      "duration": 6.399297,
+      "words": [
+        {
+          "w": "Not",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "w": "natural,",
+          "start": 0.14,
+          "end": 0.78
+        },
+        {
+          "w": "not",
+          "start": 0.98,
+          "end": 1.14
+        },
+        {
+          "w": "chemical.",
+          "start": 1.14,
+          "end": 1.72
+        },
+        {
+          "w": "Just",
+          "start": 2.02,
+          "end": 2.38
+        },
+        {
+          "w": "a",
+          "start": 2.38,
+          "end": 2.54
+        },
+        {
+          "w": "little",
+          "start": 2.54,
+          "end": 2.74
+        },
+        {
+          "w": "bullseye",
+          "start": 2.74,
+          "end": 3.38
+        },
+        {
+          "w": "for",
+          "start": 3.38,
+          "end": 3.54
+        },
+        {
+          "w": "a",
+          "start": 3.54,
+          "end": 3.68
+        },
+        {
+          "w": "robot,",
+          "start": 3.68,
+          "end": 4.12
+        },
+        {
+          "w": "doing",
+          "start": 4.54,
+          "end": 4.76
+        },
+        {
+          "w": "its",
+          "start": 4.76,
+          "end": 5.0
+        },
+        {
+          "w": "job",
+          "start": 5.0,
+          "end": 5.4
+        },
+        {
+          "w": "on",
+          "start": 5.4,
+          "end": 5.7
+        },
+        {
+          "w": "every",
+          "start": 5.7,
+          "end": 6.06
+        },
+        {
+          "w": "tube.",
+          "start": 6.06,
+          "end": 6.36
+        }
+      ]
+    }
+  ]
+}
