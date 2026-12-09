@@ -7,12 +7,11 @@
 // No external assets. All SVG / CSS. All motion is frame-driven.
 import React from 'react';
 import {
-  Easing,
   useCurrentFrame,
   useVideoConfig,
   AbsoluteFill,
 } from 'remotion';
-import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, prog } from '../../lib/shorts';
+import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, EASE_OUT, prog } from '../../lib/shorts';
 import { FONT_BODY, FONT_DISPLAY } from '../../fonts';
 import { VO } from './vo.gen';
 
@@ -72,7 +71,7 @@ const STAMP_AT = F(17.5);
 const OceanCutaway: React.FC<{ frame: number }> = ({ frame }) => {
   // Camera dive: surface at f0, underwater by DIVE_OUT
   const dive = prog(frame, DIVE_IN, DIVE_OUT);
-  const waterY = 500 - 200 * Easing.out(dive); // surface line moves down as we dive
+  const waterY = 500 - 200 * EASE_OUT(dive); // surface line moves down as we dive
 
   return (
     <AbsoluteFill>

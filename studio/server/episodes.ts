@@ -1,6 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 import { EPISODES_DIR, safeResolve, validateSlug } from "./store.ts";
+import { invalidateWorkflowStages } from "./workflow.ts";
 
 export const PIPELINE_STAGES = [
   "topic_input",
@@ -52,6 +54,59 @@ function defaultStages(): Record<PipelineStageId, StageStatus> {
     seo_generation: "pending",
     completed: "pending",
   };
+}
+
+function writeAtomic(filePath: string, content: string) {
+  const temporaryPath = `${filePath}.${process.pid}.${crypto.randomUUID()}.tmp`;
+  fs.writeFileSync(temporaryPath, content, "utf-8");
+  fs.renameSync(temporaryPath, filePath);
+}
+
+function snapshotScriptVersion(slug: string, content: string, reason: string) {
+  const normalized = content.trim();
+  if (!normalized) return;
+  const hash = crypto.createHash("sha256").update(normalized).digest("hex");
+  const dir = safeResolve(EPISODES_DIR, slug);
+  const historyPath = safeResolve(dir, "script-version-history.json");
+  let history: { versions: Array<{ version: number; sha256: string; path: string; reason: string; created_at: string }> } = { versions: [] };
+  try {
+    history = JSON.parse(fs.readFileSync(historyPath, "utf-8"));
+    if (!Array.isArray(history.versions)) history.versions = [];
+  } catch {
+    // A malformed optional history is rebuilt from the current file without touching source text.
+  }
+  if (history.versions.some((version) => version.sha256 === hash)) return;
+  const version = history.versions.reduce((max, item) => Math.max(max, Number(item.version) || 0), 0) + 1;
+  const relativePath = `script-versions/v${version}-${hash.slice(0, 10)}.md`;
+  const snapshotPath = safeResolve(dir, relativePath);
+  fs.mkdirSync(path.dirname(snapshotPath), { recursive: true });
+  if (!fs.existsSync(snapshotPath)) writeAtomic(snapshotPath, `${content.trimEnd()}\n`);
+  history.versions.push({ version, sha256: hash, path: relativePath, reason, created_at: new Date().toISOString() });
+  writeAtomic(historyPath, JSON.stringify(history, null, 2));
+}
+
+export function archiveEpisodeScriptVersion(slug: string, reason: string) {
+  const script = readEpisodeFile(slug, "script.md");
+  snapshotScriptVersion(slug, script, reason);
+}
+
+export function approveEpisodeScript(slug: string, approvedBy = "user", approvalPolicy = "manual") {
+  const meta = getEpisodeMeta(slug);
+  if (!meta) throw new Error(`Episode '${slug}' not found`);
+  const script = readEpisodeFile(slug, "script.md");
+  if (script.trim().split(/\s+/).filter(Boolean).length < 20) throw new Error("Cannot approve an empty or very short script.");
+  snapshotScriptVersion(slug, script, `approved by ${approvedBy}`);
+  const versionHash = crypto.createHash("sha256").update(script.trim()).digest("hex");
+  const approval = {
+    status: "approved",
+    version_hash: versionHash,
+    approved_at: new Date().toISOString(),
+    approved_by: approvedBy,
+    approval_policy: approvalPolicy,
+  };
+  writeAtomic(safeResolve(EPISODES_DIR, slug, "approval.json"), JSON.stringify(approval, null, 2));
+  updateEpisodeMeta(slug, { stages: { ...meta.stages, script_writing: "completed", script_review: "completed" } });
+  return approval;
 }
 
 function inferStagesFromFiles(dir: string): Record<PipelineStageId, StageStatus> {
@@ -170,10 +225,13 @@ export function createEpisode(input: {
     updatedAt: now,
     stages: defaultStages(),
   };
-  fs.writeFileSync(path.join(dir, "episode.json"), JSON.stringify(meta, null, 2), "utf-8");
-  fs.writeFileSync(path.join(dir, "research.md"), `# Research: ${input.title}\n\n## Topic\n${input.topic}\n\n## Confirmed Facts\n\n## Assumptions\n\n## Sources\n`, "utf-8");
-  fs.writeFileSync(path.join(dir, "script.md"), `# Script: ${input.title}\n\n`, "utf-8");
-  fs.writeFileSync(path.join(dir, "storyboard.md"), `# Storyboard: ${input.title}\n\n`, "utf-8");
+  writeAtomic(path.join(dir, "episode.json"), JSON.stringify(meta, null, 2));
+  writeAtomic(path.join(dir, "brief.md"), `# Brief: ${input.title}\n\n## Topic\n${input.topic}\n\n## Audience\nInternational English-speaking viewers.\n\n## Target\n${meta.targetRuntime} seconds, vertical 9:16.\n\n## Central question\n\n## Payoff\n`);
+  writeAtomic(path.join(dir, "research.md"), `# Research: ${input.title}\n\n## Topic\n${input.topic}\n\n## Confirmed Facts\n\n## Assumptions and uncertainties\n\n## Sources\n`);
+  writeAtomic(path.join(dir, "script.md"), `# Script: ${input.title}\n\n## Voiceover (Final)\n\n`);
+  writeAtomic(path.join(dir, "storyboard.md"), `# Storyboard: ${input.title}\n\n`);
+  writeAtomic(path.join(dir, "approval.json"), JSON.stringify({ status: "pending", version_hash: null, approved_at: null, approved_by: null }, null, 2));
+  writeAtomic(path.join(dir, "script-version-history.json"), JSON.stringify({ versions: [] }, null, 2));
   return meta;
 }
 
@@ -188,7 +246,7 @@ export function updateEpisodeMeta(slug: string, patch: Partial<EpisodeMeta>): Ep
     stages: { ...existing.stages, ...(patch.stages ?? {}) },
   };
   const dir = safeResolve(EPISODES_DIR, slug);
-  fs.writeFileSync(path.join(dir, "episode.json"), JSON.stringify(updated, null, 2), "utf-8");
+  writeAtomic(path.join(dir, "episode.json"), JSON.stringify(updated, null, 2));
   return updated;
 }
 
@@ -202,9 +260,12 @@ export function duplicateEpisode(slug: string, newSlug: string): EpisodeMeta {
   const meta = getEpisodeMeta(newSlug)!;
   meta.slug = newSlug;
   meta.title = `${meta.title} (Copy)`;
+  meta.compositionId = newSlug;
+  meta.status = "draft";
+  meta.stages = defaultStages();
   meta.createdAt = new Date().toISOString();
   meta.updatedAt = meta.createdAt;
-  fs.writeFileSync(path.join(dstDir, "episode.json"), JSON.stringify(meta, null, 2), "utf-8");
+  writeAtomic(path.join(dstDir, "episode.json"), JSON.stringify(meta, null, 2));
   return meta;
 }
 
@@ -225,24 +286,54 @@ export function readEpisodeFile(slug: string, filename: string): string {
 export function writeEpisodeFile(slug: string, filename: string, content: string) {
   const dir = safeResolve(EPISODES_DIR, slug);
   const filePath = safeResolve(dir, filename);
-  fs.writeFileSync(filePath, content, "utf-8");
+  if (filename === "script.md" && fs.existsSync(filePath)) {
+    snapshotScriptVersion(slug, fs.readFileSync(filePath, "utf-8"), "before manual edit");
+  }
+  writeAtomic(filePath, content);
 
   // Dependency-aware invalidation
   const meta = getEpisodeMeta(slug);
   if (meta) {
+    const invalidated: PipelineStageId[] = [];
+    const mark = (...stages: PipelineStageId[]) => invalidated.push(...stages);
     if (filename === "script.md") {
       meta.stages.script_writing = "completed";
-      meta.stages.tts_generation = "pending";
-      meta.stages.video_rendering = "pending";
-      meta.stages.quality_assurance = "pending";
-    } else if (filename === "storyboard.md" || filename === "beats.json") {
-      meta.stages.remotion_implementation = "pending";
-      meta.stages.video_rendering = "pending";
+      meta.stages.script_review = "pending";
+      mark("script_review", "visual_direction", "scene_generation", "tts_generation", "remotion_implementation", "video_rendering", "quality_assurance", "seo_generation", "completed");
+      const approvalPath = safeResolve(dir, "approval.json");
+      try {
+        const approval = JSON.parse(fs.readFileSync(approvalPath, "utf-8")) as { status?: string; version_hash?: string };
+        const hash = crypto.createHash("sha256").update(content.trim()).digest("hex");
+        if (approval.status === "approved" && approval.version_hash !== hash) {
+          writeAtomic(approvalPath, JSON.stringify({ ...approval, status: "needs_review", changed_at: new Date().toISOString(), reason: "Script content changed after approval." }, null, 2));
+        }
+      } catch {
+        // Missing approval metadata means the script is still unapproved.
+      }
     } else if (filename === "research.md") {
       meta.stages.research = "completed";
+      mark("script_writing", "script_review", "visual_direction", "scene_generation", "tts_generation", "remotion_implementation", "video_rendering", "quality_assurance", "seo_generation", "completed");
+    } else if (filename === "storyboard.md") {
+      meta.stages.visual_direction = "completed";
+      mark("scene_generation", "tts_generation", "remotion_implementation", "video_rendering", "quality_assurance", "seo_generation", "completed");
+    } else if (filename === "beats.json") {
+      meta.stages.scene_generation = "completed";
+      mark("tts_generation", "remotion_implementation", "video_rendering", "quality_assurance", "seo_generation", "completed");
+    } else if (filename === "qa-report.md" || filename === "qa-report.json") {
+      meta.stages.quality_assurance = "completed";
+      mark("seo_generation", "completed");
     } else if (filename === "seo.md") {
       meta.stages.seo_generation = "completed";
     }
+
+    for (const stage of invalidated) {
+      if (stage !== "completed") meta.stages[stage] = "pending";
+    }
+    if (invalidated.includes("completed")) {
+      meta.stages.completed = "pending";
+      meta.status = "in_progress";
+    }
+    if (invalidated.length) invalidateWorkflowStages(slug, invalidated.filter((stage) => stage !== "completed"), `${filename} changed; dependent outputs need validation or regeneration.`);
     updateEpisodeMeta(slug, { stages: meta.stages });
   }
 }

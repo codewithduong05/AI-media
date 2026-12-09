@@ -21,6 +21,14 @@ Keep implementation files in existing code locations. Do not re-architect the ap
 7. QA: technical, visual motion, audio and factual review are evidenced.
 8. Delivery: final MP4 and QA report exist; temp outputs are safely cleaned.
 
+## Local Studio controller
+
+`python3 pipeline.py` is the CLI for the existing Studio controller; it does not start a parallel orchestration system. Use `doctor`, `tools`, `init`, `run`, `resume`, `status`, `stage`, `retry`, `approve-script`, `qa`, `seo`, `cache`, `report`, and `package`. Add `--json` before a command for machine-readable output. See [`docs/architecture/target-architecture.md`](architecture/target-architecture.md) for stage contracts and tool availability.
+
+New stage state is recorded in `episodes/<slug>/workflow.json`. Cache reuse requires matching stage inputs/dependencies and non-empty validated artifacts. Retry automatically applies only to transient transport/gateway errors; quota, authentication, billing, invalid-output and content-quality errors remain stopped for diagnosis. Final packaging requires QA `PASS`.
+
+The older `tools/mindo_*.py` workflow continues to operate on `jobs/` and has separate contracts. Do not use it to run or package Studio `episodes/`.
+
 ## Status vocabulary
 - `PASS`: evidence satisfies all required checks.
 - `FAIL`: a verified defect blocks delivery.

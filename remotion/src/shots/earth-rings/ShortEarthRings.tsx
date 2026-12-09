@@ -8,7 +8,7 @@ import { useCurrentFrame, useVideoConfig, AbsoluteFill } from 'remotion';
 import { BigTitle, Captions, Kicker, ProgressBar, Stamp, prog } from '../../lib/shorts';
 import { LayeredStage, Eyes } from '../../lib/everyday';
 import { VO } from './vo.gen';
-import { FONT_BODY, FONT_DISPLAY, FONT_MONO } from '../../fonts';
+import { FONT_DISPLAY } from '../../fonts';
 
 // =============================================================================
 // COMPOSITION CONFIG — parsed by gen-registry.mjs from this exact export format
@@ -29,7 +29,9 @@ const SCENE1_IN = F(0.0), SCENE1_OUT = F(3.0);
 const SCENE2_IN = F(3.0), SCENE2_OUT = F(13.0);
 const SCENE3_IN = F(13.0), SCENE3_OUT = F(25.0);
 const SCENE4_IN = F(25.0), SCENE4_OUT = F(35.0);
-const SCENE5_IN = F(35.0), SCENE5_OUT = F(39.0);
+const SCENE5_IN = F(35.0), SCENE5_OUT = F(39.38);
+const sceneOpacity = (seconds: number, start: number, end: number) =>
+  prog(seconds, start - 0.5, start) * (1 - prog(seconds, end - 0.5, end));
 
 // =============================================================================
 // COMPONENT RENDERS FOR EACH SCENE
@@ -42,10 +44,10 @@ const Scene1: React.FC = () => {
 
   return (
     <g>
-      <Eyes cx={0} cy={620} gap={80} size={12} color="#fff" />
+      <Eyes x={0} y={-300} gap={80} size={12} color="#fff" />
       <circle cx={0} cy={0} r={480} fill="#0d1117" />
       {/* Subtle ring concept entering from side */}
-      <g transform="translate({-480 * (1 - progress * 0.3)}, 0)">
+      <g transform={`translate(${-480 * (1 - progress * 0.3)} 0)`}>
         <circle cx={0} cy={0} r={100} fill="#1d2a42" opacity={progress * 0.5} />
       </g>
     </g>
@@ -94,14 +96,14 @@ const Scene3: React.FC = () => {
 // Scene 4: Model-Dependent Climate Impact (25.0s - 35.0s)
 const Scene4: React.FC = () => {
   const t = useCurrentFrame() / 30;
-  const progress = prog(t, 0, 39.38);
+  const progress = 1 - prog(t, 25, 35);
 
   return (
     <g>
       {/* Fading albedo indicator */}
       <circle cx={0} cy={0} r={350} fill="#f5d76e" opacity={progress * 0.2} />
       {/* 'Good news' badge fading */}
-      <g opacity={(35 - progress) / 10}>
+      <g opacity={progress}>
         <text x={0} y={0} textAnchor="middle" fontFamily={FONT_DISPLAY} fontSize={24} fill="#141c2a">
           Good news
         </text>
@@ -113,15 +115,14 @@ const Scene4: React.FC = () => {
 // Scene 5: Resolution — Return to True Darkness (35.0s - 39.0s)
 const Scene5: React.FC = () => {
   const t = useCurrentFrame() / 30;
-  const progress = prog(t, 0, 39.38);
+  const progress = prog(t, 35, 39.38);
 
   return (
     <g>
       {/* Ring gradually fading */}
-      <circle cx={0} cy={0} r={480 - (progress - 35) * 96} fill="#0d1117" 
-        opacity={1 - (progress - 35) / 4} />
+      <circle cx={0} cy={0} r={480 - progress * 96} fill="#0d1117" opacity={1 - progress} />
       {/* Starfield sharpening as ring fades */}
-      <g opacity={(39 - progress) / 4}>
+      <g opacity={progress}>
         {/* Simple stars */}
       </g>
     </g>
@@ -140,69 +141,30 @@ const EarthRings: React.FC = () => {
     <AbsoluteFill>
       <LayeredStage base="#0d1117" glow="#1d2a42" accent="#6366F1" />
 
-      {/* Scene container with visibility transitions */}
-      <g>
-        {/* Scene 1: 0.0s - 3.0s */}
-        <g
-          opacity={prog(t, SCENE1_IN, SCENE1_OUT)}
-          transition="crossfade"
-        >
-          <Scene1 />
+      <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}>
+        <g transform="translate(540 960)">
+          <g opacity={sceneOpacity(t, SCENE1_IN / 30, SCENE1_OUT / 30)}><Scene1 /></g>
+          <g opacity={sceneOpacity(t, SCENE2_IN / 30, SCENE2_OUT / 30)}><Scene2 /></g>
+          <g opacity={sceneOpacity(t, SCENE3_IN / 30, SCENE3_OUT / 30)}><Scene3 /></g>
+          <g opacity={sceneOpacity(t, SCENE4_IN / 30, SCENE4_OUT / 30)}><Scene4 /></g>
+          <g opacity={sceneOpacity(t, SCENE5_IN / 30, SCENE5_OUT / 30)}><Scene5 /></g>
         </g>
-
-        {/* Scene 2: 3.0s - 13.0s */}
-        <g
-          opacity={prog(t, SCENE2_IN, SCENE2_OUT)}
-          transition="crossfade"
-        >
-          <Scene2 />
-        </g>
-
-        {/* Scene 3: 13.0s - 25.0s */}
-        <g
-          opacity={prog(t, SCENE3_IN, SCENE3_OUT)}
-          transition="crossfade"
-        >
-          <Scene3 />
-        </g>
-
-        {/* Scene 4: 25.0s - 35.0s */}
-        <g
-          opacity={prog(t, SCENE4_IN, SCENE4_OUT)}
-          transition="crossfade"
-        >
-          <Scene4 />
-        </g>
-
-        {/* Scene 5: 35.0s - 39.0s */}
-        <g
-          opacity={prog(t, SCENE5_IN, SCENE5_OUT)}
-          transition="crossfade"
-        >
-          <Scene5 />
-        </g>
-      </g>
+      </svg>
 
       {/* On-screen text cards per scene */}
       <BigTitle
-        x={0}
-        y={100}
-        textAnchor="middle"
-        fontFamily={FONT_DISPLAY}
-        fontSize={48}
-        fill="#f5f2e8"
-        letterSpacing={3}
-      >
-        What if Earth had a ring like Saturn?
-      </BigTitle>
+        lines={[{ text: 'WHAT IF EARTH HAD' }, { text: 'RINGS LIKE SATURN?', color: '#f5d76e' }]}
+        y={110}
+        size={62}
+      />
 
       {/* Caption/audio system using VO */}
       <Captions
         lines={VO}
-        fontBody={FONT_BODY}
-        fontDisplay={FONT_DISPLAY}
-        safe={ { top: 150, bottom: 500, right: 160, left: 60 } }
-        style="progress"
+        y={1330}
+        size={48}
+        accent="#f5d76e"
+        plate
       />
     </AbsoluteFill>
   );

@@ -119,6 +119,21 @@ claude                        # open the repo in Claude Code, then:
 
 To just explore the compositions visually: `cd remotion && npm run studio`.
 
+## Local Studio autonomous pipeline
+
+The repository also includes a local-first controller for `episodes/<slug>/`. It reuses the existing Remotion project, prefers verified local Kokoro TTS, uses FFmpeg/FFprobe for technical checks, and calls OpenCode only for research, writing, visual reasoning and semantic review. External model access still depends on the provider configured in OpenCode.
+
+```bash
+cd studio && npm install && npm run build && cd ..
+python3 pipeline.py doctor
+python3 pipeline.py init soda-can-tabs --title "Why Don't Soda Can Tabs Come Off Anymore?" --topic "Why do modern soda tabs stay attached?"
+python3 pipeline.py run soda-can-tabs
+python3 pipeline.py status soda-can-tabs
+python3 pipeline.py package soda-can-tabs
+```
+
+`package` is gated on a final QA `PASS`. `NEEDS_REVIEW` remains a review state; it is not converted into a delivery pass. Add `--json` before a command for machine-readable output. See [production pipeline](docs/production-pipeline.md) and the [architecture audit](docs/architecture/current-state.md) for stage contracts, tools and limits.
+
 ## Repo layout
 
 ```

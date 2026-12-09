@@ -18,7 +18,7 @@ Usage (from repo root):
 
 Optional: --voice (default af_heart), --speed (default 1.0), --force, --no-align.
 Runs under the tts-env interpreter (Kokoro lives there): invoke via
-  /Users/duongdev/.pyenv/versions/tts-env/bin/python tools/gen_voice_mindo.py ...
+  "$SHORTS_KOKORO_PYTHON" tools/gen_voice_mindo.py ...
 """
 import argparse
 import hashlib
@@ -238,6 +238,7 @@ def main():
     ap.add_argument("--vo", required=True, help="path to existing vo.gen.ts")
     ap.add_argument("--out", required=True, help="job 03-tts directory")
     ap.add_argument("--emit-ts", help="optional: write retimed vo.gen.ts here")
+    ap.add_argument("--emit-alignment", help="optional: write measured word/line timing JSON here")
     ap.add_argument("--voice", default="af_heart", help="Kokoro voice (default af_heart, American English)")
     ap.add_argument("--speed", type=float, default=1.0)
     ap.add_argument("--force", action="store_true")
@@ -343,6 +344,22 @@ def main():
     }
     with open(os.path.join(args.out, "tts-metadata.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=2)
+
+    if args.emit_alignment:
+        alignment = {
+            "schema_version": 1,
+            "engine": meta["engine"],
+            "engine_version": meta["engine_version"],
+            "voice": meta["voice"],
+            "speed": meta["speed"],
+            "duration_seconds": meta["duration_seconds"],
+            "alignment": meta["alignment"],
+            "network_used_for_synthesis": False,
+            "lines": meta["segments"],
+        }
+        os.makedirs(os.path.dirname(os.path.abspath(args.emit_alignment)), exist_ok=True)
+        with open(args.emit_alignment, "w", encoding="utf-8") as f:
+            json.dump(alignment, f, ensure_ascii=False, indent=2)
 
     if args.emit_ts:
         for s in segments:

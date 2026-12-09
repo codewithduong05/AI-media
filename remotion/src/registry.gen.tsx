@@ -45,6 +45,8 @@ import Shot41, { compositionConfig as cfg41 } from './shots/short-7/Short7Kids';
 import Shot42, { compositionConfig as cfg42 } from './shots/short-8/Short8Phish';
 import Shot43, { compositionConfig as cfg43 } from './shots/short-9/Short9Chords';
 import Shot44, { compositionConfig as cfg44 } from './shots/vox-1/Vox1Coffee';
+import Shot45, { compositionConfig as cfg45 } from './shots/why-do-elevators-have-mirrors/ShortElevatorsMirrors';
+import Shot46, { compositionConfig as cfg46 } from './shots/why-does-a-gas-pump-stop-automatically/MinddoGasPumpStop';
 
 export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot0 as React.FC, config: cfg0 },
@@ -92,4 +94,6 @@ export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot42 as React.FC, config: cfg42 },
   { Comp: Shot43 as React.FC, config: cfg43 },
   { Comp: Shot44 as React.FC, config: cfg44 },
+  { Comp: Shot45 as React.FC, config: cfg45 },
+  { Comp: Shot46 as React.FC, config: cfg46 },
 ];

@@ -1,0 +1,27 @@
+{
+  "slug": "why-does-a-gas-pump-stop-automatically",
+  "title": "Why Does a Gas Pump Stop Automatically?",
+  "topic": "How does a gas pump know your tank is full without looking inside?",
+  "description": "",
+  "targetRuntime": 40,
+  "language": "en-US",
+  "compositionId": "why-does-a-gas-pump-stop-automatically",
+  "status": "in_progress",
+  "archived": false,
+  "createdAt": "2026-12-09T03:48:13.239Z",
+  "updatedAt": "2026-12-09T04:03:11.236Z",
+  "stages": {
+    "topic_input": "completed",
+    "research": "completed",
+    "script_writing": "completed",
+    "script_review": "completed",
+    "visual_direction": "completed",
+    "scene_generation": "completed",
+    "tts_generation": "completed",
+    "remotion_implementation": "failed",
+    "video_rendering": "pending",
+    "quality_assurance": "pending",
+    "seo_generation": "pending",
+    "completed": "pending"
+  }
+}

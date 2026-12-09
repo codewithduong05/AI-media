@@ -24,7 +24,7 @@ function loadAuthEnv(): Record<string, string> {
   }
 }
 
-const ALLOWED_BINARIES = new Set(["opencode", "edge-tts", "node", "ffmpeg", "ffprobe"]);
+const ALLOWED_BINARIES = new Set(["opencode", "edge-tts", "node", "python", "python3", "ffmpeg", "ffprobe"]);
 
 function signalProcessTree(child: ChildProcess, signal: NodeJS.Signals) {
   if (process.platform !== "win32" && child.pid) {
@@ -79,7 +79,7 @@ class JobManager extends EventEmitter {
     return loadState().jobs.find((j) => j.id === id);
   }
 
-  updateJob(id: string, patch: Partial<Pick<JobRecord, "stage" | "title">>) {
+  updateJob(id: string, patch: Partial<Pick<JobRecord, "stage" | "title" | "pid">>) {
     this.flushPendingLogs();
     const state = loadState();
     const job = state.jobs.find((j) => j.id === id);
@@ -128,7 +128,6 @@ class JobManager extends EventEmitter {
 
   appendLog(jobId: string, line: string) {
     const clean = redactSecrets(line);
-    if (!this.getJob(jobId)) return;
     const pending = this.pendingLogs.get(jobId) ?? [];
     pending.push(clean);
     this.pendingLogs.set(jobId, pending);
@@ -159,9 +158,13 @@ class JobManager extends EventEmitter {
     cwd: string;
     timeoutMs?: number;
     killGraceMs?: number;
+    includeAuth?: boolean;
     onSuccess?: () => string[] | Promise<string[]>;
   }): Promise<{ code: number | null }> {
-    if (!ALLOWED_BINARIES.has(params.bin)) {
+    const verifiedAbsolutePython = path.isAbsolute(params.bin)
+      && /^python(?:3(?:\.\d+)*)?$/.test(path.basename(params.bin))
+      && fs.existsSync(params.bin);
+    if (!ALLOWED_BINARIES.has(params.bin) && !verifiedAbsolutePython) {
       this.finishJob(params.jobId, "failed", `Disallowed binary: ${params.bin}`);
       return Promise.resolve({ code: 1 });
     }
@@ -172,7 +175,7 @@ class JobManager extends EventEmitter {
       try {
         child = spawn(params.bin, params.args, {
           cwd: params.cwd,
-          env: { ...process.env, ...loadAuthEnv() },
+          env: { ...process.env, ...(params.includeAuth === false ? {} : loadAuthEnv()) },
           stdio: ["ignore", "pipe", "pipe"],
           detached: process.platform !== "win32",
         });
@@ -243,12 +246,14 @@ class JobManager extends EventEmitter {
           resolve({ code });
           return;
         }
+        let resultCode = code;
         if (code === 0) {
           try {
             const outputs = params.onSuccess ? await params.onSuccess() : undefined;
             this.finishJob(params.jobId, "completed", undefined, outputs);
           } catch (e) {
             this.finishJob(params.jobId, "failed", e instanceof Error ? e.message : String(e));
+            resultCode = 1;
           }
         } else if (timedOut) {
           this.finishJob(params.jobId, "failed", `Timed out after ${params.timeoutMs}ms`);
@@ -259,7 +264,7 @@ class JobManager extends EventEmitter {
             signal ? `Terminated by signal ${signal}` : `Exited with code ${code}`
           );
         }
-        resolve({ code });
+        resolve({ code: resultCode });
       });
     });
   }

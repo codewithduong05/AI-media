@@ -1,0 +1,27 @@
+{
+  "slug": "why-do-elevators-have-mirrors",
+  "title": "Why Do Elevators Have Mirrors?",
+  "topic": "That mirror in the elevator isn't just there to check your hair!",
+  "description": "",
+  "targetRuntime": 40,
+  "language": "en-US",
+  "compositionId": "why-do-elevators-have-mirrors",
+  "status": "completed",
+  "archived": false,
+  "createdAt": "2026-12-09T03:32:03.454Z",
+  "updatedAt": "2026-12-09T03:40:33.222Z",
+  "stages": {
+    "topic_input": "completed",
+    "research": "completed",
+    "script_writing": "completed",
+    "script_review": "completed",
+    "visual_direction": "completed",
+    "scene_generation": "completed",
+    "tts_generation": "completed",
+    "remotion_implementation": "completed",
+    "video_rendering": "completed",
+    "quality_assurance": "completed",
+    "seo_generation": "completed",
+    "completed": "completed"
+  }
+}

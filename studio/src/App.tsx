@@ -95,6 +95,7 @@ export default function App() {
   const [ttsTestText, setTtsTestText] = useState("Hello! This is a voice test for MindoMation Local Studio.");
   const [ttsTestUrl, setTtsTestUrl] = useState("");
   const [ttsTesting, setTtsTesting] = useState(false);
+  const [kokoroSpeedDraft, setKokoroSpeedDraft] = useState(1);
 
   // New episode form
   const [newTitle, setNewTitle] = useState("");
@@ -118,6 +119,7 @@ export default function App() {
         api<{ jobs: JobRecord[] }>("/api/jobs"),
       ]);
       setStatus(st);
+      setKokoroSpeedDraft(Number(st.settings?.kokoroSpeed ?? 1));
       setEpisodes(eps.episodes);
       setStages(eps.stages);
       setJobs(jbs.jobs);
@@ -347,7 +349,12 @@ export default function App() {
               <div className="card">
                 <h2 className="h2">Active Configuration & Integrations</h2>
                 <p className="muted">AI Model: <strong style={{ color: "#fff" }}>{status.settings.selectedModel}</strong></p>
-                <p className="muted">TTS Voice: <strong style={{ color: "#fff" }}>{status.settings.ttsVoice}</strong> (network-backed Edge TTS)</p>
+                <p className="muted">TTS: <strong style={{ color: "#fff" }}>
+                  {status.settings.ttsEngine === "edge-tts" ? `Edge TTS · ${status.settings.ttsVoice} · network-backed`
+                    : status.settings.ttsEngine === "kokoro" ? `Kokoro · ${status.settings.kokoroVoice} · local`
+                      : status.integrations.localKokoro ? `Kokoro · ${status.settings.kokoroVoice} · local (auto)`
+                        : `Edge TTS · ${status.settings.ttsVoice} · network fallback`}
+                </strong></p>
                 <div className="row" style={{ marginTop: 10, flexWrap: "wrap" }}>
                   {Object.entries(status.integrations).map(([k, v]) => (
                     <span key={k} className={`badge ${v ? "completed" : "failed"}`}>
@@ -487,7 +494,7 @@ export default function App() {
 
                   {epTab === "tts" && (
                     <div>
-                      <p className="muted">Generates narration using configured Edge TTS voice ({status?.settings?.ttsVoice}).</p>
+                      <p className="muted">Uses configured {status?.settings?.ttsEngine === "edge-tts" ? "network-backed Edge TTS" : "local Kokoro when available"}; Edge TTS is only the configured fallback in auto mode.</p>
                       <p className="muted">Narration is generated automatically during the production pipeline.</p>
                     </div>
                   )}
@@ -719,28 +726,93 @@ export default function App() {
           <div>
             <h1 className="h1">{t.nav.tts}</h1>
             <div className="card" style={{ marginBottom: 16 }}>
-              <p className="muted">
-                {lang === "vi"
-                  ? "Lưu ý: Microsoft Edge TTS chạy qua mạng (không phải offline). Chọn giọng đọc mặc định bên dưới:"
-                  : "Note: Microsoft Edge TTS is network-backed (not offline). Select a default voice below:"}
-              </p>
+              <label className="muted" htmlFor="tts-engine">{lang === "vi" ? "Bộ máy giọng đọc" : "Narration engine"}</label>
               <select
+                id="tts-engine"
                 className="select"
-                value={status?.settings?.ttsVoice || ""}
+                style={{ marginTop: 6, marginBottom: 12 }}
+                value={status?.settings?.ttsEngine || "auto"}
                 onChange={async (e) => {
-                  await api("/api/settings", { method: "PATCH", body: JSON.stringify({ ttsVoice: e.target.value }) });
+                  await api("/api/settings", { method: "PATCH", body: JSON.stringify({ ttsEngine: e.target.value }) });
                   await refreshAll();
-                  notify(`Updated TTS voice to ${e.target.value}`);
+                  notify(`Updated narration engine to ${e.target.value}`);
                 }}
               >
-                {voices.map((v) => (
-                  <option key={v.ShortName} value={v.ShortName}>{v.ShortName} ({v.Gender})</option>
-                ))}
+                <option value="auto">Auto · local Kokoro first, Edge fallback</option>
+                <option value="kokoro">Kokoro · local</option>
+                <option value="edge-tts">Microsoft Edge TTS · network-backed</option>
               </select>
+              <p className="muted">
+                {status?.settings?.ttsEngine === "kokoro" && !status?.integrations?.localKokoro
+                  ? "Kokoro is selected but its local Python environment is unavailable. Check SHORTS_KOKORO_PYTHON with `python pipeline.py doctor`."
+                  : status?.settings?.ttsEngine === "auto"
+                    ? `Auto mode uses ${status?.integrations?.localKokoro ? "local Kokoro" : "network-backed Edge TTS (local Kokoro is unavailable)"}.`
+                    : "The selected engine is used for new production runs; cached narration is reused when its inputs match."}
+              </p>
+
+              {status?.settings?.ttsEngine !== "edge-tts" && (
+                <div style={{ marginBottom: 14 }}>
+                  <label className="muted" htmlFor="kokoro-voice">Kokoro voice (local)</label>
+                  <select
+                    id="kokoro-voice"
+                    className="select"
+                    style={{ marginTop: 6 }}
+                    value={status?.settings?.kokoroVoice || "af_heart"}
+                    onChange={async (e) => {
+                      await api("/api/settings", { method: "PATCH", body: JSON.stringify({ kokoroVoice: e.target.value }) });
+                      await refreshAll();
+                      notify(`Updated local voice to ${e.target.value}`);
+                    }}
+                  >
+                    {[
+                      ["af_heart", "American female · Heart"], ["af_bella", "American female · Bella"],
+                      ["af_nicole", "American female · Nicole"], ["af_sarah", "American female · Sarah"],
+                      ["af_sky", "American female · Sky"], ["am_adam", "American male · Adam"],
+                      ["am_michael", "American male · Michael"],
+                    ].map(([voice, label]) => <option key={voice} value={voice}>{label}</option>)}
+                  </select>
+                  <label className="muted" htmlFor="kokoro-speed" style={{ display: "block", marginTop: 12 }}>
+                    Kokoro speed: {status?.settings?.kokoroSpeed ?? 1}×
+                  </label>
+                  <input
+                    id="kokoro-speed"
+                    type="range"
+                    min="0.8"
+                    max="1.2"
+                    step="0.05"
+                    value={kokoroSpeedDraft}
+                    onChange={(e) => setKokoroSpeedDraft(Number(e.target.value))}
+                    onBlur={async () => {
+                      await api("/api/settings", { method: "PATCH", body: JSON.stringify({ kokoroSpeed: kokoroSpeedDraft }) });
+                      await refreshAll();
+                    }}
+                  />
+                </div>
+              )}
+
+              {status?.settings?.ttsEngine !== "kokoro" && (
+                <div>
+                  <label className="muted" htmlFor="edge-voice">Edge TTS voice (network-backed fallback/preview)</label>
+                  <select
+                    id="edge-voice"
+                    className="select"
+                    style={{ marginTop: 6 }}
+                    value={status?.settings?.ttsVoice || ""}
+                    onChange={async (e) => {
+                      await api("/api/settings", { method: "PATCH", body: JSON.stringify({ ttsVoice: e.target.value }) });
+                      await refreshAll();
+                      notify(`Updated Edge TTS voice to ${e.target.value}`);
+                    }}
+                  >
+                    {voices.map((v) => <option key={v.ShortName} value={v.ShortName}>{v.ShortName} ({v.Gender})</option>)}
+                  </select>
+                </div>
+              )}
             </div>
 
             <div className="card">
-              <h2 className="h2">{lang === "vi" ? "Nghe thử giọng đọc (Test Voice)" : "Test Voice Preview"}</h2>
+              <h2 className="h2">{lang === "vi" ? "Nghe thử Edge TTS" : "Edge TTS Preview"}</h2>
+              <p className="muted">Preview uses the network-backed Edge TTS service; production runs use the engine selected above.</p>
               <input
                 className="input"
                 style={{ marginBottom: 10 }}

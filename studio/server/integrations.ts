@@ -1,6 +1,7 @@
-import { execFile } from "node:child_process";
+import { execFile, execFileSync } from "node:child_process";
 import crypto from "node:crypto";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
 import { EPISODES_DIR, REMOTION_DIR, REPO_ROOT, loadState, safeResolve, saveState } from "./store.ts";
@@ -8,6 +9,176 @@ import { jobManager } from "./jobs.ts";
 import { getEpisodeMeta, updateEpisodeMeta, type PipelineStageId } from "./episodes.ts";
 
 const execFileAsync = promisify(execFile);
+let cachedKokoroPython: string | null | undefined;
+
+function executablePathOnPath(name: string): string | undefined {
+  const pathEntries = (process.env.PATH ?? "").split(path.delimiter).filter(Boolean);
+  const candidates = process.platform === "win32" && !path.extname(name)
+    ? [".exe", ".cmd", ".bat"].map((extension) => `${name}${extension}`)
+    : [name];
+  for (const entry of pathEntries) for (const candidate of candidates) {
+    try {
+      const fullPath = path.join(entry, candidate);
+      fs.accessSync(fullPath, process.platform === "win32" ? fs.constants.F_OK : fs.constants.X_OK);
+      return fullPath;
+    } catch {
+      // Continue searching PATH.
+    }
+  }
+  return undefined;
+}
+
+function executableOnPath(name: string): boolean {
+  return !!executablePathOnPath(name);
+}
+
+function findLocalKokoroPython(): string | undefined {
+  if (cachedKokoroPython !== undefined) return cachedKokoroPython ?? undefined;
+  const candidates = [
+    process.env.SHORTS_KOKORO_PYTHON,
+    path.join(os.homedir(), ".pyenv", "versions", "tts-env", "bin", "python"),
+    executablePathOnPath("python3"),
+    executablePathOnPath("python"),
+  ].filter((value): value is string => !!value);
+  for (const candidate of candidates) {
+    const interpreter = path.isAbsolute(candidate) ? candidate : executablePathOnPath(candidate);
+    if (!interpreter || !fs.existsSync(interpreter)) continue;
+    try {
+      execFileSync(interpreter, ["-c", "import kokoro, faster_whisper, numpy, soundfile"], { stdio: "ignore", timeout: 15000 });
+      cachedKokoroPython = interpreter;
+      return interpreter;
+    } catch {
+      // This interpreter lacks the offline TTS stack; inspect the next candidate.
+    }
+  }
+  cachedKokoroPython = null;
+  return undefined;
+}
+
+function buildKokoroVoiceSource(slug: string, text: string, runtime: number, outputPath: string) {
+  const beatsPath = safeResolve(EPISODES_DIR, slug, "beats.json");
+  let entries: Array<Record<string, unknown>> = [];
+  if (fs.existsSync(beatsPath)) {
+    try {
+      const contract = JSON.parse(fs.readFileSync(beatsPath, "utf-8")) as { vo?: unknown[]; lines?: unknown[] };
+      const raw = Array.isArray(contract.vo) ? contract.vo : Array.isArray(contract.lines) ? contract.lines : [];
+      entries = raw.filter((item): item is Record<string, unknown> => !!item && typeof item === "object");
+    } catch {
+      entries = [];
+    }
+  }
+  if (entries.length === 0) entries = [{ text, start: 0, end: runtime }];
+  const sourceLines = entries.map((entry, index) => {
+    const lineText = String(entry.tts ?? entry.text ?? "").replace(/\s+/g, " ").trim();
+    if (!lineText) throw new Error(`TTS input beat ${index + 1} has no narration text`);
+    const start = Number.isFinite(Number(entry.start)) ? Number(entry.start) : 0;
+    const end = Number.isFinite(Number(entry.end)) && Number(entry.end) > start
+      ? Number(entry.end)
+      : Math.min(runtime, start + Math.max(1, lineText.split(/\s+/).length / 2.6));
+    const escaped = lineText.replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+    return `  { text: '${escaped}', start: ${start}, end: ${end} },`;
+  });
+  const moduleText = [
+    "// Generated from beats.json for local Kokoro TTS input.",
+    "export const VO = [",
+    ...sourceLines,
+    "];",
+    "",
+  ].join("\n");
+  fs.mkdirSync(path.dirname(outputPath), { recursive: true });
+  const temporaryPath = `${outputPath}.${process.pid}.${crypto.randomUUID()}.tmp`;
+  fs.writeFileSync(temporaryPath, moduleText, "utf-8");
+  fs.renameSync(temporaryPath, outputPath);
+}
+
+function persistNarrationAsset(slug: string, sourcePath: string): string {
+  const audioHash = crypto.createHash("sha256").update(fs.readFileSync(sourcePath)).digest("hex");
+  const extension = path.extname(sourcePath).toLowerCase() || ".wav";
+  const fileName = `narration-${audioHash.slice(0, 16)}${extension}`;
+  const target = safeResolve(REPO_ROOT, "media", "projects", slug, fileName);
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  if (!fs.existsSync(target)) {
+    const temporaryPath = `${target}.${process.pid}.${crypto.randomUUID()}.tmp`;
+    fs.copyFileSync(sourcePath, temporaryPath);
+    fs.renameSync(temporaryPath, target);
+  }
+  return path.relative(REPO_ROOT, target);
+}
+
+function findNarrationAudio(slug: string): string | undefined {
+  const episodeDir = safeResolve(EPISODES_DIR, slug);
+  const candidates: string[] = [];
+  if (fs.existsSync(episodeDir)) {
+    for (const name of fs.readdirSync(episodeDir)) {
+      const candidate = path.join(episodeDir, name);
+      if (fs.statSync(candidate).isFile() && /narration.*\.(?:mp3|wav)$/i.test(name)) candidates.push(candidate);
+    }
+    const ttsDir = path.join(episodeDir, "tts");
+    if (fs.existsSync(ttsDir)) {
+      for (const entry of fs.readdirSync(ttsDir, { withFileTypes: true })) {
+        if (!entry.isDirectory()) continue;
+        for (const name of ["narration.wav", "narration.mp3"]) {
+          const candidate = path.join(ttsDir, entry.name, name);
+          if (fs.existsSync(candidate) && fs.statSync(candidate).size > 0) candidates.push(candidate);
+        }
+      }
+    }
+  }
+  const mediaDir = safeResolve(REPO_ROOT, "media", "projects", slug);
+  if (fs.existsSync(mediaDir)) {
+    for (const name of fs.readdirSync(mediaDir)) {
+      const candidate = path.join(mediaDir, name);
+      if (fs.statSync(candidate).isFile() && /^narration-.*\.(?:mp3|wav)$/i.test(name)) candidates.push(candidate);
+    }
+  }
+  return candidates.sort((a, b) => fs.statSync(b).mtimeMs - fs.statSync(a).mtimeMs)[0];
+}
+
+async function muxNarrationVideo(videoPath: string, audioPath: string, outputPath: string) {
+  const videoDuration = await probeAudioDuration(videoPath);
+  const audioDuration = await probeAudioDuration(audioPath);
+  if (!videoDuration || !audioDuration) throw new Error("FFprobe could not measure rendered video and narration durations.");
+  const difference = Math.abs(videoDuration - audioDuration);
+  if (difference > 0.75) {
+    throw new Error(`Narration/video duration mismatch: video ${videoDuration.toFixed(2)}s vs voice ${audioDuration.toFixed(2)}s (difference ${difference.toFixed(2)}s). Align the Remotion composition to measured narration before rendering.`);
+  }
+  await execFileAsync("ffmpeg", [
+    "-hide_banner", "-y", "-v", "error",
+    "-i", videoPath, "-i", audioPath,
+    "-map", "0:v:0", "-map", "1:a:0",
+    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+    "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
+    "-shortest", "-movflags", "+faststart", outputPath,
+  ], { cwd: REPO_ROOT, timeout: 10 * 60 * 1000, maxBuffer: 2 * 1024 * 1024 });
+  const probe = await execFileAsync("ffprobe", ["-v", "error", "-show_streams", "-of", "json", outputPath], { timeout: 30000, maxBuffer: 1024 * 1024 });
+  const streams = (JSON.parse(probe.stdout) as { streams?: Array<{ codec_type?: string }> }).streams ?? [];
+  if (!streams.some((stream) => stream.codec_type === "video") || !streams.some((stream) => stream.codec_type === "audio")) {
+    throw new Error("FFmpeg mux step did not produce both video and audio streams.");
+  }
+}
+
+async function hasAudioStream(videoPath: string): Promise<boolean> {
+  try {
+    const probe = await execFileAsync("ffprobe", ["-v", "error", "-show_streams", "-of", "json", videoPath], { timeout: 30000, maxBuffer: 1024 * 1024 });
+    const streams = (JSON.parse(probe.stdout) as { streams?: Array<{ codec_type?: string }> }).streams ?? [];
+    return streams.some((stream) => stream.codec_type === "audio");
+  } catch (error) {
+    throw new Error(`FFprobe could not inspect the rendered video streams: ${error instanceof Error ? error.message : String(error)}`);
+  }
+}
+
+export function getToolAvailability() {
+  return {
+    opencode: executableOnPath("opencode"),
+    edgeTts: executableOnPath("edge-tts"),
+    ffmpeg: executableOnPath("ffmpeg"),
+    ffprobe: executableOnPath("ffprobe"),
+    node: executableOnPath("node"),
+    python: executableOnPath("python3") || executableOnPath("python"),
+    localKokoro: !!findLocalKokoroPython(),
+    remotion: fs.existsSync(path.join(REMOTION_DIR, "node_modules", ".bin", process.platform === "win32" ? "remotion.cmd" : "remotion")),
+  };
+}
 
 export async function listOpenCodeModels(): Promise<{ models: string[]; error?: string }> {
   try {
@@ -179,27 +350,122 @@ export function runTtsGeneration(params: {
   voice?: string;
   rate?: string;
   pitch?: string;
+  engine?: "auto" | "kokoro" | "edge-tts";
+  speed?: number;
 }) {
   const text = extractNarrationText(params.text);
   const state = loadState();
-  const voice = params.voice || state.settings.ttsVoice;
-  const rate = params.rate || state.settings.ttsRate;
-  const pitch = params.pitch || state.settings.ttsPitch;
-
   const epDir = safeResolve(EPISODES_DIR, params.slug);
-  const outMp3 = path.join(epDir, `${params.slug}-narration.mp3`);
-  const job = jobManager.createJob({
-    episodeSlug: params.slug,
-    stage: "tts_generation",
-    category: "tts",
-    title: `${params.slug}: TTS (${voice})`,
-  });
-
   const meta = getEpisodeMeta(params.slug);
-  if (meta) {
+  if (!meta) throw new Error(`Episode '${params.slug}' not found`);
+  const engine = params.engine ?? state.settings.ttsEngine ?? "auto";
+  const kokoroPython = engine === "edge-tts" ? undefined : findLocalKokoroPython();
+
+  if (engine === "kokoro" && !kokoroPython) {
+    throw new Error("Local Kokoro TTS is selected but its Python environment is unavailable. Run `python3 pipeline.py doctor` or set SHORTS_KOKORO_PYTHON.");
+  }
+
+  if (kokoroPython) {
+    const voice = params.voice || state.settings.kokoroVoice || "af_heart";
+    const speed = params.speed ?? state.settings.kokoroSpeed ?? 1;
+    const beatsPath = safeResolve(EPISODES_DIR, params.slug, "beats.json");
+    const beatsHash = fs.existsSync(beatsPath) ? crypto.createHash("sha256").update(fs.readFileSync(beatsPath)).digest("hex") : "no-beats-contract";
+    const cacheKey = crypto.createHash("sha256").update(JSON.stringify({ text, voice, speed, targetRuntime: meta.targetRuntime, beatsHash, tool: "kokoro-82m-v1" })).digest("hex").slice(0, 16);
+    const ttsDir = path.join(epDir, "tts", cacheKey);
+    const voSourcePath = path.join(ttsDir, "vo.source.ts");
+    const voOutputPath = path.join(ttsDir, "vo.gen.ts");
+    const alignmentPath = path.join(ttsDir, "narration-alignment.json");
+    const audioPath = path.join(ttsDir, "narration.wav");
+    const metadataPath = path.join(ttsDir, "tts-metadata.json");
+    buildKokoroVoiceSource(params.slug, text, meta.targetRuntime, voSourcePath);
+
+    const job = jobManager.createJob({
+      episodeSlug: params.slug,
+      stage: "tts_generation",
+      category: "tts",
+      title: `${params.slug}: local Kokoro TTS (${voice})`,
+    });
     meta.stages.tts_generation = "running";
     meta.stages.video_rendering = "pending";
     updateEpisodeMeta(params.slug, { stages: meta.stages });
+
+    const outputs = [audioPath, voOutputPath, alignmentPath, metadataPath].map((file) => path.relative(REPO_ROOT, file));
+    if (outputs.every((file) => fs.existsSync(safeResolve(REPO_ROOT, file)) && fs.statSync(safeResolve(REPO_ROOT, file)).size > 0)) {
+      jobManager.appendLog(job.id, `[tts] Reusing local narration cache ${cacheKey}; no synthesis call was made.`);
+      const mediaAsset = persistNarrationAsset(params.slug, audioPath);
+      void probeAudioDuration(audioPath).then((duration) => {
+        if (!duration) jobManager.finishJob(job.id, "failed", "Cached local narration has no measurable duration.");
+        else {
+          jobManager.appendLog(job.id, `[ffprobe] Cached narration duration: ${duration.toFixed(2)}s`);
+          jobManager.finishJob(job.id, "completed", undefined, [...outputs, mediaAsset]);
+        }
+      });
+      return job;
+    }
+
+    const args = [
+      "tools/gen_voice_mindo.py",
+      "--vo", path.relative(REPO_ROOT, voSourcePath),
+      "--out", path.relative(REPO_ROOT, ttsDir),
+      "--emit-ts", path.relative(REPO_ROOT, voOutputPath),
+      "--emit-alignment", path.relative(REPO_ROOT, alignmentPath),
+      "--voice", voice,
+      "--speed", String(speed),
+    ];
+    jobManager.appendLog(job.id, `[tts] Using local Kokoro-82M with faster-whisper word alignment; synthesis does not call a paid API.`);
+    jobManager.runCommand({
+      jobId: job.id,
+      bin: kokoroPython,
+      args,
+      cwd: REPO_ROOT,
+      timeoutMs: 20 * 60 * 1000,
+      includeAuth: false,
+      onSuccess: async () => {
+        for (const required of [audioPath, voOutputPath, alignmentPath, metadataPath]) {
+          if (!fs.existsSync(required) || fs.statSync(required).size === 0) throw new Error(`Kokoro TTS exited successfully but output is missing: ${path.relative(REPO_ROOT, required)}`);
+        }
+        const duration = await probeAudioDuration(audioPath);
+        if (!duration) throw new Error("FFprobe could not measure local narration duration.");
+        const mediaAsset = persistNarrationAsset(params.slug, audioPath);
+        const alignment = JSON.parse(fs.readFileSync(alignmentPath, "utf-8")) as Record<string, unknown>;
+        alignment.audio_asset = mediaAsset;
+        const temporaryAlignment = `${alignmentPath}.${process.pid}.${crypto.randomUUID()}.tmp`;
+        fs.writeFileSync(temporaryAlignment, JSON.stringify(alignment, null, 2), "utf-8");
+        fs.renameSync(temporaryAlignment, alignmentPath);
+        jobManager.appendLog(job.id, `[ffprobe] Local narration duration: ${duration.toFixed(2)}s`);
+        return [...outputs, mediaAsset];
+      },
+    }).then(({ code }) => {
+      const current = getEpisodeMeta(params.slug);
+      if (current) updateEpisodeMeta(params.slug, { stages: { ...current.stages, tts_generation: code === 0 ? "completed" : "failed" } });
+    });
+    return job;
+  }
+
+  const voice = params.voice || state.settings.ttsVoice;
+  const rate = params.rate || state.settings.ttsRate;
+  const pitch = params.pitch || state.settings.ttsPitch;
+  const cacheKey = crypto.createHash("sha256").update(JSON.stringify({ text, voice, rate, pitch, engine: "edge-tts-v1" })).digest("hex").slice(0, 16);
+  const ttsDir = path.join(epDir, "tts", `edge-${cacheKey}`);
+  const outMp3 = path.join(ttsDir, "narration.mp3");
+  const metadataPath = path.join(ttsDir, "tts-metadata.json");
+  const alignmentPath = path.join(ttsDir, "narration-alignment.json");
+  const job = jobManager.createJob({ episodeSlug: params.slug, stage: "tts_generation", category: "tts", title: `${params.slug}: network-backed Edge TTS (${voice})` });
+
+  meta.stages.tts_generation = "running";
+  meta.stages.video_rendering = "pending";
+  updateEpisodeMeta(params.slug, { stages: meta.stages });
+  if (engine === "auto") jobManager.appendLog(job.id, "[tts] Local Kokoro runtime was not found; using the configured network-backed Edge TTS service.");
+
+  const edgeOutputs = [outMp3, metadataPath, alignmentPath].map((file) => path.relative(REPO_ROOT, file));
+  if (edgeOutputs.every((file) => fs.existsSync(safeResolve(REPO_ROOT, file)) && fs.statSync(safeResolve(REPO_ROOT, file)).size > 0)) {
+    const mediaAsset = persistNarrationAsset(params.slug, outMp3);
+    jobManager.appendLog(job.id, `[tts] Reusing network-backed Edge TTS cache ${cacheKey}; no synthesis request was made.`);
+    void probeAudioDuration(outMp3).then((duration) => {
+      if (!duration) jobManager.finishJob(job.id, "failed", "Cached Edge narration has no measurable duration.");
+      else jobManager.finishJob(job.id, "completed", undefined, [...edgeOutputs, mediaAsset]);
+    });
+    return job;
   }
 
   jobManager
@@ -209,10 +475,39 @@ export function runTtsGeneration(params: {
       args: ["--voice", voice, `--rate=${rate}`, `--pitch=${pitch}`, "--text", text, "--write-media", outMp3],
       cwd: REPO_ROOT,
       timeoutMs: 2 * 60 * 1000,
+      includeAuth: false,
       onSuccess: async () => {
         const dur = await probeAudioDuration(outMp3);
-        if (dur) jobManager.appendLog(job.id, `[ffprobe] Measured duration: ${dur.toFixed(2)}s`);
-        return [path.relative(REPO_ROOT, outMp3)];
+        if (!dur || fs.statSync(outMp3).size === 0) throw new Error("Edge TTS returned an empty or unmeasurable audio file.");
+        const mediaAsset = persistNarrationAsset(params.slug, outMp3);
+        const metadata = {
+          schema_version: 1,
+          engine: "edge-tts",
+          voice,
+          rate,
+          pitch,
+          network_backed: true,
+          duration_seconds: dur,
+          audio_asset: mediaAsset,
+          alignment: "NEEDS_REVIEW: word-level timestamps were not produced by this engine path",
+        };
+        const alignment = {
+          schema_version: 1,
+          engine: "edge-tts",
+          duration_seconds: dur,
+          audio_asset: mediaAsset,
+          status: "NEEDS_REVIEW",
+          reason: "No local ASR alignment was run for this network-backed Edge TTS fallback.",
+          lines: [],
+        };
+        fs.mkdirSync(ttsDir, { recursive: true });
+        for (const [file, contents] of [[metadataPath, metadata], [alignmentPath, alignment]] as const) {
+          const temporaryPath = `${file}.${process.pid}.${crypto.randomUUID()}.tmp`;
+          fs.writeFileSync(temporaryPath, JSON.stringify(contents, null, 2), "utf-8");
+          fs.renameSync(temporaryPath, file);
+        }
+        jobManager.appendLog(job.id, `[ffprobe] Measured duration: ${dur.toFixed(2)}s`);
+        return [...edgeOutputs, mediaAsset];
       },
     })
     .then(({ code }) => {
@@ -259,8 +554,17 @@ export function runRemotionRender(params: {
       cwd: REMOTION_DIR,
       timeoutMs: 15 * 60 * 1000,
       onSuccess: async () => {
-        const outFile = ["mp4", "mov"].map((ext) => path.join(outDir, `${outputName}.${ext}`)).find((file) => fs.existsSync(file));
-        if (!outFile) throw new Error(`Render finished but output file not found: ${expectedOutput}`);
+        const renderedFile = ["mp4", "mov"].map((ext) => path.join(outDir, `${outputName}.${ext}`)).find((file) => fs.existsSync(file));
+        if (!renderedFile) throw new Error(`Render finished but output file not found: ${expectedOutput}`);
+        let outFile = renderedFile;
+        if (params.slug && !(await hasAudioStream(renderedFile))) {
+          const narrationPath = findNarrationAudio(params.slug);
+          if (!narrationPath) throw new Error(`Render has no audio stream and no generated narration was found for '${params.slug}'.`);
+          if (renderedFile.endsWith(".mov")) throw new Error("Cannot mux narration into a transparent ProRes render; episode compositions must render as opaque MP4.");
+          outFile = path.join(outDir, `${outputName}-voiced.mp4`);
+          await muxNarrationVideo(renderedFile, narrationPath, outFile);
+          jobManager.appendLog(job.id, `[ffmpeg] Added measured narration ${path.relative(REPO_ROOT, narrationPath)} to the silent Remotion render.`);
+        }
         const dur = await probeAudioDuration(outFile);
         const state = loadState();
         state.renders.unshift({
@@ -274,7 +578,7 @@ export function runRemotionRender(params: {
           createdAt: new Date().toISOString(),
         });
         saveState(state);
-        return [path.relative(REPO_ROOT, outFile)];
+        return [path.relative(REPO_ROOT, renderedFile), ...(outFile !== renderedFile ? [path.relative(REPO_ROOT, outFile)] : [])];
       },
     })
     .then(({ code }) => {
@@ -301,6 +605,46 @@ export function runRemotionRender(params: {
       }
     });
 
+  return job;
+}
+
+export function runTechnicalQa(params: { slug: string; targetRuntime?: number }) {
+  const meta = getEpisodeMeta(params.slug);
+  if (!meta) throw new Error(`Episode '${params.slug}' not found`);
+  const render = loadState().renders.find((item) => item.episodeSlug === params.slug && item.status === "completed");
+  if (!render) throw new Error(`No completed render is recorded for '${params.slug}'`);
+  const videoPath = safeResolve(REPO_ROOT, render.outputFile);
+  if (!fs.existsSync(videoPath) || fs.statSync(videoPath).size === 0) {
+    throw new Error(`Rendered video is missing or empty: ${render.outputFile}`);
+  }
+
+  const job = jobManager.createJob({
+    episodeSlug: params.slug,
+    stage: "technical_qa",
+    category: "qa",
+    title: `${params.slug}: deterministic technical QA`,
+  });
+  jobManager.runCommand({
+    jobId: job.id,
+    bin: "python3",
+    args: [
+      "tools/studio_qa.py",
+      "--slug", params.slug,
+      "--video", videoPath,
+      "--target-runtime", String(params.targetRuntime ?? meta.targetRuntime),
+    ],
+    cwd: REPO_ROOT,
+    timeoutMs: 10 * 60 * 1000,
+    onSuccess: () => {
+      const reportPath = safeResolve(EPISODES_DIR, params.slug, "qa-report.json");
+      const markdownPath = safeResolve(EPISODES_DIR, params.slug, "qa-report.md");
+      if (!fs.existsSync(reportPath) || !fs.existsSync(markdownPath)) {
+        throw new Error("Technical QA exited successfully without creating qa-report.json and qa-report.md");
+      }
+      const report = JSON.parse(fs.readFileSync(reportPath, "utf-8")) as { evidence_files?: string[] };
+      return [path.relative(REPO_ROOT, reportPath), path.relative(REPO_ROOT, markdownPath), ...(report.evidence_files ?? [])];
+    },
+  });
   return job;
 }
 

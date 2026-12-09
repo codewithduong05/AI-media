@@ -6,12 +6,11 @@
 // No external assets. All SVG / CSS. All motion is frame-driven (useCurrentFrame).
 import React from 'react';
 import {
-  Easing,
   useCurrentFrame,
   useVideoConfig,
   AbsoluteFill,
 } from 'remotion';
-import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, prog } from '../../lib/shorts';
+import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, EASE_OUT, prog } from '../../lib/shorts';
 import { FONT_BODY, FONT_DISPLAY, FONT_MONO } from '../../fonts';
 import { VO } from './vo.gen';
 
@@ -223,7 +222,7 @@ const Wreckage: React.FC<{ frame: number; p: number }> = ({ frame, p }) => {
 
 const ColorChip: React.FC<{ x: number; y: number; color: string; label: string; mark?: boolean }> = ({ x, y, color, label, mark }) => {
   const frame = useCurrentFrame();
-  const pop = Easing.out(prog(frame, WRECK_IN + 18, WRECK_IN + 30));
+  const pop = EASE_OUT(prog(frame, WRECK_IN + 18, WRECK_IN + 30));
   return (
     <div style={{ position: 'absolute', left: x, top: y, display: 'flex', alignItems: 'center', gap: 10, opacity: pop, transform: `translateY(${(1 - pop) * 14}px)`, ...(mark ? { outline: `3px solid ${ORANGE_HOT}`, borderRadius: 18, padding: 8 } : {}) }}>
       <div style={{ width: 26, height: 26, borderRadius: 8, background: color, border: mark ? `3px solid ${ORANGE_HOT}` : '2px solid rgba(255,255,255,0.3)' }} />
@@ -275,7 +274,7 @@ const CrossSection: React.FC<{ frame: number; p: number }> = ({ frame, p }) => {
 };
 
 const Chip: React.FC<{ x: number; y: number; v: string; l: string; at: number }> = ({ x, y, v, l, at }) => {
-  const p = Easing.out(prog(at, TWIST_IN + 8, TWIST_IN + 20));
+  const p = EASE_OUT(prog(at, TWIST_IN + 8, TWIST_IN + 20));
   if (p <= 0.01) return null;
   return (
     <g opacity={p}>
@@ -332,7 +331,7 @@ const Short27BlackBox: React.FC = () => {
       {/* REVEAL — highlight ring + "easiest to find" stamp over the hero orange box */}
       <div style={{ opacity: revealP }}>
         <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: 'absolute', left: 0, top: 0 }}>
-          <HighlightRing cx={540} cy={880} rx={185} ry={185} p={Easing.out(prog(f, REVEAL_IN + 4, REVEAL_IN + 16))} />
+          <HighlightRing cx={540} cy={880} rx={185} ry={185} p={EASE_OUT(prog(f, REVEAL_IN + 4, REVEAL_IN + 16))} />
         </svg>
         <Stamp text="EASIEST TO FIND" at={STAMP_FIND_AT} until={F(21.2)} color={ORANGE_HOT} y={1210} x={540} size={60} rotate={-6} />
       </div>

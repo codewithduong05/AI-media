@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 
 export const REPO_ROOT = path.resolve(import.meta.dirname, "..", "..");
 export const EPISODES_DIR = path.join(REPO_ROOT, "episodes");
@@ -40,6 +41,9 @@ export interface RenderRecord {
 
 export interface StudioSettings {
   selectedModel: string;
+  ttsEngine: "auto" | "kokoro" | "edge-tts";
+  kokoroVoice: string;
+  kokoroSpeed: number;
   ttsVoice: string;
   ttsRate: string;
   ttsPitch: string;
@@ -56,6 +60,9 @@ export interface StudioState {
 const DEFAULT_STATE: StudioState = {
   settings: {
     selectedModel: "302ai/gemini-2.5-flash",
+    ttsEngine: "auto",
+    kokoroVoice: "af_heart",
+    kokoroSpeed: 1,
     ttsVoice: "en-US-AndrewMultilingualNeural",
     ttsRate: "+0%",
     ttsPitch: "+0Hz",
@@ -83,12 +90,12 @@ export function loadState(): StudioState {
     const parsed = JSON.parse(raw) as Partial<StudioState>;
     const state: StudioState = {
       settings: { ...DEFAULT_STATE.settings, ...(parsed.settings ?? {}) },
-      jobs: parsed.jobs ?? [],
-      renders: parsed.renders ?? [],
+      jobs: Array.isArray(parsed.jobs) ? parsed.jobs : [],
+      renders: Array.isArray(parsed.renders) ? parsed.renders : [],
     };
     return state;
-  } catch {
-    return structuredClone(DEFAULT_STATE);
+  } catch (error) {
+    throw new Error(`Studio state file is unreadable at ${DB_PATH}: ${error instanceof Error ? error.message : String(error)}. Back up and repair the file before retrying.`);
   }
 }
 
@@ -113,7 +120,7 @@ export function recoverInterruptedJobs(): number {
 
 export function saveState(state: StudioState) {
   ensureDataDir();
-  const tmp = `${DB_PATH}.tmp`;
+  const tmp = `${DB_PATH}.${process.pid}.${crypto.randomUUID()}.tmp`;
   fs.writeFileSync(tmp, JSON.stringify(state, null, 2), "utf-8");
   fs.renameSync(tmp, DB_PATH);
 }

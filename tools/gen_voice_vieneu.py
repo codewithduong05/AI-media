@@ -26,6 +26,7 @@ import argparse
 import hashlib
 import json
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -119,6 +120,11 @@ def main():
 
     if args.voice != cfg.VOICE_NAME:
         sys.exit(f"Only the '{cfg.VOICE_NAME}' preset is supported. Change voice_config.py to switch.")
+    if not args.dry_run:
+        if not args.tts_script or not os.path.isfile(args.tts_script):
+            sys.exit("VieNeu script is unavailable. Set SHORTS_TTS_SCRIPT or pass --tts-script with its installed path.")
+        if not (os.path.isfile(args.tts_python) or shutil.which(args.tts_python)):
+            sys.exit("VieNeu Python is unavailable. Set SHORTS_TTS_PYTHON or pass --tts-python with its installed interpreter.")
 
     beats_path = os.path.abspath(args.beats)
     with open(beats_path, encoding="utf-8") as f:

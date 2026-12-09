@@ -12,20 +12,23 @@ import {
   deleteEpisode,
   readEpisodeFile,
   writeEpisodeFile,
+  approveEpisodeScript,
   recoverInterruptedEpisodeStages,
   PIPELINE_STAGES,
+  type PipelineStageId,
 } from "./episodes.ts";
 import { jobManager } from "./jobs.ts";
-import { runProductionPipeline } from "./pipeline.ts";
+import { runProductionPipeline, runProductionStage } from "./pipeline.ts";
 import {
   listOpenCodeModels,
   listTtsVoices,
   listRemotionCompositions,
-  runOpenCodeStage,
   runTtsGeneration,
   runRemotionRender,
   scanMediaLibrary,
+  getToolAvailability,
 } from "./integrations.ts";
+import { recoverInterruptedWorkflowStages } from "./workflow.ts";
 
 export function createApp() {
   const app = express();
@@ -52,12 +55,7 @@ export function createApp() {
       recentEpisodes: episodes.slice(0, 5),
       recentRenders: state.renders.slice(0, 5),
       recentJobs: state.jobs.slice(-10).reverse(),
-      integrations: {
-        opencode: fs.existsSync("/opt/homebrew/bin/opencode"),
-        edgeTts: fs.existsSync("/opt/homebrew/Caskroom/miniforge/base/bin/edge-tts"),
-        ffmpeg: fs.existsSync("/opt/homebrew/bin/ffmpeg"),
-        remotion: fs.existsSync(path.join(REPO_ROOT, "remotion", "package.json")),
-      },
+      integrations: getToolAvailability(),
     });
   });
 
@@ -68,7 +66,45 @@ export function createApp() {
 
   app.patch("/api/settings", (req, res) => {
     const state = loadState();
-    state.settings = { ...state.settings, ...req.body };
+    const body = req.body && typeof req.body === "object" && !Array.isArray(req.body) ? req.body as Record<string, unknown> : {};
+    const patch: Record<string, unknown> = {};
+    if (body.selectedModel !== undefined) {
+      if (typeof body.selectedModel !== "string" || !body.selectedModel.trim()) return res.status(400).json({ error: "selectedModel must be a non-empty string" });
+      patch.selectedModel = body.selectedModel.trim();
+    }
+    if (body.ttsEngine !== undefined) {
+      if (!["auto", "kokoro", "edge-tts"].includes(String(body.ttsEngine))) return res.status(400).json({ error: "ttsEngine must be auto, kokoro, or edge-tts" });
+      patch.ttsEngine = body.ttsEngine;
+    }
+    if (body.kokoroVoice !== undefined) {
+      if (typeof body.kokoroVoice !== "string" || !/^[a-z][a-z0-9_]{1,31}$/i.test(body.kokoroVoice)) return res.status(400).json({ error: "kokoroVoice has an invalid format" });
+      patch.kokoroVoice = body.kokoroVoice;
+    }
+    if (body.kokoroSpeed !== undefined) {
+      if (typeof body.kokoroSpeed !== "number" || !Number.isFinite(body.kokoroSpeed) || body.kokoroSpeed < 0.5 || body.kokoroSpeed > 2) return res.status(400).json({ error: "kokoroSpeed must be between 0.5 and 2" });
+      patch.kokoroSpeed = body.kokoroSpeed;
+    }
+    if (body.ttsVoice !== undefined) {
+      if (typeof body.ttsVoice !== "string" || !/^[a-z]{2,3}-[A-Z]{2,4}-[A-Za-z0-9]+$/i.test(body.ttsVoice)) return res.status(400).json({ error: "ttsVoice has an invalid Edge TTS voice name" });
+      patch.ttsVoice = body.ttsVoice;
+    }
+    if (body.ttsRate !== undefined) {
+      if (typeof body.ttsRate !== "string" || !/^[+-]?\d{1,3}%$/.test(body.ttsRate)) return res.status(400).json({ error: "ttsRate must be a percentage such as +0%" });
+      patch.ttsRate = body.ttsRate;
+    }
+    if (body.ttsPitch !== undefined) {
+      if (typeof body.ttsPitch !== "string" || !/^[+-]?\d{1,3}Hz$/.test(body.ttsPitch)) return res.status(400).json({ error: "ttsPitch must be a frequency such as +0Hz" });
+      patch.ttsPitch = body.ttsPitch;
+    }
+    if (body.defaultRuntime !== undefined) {
+      if (typeof body.defaultRuntime !== "number" || !Number.isFinite(body.defaultRuntime) || body.defaultRuntime < 30 || body.defaultRuntime > 60) return res.status(400).json({ error: "defaultRuntime must be between 30 and 60 seconds" });
+      patch.defaultRuntime = body.defaultRuntime;
+    }
+    if (body.defaultLanguage !== undefined) {
+      if (typeof body.defaultLanguage !== "string" || !/^[a-z]{2,3}(?:-[A-Z]{2})?$/.test(body.defaultLanguage)) return res.status(400).json({ error: "defaultLanguage has an invalid format" });
+      patch.defaultLanguage = body.defaultLanguage;
+    }
+    state.settings = { ...state.settings, ...patch };
     saveState(state);
     res.json(state.settings);
   });
@@ -221,6 +257,15 @@ export function createApp() {
     }
   });
 
+  app.post("/api/episodes/:slug/approve-script", (req, res) => {
+    try {
+      const approvedBy = typeof req.body?.approvedBy === "string" ? req.body.approvedBy.slice(0, 100) : "user";
+      res.json({ ok: true, approval: approveEpisodeScript(req.params.slug, approvedBy) });
+    } catch (e) {
+      res.status(400).json({ error: e instanceof Error ? e.message : String(e) });
+    }
+  });
+
   app.post("/api/episodes/:slug/duplicate", (req, res) => {
     try {
       const ep = duplicateEpisode(req.params.slug, req.body.newSlug);
@@ -256,32 +301,10 @@ export function createApp() {
       const { stage, prompt } = req.body;
       const meta = getEpisodeMeta(req.params.slug);
       if (!meta) return res.status(404).json({ error: "Episode not found" });
-
-      if (stage === "tts_generation") {
-        const scriptText = req.body.text || readEpisodeFile(req.params.slug, "script.md");
-        const job = runTtsGeneration({ slug: req.params.slug, text: scriptText });
-        return res.json(job);
+      if (typeof stage !== "string" || !PIPELINE_STAGES.includes(stage as PipelineStageId) || stage === "topic_input" || stage === "completed") {
+        return res.status(400).json({ error: "Unknown or non-runnable production stage" });
       }
-      if (stage === "video_rendering") {
-        const job = runRemotionRender({ slug: req.params.slug, compositionId: meta.compositionId });
-        return res.json(job);
-      }
-
-      const agentMap: Record<string, string> = {
-        research: "researcher",
-        script_writing: "script-editor",
-        script_review: "script-editor",
-        visual_direction: "visual-director",
-        scene_generation: "visual-director",
-        remotion_implementation: "mindomation",
-        quality_assurance: "qa-reviewer",
-        seo_generation: "mindomation",
-      };
-      const agent = agentMap[stage] ?? "mindomation";
-      const defaultPrompt =
-        prompt ||
-        `Run stage '${stage}' for episode '${meta.slug}' (Topic: ${meta.topic}). Save outputs in episodes/${meta.slug}/ following AGENTS.md and docs/channel-bible.md.`;
-      const job = runOpenCodeStage({ slug: req.params.slug, stage, agent, prompt: defaultPrompt });
+      const job = runProductionStage(req.params.slug, stage as PipelineStageId, typeof prompt === "string" ? prompt : undefined);
       res.json(job);
     } catch (e) {
       res.status(400).json({ error: e instanceof Error ? e.message : String(e) });
@@ -374,6 +397,11 @@ export function createApp() {
     res.status(404).json({ error: "API endpoint not found" });
   });
 
+  app.use("/api", (error: unknown, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
+    const message = error instanceof Error ? error.message : String(error);
+    res.status(500).json({ error: message });
+  });
+
   // Serve built frontend in production
   const distDir = path.join(REPO_ROOT, "studio", "dist");
   if (fs.existsSync(distDir)) {
@@ -390,8 +418,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const PORT = Number(process.env.STUDIO_PORT || 3099);
   const recoveredJobs = recoverInterruptedJobs();
   const recoveredEpisodes = recoverInterruptedEpisodeStages();
-  if (recoveredJobs || recoveredEpisodes) {
-    console.log(`Recovered ${recoveredJobs} interrupted job(s) and ${recoveredEpisodes} episode(s).`);
+  const recoveredWorkflowStages = recoverInterruptedWorkflowStages();
+  if (recoveredJobs || recoveredEpisodes || recoveredWorkflowStages) {
+    console.log(`Recovered ${recoveredJobs} interrupted job(s), ${recoveredEpisodes} episode(s), and ${recoveredWorkflowStages} workflow stage(s).`);
   }
   const app = createApp();
   app.listen(PORT, "127.0.0.1", () => {

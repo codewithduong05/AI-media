@@ -6,12 +6,11 @@
 // No external assets. All SVG / CSS. All motion is frame-driven (useCurrentFrame).
 import React from 'react';
 import {
-  Easing,
   useCurrentFrame,
   useVideoConfig,
   AbsoluteFill,
 } from 'remotion';
-import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, StatChip, prog } from '../../lib/shorts';
+import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, StatChip, EASE_OUT, prog } from '../../lib/shorts';
 import { FONT_BODY, FONT_DISPLAY, FONT_MONO } from '../../fonts';
 import { VO } from './vo.gen';
 
@@ -214,7 +213,7 @@ const Short30Pencil: React.FC = () => {
   // setup: round pencil rolls away when the desk tilts; the hex one holds
   const setupP = prog(f, SETUP_IN, SETUP_IN + 12) * (1 - prog(f, MECH_IN - 6, MECH_IN));
   const rollTilt = setupP * 14; // degrees the desk tips
-  const roundOffset = 260 * Easing.out(prog(f, F(5.2), F(7.8)));
+  const roundOffset = 260 * EASE_OUT(prog(f, F(5.2), F(7.8)));
 
   // mechanism: the sandwich assembly
   const mechP = prog(f, MECH_IN, MECH_IN + 14) * (1 - prog(f, REVEAL_IN - 6, REVEAL_IN));

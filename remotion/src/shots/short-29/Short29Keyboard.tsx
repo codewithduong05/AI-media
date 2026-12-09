@@ -6,12 +6,11 @@
 // No external assets. All SVG / CSS. All motion is frame-driven (useCurrentFrame).
 import React from 'react';
 import {
-  Easing,
   useCurrentFrame,
   useVideoConfig,
   AbsoluteFill,
 } from 'remotion';
-import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, StatChip, prog } from '../../lib/shorts';
+import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, StatChip, EASE_OUT, prog } from '../../lib/shorts';
 import { FONT_BODY, FONT_DISPLAY, FONT_MONO } from '../../fonts';
 import { VO } from './vo.gen';
 
@@ -92,7 +91,7 @@ const Keyboard: React.FC<{ frame: number; bumpP: number; focus: number; dK: bool
   // dK = true renders the vintage Apple D/K variant (the twist beat)
   const cols = 8;
   const startX = 540 - (cols * KEY_W + (cols - 1) * GAP) / 2;
-  const xOf = (c) => startX + c * (KEY_W + GAP);
+  const xOf = (c: number) => startX + c * (KEY_W + GAP);
   const homeRowY = ROW0Y;
   const topRowY = ROW0Y - (KEY_H + GAP);
   const botRowY = ROW0Y + (KEY_H + GAP);
@@ -161,7 +160,7 @@ const Fingers: React.FC<{ fX: number; jX: number; cy: number; lift: number; fram
   // so the fingertip rests there at lift=0.
   const bob = Math.sin(frame * 0.05) * 4;
   const TIP_Y = cy + 34; // home-row key center in this svg's space, nudged down to rest ON the key
-  const tipY = TIP_Y - 130 * Easing.out(lift) + bob;
+  const tipY = TIP_Y - 130 * EASE_OUT(lift) + bob;
   const drawFinger = (x: number, letter: string, onKey: boolean) => (
     <g style={{ filter: onKey ? `drop-shadow(0 0 ${6 + 14 * glow}px ${BUMP_HOT})` : 'drop-shadow(0 6px 8px rgba(0,0,0,0.4))' }}>
       {/* finger (capsule) reaching down from above */}

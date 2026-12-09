@@ -134,7 +134,7 @@ const Short22Birthday: React.FC = () => {
 
         {/* PAUSE CARD */}
         <Sequence from={F(10.8)} durationInFrames={F(3.5)}>
-          <PauseCard question="What are the odds of a shared birthday?" />
+          <PauseCard title="PAUSE" subtitle="What are the odds of a shared birthday?" durSec={3.5} />
         </Sequence>
 
         {/* REVEAL / PAIR COMBINATIONS */}

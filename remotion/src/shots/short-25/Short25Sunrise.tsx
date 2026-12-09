@@ -4,12 +4,11 @@
 // frame 900 closes for free.
 import React from 'react';
 import {
-  Easing,
   useCurrentFrame,
   useVideoConfig,
   AbsoluteFill,
 } from 'remotion';
-import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, prog } from '../../lib/shorts';
+import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, EASE_OUT, prog } from '../../lib/shorts';
 import { FONT_BODY, FONT_DISPLAY } from '../../fonts';
 import { VO } from './vo.gen';
 
@@ -109,7 +108,7 @@ const Suns: React.FC<{ frame: number }> = ({ frame }) => {
           borderRadius: 999,
           background: `radial-gradient(circle, ${SUN} 0%, ${SUN} 60%, ${SUN_GLOW} 100%)`,
           boxShadow: `0 0 80px 20px ${SUN}88`,
-          transform: `scale(${1 + 0.05 * Easing.out(prog(frame, 0, 60))})`,
+          transform: `scale(${1 + 0.05 * EASE_OUT(prog(frame, 0, 60))})`,
         }}
       />
 

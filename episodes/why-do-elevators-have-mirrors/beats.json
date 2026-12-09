@@ -1,0 +1,68 @@
+{
+  "id": "why-do-elevators-have-mirrors",
+  "slug": "why-do-elevators-have-mirrors",
+  "title": "Why Do Elevators Have Mirrors?",
+  "topic": "That mirror in the elevator isn't just there to check your hair!",
+  "composition": "why-do-elevators-have-mirrors",
+  "series": "minddo",
+  "subtype": "tsx-2d-explainer",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16",
+    "durationSec": 40
+  },
+  "voiceStatus": "pending-tts",
+  "voiceEngine": "to be verified in tts_generation; prefer a genuinely local/offline engine",
+  "timingBasis": "Estimated from storyboard.md timed beat map; 90 spoken words. Every vo[].start/end/words value and every beats[].frames boundary is a placeholder until tts_generation writes real alignment.",
+  "frameRule": "F(s) = Math.round(s * 30); 40s -> 1200 frames",
+  "claimLedger": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "notes": "Visual scene contract for scene_generation. All artwork is original vector/TSX; text stays in editable React layers. tools/gen_voice.py reads vo[] + format.durationSec; tools/auto_sfx.py reads beats[] (id/start/visual). Accessibility phrased as 'can help'; no ADA mandate claim; no CTA.",
+  "vo": [
+    {"id":"L1","scene":"s1-hook-hair","text":"That mirror in the elevator isn't there to check your hair.","tts":"That mirror in the elevator isn't there to check your hair.","start":0.0,"end":2.0,"timing":"estimated","words":[
+      {"w":"That","start":0.06,"end":0.22},{"w":"mirror","start":0.24,"end":0.40},{"w":"in","start":0.42,"end":0.58},{"w":"the","start":0.60,"end":0.76},{"w":"elevator","start":0.78,"end":0.94},{"w":"isn't","start":0.96,"end":1.12},{"w":"there","start":1.14,"end":1.30},{"w":"to","start":1.32,"end":1.48},{"w":"check","start":1.50,"end":1.66},{"w":"your","start":1.68,"end":1.84},{"w":"hair.","start":1.86,"end":1.98}]},
+    {"id":"L2","scene":"s2-tiny-car","text":"It's there because the car is tiny.","tts":"It's there because the car is tiny.","start":2.0,"end":3.2,"timing":"estimated","words":[
+      {"w":"It's","start":2.06,"end":2.24},{"w":"there","start":2.26,"end":2.44},{"w":"because","start":2.46,"end":2.64},{"w":"the","start":2.66,"end":2.84},{"w":"car","start":2.86,"end":3.04},{"w":"is","start":3.06,"end":3.14},{"w":"tiny.","start":3.16,"end":3.20}]},
+    {"id":"L3","scene":"s3-feels-bigger","text":"Mirrors can make small spaces feel bigger.","tts":"Mirrors can make small spaces feel bigger.","start":3.2,"end":4.6,"timing":"estimated","words":[
+      {"w":"Mirrors","start":3.26,"end":3.48},{"w":"can","start":3.50,"end":3.72},{"w":"make","start":3.74,"end":3.96},{"w":"small","start":3.98,"end":4.20},{"w":"spaces","start":4.22,"end":4.44},{"w":"feel","start":4.46,"end":4.54},{"w":"bigger.","start":4.56,"end":4.60}]},
+    {"id":"L4","scene":"s4-light-bounce","text":"They bounce light around and trick your eyes.","tts":"They bounce light around and trick your eyes.","start":4.6,"end":6.2,"timing":"estimated","words":[
+      {"w":"They","start":4.66,"end":4.86},{"w":"bounce","start":4.88,"end":5.08},{"w":"light","start":5.10,"end":5.30},{"w":"around","start":5.32,"end":5.52},{"w":"and","start":5.54,"end":5.74},{"w":"trick","start":5.76,"end":5.96},{"w":"your","start":5.98,"end":6.10},{"w":"eyes.","start":6.12,"end":6.20}]},
+    {"id":"L5","scene":"s5-less-box","text":"The box feels less like a box.","tts":"The box feels less like a box.","start":6.2,"end":7.6,"timing":"estimated","words":[
+      {"w":"The","start":6.26,"end":6.46},{"w":"box","start":6.48,"end":6.68},{"w":"feels","start":6.70,"end":6.90},{"w":"less","start":6.92,"end":7.12},{"w":"like","start":7.14,"end":7.34},{"w":"a","start":7.36,"end":7.48},{"w":"box.","start":7.50,"end":7.60}]},
+    {"id":"L6","scene":"s6-second-reason","text":"But there's a second reason.","tts":"But there's a second reason.","start":7.6,"end":8.6,"timing":"estimated","words":[
+      {"w":"But","start":7.66,"end":7.86},{"w":"there's","start":7.88,"end":8.08},{"w":"a","start":8.10,"end":8.20},{"w":"second","start":8.22,"end":8.42},{"w":"reason.","start":8.44,"end":8.60}]},
+    {"id":"L7","scene":"s7-see-behind","text":"Often mounted low, that mirror can help a wheelchair user see behind them.","tts":"Often mounted low, that mirror can help a wheelchair user see behind them.","start":8.6,"end":11.1,"timing":"estimated","words":[
+      {"w":"Often","start":8.66,"end":8.90},{"w":"mounted","start":8.92,"end":9.16},{"w":"low,","start":9.18,"end":9.42},{"w":"that","start":9.44,"end":9.68},{"w":"mirror","start":9.70,"end":9.94},{"w":"can","start":9.96,"end":10.20},{"w":"help","start":10.22,"end":10.46},{"w":"a","start":10.48,"end":10.58},{"w":"wheelchair","start":10.60,"end":10.84},{"w":"user","start":10.86,"end":11.0},{"w":"see","start":11.02,"end":11.06},{"w":"behind","start":11.08,"end":11.10},{"w":"them.","start":11.10,"end":11.10}]},
+    {"id":"L8","scene":"s8-safe-path","text":"Before backing out into the hall.","tts":"Before backing out into the hall.","start":11.1,"end":12.2,"timing":"estimated","words":[
+      {"w":"Before","start":11.16,"end":11.38},{"w":"backing","start":11.40,"end":11.62},{"w":"out","start":11.64,"end":11.78},{"w":"into","start":11.80,"end":12.02},{"w":"the","start":12.04,"end":12.12},{"w":"hall.","start":12.14,"end":12.20}]},
+    {"id":"L9","scene":"s9-two-jobs","text":"So the mirror does two jobs.","tts":"So the mirror does two jobs.","start":12.2,"end":13.4,"timing":"estimated","words":[
+      {"w":"So","start":12.26,"end":12.48},{"w":"the","start":12.50,"end":12.72},{"w":"mirror","start":12.74,"end":12.96},{"w":"does","start":12.98,"end":13.20},{"w":"two","start":13.22,"end":13.32},{"w":"jobs.","start":13.34,"end":13.40}]},
+    {"id":"L10","scene":"s10-calm","text":"Calm your nerves in a tight space.","tts":"Calm your nerves in a tight space.","start":13.4,"end":14.9,"timing":"estimated","words":[
+      {"w":"Calm","start":13.46,"end":13.70},{"w":"your","start":13.72,"end":13.96},{"w":"nerves","start":13.98,"end":14.22},{"w":"in","start":14.24,"end":14.40},{"w":"a","start":14.42,"end":14.50},{"w":"tight","start":14.52,"end":14.70},{"w":"space.","start":14.72,"end":14.90}]},
+    {"id":"L11","scene":"s11-safe","text":"And keep someone safe when they reverse.","tts":"And keep someone safe when they reverse.","start":14.9,"end":16.5,"timing":"estimated","words":[
+      {"w":"And","start":14.96,"end":15.18},{"w":"keep","start":15.20,"end":15.42},{"w":"someone","start":15.44,"end":15.66},{"w":"safe","start":15.68,"end":15.90},{"w":"when","start":15.92,"end":16.14},{"w":"they","start":16.16,"end":16.30},{"w":"reverse.","start":16.32,"end":16.50}]},
+    {"id":"L12","scene":"s12-design","text":"It's not vanity. It's design.","tts":"It's not vanity. It's design.","start":16.5,"end":18.0,"timing":"estimated","words":[
+      {"w":"It's","start":16.56,"end":16.78},{"w":"not","start":16.80,"end":17.02},{"w":"vanity.","start":17.04,"end":17.26},{"w":"It's","start":17.28,"end":17.50},{"w":"design.","start":17.52,"end":17.74}]}
+  ],
+  "beats": [
+    {"id":"s1-hook-hair","start":0.0,"end":2.0,"frames":[0,60],"visual":"Elevator car center frame, mirror on back wall; hairbrush icon pops up; red X crosses it out.","composition":"Center car, mirror on back wall; 1 px/frame push-in on X.","camera":"Static then 1 px/frame push-in on the X.","action":"Hairbrush icon pops up beside mirror; red X crosses it out.","layers":["BG gradient+flecks","MG car+mirror","FG hairbrush+redX"],"transition":"Fade/rise 7f from frame 0; hold 2.0s.","text":"NOT HAIR","assetRefs":["elevator-car","mirror-char","hairbrush-icon","red-x"],"claims":["C1"],"voLines":["L1"]},
+    {"id":"s2-tiny-car","start":2.0,"end":3.2,"frames":[60,96],"visual":"Car walls squeeze inward; eyes widen + frown; 'TINY' label appears.","composition":"Hold; slight push-in on the squeeze.","camera":"Hold; slight push-in on squeeze.","action":"Walls squeeze inward; car character frowns; TINY label appears.","layers":["BG gradient","MG car","FG TINY label"],"transition":"Fade/rise 7f.","text":"TINY","assetRefs":["elevator-car","tiny-label"],"claims":["C1"],"voLines":["L2"]},
+    {"id":"s3-feels-bigger","start":3.2,"end":4.6,"frames":[96,138],"visual":"Mirror expands; car doubles in depth via ghosted reflection layer.","composition":"Slow push-in <=2 px/frame on mirror.","camera":"Slow push-in <=2 px/frame on mirror.","action":"Mirror character expands outward; ghost reflection layer doubles depth.","layers":["BG gradient","MG car+mirror+ghost","FG none"],"transition":"Fade/rise 7f; parallax 1 px/frame.","text":"FEELS BIGGER","assetRefs":["mirror-char","ghost-layer","bigger-label"],"claims":["C4"],"voLines":["L3"]},
+    {"id":"s4-light-bounce","start":4.6,"end":6.2,"frames":[138,186],"visual":"Light rays ricochet point source->mirror->wall; car eyes blink.","composition":"Gentle pan following light rays.","camera":"Gentle pan following light rays.","action":"Thin white rays ricochet; car character dot eyes blink in surprise.","layers":["BG gradient","MG car+mirror","FG light rays+blink"],"transition":"Fade/rise 7f.","text":"LIGHT BOUNCE","assetRefs":["light-rays","blink-eyes"],"claims":["C4"],"voLines":["L4"]},
+    {"id":"s5-less-box","start":6.2,"end":7.6,"frames":[186,228],"visual":"Cramped box morphs into roomier space; car character relaxes with sigh puff.","composition":"Slow pull-out to reveal roomier space.","camera":"Slow pull-out.","action":"Box morphs roomier; character relaxes; sigh puff appears.","layers":["BG gradient","MG car","FG sigh-puff"],"transition":"Fade/rise 7f.","text":"LESS BOX","assetRefs":["elevator-car","sigh-puff","lessbox-label"],"claims":["C4"],"voLines":["L5"]},
+    {"id":"s6-second-reason","start":7.6,"end":8.6,"frames":[228,258],"visual":"Second mirror mounted low glows amber; question mark floats above.","composition":"Hold; slight push-in on low mirror.","camera":"Hold; slight push-in on low mirror.","action":"Low mirror glows amber; question mark floats.","layers":["BG gradient","MG wall+low-mirror","FG amber-glow+?"],"transition":"Fade/rise 7f.","text":"SECOND REASON","assetRefs":["low-mirror","amber-glow","question-mark"],"claims":["C2","C3"],"voLines":["L6"]},
+    {"id":"s7-see-behind","start":8.6,"end":11.1,"frames":[258,333],"visual":"Wheelchair faces low mirror; reflection shows hallway behind.","composition":"Slow push-in <=2 px/frame on reflection.","camera":"Slow push-in <=2 px/frame on reflection.","action":"Wheelchair character faces low mirror; reflection shows hallway.","layers":["BG gradient","MG wheelchair+mirror","FG reflection-hallway"],"transition":"Fade/rise 7f; parallax 1 px/frame.","text":"SEE BEHIND","assetRefs":["wheelchair-char","low-mirror","reflection-hallway"],"claims":["C2","C3"],"voLines":["L7"]},
+    {"id":"s8-safe-path","start":11.1,"end":12.2,"frames":[333,366],"visual":"Wheelchair reverses toward doors; green arrow shows safe path out.","composition":"Gentle pan following reverse motion.","camera":"Gentle pan following reverse motion.","action":"Wheelchair reverses toward doors; green arrow indicates safe path.","layers":["BG gradient","MG wheelchair+doors","FG green-arrow"],"transition":"Fade/rise 7f.","text":"SAFE PATH","assetRefs":["wheelchair-char","doors","green-arrow"],"claims":["C2","C3"],"voLines":["L8"]},
+    {"id":"s9-two-jobs","start":12.2,"end":13.4,"frames":[366,402],"visual":"Split card: SPACE left, SAFETY right, each with small icon.","composition":"Hold on split card.","camera":"Hold on split card.","action":"Split card appears with SPACE and SAFETY panels + icons.","layers":["BG gradient","MG two-cards","FG icons"],"transition":"Fade/rise 7f.","text":"TWO JOBS","assetRefs":["split-card","space-icon","safety-icon"],"claims":["C1","C2","C3","C4","C5"],"voLines":["L9"]},
+    {"id":"s10-calm","start":13.4,"end":14.9,"frames":[402,447],"visual":"Left card animates: cramped car widens, character relaxes.","composition":"Hold; subtle parallax between cards.","camera":"Hold; subtle parallax.","action":"Left card animates: cramped car widens, car character relaxes.","layers":["BG gradient","MG left-card-anim","FG none"],"transition":"Fade/rise 7f.","text":"CALM","assetRefs":["left-card-anim","calm-label"],"claims":["C4"],"voLines":["L10"]},
+    {"id":"s11-safe","start":14.9,"end":16.5,"frames":[447,495],"visual":"Right card animates: wheelchair backs out safely through doors.","composition":"Hold; subtle parallax between cards.","camera":"Hold; subtle parallax.","action":"Right card animates: wheelchair backs out safely; green arrow.","layers":["BG gradient","MG right-card-anim","FG green-arrow"],"transition":"Fade/rise 7f.","text":"SAFE","assetRefs":["right-card-anim","safe-label"],"claims":["C2","C3"],"voLines":["L11"]},
+    {"id":"s12-design","start":16.5,"end":18.0,"frames":[495,540],"visual":"Mirror smiles; car returns to beat-1 composition for seamless replay.","composition":"Slow push-out, then cut to beat 1 frame.","camera":"Slow push-out then cut to beat 1 frame.","action":"Mirror character smiles; car returns to beat-1 composition (loop).","layers":["BG gradient","MG mirror+car","FG none"],"transition":"Fade/rise 7f; loop to beat 1.","text":"DESIGN","assetRefs":["mirror-char","elevator-car","design-label"],"claims":["C1","C2","C3","C4","C5"],"voLines":["L12"]}
+  ]
+}

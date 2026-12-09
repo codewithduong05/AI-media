@@ -8,12 +8,11 @@
 // All motion is frame-driven; all interpolations are strictly increasing.
 import React from 'react';
 import {
-  Easing,
   useCurrentFrame,
   useVideoConfig,
   AbsoluteFill,
 } from 'remotion';
-import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, prog } from '../../lib/shorts';
+import { BigTitle, Captions, Kicker, ProgressBar, ShortsBackdrop, Stamp, EASE_OUT, prog } from '../../lib/shorts';
 import { FONT_BODY, FONT_DISPLAY } from '../../fonts';
 import { VO } from './vo.gen';
 
@@ -355,7 +354,7 @@ const BabyGrid: React.FC<{ visibleCount: number }> = ({ visibleCount }) => {
               position: 'absolute',
               left: b.x,
               top: b.y,
-              transform: `translate(-50%,-50%) scale(${0.3 + 0.7 * Easing.out(p)})`,
+              transform: `translate(-50%,-50%) scale(${0.3 + 0.7 * EASE_OUT(p)})`,
               opacity: p,
             }}
           >

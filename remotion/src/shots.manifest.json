@@ -358,5 +358,21 @@
   "width": 1080,
   "height": 1920,
   "transparent": false
+ },
+ {
+  "id": "why-do-elevators-have-mirrors",
+  "durationInSeconds": 28.34,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
+  "id": "why-does-a-gas-pump-stop-automatically",
+  "durationInSeconds": 38,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
  }
 ]

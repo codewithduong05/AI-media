@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "MindoMation",
+    "defaultProfile": "shorts-9x16",
+    "language": "en-US",
+    "targetRuntimeSeconds": 40
+  },
+  "profiles": {
+    "shorts-9x16": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "minimumRuntimeSeconds": 30,
+      "maximumRuntimeSeconds": 60,
+      "preferredRuntimeMinimumSeconds": 35,
+      "preferredRuntimeMaximumSeconds": 45
+    }
+  },
+  "execution": {
+    "toolFirst": true,
+    "retryLimit": 2,
+    "retryBaseDelaySeconds": 5,
+    "processKillGraceSeconds": 5,
+    "preserveExistingOutputs": true,
+    "paidProviderFallback": false
+  },
+  "voice": {
+    "preferredEngine": "kokoro",
+    "kokoroPythonEnvironmentVariable": "SHORTS_KOKORO_PYTHON",
+    "kokoroVoice": "af_heart",
+    "kokoroSpeed": 1.0,
+    "edgeTtsIsNetworkBacked": true
+  },
+  "scriptApprovalPolicy": "automatic-after-pass-with-manual-override",
+  "quality": {
+    "requireTechnicalQa": true,
+    "requireSemanticReview": true,
+    "requireHumanReviewWhenUncertain": true,
+    "tagCharacterLimit": 500,
+    "audioTruePeakLimitDbtp": -1.0
+  }
+}
