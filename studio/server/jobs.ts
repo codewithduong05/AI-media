@@ -4,6 +4,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { loadState, saveState, redactSecrets, REPO_ROOT, type JobCategory, type JobRecord } from "./store.ts";
+import { mergeTokenUsage, parseOpenCodeUsageEvent, recordUsageInState, type UsageDelta } from "./usage.ts";
 
 function loadAuthEnv(): Record<string, string> {
   const authPath = path.join(REPO_ROOT, "studio", "data", "opencode-auth.json");
@@ -46,21 +47,29 @@ class JobManager extends EventEmitter {
   private activeProcesses = new Map<string, ChildProcess>();
   private pipelineChildren = new Map<string, string>();
   private pendingLogs = new Map<string, string[]>();
+  private pendingUsage = new Map<string, UsageDelta[]>();
   private persistTimer: NodeJS.Timeout | undefined;
 
   private flushPendingLogs() {
     if (this.persistTimer) clearTimeout(this.persistTimer);
     this.persistTimer = undefined;
-    if (this.pendingLogs.size === 0) return;
+    if (this.pendingLogs.size === 0 && this.pendingUsage.size === 0) return;
 
     const pending = this.pendingLogs;
+    const pendingUsage = this.pendingUsage;
     this.pendingLogs = new Map();
+    this.pendingUsage = new Map();
     const state = loadState();
-    for (const [jobId, lines] of pending) {
+    for (const jobId of new Set([...pending.keys(), ...pendingUsage.keys()])) {
       const job = state.jobs.find((item) => item.id === jobId);
       if (!job) continue;
-      job.logs.push(...lines);
+      job.logs.push(...(pending.get(jobId) ?? []));
       if (job.logs.length > 1000) job.logs = job.logs.slice(-1000);
+      for (const delta of pendingUsage.get(jobId) ?? []) {
+        const now = new Date().toISOString();
+        job.tokenUsage = mergeTokenUsage(job.tokenUsage, delta, now);
+        recordUsageInState(state, job, delta, now);
+      }
     }
     saveState(state);
   }
@@ -79,7 +88,7 @@ class JobManager extends EventEmitter {
     return loadState().jobs.find((j) => j.id === id);
   }
 
-  updateJob(id: string, patch: Partial<Pick<JobRecord, "stage" | "title" | "pid">>) {
+  updateJob(id: string, patch: Partial<Pick<JobRecord, "stage" | "title" | "pid" | "model">>) {
     this.flushPendingLogs();
     const state = loadState();
     const job = state.jobs.find((j) => j.id === id);
@@ -104,6 +113,7 @@ class JobManager extends EventEmitter {
     stage?: string;
     category: JobCategory;
     title: string;
+    model?: string;
   }): JobRecord {
     this.flushPendingLogs();
     const state = loadState();
@@ -116,6 +126,7 @@ class JobManager extends EventEmitter {
       status: "running",
       startedAt: new Date().toISOString(),
       logs: [],
+      model: params.model,
     };
     state.jobs.push(job);
     if (state.jobs.length > 200) {
@@ -127,7 +138,29 @@ class JobManager extends EventEmitter {
   }
 
   appendLog(jobId: string, line: string) {
-    const clean = redactSecrets(line);
+    const usage = parseOpenCodeUsageEvent(line);
+    if (usage) {
+      const deltas = this.pendingUsage.get(jobId) ?? [];
+      deltas.push(usage);
+      this.pendingUsage.set(jobId, deltas);
+    }
+    let displayLine = line;
+    try {
+      const event = JSON.parse(line) as { type?: string; event?: string; part?: any; properties?: any; error?: any };
+      const eventType = String(event.type ?? event.event ?? "event");
+      if (eventType === "text" && event.part?.text) displayLine = event.part.text;
+      else if (/step[_-]finish/i.test(eventType) && usage) displayLine = `[model usage] ${usage.input} input + ${usage.output} output tokens`;
+      else if (/^(?:tool_use|tool-call|tool_call)$/i.test(eventType)) {
+        const name = event.part?.tool?.name ?? event.part?.name ?? event.part?.toolCall?.function?.name ?? event.properties?.tool?.name ?? "tool";
+        displayLine = `[OpenCode tool] ${String(name).slice(0, 100)}`;
+      } else if (/^(?:error|session.error)$/i.test(eventType)) {
+        const message = event.error?.message ?? event.properties?.error?.message ?? event.part?.message ?? "OpenCode reported an error";
+        displayLine = `[OpenCode error] ${String(message).slice(0, 1000)}`;
+      } else displayLine = `[OpenCode] ${eventType}`;
+    } catch {
+      // Ordinary text log line.
+    }
+    const clean = redactSecrets(displayLine);
     const pending = this.pendingLogs.get(jobId) ?? [];
     pending.push(clean);
     this.pendingLogs.set(jobId, pending);
@@ -144,6 +177,7 @@ class JobManager extends EventEmitter {
     job.completedAt = new Date().toISOString();
     job.durationMs = new Date(job.completedAt).getTime() - new Date(job.startedAt).getTime();
     if (error) job.error = redactSecrets(error);
+    else if (status === "completed") delete job.error;
     if (outputFiles) job.outputFiles = outputFiles;
     delete job.pid;
     saveState(state);
@@ -159,6 +193,7 @@ class JobManager extends EventEmitter {
     timeoutMs?: number;
     killGraceMs?: number;
     includeAuth?: boolean;
+    abortOnRepeatedLog?: { pattern: string; occurrences: number; errorMessage: string };
     onSuccess?: () => string[] | Promise<string[]>;
   }): Promise<{ code: number | null }> {
     const verifiedAbsolutePython = path.isAbsolute(params.bin)
@@ -192,13 +227,27 @@ class JobManager extends EventEmitter {
       let timer: NodeJS.Timeout | undefined;
       let killTimer: NodeJS.Timeout | undefined;
       let timedOut = false;
+      let earlyAbortReason: string | undefined;
+      let matchingLogCount = 0;
       let settled = false;
       const buffers: Record<"stdout" | "stderr", string> = { stdout: "", stderr: "" };
       const flushStream = (stream: "stdout" | "stderr", final = false) => {
         const lines = buffers[stream].split(/\r?\n/);
         buffers[stream] = final ? "" : (lines.pop() ?? "");
         for (const value of final ? lines.concat(buffers[stream]) : lines) {
-          if (value.trim()) this.appendLog(params.jobId, value);
+          if (!value.trim()) continue;
+          this.appendLog(params.jobId, value);
+          if (params.abortOnRepeatedLog && !earlyAbortReason && new RegExp(params.abortOnRepeatedLog.pattern, "i").test(value)) {
+            matchingLogCount += 1;
+            if (matchingLogCount >= Math.max(1, params.abortOnRepeatedLog.occurrences)) {
+              earlyAbortReason = params.abortOnRepeatedLog.errorMessage;
+              this.appendLog(params.jobId, `[recovery] ${earlyAbortReason}; stopping OpenCode's internal retry loop so the pipeline can apply its bounded retry policy.`);
+              signalProcessTree(child, "SIGTERM");
+              killTimer = setTimeout(() => {
+                if (child.exitCode === null && child.signalCode === null) signalProcessTree(child, "SIGKILL");
+              }, params.killGraceMs ?? 5000);
+            }
+          }
         }
       };
       if (params.timeoutMs) {
@@ -255,6 +304,9 @@ class JobManager extends EventEmitter {
             this.finishJob(params.jobId, "failed", e instanceof Error ? e.message : String(e));
             resultCode = 1;
           }
+        } else if (earlyAbortReason) {
+          this.finishJob(params.jobId, "failed", earlyAbortReason);
+          resultCode = 1;
         } else if (timedOut) {
           this.finishJob(params.jobId, "failed", `Timed out after ${params.timeoutMs}ms`);
         } else {

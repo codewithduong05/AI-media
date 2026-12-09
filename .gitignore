@@ -30,7 +30,7 @@ ai-shorts/*/bakeoff/*.mp4
 job/*.wav
 *.png
 *.jpg
+.DS_Store
 # short-17 venus
 shorts/short-17-venus/voice/
 shorts/short-17-venus/output/
-.DS_Store

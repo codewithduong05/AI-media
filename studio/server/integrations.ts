@@ -11,6 +11,18 @@ import { getEpisodeMeta, updateEpisodeMeta, type PipelineStageId } from "./episo
 const execFileAsync = promisify(execFile);
 let cachedKokoroPython: string | null | undefined;
 
+function openCodeStageTimeoutMs(stage: PipelineStageId): number {
+  try {
+    const config = JSON.parse(fs.readFileSync(safeResolve(REPO_ROOT, "config/pipeline.json"), "utf-8")) as {
+      execution?: { stageTimeoutSeconds?: Record<string, number> };
+    };
+    const seconds = config.execution?.stageTimeoutSeconds?.[stage] ?? config.execution?.stageTimeoutSeconds?.default ?? 600;
+    return Math.max(60, Math.min(3600, seconds)) * 1000;
+  } catch {
+    return stage === "remotion_implementation" ? 30 * 60 * 1000 : 10 * 60 * 1000;
+  }
+}
+
 function executablePathOnPath(name: string): string | undefined {
   const pathEntries = (process.env.PATH ?? "").split(path.delimiter).filter(Boolean);
   const candidates = process.platform === "win32" && !path.extname(name)
@@ -315,6 +327,7 @@ export function runOpenCodeStage(params: {
     stage: params.stage,
     category: params.stage === "research" ? "research" : params.stage === "script_writing" ? "script" : "opencode",
     title: `${params.slug}: ${params.stage} (${params.agent})`,
+    model,
   });
 
   const meta = getEpisodeMeta(params.slug);
@@ -323,7 +336,7 @@ export function runOpenCodeStage(params: {
     updateEpisodeMeta(params.slug, { stages: meta.stages });
   }
 
-  const args = ["run", "--agent", params.agent, "--model", model, "--auto", params.prompt];
+  const args = ["run", "--agent", params.agent, "--model", model, "--format", "json", "--auto", params.prompt];
 
   jobManager
     .runCommand({
@@ -331,7 +344,12 @@ export function runOpenCodeStage(params: {
       bin: "opencode",
       args,
       cwd: REPO_ROOT,
-      timeoutMs: params.stage === "remotion_implementation" ? 60 * 60 * 1000 : 10 * 60 * 1000,
+      timeoutMs: openCodeStageTimeoutMs(params.stage),
+      abortOnRepeatedLog: {
+        pattern: "Generation failed, try later",
+        occurrences: 2,
+        errorMessage: "Transient provider failure repeated: Generation failed, try later",
+      },
     })
     .then(({ code }) => {
       const m = getEpisodeMeta(params.slug);

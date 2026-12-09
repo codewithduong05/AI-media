@@ -46,12 +46,12 @@ const Nozzle: React.FC<{
       <path d="M-120 -40 Q-140 -150 -40 -170 L60 -170 Q110 -160 110 -110 L110 -10 L-110 -10 Z" fill="#26323f" stroke="#5b6b7a" strokeWidth="6" />
       <path d="M-96 -30 Q-108 -130 -20 -148 L44 -148" fill="none" stroke="rgba(255,255,255,0.16)" strokeWidth="10" strokeLinecap="round" />
       {/* spout (tip pointing down-left) */}
-      <path d="M-110 -18 L-218 150 Q-232 172 -206 178 L-128 152 L-96 4 Z" fill="#31404f" stroke="#5b6b7a" strokeWidth="6" />
-      <path d="M-214 160 L-140 136" fill="none" stroke="rgba(255,255,255,0.2)" strokeWidth="7" strokeLinecap="round" />
+      <path d="M-102 -26 L-174 74 L-222 135 Q-231 148 -220 157 L-211 164 Q-199 170 -190 158 L-142 95 L-92 4 Z" fill="#31404f" stroke="#5b6b7a" strokeWidth="6" />
+      <path d="M-214 148 L-185 108 L-132 34" fill="none" stroke="rgba(255,255,255,0.2)" strokeWidth="7" strokeLinecap="round" />
       {/* trigger lever */}
-      <g transform={`rotate(${-22 * triggerSqueeze} 96 96)`}>
-        <path d="M96 96 L212 190 Q232 208 216 224 L196 232 Q170 240 158 220 L84 130 Z" fill="#3c4a5a" stroke="#5b6b7a" strokeWidth="5" />
-        <circle cx={200} cy={216} r={12} fill={AMBER} opacity={0.9} />
+      <g transform={`rotate(${-18 * triggerSqueeze} 76 -8)`}>
+        <path d="M76 -8 L144 34 Q160 44 150 59 L140 72 Q128 86 113 72 L54 18 Z" fill="#3c4a5a" stroke="#5b6b7a" strokeWidth="5" />
+        <circle cx={140} cy={54} r={10} fill={AMBER} opacity={0.9} />
       </g>
       {/* face on the body */}
       {eyes === 'closed' ? (
@@ -90,11 +90,11 @@ const Hook: React.FC<{ frame: number; p: number; loopP: number }> = ({ frame, p,
       <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: 'absolute', left: 0, top: 0 }}>
         {/* fuel stream out of the spout tip */}
         <g opacity={fuelOn}>
-          <path d="M332 1204 q-10 70 -6 130 q2 50 -8 100" fill="none" stroke={AMBER} strokeWidth="14" strokeLinecap="round" opacity="0.95" />
-          <path d="M352 1196 q-12 90 -4 170" fill="none" stroke={AMBER} strokeWidth="7" strokeLinecap="round" opacity="0.55" />
+          <path d="M320 1160 q-10 70 -6 130 q2 50 -8 100" fill="none" stroke={AMBER} strokeWidth="14" strokeLinecap="round" opacity="0.95" />
+          <path d="M340 1154 q-12 90 -4 170" fill="none" stroke={AMBER} strokeWidth="7" strokeLinecap="round" opacity="0.55" />
           {[0, 1, 2, 3].map((i) => {
-            const y = 1240 + ((frame * 3.4 + i * 70) % 240);
-            return <circle key={i} cx={326 + i * 14} cy={y} r={5 + i} fill={AMBER} opacity={0.7 - i * 0.12} />;
+            const y = 1180 + ((frame * 3.4 + i * 70) % 240);
+            return <circle key={i} cx={316 + i * 14} cy={y} r={5 + i} fill={AMBER} opacity={0.7 - i * 0.12} />;
           })}
         </g>
         <g transform="translate(540, 1020)">
@@ -103,12 +103,12 @@ const Hook: React.FC<{ frame: number; p: number; loopP: number }> = ({ frame, p,
         {/* click flash ring at the spout mouth */}
         {click > 0 && click < 1 ? (
           <g>
-            <circle cx={330} cy={1195} r={26 + 90 * click} fill="none" stroke={AMBER} strokeWidth={9 * (1 - click)} opacity={0.95 * (1 - click)} />
-            <circle cx={330} cy={1195} r={26 + 50 * click} fill="none" stroke={WHITE} strokeWidth={5 * (1 - click)} opacity={0.8 * (1 - click)} />
+            <circle cx={320} cy={1160} r={26 + 90 * click} fill="none" stroke={AMBER} strokeWidth={9 * (1 - click)} opacity={0.95 * (1 - click)} />
+            <circle cx={320} cy={1160} r={26 + 50 * click} fill="none" stroke={WHITE} strokeWidth={5 * (1 - click)} opacity={0.8 * (1 - click)} />
           </g>
         ) : null}
       </svg>
-      <Stamp text="CLICK" at={F(1.55)} until={F(3.0)} color={AMBER} x={330} y={1195} size={54} rotate={-6} />
+      <Stamp text="CLICK" at={F(1.55)} until={F(3.0)} color={AMBER} x={320} y={1160} size={54} rotate={-6} />
     </div>
   );
 };
@@ -181,7 +181,7 @@ const Hole: React.FC<{ frame: number; p: number }> = ({ frame, p }) => {
   const ringP = prog(frame, F(10.4), F(11.2));
   const pulse = 0.5 + 0.5 * Math.sin(frame * 0.12);
   const channel = prog(frame, F(12.6), F(13.6));
-  const hx = 430, hy = 1226; // the port on the spout side wall
+  const hx = 390, hy = 1092; // the small sensing port on the spout side wall
   return (
     <div style={{ opacity: p }}>
       <Kicker text="The tiny hole" color={AMBER} y={150} at={HOLE_IN} until={F(15.3)} />
@@ -401,7 +401,7 @@ const Payoff: React.FC<{ frame: number; p: number; loopP: number }> = ({ frame, 
 const MinddoGasPumpStop: React.FC = () => {
   const f = useCurrentFrame();
   // beat overlays: fade/rise in over ~7 frames, fade out into the next beat
-  const hookP = prog(f, 0, 10) * (1 - prog(f, F(3.9), F(4.4)));
+  const hookP = 1 - prog(f, F(3.9), F(4.4));
   const mythP = prog(f, F(4.4), F(5.0)) * (1 - prog(f, F(9.3), F(9.9)));
   const holeP = prog(f, HOLE_IN, HOLE_IN + 7) * (1 - prog(f, MECH_IN - 4, MECH_IN));
   const mechP = prog(f, MECH_IN, MECH_IN + 7) * (1 - prog(f, PAY_IN - 4, PAY_IN));

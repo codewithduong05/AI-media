@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "episode_slug": "why-do-escalator-steps-have-grooves",
+  "updated_at": "2026-12-09T11:58:37.889Z",
+  "stages": {
+    "research": {
+      "stage_id": "research",
+      "status": "completed",
+      "started_at": "2026-12-09T10:29:15.994Z",
+      "completed_at": "2026-12-09T11:58:37.884Z",
+      "attempts": 1,
+      "input_hash": "c32e4142cbbba8e2587befa49bf5403cf906f91a1b6fdcf238d5e631e651b1f0",
+      "output_files": [
+        "episodes/why-do-escalator-steps-have-grooves/research.md"
+      ],
+      "tool_used": "opencode",
+      "validation_results": [
+        {
+          "id": "research_ledger",
+          "status": "PASS",
+          "evidence": "Claim/source ledger: present; 29 source URL(s); confirmed-claim section present."
+        }
+      ],
+      "dependency_stages": [],
+      "last_outcome": "completed",
+      "execution_time_ms": 5361890
+    }
+  },
+  "history": [
+    {
+      "stage_id": "research",
+      "status": "running",
+      "timestamp": "2026-12-09T10:29:15.994Z"
+    },
+    {
+      "stage_id": "research",
+      "status": "completed",
+      "timestamp": "2026-12-09T17:45:00.000Z"
+    },
+    {
+      "stage_id": "research",
+      "status": "failed",
+      "timestamp": "2026-12-09T10:39:16.164Z",
+      "message": "[timeout] Process exceeded 600000ms; sending SIGTERM to its process group.",
+      "job_id": "38a85004-4662-4e1b-a1d9-0a8a5f63136c"
+    },
+    {
+      "stage_id": "research",
+      "status": "completed",
+      "timestamp": "2026-12-09T11:58:37.884Z"
+    }
+  ]
+}

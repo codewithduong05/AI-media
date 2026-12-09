@@ -1,0 +1,27 @@
+{
+  "slug": "why-do-escalator-steps-have-grooves",
+  "title": "Why Do Escalator Steps Have Grooves?",
+  "topic": "Have you ever wondered why escalator steps have all these tiny grooves?",
+  "description": "",
+  "targetRuntime": 40,
+  "language": "en-US",
+  "compositionId": "why-do-escalator-steps-have-grooves",
+  "status": "in_progress",
+  "archived": false,
+  "createdAt": "2026-12-09T10:29:07.976Z",
+  "updatedAt": "2026-12-09T11:58:37.890Z",
+  "stages": {
+    "topic_input": "completed",
+    "research": "completed",
+    "script_writing": "pending",
+    "script_review": "pending",
+    "visual_direction": "pending",
+    "scene_generation": "pending",
+    "tts_generation": "pending",
+    "remotion_implementation": "pending",
+    "video_rendering": "pending",
+    "quality_assurance": "pending",
+    "seo_generation": "pending",
+    "completed": "pending"
+  }
+}

@@ -4,10 +4,15 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { outputsExist, stageInputHash, STAGE_DEPENDENCIES, invalidateWorkflowStages, loadWorkflowState, recordStageFinish, recordStageSkipped, recordStageStart } from "../workflow.ts";
+import { createEpisode, deleteEpisode, getEpisodeMeta, updateEpisodeMeta } from "../episodes.ts";
 import { EPISODES_DIR, type StudioSettings } from "../store.ts";
+import { stageIsCached } from "../pipeline.ts";
 
 const settings: StudioSettings = {
   selectedModel: "test/local-model",
+  localModel: "ollama/qwen3.5:9b-q4_K_M",
+  localContextWindowTokens: 32768,
+  strongContextWindowTokens: 32768,
   ttsEngine: "auto",
   kokoroVoice: "af_heart",
   kokoroSpeed: 1,
@@ -64,6 +69,30 @@ describe("workflow checkpoints and contracts", () => {
       assert.equal(loadWorkflowState(slug).stages.research?.status, "pending");
     } finally {
       fs.rmSync(directory, { recursive: true, force: true });
+    }
+  });
+
+  it("recovers a timed-out research stage only when its claim/source ledger validates", () => {
+    const slug = `codex-timeout-recovery-${crypto.randomUUID()}`;
+    createEpisode({ slug, title: "Test Research", topic: "Test Topic" });
+    try {
+      const research = [
+        "# Research: Test Topic", "", "## Central Claim", "The claim is supported.", "",
+        "## Confirmed Facts", "At least one sourced fact.", "", "## Source Ledger",
+        "| Claim | Source |", "|---|---|", "| Fact A | https://example.org/a |", "| Fact B | https://example.org/b |", "| Fact C | https://example.org/c |", "",
+      ].join("\n");
+      fs.writeFileSync(path.join(EPISODES_DIR, slug, "research.md"), research, "utf-8");
+      const inputHash = stageInputHash(slug, "research", settings);
+      recordStageStart(slug, "research", inputHash, "timed-out-child", "opencode");
+      recordStageFinish(slug, "research", { status: "failed", error: "Timed out after 600000ms", jobId: "timed-out-child" });
+      updateEpisodeMeta(slug, { stages: { ...getEpisodeMeta(slug)!.stages, research: "failed" } });
+
+      assert.equal(stageIsCached(slug, "research", settings), true);
+      assert.equal(getEpisodeMeta(slug)?.stages.research, "completed");
+      assert.equal(loadWorkflowState(slug).stages.research?.status, "completed");
+      assert.deepEqual(loadWorkflowState(slug).stages.research?.output_files, [`episodes/${slug}/research.md`]);
+    } finally {
+      deleteEpisode(slug);
     }
   });
 });

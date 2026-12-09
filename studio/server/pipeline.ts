@@ -4,6 +4,7 @@ import crypto from "node:crypto";
 import { approveEpisodeScript, archiveEpisodeScriptVersion, getEpisodeMeta, readEpisodeFile, updateEpisodeMeta, type PipelineStageId } from "./episodes.ts";
 import { extractNarrationText, listRemotionCompositions, runOpenCodeStage, runRemotionRender, runTechnicalQa, runTtsGeneration } from "./integrations.ts";
 import { jobManager } from "./jobs.ts";
+import { modelForStage } from "./model-routing.ts";
 import { loadState, REPO_ROOT, safeResolve, type JobRecord, type JobStatus, type StudioSettings } from "./store.ts";
 import {
   loadWorkflowState,
@@ -35,10 +36,27 @@ const AGENT_BY_STAGE: Partial<Record<PipelineStageId, string>> = {
 
 const activeEpisodes = new Set<string>();
 const TERMINAL_STATUSES = new Set<JobStatus>(["completed", "failed", "cancelled"]);
+const TIMEOUT_RECOVERABLE_STAGES = new Set<PipelineStageId>(["research", "script_writing", "visual_direction", "scene_generation", "seo_generation"]);
+
+function isTimeoutFailure(job: JobRecord) {
+  return /timed out|process exceeded .*ms/i.test(`${job.error ?? ""}\n${job.logs.filter((line) => line.includes("[timeout]")).join("\n")}`);
+}
+
+function researchBriefMatchesEpisode(slug: string) {
+  const meta = getEpisodeMeta(slug);
+  const brief = readArtifact(episodeArtifact(slug, "brief.md"));
+  const research = readArtifact(episodeArtifact(slug, "research.md"));
+  const topic = meta?.topic.trim();
+  return !!topic
+    && brief.toLowerCase().includes(topic.toLowerCase())
+    && research.toLowerCase().includes(topic.toLowerCase())
+    && /^##\s+Central question\s*\n+(?!\s*#|\s*$).+/im.test(brief)
+    && /^##\s+Payoff\s*\n+(?!\s*#|\s*$).+/im.test(brief);
+}
 
 export function isRetryableTransientFailure(message: string): boolean {
   if (/quota|insufficient (?:balance|credits)|billing|payment required|unauthorized|invalid api key|401|402/i.test(message)) return false;
-  return /ECONNRESET|ETIMEDOUT|EAI_AGAIN|socket hang up|connection reset|fetch failed|temporarily unavailable|HTTP (?:502|503|504)\b|\b(?:502|503|504) Bad Gateway\b/i.test(message);
+  return /ECONNRESET|ETIMEDOUT|EAI_AGAIN|socket hang up|connection reset|fetch failed|temporarily unavailable|generation failed, try later|internal server error|server busy|overloaded|HTTP (?:500|502|503|504)\b|\b(?:500|502|503|504) (?:Internal Server Error|Bad Gateway|Gateway Timeout)\b/i.test(message);
 }
 
 function retryPolicy() {
@@ -155,8 +173,11 @@ function validateStageArtifacts(slug: string, stage: PipelineStageId, job?: JobR
     const item = checkFile("research_ledger", episodeArtifact(slug, "research.md"), 100);
     files = [item.relativePath];
     const research = readArtifact(item.relativePath);
-    const hasSources = /^#{1,4}\s+.*sources?/im.test(research) || /https?:\/\//i.test(research);
-    add("research_ledger", item.exists && hasSources, item.exists ? (hasSources ? "Research file contains a source section or source URL." : "Research file has no source ledger or URL.") : "research.md is missing or empty.");
+    const hasLedger = /^#{1,4}\s+(?:(?:claim\s*\/\s*source|source\s+ledger|sources?|references)\b)/im.test(research);
+    const sourceCount = (research.match(/https?:\/\//gi) ?? []).length;
+    const hasClaims = /confirmed facts|claim\/source|central claim/i.test(research);
+    const valid = item.exists && hasLedger && sourceCount >= 3 && hasClaims;
+    add("research_ledger", valid, !item.exists ? "research.md is missing or empty." : `Claim/source ledger: ${hasLedger ? "present" : "missing"}; ${sourceCount} source URL(s); confirmed-claim section ${hasClaims ? "present" : "missing"}.`);
   } else if (stage === "script_writing") {
     const item = checkFile("script", episodeArtifact(slug, "script.md"), 50);
     const structured = checkFile("script_json", episodeArtifact(slug, "script.json"), 20);
@@ -273,8 +294,9 @@ function startStage(slug: string, stage: PipelineStageId, customPrompt?: string)
 
   const agent = AGENT_BY_STAGE[stage];
   if (!agent) throw new Error(`No production agent configured for '${stage}'`);
+  const routedModel = modelForStage(stage, loadState().settings);
   const stageInstructions: Partial<Record<PipelineStageId, string>> = {
-    research: "Verify factual claims with reliable sources and maintain a claim/source ledger with source URLs, dates, and uncertainty notes in research.md.",
+    research: "Verify factual claims with reliable sources and maintain a claim/source ledger with source URLs, dates, and uncertainty notes in research.md. Treat brief.md as immutable; write only research.md for this stage.",
     script_writing: "Write natural American English narration in script.md, with a concrete opening and a 75–115 word target for a 35–45 second Short. Do not invent research claims.",
     script_review: "Review and correct script.md against the project rules. Preserve approved wording. Keep a dedicated Voiceover (Final) or Narration section containing only spoken lines. Save script_review.md with a clear PASS, FAIL, or NEEDS_REVIEW verdict.",
     visual_direction: "Create a timed vertical 9:16 storyboard in storyboard.md, mapping every narration beat to visible action, camera, transition and concise on-screen text.",
@@ -296,8 +318,9 @@ function startStage(slug: string, stage: PipelineStageId, customPrompt?: string)
     quality_assurance: `Read episodes/${slug}/qa-report.json and qa-report.md from the deterministic FFprobe/FFmpeg gate, then inspect the actual latest render and representative evidence frames. Update both reports with evidence for motion, voice, factual accuracy, and narration-to-visual alignment. Set final status to PASS only if every required check is evidenced; otherwise use FAIL or NEEDS_REVIEW. Do not rerun deterministic checks without reason.`,
     seo_generation: "Save seo.md with exactly two sections in this order: SEO Title and YouTube Tags. Keep tags under 500 characters including commas and spaces.",
   };
-  const prompt = customPrompt || `Run stage '${stage}' for episode '${meta.slug}' (Topic: ${meta.topic}). ${stageInstructions[stage] ?? "Follow the repository production rules."} Save outputs in episodes/${meta.slug}/ and follow AGENTS.md plus docs/channel-bible.md.`;
-  return runOpenCodeStage({ slug, stage, agent, prompt });
+  const taskPrompt = customPrompt || `Run stage '${stage}' for episode '${meta.slug}' (Topic: ${meta.topic}). ${stageInstructions[stage] ?? "Follow the repository production rules."} Save outputs in episodes/${meta.slug}/ and follow AGENTS.md plus docs/channel-bible.md.`;
+  const prompt = `${taskPrompt}\n\nAutomated-stage rules: Work synchronously in this one run. Do not launch or delegate to subagents/background agents, and do not call background_wait. Finish when this stage's required artifacts are written and checked. Do not edit episode.json or workflow.json; the Studio pipeline controller owns stage state.`;
+  return runOpenCodeStage({ slug, stage, agent, prompt, model: routedModel.model });
 }
 
 function waitForJob(jobId: string): Promise<JobRecord> {
@@ -326,8 +349,26 @@ function jobFailureDetail(job: JobRecord): string {
   return job.error ?? job.status;
 }
 
-function stageIsCached(slug: string, stage: PipelineStageId, settings: StudioSettings): boolean {
+export function stageIsCached(slug: string, stage: PipelineStageId, settings: StudioSettings): boolean {
   const meta = getEpisodeMeta(slug);
+  if (meta?.stages[stage] === "failed" && TIMEOUT_RECOVERABLE_STAGES.has(stage)) {
+    const workflow = loadWorkflowState(slug);
+    const failedRecord = workflow.stages[stage];
+    const currentHash = stageInputHash(slug, stage, settings);
+    const hashStillMatches = failedRecord?.input_hash === currentHash;
+    const compatibleResearchBrief = stage === "research" && researchBriefMatchesEpisode(slug);
+    if (failedRecord?.status === "failed" && /timed out|process exceeded .*ms/i.test(failedRecord.error ?? "") && (hashStillMatches || compatibleResearchBrief)) {
+      if (stage === "script_writing" && isNonEmptyArtifact(episodeArtifact(slug, "script.md"), 50)) {
+        try { writeScriptArtifacts(slug); } catch { /* Re-run this stage if the partial script cannot be normalized. */ }
+      }
+      const recovered = validateStageArtifacts(slug, stage);
+      if (recovered.valid && recovered.files.length > 0) {
+        recordStageFinish(slug, stage, { status: "completed", outputFiles: recovered.files, validations: recovered.checks, inputHash: currentHash });
+        updateEpisodeMeta(slug, { stages: { ...meta.stages, [stage]: "completed" } });
+        return true;
+      }
+    }
+  }
   if ((stage === "script_writing" || stage === "script_review") && scriptApprovalIsCurrent(slug)) {
     const files = ["script.md", "script_review.md", "script.json", "script-validation.json"]
       .map((name) => episodeArtifact(slug, name)).filter((file) => isNonEmptyArtifact(file));
@@ -405,6 +446,7 @@ async function executePipeline(slug: string, parent: JobRecord, remainingStages:
       let child: JobRecord;
       let result: JobRecord;
       let retryNumber = 0;
+      let recoveredInputHash: string | undefined;
       const policy = retryPolicy();
       while (true) {
         if (jobManager.getJob(parent.id)?.status !== "running") return;
@@ -415,7 +457,25 @@ async function executePipeline(slug: string, parent: JobRecord, remainingStages:
         if (result.status === "completed") break;
 
         const failureDetail = jobFailureDetail(result);
-        if (retryNumber < policy.limit && isRetryableTransientFailure(failureDetail)) {
+        if (isTimeoutFailure(result) && TIMEOUT_RECOVERABLE_STAGES.has(stage)) {
+          const currentInputHash = stageInputHash(slug, stage, loadState().settings);
+          const inputsStillCompatible = currentInputHash === inputHash
+            || (stage === "research" && researchBriefMatchesEpisode(slug));
+          if (stage === "script_writing" && isNonEmptyArtifact(episodeArtifact(slug, "script.md"), 50)) {
+            try { writeScriptArtifacts(slug); } catch { /* Leave the stage failed when the script is incomplete. */ }
+          }
+          const recovered = validateStageArtifacts(slug, stage);
+          if (inputsStillCompatible && recovered.valid && recovered.files.length > 0) {
+            jobManager.appendLog(result.id, `[recovery] Process timed out, but stage artifacts passed validation: ${recovered.message}`);
+            jobManager.finishJob(result.id, "completed", undefined, recovered.files);
+            result = jobManager.getJob(result.id) ?? { ...result, status: "completed", outputFiles: recovered.files, error: undefined };
+            recoveredInputHash = currentInputHash;
+            jobManager.appendLog(parent.id, `[pipeline] Recovered ${label} after timeout because its saved artifacts passed validation.`);
+            break;
+          }
+        }
+        const failureContext = `${failureDetail}\n${result.error ?? ""}\n${result.logs.join("\n")}`;
+        if (retryNumber < policy.limit && isRetryableTransientFailure(failureContext)) {
           retryNumber += 1;
           const delayMs = policy.baseDelayMs * 2 ** (retryNumber - 1);
           recordStageRetry(slug, stage, failureDetail, result.id);
@@ -452,6 +512,7 @@ async function executePipeline(slug: string, parent: JobRecord, remainingStages:
         outputFiles: validation.files,
         validations: validation.checks,
         jobId: result.id,
+        inputHash: recoveredInputHash,
       });
       const meta = getEpisodeMeta(slug);
       if (meta) updateEpisodeMeta(slug, { stages: { ...meta.stages, [stage]: "completed" } });

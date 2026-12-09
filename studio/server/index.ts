@@ -29,6 +29,8 @@ import {
   getToolAvailability,
 } from "./integrations.ts";
 import { recoverInterruptedWorkflowStages } from "./workflow.ts";
+import { modelContextLimit, MODEL_TIER_BY_STAGE, modelForStage } from "./model-routing.ts";
+import { sumTokenUsage } from "./usage.ts";
 
 export function createApp() {
   const app = express();
@@ -42,6 +44,36 @@ export function createApp() {
     const completed = episodes.filter((e) => e.stages.completed === "completed" || e.stages.video_rendering === "completed").length;
     const failedJobs = state.jobs.filter((j) => j.status === "failed").length;
     const runningJobs = state.jobs.filter((j) => j.status === "running").length;
+    const todayKey = new Date().toLocaleDateString("sv-SE");
+    const tokenJobs = state.jobs.filter((job) => job.tokenUsage);
+    const byModel = state.usageTotalsByModel;
+    const byModelToday = state.dailyTokenUsage[todayKey] ?? {};
+    const totals = sumTokenUsage(Object.values(byModel));
+    const today = sumTokenUsage(Object.values(byModelToday));
+    const latestUsageJob = tokenJobs.slice().sort((a, b) => new Date(b.tokenUsage!.updatedAt).getTime() - new Date(a.tokenUsage!.updatedAt).getTime())[0];
+    const latestModel = latestUsageJob?.model;
+    const contextLimit = latestModel ? modelContextLimit(latestModel, state.settings) : undefined;
+    const contextUsed = latestUsageJob?.tokenUsage?.contextTokens;
+    const forecastDefaults: Record<string, number> = {
+      research: 12000, script_writing: 6500, script_review: 7000, visual_direction: 8000,
+      scene_generation: 9000, remotion_implementation: 20000, quality_assurance: 10000, seo_generation: 2500,
+    };
+    const activePipelines = state.jobs.filter((job) => job.category === "pipeline" && job.status === "running");
+    const remainingModelStages = activePipelines.flatMap((pipeline) => {
+      const ordered = ["research", "script_writing", "script_review", "visual_direction", "scene_generation", "tts_generation", "remotion_implementation", "video_rendering", "quality_assurance", "seo_generation"];
+      const currentIndex = pipeline.stage ? ordered.indexOf(pipeline.stage) : -1;
+      return ordered.slice(Math.max(0, currentIndex)).filter((stage) => stage in MODEL_TIER_BY_STAGE).map((stage) => ({ stage, model: modelForStage(stage as keyof typeof MODEL_TIER_BY_STAGE, state.settings).model }));
+    });
+    const forecast = remainingModelStages.reduce((result, item) => {
+      const history = tokenJobs.filter((job) => job.stage === item.stage && job.model === item.model && job.tokenUsage!.total > 0);
+      const estimate = history.length
+        ? Math.round(history.reduce((total, job) => total + job.tokenUsage!.total, 0) / history.length)
+        : forecastDefaults[item.stage] ?? 8000;
+      result.tokens += estimate;
+      if (history.length) result.historyBased += estimate;
+      else result.baselineBased += estimate;
+      return result;
+    }, { tokens: 0, historyBased: 0, baselineBased: 0 });
 
     res.json({
       stats: {
@@ -52,6 +84,22 @@ export function createApp() {
         runningJobs,
       },
       settings: state.settings,
+      modelRouting: MODEL_TIER_BY_STAGE,
+      tokenUsage: {
+        asOf: new Date().toISOString(),
+        today: { date: todayKey, ...today },
+        allTime: totals,
+        byModel,
+        byModelToday,
+        currentContext: latestUsageJob && contextLimit !== undefined && contextUsed !== undefined ? {
+          model: latestModel,
+          inputAndOutputTokens: contextUsed,
+          configuredWindowTokens: contextLimit,
+          estimatedRemainingTokens: Math.max(0, contextLimit - contextUsed),
+          measuredAt: latestUsageJob.tokenUsage!.updatedAt,
+        } : null,
+        remainingPipelineEstimate: { tokens: forecast.tokens, historyBasedTokens: forecast.historyBased, baselineTokens: forecast.baselineBased, activePipelines: activePipelines.length },
+      },
       recentEpisodes: episodes.slice(0, 5),
       recentRenders: state.renders.slice(0, 5),
       recentJobs: state.jobs.slice(-10).reverse(),
@@ -71,6 +119,16 @@ export function createApp() {
     if (body.selectedModel !== undefined) {
       if (typeof body.selectedModel !== "string" || !body.selectedModel.trim()) return res.status(400).json({ error: "selectedModel must be a non-empty string" });
       patch.selectedModel = body.selectedModel.trim();
+    }
+    if (body.localModel !== undefined) {
+      if (typeof body.localModel !== "string" || !/^[\w.-]+\/[\w./:+#-]+$/.test(body.localModel.trim())) return res.status(400).json({ error: "localModel must use provider/model format, for example ollama/qwen3.5:9b-q4_K_M" });
+      patch.localModel = body.localModel.trim();
+    }
+    for (const key of ["localContextWindowTokens", "strongContextWindowTokens"] as const) {
+      if (body[key] !== undefined) {
+        if (typeof body[key] !== "number" || !Number.isInteger(body[key]) || body[key] < 2048 || body[key] > 2_000_000) return res.status(400).json({ error: `${key} must be an integer between 2048 and 2000000` });
+        patch[key] = body[key];
+      }
     }
     if (body.ttsEngine !== undefined) {
       if (!["auto", "kokoro", "edge-tts"].includes(String(body.ttsEngine))) return res.status(400).json({ error: "ttsEngine must be auto, kokoro, or edge-tts" });

@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { EPISODES_DIR, REPO_ROOT, safeResolve, validateSlug, type StudioSettings } from "./store.ts";
 import type { PipelineStageId } from "./episodes.ts";
+import { modelForStage } from "./model-routing.ts";
 
 export type WorkflowStageStatus = "pending" | "running" | "completed" | "failed" | "blocked" | "needs_review";
 
@@ -107,7 +108,7 @@ export function hashFile(filePath: string): string | undefined {
 
 function stableSettings(stage: PipelineStageId, settings: StudioSettings) {
   if (["research", "script_writing", "script_review", "visual_direction", "scene_generation", "remotion_implementation", "quality_assurance", "seo_generation"].includes(stage)) {
-    return { model: settings.selectedModel };
+    return modelForStage(stage, settings);
   }
   if (stage === "tts_generation") {
     if (settings.ttsEngine === "auto") {
@@ -220,6 +221,7 @@ export function recordStageFinish(
     error?: string;
     validations?: WorkflowStageRecord["validation_results"];
     jobId?: string;
+    inputHash?: string;
   },
 ) {
   const state = loadWorkflowState(slug);
@@ -237,6 +239,7 @@ export function recordStageFinish(
   current.output_files = params.outputFiles ?? [];
   current.error = params.error;
   current.validation_results = params.validations ?? [];
+  if (params.inputHash) current.input_hash = params.inputHash;
   if (current.started_at) current.execution_time_ms = Math.max(0, Date.parse(completedAt) - Date.parse(current.started_at));
   state.stages[stage] = current;
   state.history.push({

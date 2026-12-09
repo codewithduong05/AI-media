@@ -11,6 +11,19 @@ export const DB_PATH = path.join(DATA_DIR, "studio.json");
 export type JobCategory = "opencode" | "research" | "script" | "tts" | "remotion" | "qa" | "pipeline";
 export type JobStatus = "pending" | "running" | "waiting_approval" | "completed" | "failed" | "cancelled";
 
+export interface TokenUsage {
+  input: number;
+  output: number;
+  reasoning: number;
+  cacheRead: number;
+  cacheWrite: number;
+  total: number;
+  costUsd: number;
+  events: number;
+  contextTokens: number;
+  updatedAt: string;
+}
+
 export interface JobRecord {
   id: string;
   episodeSlug?: string;
@@ -25,6 +38,8 @@ export interface JobRecord {
   error?: string;
   outputFiles?: string[];
   pid?: number;
+  model?: string;
+  tokenUsage?: TokenUsage;
 }
 
 export interface RenderRecord {
@@ -41,6 +56,9 @@ export interface RenderRecord {
 
 export interface StudioSettings {
   selectedModel: string;
+  localModel: string;
+  localContextWindowTokens: number;
+  strongContextWindowTokens: number;
   ttsEngine: "auto" | "kokoro" | "edge-tts";
   kokoroVoice: string;
   kokoroSpeed: number;
@@ -55,11 +73,16 @@ export interface StudioState {
   settings: StudioSettings;
   jobs: JobRecord[];
   renders: RenderRecord[];
+  usageTotalsByModel: Record<string, TokenUsage>;
+  dailyTokenUsage: Record<string, Record<string, TokenUsage>>;
 }
 
 const DEFAULT_STATE: StudioState = {
   settings: {
     selectedModel: "302ai/gemini-2.5-flash",
+    localModel: "ollama/qwen3.5:9b-q4_K_M",
+    localContextWindowTokens: 32768,
+    strongContextWindowTokens: 32768,
     ttsEngine: "auto",
     kokoroVoice: "af_heart",
     kokoroSpeed: 1,
@@ -71,6 +94,8 @@ const DEFAULT_STATE: StudioState = {
   },
   jobs: [],
   renders: [],
+  usageTotalsByModel: {},
+  dailyTokenUsage: {},
 };
 
 export function ensureDataDir() {
@@ -92,6 +117,8 @@ export function loadState(): StudioState {
       settings: { ...DEFAULT_STATE.settings, ...(parsed.settings ?? {}) },
       jobs: Array.isArray(parsed.jobs) ? parsed.jobs : [],
       renders: Array.isArray(parsed.renders) ? parsed.renders : [],
+      usageTotalsByModel: parsed.usageTotalsByModel && typeof parsed.usageTotalsByModel === "object" ? parsed.usageTotalsByModel : {},
+      dailyTokenUsage: parsed.dailyTokenUsage && typeof parsed.dailyTokenUsage === "object" ? parsed.dailyTokenUsage : {},
     };
     return state;
   } catch (error) {

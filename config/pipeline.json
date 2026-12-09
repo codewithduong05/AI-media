@@ -21,6 +21,11 @@
     "toolFirst": true,
     "retryLimit": 2,
     "retryBaseDelaySeconds": 5,
+    "stageTimeoutSeconds": {
+      "default": 600,
+      "remotion_implementation": 1800,
+      "quality_assurance": 900
+    },
     "processKillGraceSeconds": 5,
     "preserveExistingOutputs": true,
     "paidProviderFallback": false

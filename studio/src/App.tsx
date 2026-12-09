@@ -345,6 +345,50 @@ export default function App() {
               <div className="card"><div className="muted">Failed Jobs</div><div className="stat-val">{status.stats.failedJobs}</div></div>
             </div>
 
+            <div className="grid-4" style={{ marginTop: 12 }}>
+              <div className="card">
+                <div className="muted">Token đã dùng hôm nay</div>
+                <div className="stat-val">{Number(status.tokenUsage?.today?.total ?? 0).toLocaleString()}</div>
+                <div className="muted">Ngày {status.tokenUsage?.today?.date} · Input {Number(status.tokenUsage?.today?.input ?? 0).toLocaleString()} · Output {Number(status.tokenUsage?.today?.output ?? 0).toLocaleString()}</div>
+              </div>
+              <div className="card">
+                <div className="muted">Token đã dùng toàn bộ</div>
+                <div className="stat-val">{Number(status.tokenUsage?.allTime?.total ?? 0).toLocaleString()}</div>
+                <div className="muted">OpenCode báo về · {status.tokenUsage?.allTime?.calls ?? 0} lượt phản hồi</div>
+              </div>
+              <div className="card">
+                <div className="muted">Context còn ước lượng · lượt gần nhất</div>
+                {status.tokenUsage?.currentContext ? <>
+                  <div className="stat-val">{Number(status.tokenUsage.currentContext.estimatedRemainingTokens).toLocaleString()}</div>
+                  <div className="muted">{status.tokenUsage.currentContext.model} · dùng {Number(status.tokenUsage.currentContext.inputAndOutputTokens).toLocaleString()} / {Number(status.tokenUsage.currentContext.configuredWindowTokens).toLocaleString()}</div>
+                  <div className="muted">Đo lúc {new Date(status.tokenUsage.currentContext.measuredAt).toLocaleString()}</div>
+                </> : <div className="muted" style={{ marginTop: 8 }}>Chưa có usage token từ model</div>}
+              </div>
+              <div className="card">
+                <div className="muted">Ước lượng còn đến hết pipeline</div>
+                <div className="stat-val">{Number(status.tokenUsage?.remainingPipelineEstimate?.tokens ?? 0).toLocaleString()}</div>
+                <div className="muted">{status.tokenUsage?.remainingPipelineEstimate?.activePipelines ?? 0} pipeline · lịch sử {Number(status.tokenUsage?.remainingPipelineEstimate?.historyBasedTokens ?? 0).toLocaleString()} + định mức {Number(status.tokenUsage?.remainingPipelineEstimate?.baselineTokens ?? 0).toLocaleString()}</div>
+              </div>
+            </div>
+            <div className="card" style={{ marginTop: 12 }}>
+              <h2 className="h2">Model routing</h2>
+              <p className="muted">Qwen local: <strong style={{ color: "#fff" }}>{status.settings.localModel}</strong> · model mạnh: <strong style={{ color: "#fff" }}>{status.settings.selectedModel}</strong></p>
+              <div className="row" style={{ flexWrap: "wrap" }}>
+                {Object.entries(status.modelRouting ?? {}).map(([stage, tier]) => <span key={stage} className="badge completed" title={stage}>
+                  {stage.replace(/_/g, " ")}: {tier === "local" ? "Qwen local" : "model mạnh"}
+                </span>)}
+              </div>
+              <div style={{ marginTop: 12 }}>
+                <div className="muted" style={{ marginBottom: 6 }}>Token thực theo model (toàn thời gian)</div>
+                {Object.entries(status.tokenUsage?.byModel ?? {}).length === 0
+                  ? <span className="muted">Chưa có usage do OpenCode báo về.</span>
+                  : Object.entries(status.tokenUsage.byModel).map(([model, usage]: [string, any]) => <div key={model} className="between" style={{ padding: "4px 0" }}>
+                      <span>{model}</span><strong>{Number(usage.total).toLocaleString()} tokens</strong>
+                    </div>)}
+              </div>
+              <p className="muted">Token thực lấy từ OpenCode nếu model/provider gửi usage. Context và token còn đến hết pipeline là ước lượng theo giới hạn cấu hình và lịch sử; không phải số dư tài khoản API.</p>
+            </div>
+
             <div className="grid-2">
               <div className="card">
                 <h2 className="h2">Active Configuration & Integrations</h2>
@@ -850,6 +894,39 @@ export default function App() {
         {nav === "settings" && status && (
           <div>
             <h1 className="h1">Project Settings</h1>
+            <div className="card">
+              <h2 className="h2">Model routing & token budget</h2>
+              <p className="muted">Model mạnh hiện lấy từ lựa chọn trong mục AI Models. Qwen local dùng cho viết nháp, storyboard, kế hoạch cảnh và SEO.</p>
+              <label className="muted" htmlFor="local-model">Qwen model ID (OpenCode provider/model)</label>
+              <input
+                id="local-model"
+                className="input"
+                style={{ maxWidth: 460, marginTop: 6 }}
+                defaultValue={status.settings.localModel}
+                onBlur={async (e) => {
+                  if (e.currentTarget.value.trim() === status.settings.localModel) return;
+                  try { await api("/api/settings", { method: "PATCH", body: JSON.stringify({ localModel: e.currentTarget.value.trim() }) }); await refreshAll(); }
+                  catch (error: any) { notify(error.message); }
+                }}
+              />
+              <div className="grid-2" style={{ marginTop: 12 }}>
+                <label className="muted">Qwen context window (tokens)
+                  <input className="input" type="number" min={2048} max={2000000} step={1024} defaultValue={status.settings.localContextWindowTokens} style={{ marginTop: 6 }} onBlur={async (e) => {
+                    const value = Number(e.currentTarget.value);
+                    if (!Number.isInteger(value) || value < 2048 || value > 2000000 || value === status.settings.localContextWindowTokens) return;
+                    try { await api("/api/settings", { method: "PATCH", body: JSON.stringify({ localContextWindowTokens: value }) }); await refreshAll(); } catch (error: any) { notify(error.message); }
+                  }} />
+                </label>
+                <label className="muted">Strong model context window (tokens)
+                  <input className="input" type="number" min={2048} max={2000000} step={1024} defaultValue={status.settings.strongContextWindowTokens} style={{ marginTop: 6 }} onBlur={async (e) => {
+                    const value = Number(e.currentTarget.value);
+                    if (!Number.isInteger(value) || value < 2048 || value > 2000000 || value === status.settings.strongContextWindowTokens) return;
+                    try { await api("/api/settings", { method: "PATCH", body: JSON.stringify({ strongContextWindowTokens: value }) }); await refreshAll(); } catch (error: any) { notify(error.message); }
+                  }} />
+                </label>
+              </div>
+              <p className="muted" style={{ marginTop: 10 }}>Context window cần đối chiếu cấu hình Ollama/provider của bạn. Token còn lại chỉ là ước lượng theo giới hạn đã nhập.</p>
+            </div>
             <div className="card">
               <p className="muted">Default Target Runtime (seconds):</p>
               <input

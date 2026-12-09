@@ -27,6 +27,12 @@ Keep implementation files in existing code locations. Do not re-architect the ap
 
 New stage state is recorded in `episodes/<slug>/workflow.json`. Cache reuse requires matching stage inputs/dependencies and non-empty validated artifacts. Retry automatically applies only to transient transport/gateway errors; quota, authentication, billing, invalid-output and content-quality errors remain stopped for diagnosis. Final packaging requires QA `PASS`.
 
+### Model lanes and token estimates
+
+Local Qwen (`ollama/qwen3.5:9b-q4_K_M` by default) handles script drafts, visual direction, scene planning and SEO. The selected OpenCode model in **AI Models** handles source-heavy research, script review, Remotion implementation and semantic QA. TTS, rendering, and technical media QA remain local deterministic tools. The local model ID and both context-window limits can be changed in Project Settings.
+
+OpenCode runs in JSON event mode so Studio can record provider-reported input/output tokens and cost per job, aggregate use by model, and estimate remaining context. The dashboard's “remaining pipeline” number uses historical average tokens for a stage/model when available, otherwise a clearly separated baseline. Context limits are user-configured estimates; token totals may be unavailable when an OpenCode provider does not return usage metadata. These figures are not account credit balances.
+
 The older `tools/mindo_*.py` workflow continues to operate on `jobs/` and has separate contracts. Do not use it to run or package Studio `episodes/`.
 
 ## Status vocabulary
