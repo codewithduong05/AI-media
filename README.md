@@ -120,7 +120,10 @@ Cấu hình này dùng OpenCode v2 với `mcp.servers`. Nếu bản máy là Ope
 - `remotion/src/KaraokeSubtitle.tsx`: phụ đề karaoke có `subtitleSegments[{start,end,text,words}]`. Highlight từ đang đọc bằng màu vàng nhận diện; thời gian lấy từ aligner local, **không chia đều theo số từ**.
 - `scripts/tts-nam.sh`: adapter `TTS_NAM_ADAPTER` gọi VieNeu-TTS v3 Turbo «Hải Đăng» (`a.py`, tốc độ 1.05) rồi loudnorm -16 LUFS.
 - **Chỉ có một giọng thật («Hải Đăng», nam miền Bắc).** Giọng edge nữ `vi-VN-HoaiMyNeural` đã bị dự án tham khảo loại sau audition → `TTS_NU_ADAPTER` cố tình **không tạo**; không tự bịa giọng nữ.
-- `scripts/gen_voice_storyboard.py`: tách voiceover thành cụm ngắn theo dấu câu, synth từng cụm, căn chỉnh word-timestamps bằng faster-whisper `language="vi"` (tái dùng `tools/gen_voice_local.py` + `voice_config.py` từ `claude-faceless-shorts-creator-vietnam`, MIT), xuất `output/audio/<ngày>/<video>/voice.wav` + `voice.json`.
+- `scripts/gen_voice_storyboard.py`: tách voiceover thành cụm ngắn theo dấu câu, synth từng cụm, căn chỉnh word-timestamps bằng faster-whisper `language="vi"` (tái dùng `gen_voice_local.py` + `voice_config.py` từ `claude-faceless-shorts-creator-vietnam`, MIT), xuất `output/audio/<ngày>/<video>/voice.wav` + `voice.json`. Đường dẫn helper nay cấu hình được qua `VOICE_TOOLS_DIR` (mặc định vẫn là đường dẫn cũ trên máy phát triển); nếu thiếu sẽ dừng với hướng dẫn rõ ràng.
+
+Để chuyển project sang máy khác, đặt `VOICE_TOOLS_DIR` trỏ tới thư mục `tools/` có `gen_voice_local.py` và `voice_config.py`. Engine tổng hợp giọng vẫn cấu hình riêng qua `SHORTS_TTS_PYTHON`, `SHORTS_TTS_SCRIPT`, `TTS_SPEED` trong `scripts/tts-nam.sh`.
+
 - `scripts/make_voiced_props.py`: dựng props Remotion với timeline **theo audio thực** (audio dài hơn storyboard thì composition dài theo audio). Chạy:
   ```bash
   python3 scripts/gen_voice_storyboard.py --storyboard data/storyboards/<slug>.json --date YYYY-MM-DD --name <slug>
@@ -286,3 +289,11 @@ scripts/                TTS và voice
 output/                 video đầu ra
 reports/cleanup/        báo cáo dọn dẹp theo ngày
 ```
+
+## YouTube format status (verified 2026-12-10)
+
+- The established Remotion production compositions are vertical 1080×1920 (9:16), suitable for the Shorts production track.
+- An experimental Watch Page composition `YouTubeLongformLandscapeDemo` at 1920×1080 (16:9) has been added. Static preview QA ran on the target Mac on 2026-12-10 and fixed four defects (`[object Object]` source footer, rail duplicating scene text, watermark overlapping the rail, headline hidden by the logo on 9:16). Audio, karaoke subtitles and a full MP4 render are still unverified — see `reports/youtube-qa/2026-12-10/landscape-preview-qa.md`. Treat it as preview-only.
+- `/write-longform` creates a long-form script draft marked `DRAFT_LONGFORM_PREVIEW_REQUIRED`; the first output must be a manual preview, not production.
+- The old one-click pipeline API is disabled read/write-safe (GET history only) because V1 checkpoints did not bind approvals to exact artifacts. Run individual workflow commands until Pipeline V2 passes integration tests.
+- For RPM analysis, use `/youtube-growth-audit`; do not infer RPM from Views or Shorts retention metrics.

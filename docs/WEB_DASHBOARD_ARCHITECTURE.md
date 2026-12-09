@@ -72,7 +72,7 @@ Web **không tự approve**. UI approve dùng `window.confirm` + flag `human-con
 
 ## 5. Channel model
 
-- `youtube`: **kênh mặc định hiện tại**, `YOUTUBE_ENABLED=true`, 16:9, dùng đầy đủ `youtube-editorial-safety` (10 vị trí). MCP `youtube` vẫn giữ disabled; web không tự bật.
+- `youtube`: **kênh mặc định hiện tại**, `YOUTUBE_ENABLED=true`, Shorts 9:16 + landscape 16:9 experimental (chưa QA production), dùng đầy đủ `youtube-editorial-safety` (10 vị trí). MCP `youtube` vẫn giữ disabled; web không tự bật.
 - `tiktok`: vẫn **active song song**, 9:16, preset render hiện hữu; chưa làm platform-specific safety adapter riêng.
 - `defaultChannel()` trả `youtube`; API jobs dùng kênh này khi client không truyền.
 - Không gọi API TikTok/YouTube. Đóng gói file trong `output/` để đăng thủ công.

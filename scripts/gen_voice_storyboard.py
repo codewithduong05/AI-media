@@ -35,8 +35,21 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REF = "/Users/duongdev/Desktop/yt/claude-faceless-shorts-creator-vietnam"
-sys.path.insert(0, os.path.join(REF, "tools"))
+DEFAULT_VOICE_TOOLS_DIR = "/Users/duongdev/Desktop/yt/claude-faceless-shorts-creator-vietnam/tools"
+VOICE_TOOLS_DIR = os.path.abspath(os.path.expanduser(
+    os.environ.get("VOICE_TOOLS_DIR", DEFAULT_VOICE_TOOLS_DIR)
+))
+_REQUIRED_VOICE_HELPERS = ("gen_voice_local.py", "voice_config.py")
+_missing_helpers = [name for name in _REQUIRED_VOICE_HELPERS
+                    if not os.path.isfile(os.path.join(VOICE_TOOLS_DIR, name))]
+if _missing_helpers:
+    raise SystemExit(
+        "Local voice alignment tools are missing: " + ", ".join(_missing_helpers) +
+        f"\nExpected tools directory: {VOICE_TOOLS_DIR}" +
+        "\nSet VOICE_TOOLS_DIR to the tools/ directory from "
+        "claude-faceless-shorts-creator-vietnam, or restore those local helper files."
+    )
+sys.path.insert(0, VOICE_TOOLS_DIR)
 
 import gen_voice_local as local  # noqa: E402  (reference project, local alignment helpers)
 import voice_config as cfg  # noqa: E402  (single source of truth for the voice)
@@ -63,6 +76,8 @@ def split_sentences(text: str) -> list[str]:
 
 
 def synth(adapter: str, text: str, out_wav: str) -> None:
+    if not os.path.isfile(adapter):
+        raise SystemExit(f"TTS adapter not found: {adapter}. Set --adapter or restore scripts/tts-nam.sh")
     txt = os.path.splitext(out_wav)[0] + ".txt"
     with open(txt, "w", encoding="utf-8") as f:
         f.write(text)

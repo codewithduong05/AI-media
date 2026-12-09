@@ -17,6 +17,12 @@ Dựa trên kết quả `/scan-news` (đủ 5 nhóm: Việt Nam, International P
 - Không trùng chủ đề đã sản xuất (đối chiếu `data/research/`, `data/storyboards/` và các video trong `output/`).
 - Mỗi chủ đề phải có **góc kể chuyện riêng**, không gộp hai tin khác nhau thành một.
 
+## Tư duy tăng trưởng YouTube (tách khỏi độ tin cậy)
+
+Gọi skill `youtube-growth-intelligence`. Với mỗi đề tài, bổ sung các trường riêng: `evergreen_potential`, `search_intent_strength`, `watch_page_depth`, `advertiser_suitability`, `commercial_relevance` (1–5) và `format_recommendation` (`shorts_only`, `watch_page_candidate`, `both`). Không gộp những điểm này vào `credibility_score`; không dự đoán CPM/RPM/doanh thu từ điểm số. Tin công ích/Breaking vẫn được chọn dù `commercial_relevance` thấp. Không ép đề tài vào video dài nếu hồ sơ không đủ chiều sâu.
+
+Lưu ý kỹ thuật hiện tại: các composition sản xuất hiện hữu là 9:16; composition ngang `YouTubeLongformLandscapeDemo` mới ở mức experimental. Chỉ đánh dấu `watch_page_candidate` là định hướng kịch bản; chưa được ghi “production-ready 16:9” cho đến khi renderer ngang qua preview/visual QA.
+
 ## Quy tắc biên tập
 - Gọi skill `youtube-editorial-safety` khi chọn đề tài: ưu tiên chủ đề có ngữ cảnh báo chí rõ; nếu là chiến tranh/tội phạm/tự sát/khủng bố/xâm hại, đánh dấu sớm để `/youtube-safe-check` kiểm cả hình ảnh lẫn lời thuyết minh. Không loại bỏ tin quan trọng chỉ vì từ khóa nhạy cảm.
 - Giữ chính xác tên tổ chức, nhân vật, quốc gia, ngày tháng, đơn vị, số liệu, trích dẫn.

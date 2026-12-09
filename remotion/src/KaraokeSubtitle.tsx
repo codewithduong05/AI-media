@@ -35,6 +35,11 @@ export type KaraokeSubtitleProps = {
   bottom?: number;
   /** Max font size; auto-shrinks long lines. */
   fontSize?: number;
+  /** Optional canvas-specific horizontal inset (defaults to the 9:16 design). */
+  left?: number;
+  right?: number;
+  /** Optional maximum caption width (defaults to the 9:16 design). */
+  maxWidth?: number;
 };
 
 const fade = (frame: number, from: number, to: number, len = 6) =>
@@ -50,6 +55,9 @@ export const KaraokeSubtitle: React.FC<KaraokeSubtitleProps> = ({
   background = 'rgba(8, 12, 20, 0.78)',
   bottom = 250,
   fontSize = 54,
+  left = 76,
+  right = 76,
+  maxWidth = 980,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -72,17 +80,22 @@ export const KaraokeSubtitle: React.FC<KaraokeSubtitleProps> = ({
   const words = active.words?.length ? active.words : null;
   // Keep every cue to 1–2 lines on a phone: shrink long phrases instead of
   // letting them wrap into a paragraph.
-  const size = active.text.length > 90 ? 34
-    : active.text.length > 60 ? 40
-      : active.text.length > 45 ? 46
-        : fontSize;
+  const size = fontSize <= 40
+    ? (active.text.length > 90 ? Math.max(26, fontSize - 8)
+      : active.text.length > 60 ? Math.max(28, fontSize - 5)
+        : active.text.length > 45 ? Math.max(30, fontSize - 2)
+          : fontSize)
+    : (active.text.length > 90 ? 34
+      : active.text.length > 60 ? 40
+        : active.text.length > 45 ? 46
+          : fontSize);
 
   return (
     <div
       style={{
         position: 'absolute',
-        left: 76,
-        right: 76,
+        left,
+        right,
         bottom,
         zIndex: 30,
         display: 'flex',
@@ -93,7 +106,7 @@ export const KaraokeSubtitle: React.FC<KaraokeSubtitleProps> = ({
     >
       <div
         style={{
-          maxWidth: 980,
+          maxWidth,
           background,
           borderRadius: 18,
           padding: '20px 30px',
@@ -122,7 +135,7 @@ export const KaraokeSubtitle: React.FC<KaraokeSubtitleProps> = ({
             );
           })
         ) : (
-          <span style={{ color: textColor, fontWeight: 800, fontSize: size, lineHeight: 1.3, maxWidth: 860 }}>
+          <span style={{ color: textColor, fontWeight: 800, fontSize: size, lineHeight: 1.3, maxWidth: Math.max(320, maxWidth - 40) }}>
             {active.text}
           </span>
         )}

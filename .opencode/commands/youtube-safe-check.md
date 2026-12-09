@@ -3,7 +3,7 @@ description: Kiểm tra an toàn biên tập YouTube, advertiser-friendly, bản
 agent: fact-checker
 ---
 
-Gọi skill `youtube-editorial-safety`. argument: $ARGUMENTS (slug hoặc đường dẫn kịch bản; mặc định kịch bản/storyboard gần nhất trong `data/scripts/` và `data/storyboards/`).
+Gọi skill `youtube-editorial-safety`. argument: `$ARGUMENTS` bắt buộc là slug hoặc đường dẫn chính xác tới kịch bản. Nếu trống, dừng và yêu cầu chỉ rõ artifact; **không tự chọn file gần nhất** trong `data/scripts/` hoặc `data/storyboards/`.
 
 ## Phạm vi kiểm tra (không chỉ file kịch bản)
 Kiểm tra riêng 10 vị trí: YouTube title · Thumbnail text · Hook 0–5 giây · Voice-over · Subtitle · Text overlay · Infographic · Hình ảnh/footage · Description · Hashtag/tags. Nếu vị trí nào chưa có, ghi `NOT_PROVIDED` và yêu cầu bổ sung — không tự bịa.

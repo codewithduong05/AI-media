@@ -49,7 +49,7 @@ export default function ChannelsPage() {
             <span className="pill red">ƯU TIÊN / ĐANG CHẠY</span>
           </div>
           <p className="muted small">
-            Kênh mặc định mới · 16:9 · editorial safety đầy đủ 10 vị trí. Feature flag{" "}
+            Kênh mặc định mới · Composition 9:16 cho Shorts; renderer ngang 16:9 mới ở mức experimental, chưa QA production. Editorial safety đầy đủ 10 vị trí. Feature flag{" "}
             <span className="mono">YOUTUBE_ENABLED={String(youtube)}</span>.
           </p>
           <div className="row" style={{ marginTop: 12 }}>

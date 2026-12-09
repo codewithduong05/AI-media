@@ -51,12 +51,30 @@ export type Scene = {
   endCardBadge?: { label: string; color: string };
 };
 
+/**
+ * Evidence block written by /make-storyboard. Some older runtime props store the
+ * source as a plain string, so renderers must accept both shapes — interpolating
+ * the object directly printed `[object Object]` on screen.
+ */
+export type StoryboardSourceItem = {
+  name?: string;
+  title?: string;
+  role?: string;
+  url?: string;
+  publishedAt?: string;
+};
+
+export type StoryboardSource = {
+  verificationStatus?: string;
+  items?: StoryboardSourceItem[];
+};
+
 export type StoryboardVideoProps = {
   tone: 'breaking' | 'explainer' | 'data' | 'social';
   title: string;
   kicker?: string;
   subtitle?: string;
-  source?: string;
+  source?: string | StoryboardSource;
   totalDurationSeconds: number;
   scenes: Scene[];
   /** Real timed subtitle segments (from the local aligner), not evenly split text. */
@@ -92,6 +110,31 @@ export type StoryboardVideoProps = {
   };
 };
 
+/** Names of the independent outlets stored in the storyboard evidence block. */
+export const sourceNames = (source: StoryboardVideoProps['source']): string[] => {
+  if (!source || typeof source === 'string') return [];
+  return (source.items ?? [])
+    .map((item) => (item.name ?? item.title ?? '').trim())
+    .filter((name) => name.length > 0);
+};
+
+/**
+ * One-line source credit safe to interpolate. Accepts the legacy string form and
+ * the current evidence object; never returns "[object Object]".
+ */
+export const sourceText = (source: StoryboardVideoProps['source']): string => {
+  if (!source) return '';
+  if (typeof source === 'string') return source;
+  const names = sourceNames(source);
+  if (!names.length) return '';
+  const shown = names.slice(0, 3).join(' · ');
+  return names.length > 3 ? `${shown} · +${names.length - 3} nguồn` : shown;
+};
+
+/** Verification wording written by /make-storyboard, if any. */
+export const sourceVerification = (source: StoryboardVideoProps['source']): string =>
+  source && typeof source === 'object' ? (source.verificationStatus ?? '').trim() : '';
+
 const themes: Record<string, { bg: string; fg: string; accent: string; muted: string; label: string; surface: string }> = {
   breaking: { bg: '#101114', fg: '#FFFFFF', accent: '#F04444', muted: '#B8BBC4', label: 'TIN NÓNG', surface: '#1A1D24' },
   // Dark Newsroom (AGENTS.md): every tone shares the same dark base.
@@ -103,7 +146,7 @@ const themes: Record<string, { bg: string; fg: string; accent: string; muted: st
 const FONT = '"Helvetica Neue", "Arial", "Noto Sans Vietnamese", sans-serif';
 
 /** Template category derived from the storyboard's visualType. */
-const templateFor = (visualType: string): string => {
+export const templateFor = (visualType: string): string => {
   const v = visualType.toLowerCase();
   // Custom explainer visuals must NOT fall into legacy hardcoded templates
   // (map = Myanmar/Thái Lan/Campuchia, split-layer = rửa tiền labels).
@@ -180,11 +223,10 @@ export const StoryboardVideo: React.FC<StoryboardVideoProps> = ({
     };
   }
   const ranges = sceneFrames(scenes, fps);
-  const activeIndex = Math.max(
-    0,
-    ranges.findIndex((r) => frame >= r.from && frame < r.from + r.duration),
-  );
+  const foundIndex = ranges.findIndex((r) => frame >= r.from && frame < r.from + r.duration);
+  const activeIndex = foundIndex >= 0 ? foundIndex : Math.max(0, ranges.length - 1);
   const active = ranges[activeIndex];
+  if (!active) return <AbsoluteFill style={{ backgroundColor: t.bg }} />;
   const localFrame = frame - active.from;
   const localDuration = active.duration;
   const enter = spring({ frame: localFrame, fps, config: { damping: 18, stiffness: 110 } });
@@ -304,7 +346,7 @@ export const StoryboardVideo: React.FC<StoryboardVideoProps> = ({
       >
         <div style={{ fontSize: 24, color: t.muted, lineHeight: 1.3, fontWeight: 600 }}>
           {active.scene.sourceLabel}
-          {source ? ` · ${source}` : ''}
+          {sourceText(source) ? ` · ${sourceText(source)}` : ''}
         </div>
       </div>
 
@@ -313,25 +355,30 @@ export const StoryboardVideo: React.FC<StoryboardVideoProps> = ({
   );
 };
 
-type Theme = { bg: string; fg: string; accent: string; muted: string; label: string; surface?: string };
+export type StoryboardTheme = { bg: string; fg: string; accent: string; muted: string; label: string; surface?: string };
 
-const SceneCanvas: React.FC<{
+export const SceneCanvas: React.FC<{
   scene: Scene;
   template: string;
-  theme: Theme;
+  theme: StoryboardTheme;
   tone: StoryboardVideoProps['tone'];
   localFrame: number;
   localDuration: number;
   fps: number;
   enter: number;
-}> = ({ scene, template, theme, tone, localFrame, localDuration, fps, enter }) => {
+  /**
+   * Headline width. On the 1080-wide vertical canvas the brand watermark sits at
+   * the top-right (100px + 76px margin), so the headline must stop before it.
+   */
+  headMaxWidth?: number;
+}> = ({ scene, template, theme, tone, localFrame, localDuration, fps, enter, headMaxWidth = 800 }) => {
   const slide = interpolate(enter, [0, 1], [60, 0]);
   const head = (
     <div style={{ transform: `translateY(${slide}px)`, opacity: enter }}>
       <div style={{ color: theme.accent, fontSize: 24, fontWeight: 900, letterSpacing: 2, marginBottom: 16 }}>
         {scene.kicker ?? `CẢNH ${scene.scene}`}
       </div>
-      <div style={{ fontSize: scene.title.length > 42 ? 50 : 64, lineHeight: 1.1, fontWeight: 900, maxWidth: 920 }}>
+      <div style={{ fontSize: scene.title.length > 42 ? 50 : 64, lineHeight: 1.1, fontWeight: 900, maxWidth: headMaxWidth }}>
         {scene.title}
       </div>
       {(scene.statusBadges ?? []).length > 0 && (

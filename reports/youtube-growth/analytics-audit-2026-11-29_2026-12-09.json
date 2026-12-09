@@ -1,0 +1,28 @@
+{
+  "period": "2026-11-29 đến 2026-12-09",
+  "total_views": "5734",
+  "shorts_feed_views": "5650",
+  "shorts_feed_share_percent": "98.53505406348099058249040809",
+  "watch_time_hours": "52.3414",
+  "average_view_duration": "0:01:02",
+  "average_percentage_viewed": "68.15",
+  "thumbnail_impressions": "243",
+  "thumbnail_ctr_percent": "2.88",
+  "rpm_value": null,
+  "rpm_currency_or_unit": null,
+  "estimated_revenue": null,
+  "missing_metrics": [
+    "RPM / doanh thu ước tính (không thể tính RPM)",
+    "Engaged views (lượt xem có tương tác của Shorts)",
+    "Stayed to watch / Viewed vs swiped away",
+    "Phân bổ người xem theo quốc gia/khu vực",
+    "Playback-based CPM",
+    "Monetized playbacks",
+    "Tách doanh thu theo Shorts Feed / Watch Page"
+  ],
+  "cautions": [
+    "Thumbnail CTR chỉ áp dụng cho eligible thumbnail impressions; không thay thế Stayed to watch của Shorts feed.",
+    "Tổng lượt xem không đồng nghĩa lượt xem được kiếm tiền; không nhân RPM mục tiêu với mọi lượt xem để dự báo doanh thu.",
+    "CSV này không có doanh thu/RPM; không kết luận con số RPM hiện tại từ dữ liệu này."
+  ]
+}

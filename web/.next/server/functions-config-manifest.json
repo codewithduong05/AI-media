@@ -1,21 +1,21 @@
 {
   "version": 1,
   "functions": {
-    "/api/auth/logout": {},
     "/api/approvals": {},
-    "/api/cleanup": {},
+    "/api/auth/login": {},
+    "/api/auth/logout": {},
     "/api/file": {},
     "/api/jobs/[id]/cancel": {},
-    "/api/jobs/[id]": {},
-    "/api/auth/login": {},
     "/api/jobs/[id]/logs": {},
+    "/api/jobs/[id]": {},
+    "/api/cleanup": {},
     "/api/jobs/recover": {},
-    "/api/library": {},
     "/api/media": {},
-    "/api/system": {},
-    "/api/jobs": {},
+    "/api/library": {},
     "/api/news": {},
-    "/api/session": {},
-    "/api/pipeline": {}
+    "/api/pipeline": {},
+    "/api/jobs": {},
+    "/api/system": {},
+    "/api/session": {}
   }
 }

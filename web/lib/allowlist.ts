@@ -103,7 +103,7 @@ export function defaultChannel(): ChannelId {
 
 export const CHANNELS: Record<ChannelId, { label: string; enabled: boolean; aspect: string }> = {
   tiktok: { label: "TikTok", enabled: true, aspect: "9:16" },
-  youtube: { label: "YouTube", enabled: youtubeEnabled(), aspect: "16:9" },
+  youtube: { label: "YouTube", enabled: youtubeEnabled(), aspect: "9:16 / 16:9 experimental" },
 };
 
 export function validateWorkflow(input: unknown): { workflow: WorkflowId; args: string } {
