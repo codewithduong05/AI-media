@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-08",
+  "mode": "youtube",
+  "generated_at": "2026-12-08T07:13:30.526315Z",
+  "sources": [
+    {
+      "event_id": "SN20261208-YO-tesla-spacex-collapse",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=GxpxwHk985w"
+      ],
+      "original_source": "DW News (video 08/12 02:33Z); nguồn gốc: hồ sơ SEC của Tesla và SpaceX ngày 07/12",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "U.S. SEC — SpaceX Form 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+            "published_at": "2026-12-07T12:33:04Z"
+          },
+          {
+            "publisher": "AP",
+            "url": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428",
+            "published_at": "2026-12-07T12:18:38Z"
+          },
+          {
+            "publisher": "BBC",
+            "url": "https://www.bbc.com/news/articles/cmq5v9qpz638o",
+            "published_at": "2026-12-07T12:11:54Z"
+          },
+          {
+            "publisher": "AFP",
+            "url": "https://www.afp.com/en/musks-spacex-and-tesla-end-merger-talks",
+            "published_at": "2026-12-07T23:19:35Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-f16-hormuz",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=-9e1UwjKl-E"
+      ],
+      "original_source": "BBC News (video 07/12 22:15Z); nguồn gốc: thông báo sơ bộ của CENTCOM ngày 06/12",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "CENTCOM (qua CBS News)",
+            "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+            "published_at": "2026-12-07T02:52:25Z"
+          },
+          {
+            "publisher": "BBC",
+            "url": "https://www.bbc.com/news/articles/cje39dnq1lplo",
+            "published_at": "2026-12-07T00:45:21Z"
+          },
+          {
+            "publisher": "AP",
+            "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
+            "published_at": "2026-12-06T20:44:15Z"
+          },
+          {
+            "publisher": "Air & Space Forces Magazine",
+            "url": "https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/",
+            "published_at": "2026-12-07T01:24:47Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-australia-china-spy",
+      "source_urls": [
+        "https://www.youtube.com/shorts/D6wphAyiWWM",
+        "https://www.youtube.com/shorts/NqIisvrMOms"
+      ],
+      "original_source": "Al Jazeera (short 06:35Z) và Reuters (short 05:31Z) — cùng một vụ bắt giữ; nguồn gốc: thông cáo chung AFP–ASIO 08/12",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "Australian Federal Police / ASIO",
+            "url": "https://www.afp.gov.au/news-centre/media-release/man-accused-collecting-information-china-charged-foreign-interference",
+            "published_at": "2026-12-08T03:05:13Z"
+          },
+          {
+            "publisher": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/world/china/man-arrested-australia-accused-spying-china-2026-12-08/",
+            "published_at": "2026-12-08T00:15:40Z"
+          },
+          {
+            "publisher": "AP",
+            "url": "https://apnews.com/article/australia-spy-china-foreign-interference-beijing-police-30d0b0da6ee52a397a0816ee1741185a",
+            "published_at": "2026-12-08T01:45:10Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-polymarket-maduro-trial",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=wrjdODL6O0Q",
+        "https://www.youtube.com/shorts/p3IM7zYSsd0"
+      ],
+      "original_source": "Reuters (video 05:52Z + short 02:51Z 08/12); nguồn gốc: cáo trạng Bộ Tư pháp Mỹ",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "U.S. Department of Justice",
+            "url": "https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets",
+            "published_at": "2026-04-23T21:58:30Z"
+          },
+          {
+            "publisher": "ABC News",
+            "url": "https://abcnews.com/US/jury-selection-starts-trial-soldier-polymarket-bets-maduro/story?id=138722113",
+            "published_at": "2026-12-07T15:35:00Z"
+          },
+          {
+            "publisher": "NPR",
+            "url": "https://www.npr.org/2026/12/07/nx-s1-6067181/soldier-accused-of-profiting-from-bet-on-nicolas-maduros-removal-goes-on-trial",
+            "published_at": "2026-12-07T09:44:58Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-uk-under16-ban",
+      "source_urls": [
+        "https://www.youtube.com/shorts/6ma5OBrZCmg"
+      ],
+      "original_source": "BBC News (short 22:45Z 07/12) — phát ngôn từ Bộ Văn hóa Anh",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15YnIwRnhSdWpHV2VPVW1CSXZRZktibllIRjc4SWdKcVF4QzVhR3Y5bmJfZ1BYc19XZWR6QU13R1NyTjJxaUZJTm1ZTVM4ZXdKUmpPYzhEQUdYTW8?oc=5",
+            "published_at": "2026-12-07T22:45:24Z",
+            "note": "link trung gian Google News; mở bài gốc trước khi dùng"
+          },
+          {
+            "publisher": "Reuters (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVFQRkt1a2pzSzR4NnducFdtekdaUXg4b0o0TGZfclAySlA4Zjl4Y2NiZy1FOEJSNW1XV21lTS1ocFNHSnRiQTgtQWpjbkdYeEVXUjJKUU1YRkoyVTNoR3RuTzE3Ny1XUmd5WHBTU0p2TEVMdTdtbk9lVTYxbFpHbHNqQnZnbG1BOVdWQl9ocnFlZDdGX3Rpak9yU2xLNmR0Zk9STFI4b3BTaWdmY1FxN0lhVUM1ZVdFanc?oc=5",
+            "published_at": "2026-12-07T23:00:00Z",
+            "note": "link trung gian; ghi mốc 'May 2027' khác BBC"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-somalia-baidoa",
+      "source_urls": [
+        "https://www.youtube.com/shorts/9ZYaDfSjXTk"
+      ],
+      "original_source": "Al Jazeera (short 02:12Z 08/12) — dẫn 'reports of up to 100 killed'",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Al Jazeera (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalB5US04R3VCWXRsbld6VWtOeTBMR2VreTZvVE5LcGpkcWtoNS11a0lLWndfQlV1MTdtRXc5UnVIUzBXX3RiTU9qUG90MHVndXRrdmVoTEFwSl9aT3BncURVTkp5MVdnQXBIdk1WaUhEeW1CdjRJd2xJcHlqRUkxWWN6dWRnc21yNFhneGNlWjdFMVk0bVQ0b29RUGhyWXPSAaQBQVVfeXFMTkxSOVFsN1dGbFRYT3RPaHFMMGdwWVI0SjNKbFZtUEFocTNUODFNTE9DYmRWNUtndVU3NHBHXzd3OUp6RDYxNDRFZGsxcVJGWmpaNlp5a1FDNHBtVXBXdVdRTXo5VGw5MHFxbGRxT3dGSEFSb2NXcmllN1NlNWRtYkZ3X3JoVlk2d0ozQWxQc0xDcm5sQUtiYUdhaEIzN2ttbDZIUTQ?oc=5",
+            "published_at": "2026-12-08T02:12:50Z",
+            "note": "link trung gian; dùng từ 'reports'"
+          },
+          {
+            "publisher": "Reuters (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2FsVW1vNlduRmxnblZPdkxxekZVc0dLd1VsM0F5WFBZOTZTQUE0ek52QTYyZ2tnOG02YlVvd3EzQUxpQ0JMT2lzaEhnRTk2SnBueERGeTk3b19CNVNUS2ZhSGRzY2JZRUx4REtIZ1BNUTNrdmh0bUVjWUZvZTE5TlRmcnB6ajhrYXBlYXc4YmtGbEdYNXNTdy1KXzVJai1vUWZfQnExa3lZWFZyd093?oc=5",
+            "published_at": "2026-12-07T16:00:00Z",
+            "note": "link trung gian; 'at least 40' tại Baidoa"
+          },
+          {
+            "publisher": "Qatar News Agency (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdW9kY21jUy1SVW5leExId1VkSkRoY3JFTXN5d29IVDlCcEROM0dFT1RTLVJUeWdJbTJrZVRDRWRwYXJwdl9maEZCXzVrV0loQ0ltVXdBSWhPUmFYUDIxTkpWV2toYllqSGljaUFEUEk1ZzJEWUZqRFFtT2o1c1R6cU95Q0RhS1hqRGhJUUh2NnBhUzI0dHpPTE5UVF9reG1saHdCX3FYZDM2N1VUeXNrcXBrd3NKZnU5NFJHX1VVWEc0RzZSVGpzUnlMM3F6bjVwYUhqSA?oc=5",
+            "published_at": "2026-12-07T15:00:00Z",
+            "note": "link trung gian; '100-plus Al-Shabaab operatives'"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-lebanon-protests",
+      "source_urls": [
+        "https://www.youtube.com/shorts/1_-sYzOKZf4",
+        "https://www.youtube.com/watch?v=LteNp3bt-n0"
+      ],
+      "original_source": "Al Jazeera (short 21:58Z + video 21:45Z 07/12) — diễn biến tiếp theo của cuộc biểu tình bắt đầu khoảng 5–6 ngày trước",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Al Jazeera (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFhKWjMwNkt6WHFDeWtQNjJpRTY3Mm01YmtFYjhKVGk3TU0tMEJlVHRvTG9RbzdkWGRheTVNZk1GMXFYazBfWGFENnpFMEM3YVdHYzZOY1dTczNtaEhOaFBhUmdrWmIySl9ZY3ltcDFTOWhpX1N6SGV2UkxHVVdsbG05UGxWT05xN2szdUdEY0ZWS2RuQ0NJRnZmV1o1UVp2VlNhRdIBqgFBVV95cUxQTVgweld5Q3ZraGJneUx4RkZLeTlTZy1kcHQwZ1AxUmhfNG92dU10R1FmdnVqWV9NQTR3RkpOdVdlS1R6d25YODc1RGJsa1hjNmRkRlpMZjlYazFZRUI4eXB5cG12WExRNEJ0ZkVkUVhyM0w2UVFMVzBSRnZsLWUwLUhoUTYydGtSbm5pSUxfWml0NGg4bklsb3ZFTVloMy0xLU13cVptdXA4QQ?oc=5",
+            "published_at": "2026-12-07T00:00:00Z",
+            "note": "link trung gian; lời kêu gọi bình tĩnh của Tổng thống Aoun"
+          },
+          {
+            "publisher": "AP News (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2pkQ2FkbXJlY1o4VW1mTVNpT2ZZU0JhN3NWM2U3NllmeTlZMS14SlZtdWFKYVhPbTVjZzBnSlUwTnNtTnlrVzVzN1l0R0pIb0luOFA0bWcyZnNyNXVtczl5dXgycXdXRl9hQnRQZFhxRmlsOE9ES3RIMTI2ZDBLcUpFYk53dnVzQW1VUDB0dC1iVEdXeFBScWFMNjZxNE9xTnBRY1plR04zMWZ0Y0E?oc=5",
+            "published_at": "2026-12-02T00:00:00Z",
+            "note": "link trung gian; một lính thiệt mạng"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-germany-china-trade",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=-Ma-dmuroeg"
+      ],
+      "original_source": "DW News (video 07/12 22:30Z) — phát ngôn của ngoại trưởng Đức",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeDY0YzJhN0N3VklPQ0NkUlRwa01OeGUzdUxGLURucGJEeXV6SmpacWtGZHdodTlrWHkycFJhZ3V3Q0I2TldTX0J5ZkZwb191OEMxVnZveEpPYl9Lajd5bTluQUtaTGljZldiYUhrM1JHY0h1SEpqX3FYSkJ3TVBDQ0ZXX2RLRnRzUUdjX1JxUXd6Mlh5czVyM01VdXFzUGJ4T0ZDQ25Ldw?oc=5",
+            "published_at": "2026-12-07T22:30:05Z",
+            "note": "link trung gian Google News"
+          },
+          {
+            "publisher": "Global Times",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oaWQweFlhVEFiU2FYWFBFZHA2RTVrNk9RcU1xbmhnbEh6YXk2MERzQVZZNVh3N2dtalJpNmRPZ2oxcnZBVnpXM2ctcHhQS3U5b1NlSHpCMV9PQjZndUgzSWdn?oc=5",
+            "published_at": "2026-12-07T22:00:00Z",
+            "note": "nguồn Trung Quốc; cùng sự kiện đối thoại, cách đóng khung khác"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-nvidia-huang",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=iWayyLWRMFE"
+      ],
+      "original_source": "Reuters (video 08/12 01:02Z) — phát ngôn của Phó Tổng thống Vance",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
+            "published_at": "2026-12-08T01:02:32Z",
+            "note": "link trung gian Google News"
+          },
+          {
+            "publisher": "ABC News (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk9YNDJpTnJLWEQ3dU8wWFRiczctaHdyeS00Z0hIZHh1V01qVUFoMDVkNkticmtxc3pSNnR4cGZha3FNdEREY1FudUtNY2dRNXBKQzdwdFI3eWlnUk81UDByMDJWMUVYc1Y3MVF2S2l0LXhBcDFGNkhWeTA1REJuN280QW1tUl9RQ3JxdUxLcExuVmtEZEtnNXZVLUFOUk1SakFxV1h3bVRiZ9IBrwFBVV95cUxPLWllaHlIQTZYYm5HU3pQM3VnSUFUamd3bURzR0JrMllBcl9GQ2lGd2pVWk0yMUVHVENvZlpubXluVUFpX0lPUTA4eVRMRlppa1RqbmExcFR0QVNyZDBPeFU3UzJZeVpqbDlSU0thNVlOMHVfMDZ1VXhId292ckpiMTlibFpoNGt6RTV2ZEN0RmJCOHNTQVJPd2lwX3BEOFdCZDJfaURKbFdHbkw5aFN3?oc=5",
+            "published_at": "2026-12-08T03:00:00Z",
+            "note": "link trung gian; nhắc đến 'alleged Chinese spy'"
+          },
+          {
+            "publisher": "Politico (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQblQxd091WGNVczh5V1VTTUJkbm5LRjlmQW05T2t0WkRFbmJ3dUJCVGtubnp2UzN4WldORlZlYzFYSDdsbzJjYUtTaFJxUElJR1hFUUhuZGdROTNXMmJRbWt1VHhlUlRmYlFtS1V6Y19IWVNqZy1UVDBKSG1Tbjk4LWRPNFM?oc=5",
+            "published_at": "2026-12-07T20:00:00Z",
+            "note": "link trung gian; Vance để ngỏ khả năng trao đổi với nghị sĩ"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-mexico-election-rules",
+      "source_urls": [
+        "https://www.youtube.com/shorts/NbpnBFITWb8"
+      ],
+      "original_source": "Al Jazeera (short 21:51Z 07/12) — một nguồn duy nhất ở thời điểm quét",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    }
+  ]
+}

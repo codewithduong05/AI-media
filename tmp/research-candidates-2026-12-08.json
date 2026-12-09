@@ -1,0 +1,500 @@
+[
+  {
+    "candidate_id": "C-01",
+    "event_title": "NASA công bố 7 ảnh đầu tiên từ kính Nancy Grace Roman tại AGU 07/12; cụm short lan lại 08/12",
+    "category": "Khoa học quốc tế / Công nghệ vũ trụ",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "NASA",
+        "country": "US",
+        "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope (RELEASE26-101)",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "published_at": "2026-12-07T20:37:09Z",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": true,
+        "source_type": "thông cáo chính thức; đã mở và đọc. Trang ghi 'Dec 07, 2026'; giờ 20:37Z lấy từ scan, không hiển thị trên trang.",
+        "note": "Xác nhận: 7 ảnh, công bố tại AGU Annual Meeting ở San Francisco; ảnh lớn nhất 'more than 10 billion pixels'; mosaic lõi Dải Ngân Hà 300 triệu sao/28 field; phóng Aug 30; science operations dự kiến 01/01/2027."
+      },
+      {
+        "publisher": "BBC News",
+        "country": "GB",
+        "title": "Nasa publishes first images of the Universe from new space telescope",
+        "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+        "published_at": "2026-12-07T20:47:19Z",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": false,
+        "source_type": "báo độc lập; đã mở và đọc. Trang ghi 'Published 7 December 2026'.",
+        "note": "Nguồn báo duy nhất đã mở trực tiếp. Cùng lấy một đợt công bố của NASA → không cộng thành nhiều nguồn gốc."
+      },
+      {
+        "publisher": "NASA Science",
+        "country": "US",
+        "title": "Roman's First Images",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+        "published_at": "2026-12-07T20:30:03Z",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": true,
+        "source_type": "trang nhiệm vụ chính thức; đã mở và đọc. Ghi 'Released December 2026', page last updated Dec 07, 2026.",
+        "note": "Xác nhận 7 ảnh, ảnh lớn nhất 10 gigapixel; dùng để đối chiếu số liệu với thông cáo và BBC."
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Al Jazeera (YouTube short)",
+        "country": "QA",
+        "title": "Short đăng lại ảnh Roman đầu tiên (SN20261208-YO-nasa-roman-images)",
+        "url": "https://www.youtube.com/shorts/2qY6nqEofrw",
+        "published_at": "2026-12-08T12:45:15Z",
+        "accessed_at": "2026-12-08T20:01:49+07:00",
+        "is_official": false,
+        "source_type": "video truyền lại thông cáo NASA; URL từ scan YouTube, chưa mở lại ở bước research",
+        "republished_from": "NASA AGU 07/12 announcement (one origin)"
+      },
+      {
+        "publisher": "Reuters (YouTube short)",
+        "country": "GB",
+        "title": "Short đăng lại ảnh Roman đầu tiên",
+        "url": "https://www.youtube.com/shorts/DVZ9Lo56oGo",
+        "published_at": "2026-12-08T10:10:00Z",
+        "accessed_at": "2026-12-08T20:01:49+07:00",
+        "is_official": false,
+        "source_type": "video truyền lại thông cáo NASA; URL từ scan YouTube, chưa mở lại ở bước research",
+        "republished_from": "NASA AGU 07/12 announcement (one origin)"
+      }
+    ],
+    "official_sources": [
+      {
+        "publisher": "NASA",
+        "country": "US",
+        "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope (RELEASE26-101)",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "published_at": "2026-12-07T20:37:09Z",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": true,
+        "source_type": "thông cáo chính thức (đã mở)"
+      },
+      {
+        "publisher": "NASA Science",
+        "country": "US",
+        "title": "Roman's First Images",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+        "published_at": "2026-12-07T20:30:03Z",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": true,
+        "source_type": "trang nhiệm vụ chính thức (đã mở)"
+      }
+    ],
+    "unresolved_questions": [
+      "Chỉ 1 nguồn báo độc lập (BBC) + thông cáo NASA. RSS gán MULTI_SOURCE_UNVERIFIED/independent_source_count=2 nhưng nguồn đối chiếu trùng BBC → thực tế 1 nguồn gốc; không cộng các short thành nhiều nguồn.",
+      "Phân biệt '7 ảnh công bố 07/12 tại AGU' với các short đăng lại 08/12 — không trình bày như tin vừa xảy ra trong ngày.",
+      "Số '300 triệu sao' chỉ đúng cho mosaic lõi Dải Ngân Hà (28 field); '10 gigapixel / hơn 10 tỷ pixel' chỉ cho ảnh lớn nhất — không gán cho mọi ảnh.",
+      "Ảnh NASA/STScI/Caltech-IPAC: chưa kiểm điều kiện sử dụng lại → KHÔNG copy vào video; dùng motion graphic tự dựng trên nền #0E1013.",
+      "Giờ công bố 20:37Z/20:30Z lấy từ scan; trang NASA chỉ ghi ngày 07/12 — khi kể dùng ngày, không khẳng định giờ nếu không trích được trên trang."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Khoảng cách tới Fornax A",
+        "versions": [
+          {"value": "khoảng 65 triệu năm ánh sáng", "source": "NASA News Release + NASA Science (đã mở)"},
+          {"value": "60 triệu năm ánh sáng", "source": "BBC News (đã mở)"}
+        ],
+        "handling": "Giữ cả hai. Nếu cần nêu, dùng 'khoảng 60–65 triệu năm ánh sáng' hoặc theo NASA (65 triệu); không tự chọn lặng lẽ."
+      },
+      {
+        "topic": "Thời gian chụp Orion Nebula",
+        "versions": [
+          {"value": "10 giờ (8 field)", "source": "NASA News Release + NASA Science (đã mở)"},
+          {"value": "11 giờ", "source": "BBC News (đã mở)"}
+        ],
+        "handling": "Giữ cả hai; ưu tiên số liệu NASA vì là đơn vị chụp, nhưng ghi chú BBC đưa 11 giờ."
+      },
+      {
+        "topic": "Thời gian chụp Large Magellanic Cloud core",
+        "versions": [
+          {"value": "khoảng 28 giờ, 2,5 TB, 10–15 triệu sao", "source": "NASA News Release + NASA Science (đã mở)"},
+          {"value": "khoảng 24 giờ", "source": "BBC News (đã mở)"}
+        ],
+        "handling": "Giữ cả hai; dùng mốc NASA khi kể và nêu BBC khác nếu đưa con số."
+      },
+      {
+        "topic": "Kích thước ảnh lớn nhất",
+        "versions": [
+          {"value": "more than 10 billion pixels", "source": "NASA News Release (đã mở)"},
+          {"value": "10 gigapixels", "source": "NASA Science (đã mở)"}
+        ],
+        "handling": "Không phải mâu thuẫn: 10 gigapixel = 10 tỷ pixel; NASA release dùng 'hơn', NASA Science làm tròn. Giữ đúng ngữ cảnh từng nguồn."
+      }
+    ],
+    "verification_status": "confirmed",
+    "editorial_angle": "Giải thích bằng đồ họa tự dựng: Roman nhìn vào đâu, vì sao ảnh mosaic lõi Dải Ngân Hà có ý nghĩa, và phân biệt ảnh công bố 07/12 với short lan lại 08/12. Không đọc lại bài báo.",
+    "recommended_style": "explainer",
+    "publication_status": "researching",
+    "safety_note": "GREEN (khoa học/giáo dục). Copyright Guard: ảnh NASA/STScI/Caltech-IPAC không copy khi chưa rõ license; ưu tiên motion graphic. Ticker tắt.",
+    "research_trace": "Đã mở trực tiếp: NASA news release, NASA Science first-images, BBC cq782zn2p104o. Đối chiếu scan: rss/candidates-2.json SN20261208-RS-NASA-TELESCOPE, youtube/candidates-3.json SN20261208-YO-nasa-roman-images, tiktok/candidates-2.json SN20261208-TT-nasa-roman-first-images."
+  },
+  {
+    "candidate_id": "C-02",
+    "event_title": "AfD lần đầu giữ chức Thủ hiến bang sau Thế chiến II: Ulrich Siegmund trúng cử với 44 phiếu ở Saxony-Anhalt",
+    "category": "Chính trị quốc tế / Châu Âu",
+    "priority_score": 5,
+    "original_sources": [
+      {
+        "publisher": "BBC News",
+        "country": "GB",
+        "title": "Far right takes power in German state for first time since World War Two",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+        "published_at": "2026-12-08T12:47:17Z",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": false,
+        "source_type": "báo độc lập; đã mở và đọc (trang hiển thị '8 December 2026, 00:18 GMT', updated 12 phút trước lúc truy cập)",
+        "note": "Xác nhận: Siegmund trúng cử với 44 phiếu, có 5 phiếu từ ngoài đảng; AfD thắng gần 44% trong bầu cử tháng 9, thiếu 3 ghế để đa số ở hội đồng 83 ghế; hơn 1.000 người biểu tình ở Magdeburg; BfV xếp AfD là cực đoan hữu tại bang này."
+      },
+      {
+        "publisher": "DW News (YouTube)",
+        "country": "DE",
+        "title": "Live bản tin AfD giành quyền ở Saxony-Anhalt (Q6uhZSfDDkc)",
+        "url": "https://www.youtube.com/watch?v=Q6uhZSfDDkc",
+        "published_at": "2026-12-08T12:20:25Z",
+        "accessed_at": "2026-12-08T20:01:49+07:00",
+        "is_official": false,
+        "source_type": "video hãng tin; URL từ scan YouTube, chưa mở lại ở bước research",
+        "note": "DW phát live lúc 09:38Z và 12:20Z theo trend evidence."
+      },
+      {
+        "publisher": "The Guardian (live blog)",
+        "country": "GB",
+        "title": "Saxony-Anhalt / AfD live blog (08/12)",
+        "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+        "published_at": "2026-12-08T13:03:23Z",
+        "accessed_at": "2026-12-08T20:56:00+07:00",
+        "is_official": false,
+        "source_type": "báo độc lập; mở bị HTTP 403 — chỉ lưu URL/tiêu đề/giờ từ scan, KHÔNG trích nội dung",
+        "note": "Không dùng làm bằng chứng trực tiếp; chỉ ghi nhận đây là phòng biên tập độc lập theo scan."
+      },
+      {
+        "publisher": "The New York Times",
+        "country": "US",
+        "title": "AfD Saxony-Anhalt far-right Germany (08/12)",
+        "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+        "published_at": "2026-12-08T12:41:13Z",
+        "accessed_at": "2026-12-08T20:56:00+07:00",
+        "is_official": false,
+        "source_type": "báo độc lập; mở bị HTTP 403 — chỉ lưu URL/tiêu đề/giờ từ scan, KHÔNG trích nội dung"
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "FRANCE 24 (YouTube)",
+        "country": "FR",
+        "title": "Video bản tin AfD ở Saxony-Anhalt (IDD0uQvwtOM)",
+        "url": "https://www.youtube.com/watch?v=IDD0uQvwtOM",
+        "published_at": "2026-12-08T11:04:00Z",
+        "accessed_at": "2026-12-08T20:01:49+07:00",
+        "is_official": false,
+        "source_type": "video hãng tin độc lập; URL từ scan, chưa mở lại ở bước research"
+      },
+      {
+        "publisher": "Reuters (Google News index)",
+        "country": "GB",
+        "title": "Reuters bản tin AfD/Saxony-Anhalt 08/12",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+        "published_at": "2026-12-08T12:20:47Z",
+        "accessed_at": "2026-12-08T20:01:49+07:00",
+        "is_official": false,
+        "source_type": "wire qua Google News aggregator — link trung gian, wire-derived, KHÔNG tính nguồn độc lập riêng",
+        "republished_from": "Reuters wire 08/12"
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Chưa mở kết quả chính thức của ủy ban bầu cử bang → không nêu tỷ lệ phiếu cụ thể; BBC ghi 'gần 44%' cho cuộc bầu cử tháng 9 và 3 ghế thiếu đa số trong hội đồng 83 ghế.",
+      "Phân biệt 'AfD thắng bầu cử tháng 9' với 'đã bầu/tuyên thệ Thủ hiến 08/12' (44 phiếu, 5 phiếu ngoài đảng); chưa có danh sách nội các đầy đủ → không nói 'đã lập chính phủ' quá mức.",
+      "Không đồng nhất AfD với Đảng Quốc xã/phát xít. Dùng 'cực hữu' và mốc 'lần đầu sau Thế chiến II'. BfV xếp AfD là cực đoan hữu tại bang — ghi rõ đây là đánh giá của cơ quan tình báo nội địa, AfD phản đối nhãn này.",
+      "Mốc giờ đăng BBC trên trang (00:18 GMT) khác với giờ scan (12:47Z) → không trích giờ chính xác trong video; dùng ngày 08/12.",
+      "Guardian live và NYT bị 403 khi mở; BBC là nguồn duy nhất đọc trực tiếp được — giữ nguyên trạng thái này trong hồ sơ."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Giờ xuất bản bài BBC",
+        "versions": [
+          {"value": "2026-12-08T12:47:17Z", "source": "scan YouTube trend evidence (corroborator official_sources)"},
+          {"value": "trang hiển thị '8 December 2026, 00:18 GMT'", "source": "BBC page khi mở 08/12"}
+        ],
+        "handling": "Giữ cả hai; không khẳng định giờ phát hành chính xác. Dùng 'ngày 08/12'."
+      },
+      {
+        "topic": "Cách gọi AfD",
+        "versions": [
+          {"value": "far-right / cực hữu; bị BfV xếp là cực đoan hữu tại Saxony-Anhalt", "source": "BBC News (đã mở)"},
+          {"value": "AfD từ chối nhãn cực hữu, gọi là smear campaign", "source": "BBC News (trích lập trường AfD, đã mở)"}
+        ],
+        "handling": "Giữ cả hai: dùng 'cực hữu' theo cách hãng tin và nếu nhắc xếp loại thì ghi là đánh giá của BfV, kèm phản hồi của AfD. Cấm viết 'AfD = phát xít/Quốc xã'."
+      }
+    ],
+    "verification_status": "confirmed",
+    "editorial_angle": "Giải thích cơ chế bầu cử bang, quyền của Thủ hiến và ý nghĩa với cán cân chính trị Đức/EU; dùng bản đồ/sơ đồ tự dựng. Không gộp với cụm Trump–Ukraine hay Zelensky–Phần Lan.",
+    "recommended_style": "explainer",
+    "publication_status": "researching",
+    "safety_note": "YELLOW — chính trị/controversial issues, có 'cực hữu' và mốc Thế chiến II. Marker báo chí ngay 5 giây đầu; cấm biểu tượng phát xít/quốc xã làm ảnh; subtitle trung thực; preview watermark REVIEW ONLY tới khi duyệt. Ticker tắt.",
+    "research_trace": "Đã mở trực tiếp: BBC cj5y177legd0o. Guardian live 403; NYT 403. Đối chiếu scan: youtube/candidates-3.json SN20261208-YO-afd-saxony-anhalt, daily-pack-2026-12-08.md mục chọn #2."
+  },
+  {
+    "candidate_id": "C-03",
+    "event_title": "Iran đề xuất mở lại eo Hormuz 'trong 2 ngày' nếu Mỹ đáp ứng 7 yêu cầu — tuyên bố một phía, chưa phải thỏa thuận",
+    "category": "Chính trị quốc tế / Trung Đông",
+    "priority_score": 5,
+    "original_sources": [
+      {
+        "publisher": "Al Jazeera English (YouTube)",
+        "country": "QA",
+        "title": "Video tuyên bố của Ngoại trưởng Iran Araghchi về eo Hormuz (U8Ce3UIX1zw)",
+        "url": "https://www.youtube.com/watch?v=U8Ce3UIX1zw",
+        "published_at": "2026-12-08T12:16:42Z",
+        "accessed_at": "2026-12-08T20:01:49+07:00",
+        "is_official": false,
+        "source_type": "video hãng tin; URL từ scan, chưa mở lại ở bước research"
+      },
+      {
+        "publisher": "The Economic Times",
+        "country": "IN",
+        "title": "Iran's Araghchi puts peace deal on the table, but Tehran it remains 'ready for war'",
+        "url": "https://economictimes.indiatimes.com/news/defence/irans-araghchi-puts-peace-deal-on-the-table-but-warns-it-remains-ready-for-war/articleshow/136546080.cms",
+        "published_at": "2026-12-08T02:50:00Z",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": false,
+        "source_type": "báo độc lập; đã mở và đọc (Last Updated Dec 08, 2026, 08:20 IST = 02:50Z)",
+        "note": "Bài ghi đề xuất mở lại Hormuz 'ngay lập tức nếu Washington thực hiện các bước cần thiết'; KHÔNG nêu rõ '7 điều kiện/2 ngày' trong thân bài. Dẫn IRGC nói 3 tàu trúng mìn, UKMTO nói 2 tàu trúng vật thể không rõ, và ghi không thể kiểm chứng độc lập."
+      },
+      {
+        "publisher": "Hindustan Times",
+        "country": "IN",
+        "title": "Iran reiterates offer to reopen Strait of Hormuz in 2 days if US meets 7 demands",
+        "url": "https://www.hindustantimes.com/world-news/iran-offers-to-reopen-strait-of-hormuz-in-2-days-if-us-meets-7-demands-101796621226730.html",
+        "published_at": "2026-12-07T06:04:32Z",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": false,
+        "source_type": "báo độc lập; đã mở và đọc (trang ghi 'Updated on: Dec 7, 2026, 14:17:13 IST' = 08:47Z)",
+        "note": "Ghi 7 yêu cầu phải thực hiện ngày thứ nhất, mở lại Hormuz ngày thứ hai; rút từ 7 ngày xuống 2 ngày là 'thiện chí'; dẫn Press TV; ghi rõ toàn văn đề xuất CHƯA được công bố."
+      }
+    ],
+    "corroborating_sources": [],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Đây là tuyên bố/đề xuất của Bộ trưởng Araghchi; Mỹ chưa xác nhận → dùng 'Iran nói/đề xuất', không viết như thỏa thuận hay cam kết.",
+      "Toàn văn đề xuất chưa được công bố (HT ghi rõ) → không liệt kê 7 điều kiện như một danh sách chốt.",
+      "Cáo buộc 3 tàu trúng mìn (IRGC) vs 2 tàu trúng vật thể không rõ (UKMTO) — ET ghi không kiểm chứng được; giữ cả hai, không tự chọn.",
+      "Phân biệt tuyên bố Iran với kết luận sơ bộ của CENTCOM trong sự kiện F-16 rơi gần Hormuz ở lượt scan trước."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Mốc mở lại eo Hormuz",
+        "versions": [
+          {"value": "7 yêu cầu ngày thứ nhất, mở lại ngày thứ hai (rút từ 7 ngày xuống 2 ngày)", "source": "Hindustan Times (đã mở, dẫn Press TV)"},
+          {"value": "mở lại ngay lập tức nếu Mỹ thực hiện các bước cần thiết; không nêu 7/2 ngày", "source": "The Economic Times (đã mở)"},
+          {"value": "video phát 08/12 12:16Z", "source": "Al Jazeera (scan)"}
+        ],
+        "handling": "Giữ cả ba phiên bản; không gộp thành một mốc duy nhất."
+      },
+      {
+        "topic": "Số tàu bị tấn công ở Hormuz",
+        "versions": [
+          {"value": "3 tàu dầu trúng mìn (theo IRGC)", "source": "The Economic Times (đã mở)"},
+          {"value": "2 tàu trúng vật thể không rõ (theo UKMTO)", "source": "The Economic Times (đã mở)"}
+        ],
+        "handling": "Giữ cả hai; ghi rõ ET nói không thể kiểm chứng độc lập."
+      },
+      {
+        "topic": "Giờ đăng bài Hindustan Times",
+        "versions": [
+          {"value": "2026-12-07T06:04:32Z", "source": "scan YouTube trend evidence"},
+          {"value": "Updated Dec 7, 2026, 14:17:13 IST (= 08:47:13Z)", "source": "trang HT khi mở"}
+        ],
+        "handling": "Giữ cả hai; dùng ngày 07/12, không trích giờ chính xác."
+      }
+    ],
+    "verification_status": "attributed_claim",
+    "editorial_angle": "Giải thích vì sao eo Hormuz là nút thắt dầu khí toàn cầu và cách đọc một 'đề xuất mở lại kèm điều kiện' trong đối đầu Mỹ–Iran; dùng bản đồ tự dựng.",
+    "recommended_style": "explainer",
+    "publication_status": "on_hold",
+    "safety_note": "YELLOW — ngữ cảnh chiến tranh/đối đầu; kiểm cả hình ảnh lẫn thuyết minh. Chưa đủ để đưa vào bản tin; chờ đối chiếu thêm.",
+    "research_trace": "Đã mở trực tiếp: Economic Times (articleshow/136546080), Hindustan Times (101796621226730). Đối chiếu scan: youtube/candidates-3.json SN20261208-YO-hormuz-iran-conditions."
+  },
+  {
+    "candidate_id": "C-04",
+    "event_title": "Ảnh/video/âm thanh do AI tạo phải gắn nhãn; cảnh báo giả giọng nói lừa đảo mượn tiền qua Zalo",
+    "category": "Chính sách trong nước / Công nghệ",
+    "priority_score": 5,
+    "original_sources": [
+      {
+        "publisher": "Thanh Niên (qua Google News RSS)",
+        "country": "VN",
+        "title": "Ảnh, video, âm thanh do AI tạo ra phải đánh dấu, gắn nhãn",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXFDSzRmVTZhbFIwVVBxWE16dllRRjdhRHlIWnFfR1BqaklXVXFyRGduRmo2cGNJRFQtaFJfS3NKUlBWX29UYUVwc2tIM3FNWDIxMkpxUlRiRjRkVzMxZXFBclg4ZVJPSUtJS19hM28wS0pwcE9FdzNsb1dJekdSZ0pWVm9lRGxGOUZVXy1ya2pPRGI1QkdBUHcteHlfSXJOZlZhdFpn?oc=5",
+        "published_at": "2026-12-07T14:55:00Z",
+        "accessed_at": "2026-12-08T21:00:00+07:00",
+        "is_official": false,
+        "source_type": "google news rss (aggregator) — link trung gian; thử mở nhưng không trích được nội dung bài gốc",
+        "note": "Chỉ có tiêu đề và giờ từ scan; chưa có văn bản quy định."
+      },
+      {
+        "publisher": "Thư Viện Pháp Luật (TikTok)",
+        "country": "VN",
+        "title": "Cảnh báo: giả mạo giọng nói, lừa đảo mượn tiền qua Zalo!",
+        "url": "https://www.tiktok.com/@thuvienphapluat.vn/video/7655288249010752769",
+        "published_at": "",
+        "accessed_at": "2026-12-08T21:00:00+07:00",
+        "is_official": false,
+        "source_type": "video mạng xã hội; scan không đọc được ngày đăng/lượt xem — KHÔNG dùng làm bằng chứng"
+      }
+    ],
+    "corroborating_sources": [],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Quy định gắn nhãn nằm ở văn bản nào, hiệu lực từ ngày nào? Chưa có văn bản chính thức được mở.",
+      "Có trường hợp lừa đảo giả giọng nói qua Zalo được cơ quan chức năng xác nhận gần đây không?",
+      "Video TikTok đăng ngày nào, có phải nội dung cũ được đẩy lại?",
+      "Ưu tiên cho ngày kế tiếp sau /verify-candidate; không tự đưa vào kịch bản khi chưa có văn bản/mốc hiệu lực."
+    ],
+    "factual_conflicts": [],
+    "verification_status": "unverified",
+    "editorial_angle": "Giải thích voice-clone hoạt động ra sao, cách tạo mã từ gia đình, và quy định gắn nhãn nội dung AI áp dụng thế nào với tin nhắn giả giọng người thân; dùng motion graphic, KHÔNG dùng giọng AI giả lập.",
+    "recommended_style": "explainer",
+    "publication_status": "on_hold",
+    "safety_note": "Scam/voice-clone liên quan người thân → cần thận trọng; không dựng lại giọng thật, không dùng clip mạng xã hội làm bằng chứng.",
+    "research_trace": "Thử mở 2 link Google News (C-04/C-05) nhưng không trích được nội dung; dùng dữ liệu scan tiktok/candidates-2.json SN20261208-TT-ai-gan-nhan-voice-clone."
+  },
+  {
+    "candidate_id": "C-05",
+    "event_title": "Giá USD tại ngân hàng giảm sau các đợt hoán đổi ngoại tệ (Tuổi Trẻ 07/12)",
+    "category": "Kinh tế trong nước",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "Báo Tuổi Trẻ (qua Google News RSS)",
+        "country": "VN",
+        "title": "Giá USD tại ngân hàng liên tục đi xuống sau các đợt hoán đổi ngoại tệ",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeXRCVXdMb2NOaWR0X3huWk5HOUpVRXBxeDJRVkdYTm4wT0JDLUJvdkdMeXN5dVJDQnRGbW9JM3gwZkNrd0dZZEtpTVZ1NzhFejJrcmhIcC1wdUFoTGpDTDlFeG91b2kxMlRPNDNFX1ZJNGlFREpQRlNKaWZCTHdIY2hnVHhLc3dkVzlTRUQwY2Fnc1o0UWY4WC1vUC1wTWpsUTE0amxJcmhUUFk?oc=5",
+        "published_at": "2026-12-07T16:44:00Z",
+        "accessed_at": "2026-12-08T21:00:00+07:00",
+        "is_official": false,
+        "source_type": "google news rss (aggregator) — link trung gian; thử mở nhưng không trích được nội dung bài gốc"
+      }
+    ],
+    "corroborating_sources": [],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Cần số liệu tỷ giá từ Ngân hàng Nhà nước hoặc bảng giá chính thức của ngân hàng để kiểm chứng chiều giảm.",
+      "Phân biệt giá mua/bán niêm yết với tỷ giá thực tế giao dịch.",
+      "Chưa có bảng/snapshot verified → không bật ticker tỷ giá."
+    ],
+    "factual_conflicts": [],
+    "verification_status": "attributed_claim",
+    "editorial_angle": "Giải thích hoán đổi ngoại tệ ảnh hưởng thế nào tới giá USD và ví người dân; biểu đồ diễn biến tỷ giá tự dựng chỉ khi có số liệu chính thức.",
+    "recommended_style": "data",
+    "publication_status": "on_hold",
+    "safety_note": "Tài chính: không đưa con số khi chưa có nguồn chính thức; không khuyến nghị mua/bán.",
+    "research_trace": "Thử mở Google News link nhưng không trích được nội dung; dùng dữ liệu scan rss/candidates-2.json SN20261208-RS-USD-GIAM."
+  },
+  {
+    "candidate_id": "C-06",
+    "event_title": "Trump dọa rút viện trợ và quân Mỹ khỏi châu Âu nếu Quốc hội không tránh shutdown",
+    "category": "Chính trị quốc tế / Hoa Kỳ",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "The Guardian",
+        "country": "GB",
+        "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn't avert shutdown",
+        "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
+        "published_at": "2026-12-07T21:01:51Z",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": false,
+        "source_type": "báo độc lập; đã mở và đọc (Mon 7 Dec 2026 21.01 GMT, last modified Tue 8 Dec 04.46 GMT)",
+        "note": "Trích trực tiếp Truth Social của Trump: dọa điều quân từ châu Á/ châu Âu (gồm Ukraine và NATO)/châu Phi và ngừng viện trợ. Guardian dẫn Reuters về bản thảo memo của Hegseth, memo do WSJ đưa tin đầu tiên — ba mắt xích này KHÔNG tính là ba nguồn độc lập."
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Hindustan Times",
+        "country": "IN",
+        "title": "Pete Hegseth drafts order to halt Ukraine aid, pull troops from Europe amid Trump's threats in event of government shutdown",
+        "url": "https://www.hindustantimes.com/world-news/us-news/pete-hegseth-drafts-order-to-halt-ukraine-aid-pull-troops-from-europe-amid-donald-trumps-threats-in-event-of-government-shutdown-report-101796697682032.html",
+        "published_at": "",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": false,
+        "source_type": "báo độc lập; phát hiện qua liên kết trong bài HT đã mở, CHƯA mở bài này",
+        "note": "Chỉ ghi nhận có phòng biên tập thứ hai đưa tin cùng cụm; chưa dùng làm bằng chứng."
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Cần 2+ nguồn độc lập đã mở để xác nhận phát ngôn và bối cảnh ngân sách. RSS scan thấy bài Guardian ở 3/5 nhóm nhưng cùng một bài → 1 nguồn gốc.",
+      "Phân biệt lời dọa/rút với quyết định đã rút; memo của Hegseth là bản thảo chưa ký và chưa được công bố chính thức.",
+      "Shutdown chưa xảy ra — nguồn ngân sách hiện hết hạn 11/12; không viết như đã shutdown.",
+      "Cùng cụm với Zelensky–Phần Lan (SN20261208-YO-zelensky-finland) → không gộp thành một tin."
+    ],
+    "factual_conflicts": [],
+    "verification_status": "attributed_claim",
+    "editorial_angle": "Giải thích cơ chế shutdown và liên hệ với viện trợ Ukraine; sơ đồ tiến trình ngân sách. Chỉ sản xuất khi có thêm nguồn độc lập.",
+    "recommended_style": "explainer",
+    "publication_status": "on_hold",
+    "safety_note": "YELLOW — ngữ cảnh chiến tranh; kiểm cả hình ảnh lẫn lời thuyết minh.",
+    "research_trace": "Đã mở trực tiếp: Guardian article. Đối chiếu scan: rss/candidates-2.json SN20261208-RS-TRUMP-UKRAINE-SHUTDOWN."
+  },
+  {
+    "candidate_id": "C-07",
+    "event_title": "TechCrunch: thỏa thuận 'không công bố' Nvidia–Bắc Kinh giúp lab AI Trung Quốc (DeepSeek) bắt kịp",
+    "category": "Công nghệ quốc tế / AI",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "TechCrunch",
+        "country": "US",
+        "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+        "published_at": "2026-12-07T21:23:35Z",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": false,
+        "source_type": "báo công nghệ; đã mở và đọc (1:23 PM PST Dec 7, 2026 = 21:23Z)",
+        "note": "Nội dung: Jensen Huang gọi đây là 'non-public agreement'; điều khoản từ thương vụ Mellanox 6,9 tỷ USD (2019) giữ công nghệ ngoài Mỹ; DeepSeek V3 (2024) dùng chip H800 + InfiniBand; CBS đưa tin đầu tiên về liên hệ Mellanox–DeepSeek; Nvidia chưa phản hồi yêu cầu bình luận của TechCrunch."
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Reuters",
+        "country": "GB",
+        "title": "Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal (03/12)",
+        "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/",
+        "published_at": "2026-12-03T00:00:00Z",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": false,
+        "source_type": "báo độc lập; phát hiệnqua liên kết trong bài TechCrunch, CHƯA mở bài này"
+      },
+      {
+        "publisher": "CBS News",
+        "country": "US",
+        "title": "Nvidia secret agreement China / Jensen Huang",
+        "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+        "published_at": "",
+        "accessed_at": "2026-12-08T20:55:00+07:00",
+        "is_official": false,
+        "source_type": "báo độc lập; phát hiện qua liên kết trong bài TechCrunch, CHƯA mở bài này"
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Cần phản hồi từ Nvidia hoặc văn bản/quyết định của cơ quan quản lý; không nâng cáo buộc/tìm hiểu của báo thành sự kiện đã xác nhận.",
+      "Phân biệt 'non-public agreement' (lời Huang theo TechCrunch) với cách gọi 'thỏa thuận bí mật' dễ suy diễn.",
+      "Chi phí huấn luyện 'dưới 6 triệu USD' là tuyên bố của DeepSeek, không phải kiểm chứng độc lập; không dùng benchmark làm bằng chứng.",
+      "Chưa có xác nhận độc lập đã mở cho các liên kết Reuters/CBS."
+    ],
+    "factual_conflicts": [],
+    "verification_status": "unverified",
+    "editorial_angle": "Giải thích chuỗi kiểm soát xuất khẩu chip, vì sao thỏa thuận với cơ quan quản lý lại ảnh hưởng tới tốc độ AI; sơ đồ quan hệ Nvidia–Bắc Kinh–lab AI. Chưa sản xuất khi chưa xác nhận.",
+    "recommended_style": "explainer",
+    "publication_status": "on_hold",
+    "safety_note": "Tin AI: phân biệt marketing/benchmark/nghiên cứu/kiểm chứng độc lập; không suy diễn.",
+    "research_trace": "Đã mở trực tiếp: TechCrunch article. Đối chiếu scan: rss/candidates-2.json SN20261208-RS-NVIDIA-BEIJING-DEAL."
+  }
+]

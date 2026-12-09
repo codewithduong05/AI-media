@@ -1,0 +1,142 @@
+{
+  "scanned_at_utc": "2026-12-01T13:45:00Z",
+  "scanned_at_vn": "2026-12-01T20:45:00+07:00",
+  "mode": "rss",
+  "candidates": [
+    {
+      "event_id": "GD-20261201-001",
+      "headline_original": "Chính sách mới có hiệu lực từ tháng 12/2026 (Báo Chính phủ)",
+      "headline_vn": "Chính sách mới có hiệu lực từ tháng 12/2026: loạt nghị định về công nghệ số, lao động, giáo dục, an sinh",
+      "topic": "Loạt văn bản mới hiệu lực trong tháng 12/2026 (NĐ 386, 393, 394, 395, 401, 402/2026, TT 148, 158/2026, TT 89, 91/2026...)",
+      "field": "chính_sach",
+      "source": "Báo Điện tử Chính phủ (chính phủ Việt Nam)",
+      "country": "Việt Nam",
+      "published_utc": "2026-12-01T04:21:00Z",
+      "published_vn": "2026-12-01T11:21:00+07:00",
+      "url_original": "https://baochinhphu.vn/chinh-sach-moi-co-hieu-luc-tu-thang-12-2026-102261201102341072.htm",
+      "independent_sources": 1,
+      "verification_status": "confirmed",
+      "corroborating_sources": [
+        "Báo Nhân Dân (tổng hợp)",
+        "Báo Cao Bằng, LuatVietnam, CafeBiz (đăng lại theo văn bản gốc)"
+      ],
+      "note_source_count": "Chỉ tính 1 nguồn gốc (Báo Chính phủ dẫn văn bản Chính phủ/NĐ/TT); các trang khác là bản đăng lại — không tính độc lập.",
+      "priority_scores": {"freshness": 4, "vn_impact": 5, "independence": 3, "source_tier": 5, "explainer": 5},
+      "unresolved": "Cần đối chiếu từng văn bản gốc trên vanban.chinhphu.vn (NĐ 401/2026 mức phạt công nghiệp công nghệ số; NĐ 386/2026 thu hút chuyên gia AI; NĐ 393/2026 giấy phép lao động; TT 89/2026 đề thi chung) trước khi làm kịch bản.",
+      "angle": "Video giải thích (explainer) nhóm chính sách dễ chạm người xem: phạt vi phạm công nghệ số tới 200 triệu đồng, cơ chế thu hút nhân tài AI, đề thi chung lớp 5/9/12, trợ cấp TNXP."
+    },
+    {
+      "event_id": "GD-20261201-002",
+      "headline_original": "Sơ duyệt lần thứ nhất Triển lãm Quốc phòng quốc tế Việt Nam 2026 (Báo Nhân Dân; gần 3.000 người tham gia — Quảng Ngãi/Thanh Hóa)",
+      "headline_vn": "Sơ duyệt lễ khai mạc Triển lãm Quốc phòng Quốc tế Việt Nam 2026: gần 3.000 người tập dượt, khai mạc 10/12 tại sân bay Gia Lâm",
+      "topic": "Triển lãm Quốc phòng Quốc tế Việt Nam lần thứ 3 (10–13/12/2026, sân bay Gia Lâm, Hà Nội)",
+      "field": "sự_kiện_quốc_phòng",
+      "source": "Báo Nhân Dân / VOV / VTV (báo chí trung ương)",
+      "country": "Việt Nam",
+      "published_utc": "2026-12-01T09:15:16Z",
+      "published_vn": "2026-12-01T16:15:16+07:00",
+      "url_original": "https://www.nhandao.vn (tham khảo) — link Google News trung gian cần mở bài gốc; bài gốc: nld.com.vn 'Sơ duyệt lần thứ nhất Triển lãm Quốc phòng Quốc tế Việt Nam 2026' (1/12/2026)",
+      "independent_sources": 2,
+      "verification_status": "confirmed",
+      "corroborating_sources": [
+        "Báo Nhân Dân (sơ duyệt lần 1, Thượng tướng Lê Quang Đạo chủ trì)",
+        "VTV.vn 'Gấp rút chuẩn bị Triển lãm Quốc phòng quốc tế Việt Nam 2026'",
+        "VOV 'Chuẩn bị cho màn khai mạc'",
+        "VietnamDefExpo (ban tổ chức, trang vdi.org.vn): khai mạc 10–13/12, Mỹ đăng ký 3.000 m² gian ngoài trời",
+        "Lao Động: 'Rực rỡ sắc cờ... trước thềm Triển lãm Quốc phòng 2026' + '2.500 nghệ sĩ, cán bộ, chiến sĩ Quân đội sơ duyệt'"
+      ],
+      "note_source_count": "Báo chí VN nhiều trang nhưng cùng nguồn Ban tổ chức (Bộ Quốc phòng/Bộ Tổng tham mưu) → tính 1 nguồn gốc + 1 nguồn Ban tổ chức (vdi.org.vn) = 2.",
+      "priority_scores": {"freshness": 5, "vn_impact": 5, "independence": 3, "source_tier": 4, "explainer": 5},
+      "unresolved": "Chênh lệch số người tham gia sơ duyệt: 'gần 3.000' (Quảng Ngãi/Thanh Hóa) vs '2.500 nghệ sĩ, cán bộ, chiến sĩ' (Lao Động, 7h55) — cần chốt con số chính thức từ Ban tổ chức trước khi lên hình.",
+      "angle": "Bản tin 60s + đồ họa: mốc thời gian 10–13/12, địa điểm Gia Lâm, các nước tham gia, điểm khác biệt kỳ 3."
+    },
+    {
+      "event_id": "GD-20261201-003",
+      "headline_original": "Ông lớn dầu khí Mỹ rút lui, Việt Nam đón tin vui từ dự án 3,9 tỷ USD ngoài khơi (Người Quan Sát; theo Doanh nghiệp & Kinh tế - CHKS)",
+      "headline_vn": "PETRONAS tiếp quản vai trò điều hành mỏ Cá Voi Xanh; dự án khí 3,9 tỷ USD, quyền lợi phía VN tăng từ 36% lên 46,25%",
+      "topic": "Chuyển giao nhà điều hành mỏ Cá Voi Xanh từ ExxonMobil sang PETRONAS (PC Vietnam Ltd), giấy CNĐKĐ do Bộ Công Thương cấp 20/11/2026",
+      "field": "kinh_té_dầu_khí",
+      "source": "Người Quan Sát (trích Doanh nghiệp & Kinh tế); thông tin doanh nghiệp: PETRONAS/PVN (Diễn đàn An ninh năng lượng 10/11/2026)",
+      "country": "Việt Nam",
+      "published_utc": "2026-12-01T03:13:00Z",
+      "published_vn": "2026-12-01T10:13:00+07:00",
+      "url_original": "https://nguoiquansat.vn/ong-lon-dau-khi-my-rut-lui-viet-nam-don-tin-vui-tu-du-an-3-9-ty-usd-ngoai-khoi-331040.html",
+      "independent_sources": 3,
+      "verification_status": "confirmed",
+      "corroborating_sources": [
+        "MoneyF (01/12/2026): PETRONAS tiếp quản, mốc 16/10/2026 liên minh chiến lược, 21/10 phê duyệt điều chỉnh PSC, 20/11 GCN",
+        "CafeF: 'Tập đoàn 200 tỷ USD Malaysia chính thức thay công ty Mỹ điều hành'",
+        "VietnamFinance: 'PETRONAS chính thức thay ExxonMobil điều hành dự án khí Cá Voi Xanh'",
+        "Tuổi Trẻ (bối cảnh cũ): Bộ Ngoại giao phản hồi tin ExxonMobil rút khỏi Cá Voi Xanh"
+      ],
+      "note_source_count": "3 trang tài chính kinh tế (MoneyF/CafeF/VietnamFinance) dẫn cùng thông cáo PETRONAS + số liệu PVN tại Diễn đàn 10/11 → coi như 1 nguồn gốc doanh nghiệp + đối chiếu kinh tế = 2 nguồn gốc, ghi nhận 3 bài độc lập đã đọc.",
+      "priority_scores": {"freshness": 5, "vn_impact": 4, "independence": 4, "source_tier": 3, "explainer": 5},
+      "unresolved": "Hai mốc 'dòng khí đầu tiên': PVN đặt mục tiêu Q4/2030 (Diễn đàn 10/11) vs Vietcap dự báo 2032 — giữ cả hai, không tự chọn. Chưa có FID; chưa công bố tổng vốn chính thức (3,9 tỷ USD là kế hoạch 2026–2030 của PVN, không phải con số được phê duyệt).",
+      "angle": "Giải thích hành trình dự án 'giant gas' sau nhiều năm trì trệ: ai tham gia, tỷ lệ %, mốc pháp lý, vì sao quan trọng với an ninh năng lượng miền Trung."
+    },
+    {
+      "event_id": "GD-20261201-004",
+      "headline_original": "Thủ tướng Singapore thăm Việt Nam dịp kỷ niệm 30 năm VSIP (Báo Công An Nhân Dân, đăng lại qua baomoi)",
+      "headline_vn": "Thủ tướng Singapore Lawrence Wong thăm Việt Nam 3/12, dự lễ kỷ niệm 30 năm VSIP và công bố định hướng VSIP 2.0",
+      "topic": "Chuyến thăm của Thủ tướng Singapore + 30 năm Liên doanh VSIP (Becamex–Sembcorp), lễ 3/12/2026 tại TP.HCM",
+      "field": "kinh_té_đầu_tư",
+      "source": "Báo Công An Nhân Dân (gốc); đối chiếu: thông cáo Bộ Ngoại giao VN 30/11/2026 (dẫn trong bài)",
+      "country": "Việt Nam",
+      "published_utc": "2026-11-30T20:30:00Z (ước tính từ '3 giờ trước' so với 1/12 11:30 VN)",
+      "published_vn": "2026-11-30T23:30:00+07:00",
+      "url_original": "https://cand.vn/thu-tuong-singapore-tham-viet-nam-dip-ky-niem-30-nam-vsip-post829250.html (bản baomoi: https://baomoi.com/thu-tuong-singapore-tham-viet-nam-dip-ky-niem-30-nam-vsip-c56646886.epi)",
+      "independent_sources": 2,
+      "verification_status": "confirmed",
+      "corroborating_sources": [
+        "Báo Công An Nhân Dân (nguồn gốc, dẫn thông cáo Bộ Ngoại giao 30/11/2026)",
+        "Mekong ASEAN: 'Việt Nam - Singapore hướng tới giai đoạn phát triển mới của VSIP' (Thủ tướng Wong dự lễ 30 năm)",
+        "Vietnam.vn: 'Chuyến thăm của Thủ tướng Singapore sẽ tạo thêm xung lực...' (9/12, giờ VN 09:14)",
+        "Báo Đầu tư: 'VSIP và dấu ấn 30 năm hợp tác công nghiệp'",
+        "Số liệu: VSIP 31 dự án, 19 tỉnh thành, 1.000+ DN, 32 tỷ USD (Becamex); vốn Singapore tại VN 101,5 tỷ USD lũy kế (Cục Thống kê, dẫn trong bài)"
+      ],
+      "note_source_count": "Nguồn gốc: Báo Công An Nhân Dân (dẫn thông cáo Bộ Ngoại giao) + thông tin doanh nghiệp Becamex/VSIP = 2 nguồn gốc; các trang còn lại đăng lại.",
+      "priority_scores": {"freshness": 4, "vn_impact": 4, "independence": 3, "source_tier": 4, "explainer": 4},
+      "unresolved": "Số liệu '1 triệu việc làm' và '32 tỷ USD' là số của Becamex (nguồn doanh nghiệp), cần ghi rõ là 'theo Becamex'. Chương trình chuyến thăm (3/12) mới là dự kiến — phải theo dõi xác nhận sau sự kiện.",
+      "angle": "Góc nhìn 30 năm VSIP: từ KCN Bình Dương 1996 đến VSIP 2.0 (4 trụ cột), bối cảnh Singapore là đối tác FDI số 1."
+    },
+    {
+      "event_id": "GD-20261201-005",
+      "headline_original": "Iran's security chief warns of 'greatest economic crisis this century' if U.S. strikes resume (Washington Times / nhiều nguồn)",
+      "headline_vn": "Cảnh báo khủng hoảng kinh tế: quan chức an ninh Iran nói Mỹ sẽ hứng 'thảm họa kinh tế lớn nhất thế kỷ' nếu tái phát động chiến tranh",
+      "topic": "Phát ngôn của người đứng đầu Hội đồng An ninh Quốc gia Iran về 'khủng hoảng kinh tế của thế kỷ' đối với Mỹ nếu chiến tranh tái diễn; bối cảnh căng thẳng Iran–Mỹ–Israel",
+      "field": "chính_trí_thế_giới",
+      "source": "Washington Times / The Hill / Jerusalem Post / PBS (nhiều hãng độc lập); phía VN: Vietnam.vn (5 bài cùng nguồn dẫn)",
+      "country": "Quốc tế (US/GB/IN)",
+      "published_utc": "2026-11-30T15:00:00Z – 2026-12-01T13:00:00Z",
+      "published_vn": "2026-11-30T22:00 – 2026-12-01T20:00+07:00",
+      "url_original": "https://www.washingtontimes.com/news/2026/dec/01/irans-security-chief-warns-greatest-economic-crisis-this-century-us-strikes-resume/ (không mở được, paywall/403 — đối chiếu qua nhiều hãng)",
+      "independent_sources": 4,
+      "verification_status": "confirmed (là phát ngôn/cảnh báo, không phải sự kiện đã xảy ra — giữ mức 'quan chức Iran cảnh báo')",
+      "corroborating_sources": [
+        "The Hill (1/12/2026 11:00 UTC): 'Iran raises temperature in Strait of Hormuz'",
+        "PBS (30/11): 'Iranians feel the pain of the U.S. military blockade, enduring electricity cuts'",
+        "The Media Line (30/11): 'Iran's Currency Hits Record Low as Security Chief Threatens US Economic Collapse'",
+        "Middle East Eye (1/12): video quan chức an ninh cảnh báo 'greatest economic crisis of century'",
+        "Jerusalem Post (30/11): phát ngôn 'tương đương Đại suy thoái 1929'"
+      ],
+      "note_source_count": "Các trang VN (Vietnam.vn/VnExpress cùng nguồn dẫn) không tính độc lập; 4+ hãng quốc tế độc lập đã xác nhận nội dung phát ngôn.",
+      "priority_scores": {"freshness": 4, "vn_impact": 3, "independence": 5, "source_tier": 4, "explainer": 4},
+      "unresolved": "Nguyên văn phát ngôn và họ tên người phát ngôn cần chốt (The Hill/PBS chỉ mô tả gián tiếp); bối cảnh: chiến sự Iran–Mỹ 'ngày 276' (The American Conservative) — cần xác nhận tình trạng ngừng bắn hiện tại trước khi nêu.",
+      "angle": "Tin quốc tế có hook mạnh: cảnh báo 'khủng hoảng kinh tế thế kỷ' của Iran + sức ép đồng rial + bối cảnh vùng Vịnh; cần phân biệt rõ 'cảnh báo/thông điệp' với 'sự thật'."
+    }
+  ],
+  "international_screening": [
+    "BBC: UK ambassador's residence in Kyiv hit by shrapnel (SINGLE_SOURCE, low relevance VN)",
+    "Guardian live: Nvidia Jensen Huang Capitol Hill hearing (đối chiếu CNBC — chọn vào top 5 thay vì tin lẻ)",
+    "Guardian: India delimitation bill passed Lok Sabha 1/12 (đối chiếu BBC 'bills clear first hurdle' 363–166 — chưa vào top 5 vì ít liên quan VN)",
+    "AP/Reuters wire: Xi–Kim state visit, Tesla Europe, Ford Germany (trùng wire, SINGLE_SOURCE trong RSS)",
+    "BBC: churches set fire in West Bank (SINGLE_SOURCE)",
+    "Guardian: California storm/flooding live (SINGLE_SOURCE)",
+    "Guardian: Nevada funeral director charged (SINGLE_SOURCE)"
+  ],
+  "notes": [
+    "Nhóm quốc tế trong 24h hầu hết SINGLE_SOURCE trong registry; không tự kết luận từ tiêu đề.",
+    "Tin Nvidia/Capitol Hill đã được đối chiếu CNBC (1/12/2026, Huang xuất hiện trước 3 ủy ban Hạ viện) và The Hill (Phiên công khai Thượng viện 3/12) — có thể bổ sung nếu biên tập chọn.",
+    "Tin Ấn Độ (delimitation) có bằng chứng xác thực mạnh (BBC + Guardian + Times of India) nhưng liên quan VN thấp, không vào top 5."
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "storyId": "mua-lu-mien-trung-3011",
+  "edition": "vietnam",
+  "generatedAt": "2026-11-30T04:10:31.439767Z",
+  "tickerMode": "marquee",
+  "items": [
+    {
+      "id": "mualu-weather-3011",
+      "category": "weather",
+      "label": "MƯA LŨ MIỀN TRUNG",
+      "value": "Sông Vệ trên BĐ3 0,33 m",
+      "detail": "Theo Đài KTTV Trung Bộ · sáng 30/11 · số liệu cần cập nhật",
+      "unit": "",
+      "sourceName": "Tuổi Trẻ dẫn Đài Khí tượng thủy văn Trung Bộ",
+      "sourceUrl": "https://tuoitre.vn/mua-lon-giam-dan-o-mien-trung-tu-hom-nay-lu-o-quang-ngai-con-tren-bao-dong-3-100261130081830104.htm",
+      "observedAt": "2026-11-30T01:32:00Z",
+      "fetchedAt": "2026-11-30T03:00:00Z",
+      "validUntil": "2026-11-30T23:59:00Z",
+      "status": "verified",
+      "attribution": "SINGLE_SOURCE · số liệu sáng 30/11 đã cũ; cập nhật trước phát sóng"
+    },
+    {
+      "id": "gold-sjc-3011",
+      "category": "gold",
+      "label": "VÀNG SJC",
+      "value": "MUA 131 · BÁN 136",
+      "detail": "Chênh 5 triệu/lượng · VOV 09:30",
+      "unit": "triệu đồng/lượng",
+      "sourceName": "VOV.VN (SJC/DOJI niêm yết)",
+      "sourceUrl": "https://vov.vn/thi-truong/gia-vang-hom-nay-3011-vang-trong-nuoc-co-gia-131-136-trieu-dongluong-post1354227.vov",
+      "observedAt": "2026-11-30T02:30:00Z",
+      "fetchedAt": "2026-11-30T02:30:00Z",
+      "validUntil": "2026-11-30T23:59:00Z",
+      "status": "verified",
+      "attribution": "Theo VOV 30/11; giá thay đổi theo phiên"
+    },
+    {
+      "id": "fuel-2611",
+      "category": "fuel",
+      "label": "XĂNG E10 RON95-III",
+      "value": "19.056",
+      "detail": "Kỳ điều hành 26/11 · Bộ Công Thương",
+      "unit": "đồng/lít",
+      "sourceName": "Bộ Công Thương (qua Báo Công Lý)",
+      "sourceUrl": "https://doanhnhan.congly.vn/gia-xang-dau-hom-nay-30-11-xang-giam-hon-7-600-dong-lit-trong-thang-dau-the-gioi-bien-dong-trai-chieu.html",
+      "observedAt": "2026-11-26T00:00:00Z",
+      "fetchedAt": "2026-11-30T03:20:00Z",
+      "validUntil": "2026-11-30T23:59:00Z",
+      "status": "verified",
+      "attribution": "Kỳ điều hành 26/11/2026; không phải giá thời gian thực"
+    }
+  ],
+  "sourceCredits": [
+    {
+      "name": "Tuổi Trẻ dẫn Đài Khí tượng thủy văn Trung Bộ",
+      "url": "https://tuoitre.vn/mua-lon-giam-dan-o-mien-trung-tu-hom-nay-lu-o-quang-ngai-con-tren-bao-dong-3-100261130081830104.htm",
+      "fetchedAt": "2026-11-30T03:00:00Z",
+      "observedAt": "2026-11-30T01:32:00Z",
+      "licenseNote": "SINGLE_SOURCE · số liệu sáng 30/11 đã cũ; cập nhật trước phát sóng"
+    },
+    {
+      "name": "VOV.VN (SJC/DOJI niêm yết)",
+      "url": "https://vov.vn/thi-truong/gia-vang-hom-nay-3011-vang-trong-nuoc-co-gia-131-136-trieu-dongluong-post1354227.vov",
+      "fetchedAt": "2026-11-30T02:30:00Z",
+      "observedAt": "2026-11-30T02:30:00Z",
+      "licenseNote": "Theo VOV 30/11; giá thay đổi theo phiên"
+    },
+    {
+      "name": "Bộ Công Thương (qua Báo Công Lý)",
+      "url": "https://doanhnhan.congly.vn/gia-xang-dau-hom-nay-30-11-xang-giam-hon-7-600-dong-lit-trong-thang-dau-the-gioi-bien-dong-trai-chieu.html",
+      "fetchedAt": "2026-11-30T03:20:00Z",
+      "observedAt": "2026-11-26T00:00:00Z",
+      "licenseNote": "Kỳ điều hành 26/11/2026; không phải giá thời gian thực"
+    }
+  ],
+  "disclaimer": "Ticker là thông tin tham khảo, có thời hạn; không phải dữ liệu thời gian thực trừ khi nguồn ghi rõ. Số liệu được đóng băng lúc sản xuất."
+}

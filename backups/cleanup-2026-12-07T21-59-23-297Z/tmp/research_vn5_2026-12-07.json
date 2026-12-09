@@ -1,0 +1,386 @@
+[
+  {
+    "candidate_id": "VN5-01",
+    "event_title": "Bộ Chính trị đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành, TP Đồng Nai (Kết luận 138-KL/TW, 05/12/2026)",
+    "category": "policy",
+    "priority_score": 5,
+    "original_sources": [
+      {
+        "publisher": "Báo Tuổi Trẻ",
+        "country": "Việt Nam",
+        "title": "Bộ Chính trị đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành, Đồng Nai",
+        "url": "https://tuoitre.vn/bo-chinh-tri-dong-y-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-dong-nai",
+        "published_at": "2026-12-07T11:38:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "press (đối chiếu qua URL Google News RSS, nội dung khớp văn bản Đảng)"
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "VnEconomy",
+        "country": "Việt Nam",
+        "title": "Đồng Nai lấy ý kiến về phương án sắp xếp đơn vị hành chính gắn với Khu kinh tế đặc biệt",
+        "url": "https://vneconomy.vn/dong-nai-lay-y-kien-ve-phuong-an-sap-xep-don-vi-hanh-chinh-gan-voi-khu-kinh-te-dac-biet.htm",
+        "published_at": "2026-12-07T10:09:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "press"
+      },
+      {
+        "publisher": "Báo Đầu tư",
+        "country": "Việt Nam",
+        "title": "Đồng Nai muốn thành lập Khu kinh tế đặc biệt Long Thành",
+        "url": "https://baodautu.vn/dong-nai-muon-thanh-lap-khu-kinh-te-dac-biet-long-thanh-d755661.html",
+        "published_at": "2026-12-07T12:42:00+07:00",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "press"
+      }
+    ],
+    "official_sources": [
+      {
+        "publisher": "Đảng Cộng sản Việt Nam (dangcongsan.vn)",
+        "country": "Việt Nam",
+        "title": "Bộ Chính trị đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành, thành phố Đồng Nai",
+        "url": "https://dangcongsan.vn/tin-hoat-dong/bo-chinh-tri-dong-y-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-thanh-pho-dong-nai.html",
+        "published_at": "2026-12-07T10:15:38Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": true,
+        "source_type": "official party portal"
+      },
+      {
+        "publisher": "Tư liệu Đảng Cộng sản (tulieuvankien.dangcongsan.vn)",
+        "country": "Việt Nam",
+        "title": "Kết luận số 138-KL/TW ngày 05/12/2026 của Bộ Chính trị về chủ trương thành lập Khu kinh tế đặc biệt Long Thành, thành phố Đồng Nai",
+        "url": "https://dangcongsan.vn/van-ban-cua-dang/ket-luan-so-138-kl-tw-ngay-5-12-2026-cua-bo-chinh-tri-ve-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-thanh-pho-.html",
+        "published_at": "2026-12-05",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": true,
+        "source_type": "official document (người ký: Trần Cẩm Tú)"
+      }
+    ],
+    "unresolved_questions": [
+      "URL RSS gốc của Tuổi Trẻ không resolve được (Google News chuyển đến trang consent); đã đối chiếu trực tiếp văn bản Kết luận 138-KL/TW trên cổng Đảng để xác nhận sự kiện.",
+      "Số liệu địa bàn >918 km², dân số ~367.000 người và nguồn lực ~2,93 triệu tỷ đồng (đến 2065) đến từ Tờ trình 66-TTr/TU ngày 18/11/2026, KHÔNG phải số liệu nêu trong Kết luận 138-KL/TW — cần ghi rõ là 'đề xuất'.",
+      "Mới là 'đồng ý chủ trương': UBTVQH dự kiến quyết định thành lập phường Long Thành trước 25/12/2026; Chính phủ dự kiến công nhận khu kinh tế đặc biệt trước 31/12/2026. Chưa được gọi là 'đã thành lập'."
+    ],
+    "factual_conflicts": [],
+    "verification_status": "confirmed",
+    "editorial_angle": "Giải thích Kết luận 138-KL/TW (ký 05/12, công bố 07/12): dùng đúng cụm 'đồng ý chủ trương', nêu sân bay Long Thành là hạt nhân, 6 trụ cột (KH-CN/đổi mới sáng tạo, công nghiệp hàng không - bán dẫn - AI, logistics hàng không, đô thị và mua sắm miễn thuế, trung tâm tài chính hàng không, y tế - giáo dục chất lượng cao) và lộ trình 25-31/12/2026. Dùng motion graphic/bản đồ Đồng Nai; không gọi là 'đã thành lập'.",
+    "recommended_style": "breaking",
+    "publication_status": "researching"
+  },
+  {
+    "candidate_id": "VN5-02",
+    "event_title": "Việt Nam – Séc nhất trí phấn đấu đưa kim ngạch thương mại hai chiều đạt 5 tỷ USD vào năm 2030",
+    "category": "economy",
+    "priority_score": 5,
+    "original_sources": [
+      {
+        "publisher": "Báo Thanh Niên",
+        "country": "Việt Nam",
+        "title": "Phấn đấu đưa kim ngạch thương mại Việt Nam - Séc đạt 5 tỉ USD",
+        "url": "https://thanhnien.vn/phan-dau-dua-kim-ngach-thuong-mai-viet-nam-sec-dat-5-ti-usd-185261207170442227.htm",
+        "published_at": "2026-12-07T10:52:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "press"
+      },
+      {
+        "publisher": "TTXVN / Báo Tin tức và Dân tộc",
+        "country": "Việt Nam",
+        "title": "Việt Nam - CH Séc nhất trí phấn đấu đưa kim ngạch hai chiều đạt 5 tỷ USD vào năm 2030",
+        "url": "https://baotintuc.vn/viet-nam-ch-sec-nhat-tri-phan-dau-dua-kim-ngach-hai-chieu-dat-5-ty-usd-vao-nam-2030-post1409043.html",
+        "published_at": "2026-12-07T07:54:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "state news agency"
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Báo Tuổi Trẻ",
+        "country": "Việt Nam",
+        "title": "Việt Nam, Czech hướng tới con số 5 tỉ USD thương mại hai chiều",
+        "url": "https://tuoitre.vn/viet-nam-czech-huong-toi-con-so-5-ti-usd-thuong-mai-hai-chieu-100261207153956566.htm",
+        "published_at": "2026-12-07T09:47:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "press"
+      },
+      {
+        "publisher": "Vietnam+ (VietnamPlus/TTXVN)",
+        "country": "Việt Nam",
+        "title": "Việt Nam - Cộng hòa Séc phấn đấu nâng kim ngạch thương mại sớm đạt 5 tỷ USD",
+        "url": "https://www.vietnamplus.vn/viet-nam-cong-hoa-sec-phan-dau-nang-kim-ngach-thuong-mai-som-dat-5-ty-usd-post1152885.vnp",
+        "published_at": "2026-12-07T05:13:45Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "state news agency"
+      },
+      {
+        "publisher": "VOV.VN",
+        "country": "Việt Nam",
+        "title": "Việt Nam-Séc hướng tới kim ngạch thương mại 9 tỷ USD, hợp tác sang công nghệ cao",
+        "url": "https://vov.vn/chinh-tri/viet-nam-sec-huong-toi-kim-ngach-thuong-mai-9-ty-usd-hop-tac-sang-cong-nghe-cao-post1356264.vov",
+        "published_at": "2026-12-07T13:10:00+07:00",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "state broadcaster (nguồn số liệu bất đồng)"
+      },
+      {
+        "publisher": "Báo Nhân Dân",
+        "country": "Việt Nam",
+        "title": "Thúc đẩy quan hệ Đối tác chiến lược Việt Nam-Cộng hòa Séc lên tầm cao mới",
+        "url": "https://nhandan.vn/thuc-day-quan-he-doi-tac-chien-luoc-viet-nam-cong-hoa-sec-len-tam-cao-moi-post1007884.html",
+        "published_at": "2026-12-06T06:37:00+07:00",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "press"
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Kim ngạch hiện tại đã kiểm chứng: 2,4 tỷ USD trong 9 tháng đầu 2026, vượt mức 2,3 tỷ USD của cả năm 2025 (Thanh Niên, TTXVN, Tuổi Trẻ, Việt Nam News cùng nêu).",
+      "Phải nói rõ 5 tỷ USD là MỤC TIÊU 'phấn đấu' đến 2030, không phải kim ngạch hiện tại.",
+      "VOV đưa phát ngôn của Thủ tướng Séc tại họp báo về mức 'hơn 5 tỷ USD năm 2025' và 'tiến sát 9 tỷ USD năm 2026' — con số này là đơn lẻ, mâu thuẫn với số liệu chính thống; giữ nguyên và không dùng trong kịch bản khi chưa làm rõ.",
+      "Một số bài (VietnamPlus, Tuổi Trẻ 14:18) viết 'sớm đạt 5 tỷ USD' không nêu mốc 2030; bài Thanh Niên/TTXVN nêu rõ 'vào năm 2030'."
+    ],
+    "factual_conflicts": [
+      {
+        "issue": "Mốc và cách diễn đạt mục tiêu 5 tỷ USD",
+        "versions": [
+          {
+            "source": "Thanh Niên 07/12 17:52; TTXVN/Báo Tin tức 07/12 14:54; Tuổi Trẻ 07/12 16:47",
+            "claim": "Hai Thủ tướng nhất trí phấn đấu đưa kim ngạch hai chiều đạt 5 tỷ USD vào năm 2030"
+          },
+          {
+            "source": "VietnamPlus 07/12 12:13; Tuổi Trẻ 07/12 14:18",
+            "claim": "Phấn đấu nâng kim ngạch song phương 'sớm đạt 5 tỷ USD' (không nêu mốc 2030)"
+          },
+          {
+            "source": "VOV.VN 07/12 13:10 (phát ngôn Thủ tướng Séc tại họp báo)",
+            "claim": "Thương mại đạt kỷ lục hơn 5 tỷ USD năm 2025, dự kiến tiến sát 9 tỷ USD trong năm 2026"
+          }
+        ]
+      },
+      {
+        "issue": "Kim ngạch năm 2025",
+        "versions": [
+          {
+            "source": "TTXVN, Thanh Niên, Tuổi Trẻ, Việt Nam News",
+            "claim": "2,3 tỷ USD (2025); 2,4 tỷ USD (9 tháng 2026)"
+          },
+          {
+            "source": "VOV.VN 07/12",
+            "claim": "Hơn 5 tỷ USD (năm 2025)"
+          },
+          {
+            "source": "Nhân Dân 06/12",
+            "claim": "Khoảng 2,3 tỷ USD, tăng 15% so với năm trước"
+          },
+          {
+            "source": "Bài đăng lại Diễn đàn doanh nghiệp 07/12",
+            "claim": "Trên 2,3 tỷ USD, tăng gần 13% so với 2024"
+          }
+        ]
+      }
+    ],
+    "verification_status": "confirmed",
+    "editorial_angle": "Bản tin kinh tế: hai Thủ tướng Lê Minh Hưng và Andrej Babis hội đàm sáng 7/12, dự Diễn đàn Doanh nghiệp chiều 7/12. Dùng biểu đồ cột: 2,3 tỷ USD (2025) → 2,4 tỷ USD (9 tháng 2026) → mục tiêu 5 tỷ USD (2030). Bắt buộc dùng 'phấn đấu'; không dùng số 9 tỷ của VOV khi chưa kiểm chứng; nếu nhắc đến mâu thuẫn thì nói rõ 'VOV dẫn phát ngôn riêng của Thủ tướng Séc'.",
+    "recommended_style": "breaking",
+    "publication_status": "researching"
+  },
+  {
+    "candidate_id": "VN5-03",
+    "event_title": "Nghị quyết 418/NQ-CP: Chính phủ phấn đấu giải ngân 100% kế hoạch vốn đầu tư công năm 2026",
+    "category": "policy",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "Vietnam.vn",
+        "country": "Việt Nam",
+        "title": "Nghị quyết Chính phủ thường kỳ 11/2026: phấn đấu giải ngân 100% vốn đầu tư công (dẫn Nghị quyết 418/NQ-CP)",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMEREakxYR3pyeW1reFVNTEZWVUlWWlRlNVZhalVHVG1xQUlZYXFLTjAxTlNBeVIyanJiX1JuTnYzMm5iSnNHblpmOFN1Q3NUb29nTmluS1VsWlMtSzgySGNleTc2MG1ybFV6TEJvb0xzYVQxMmo1RTFPZmxrVW5pSDNScTU2RzFEbEZVbVZMbDFTZHdfOUwyX2wtdzFWMllPUWhxbTIyTDZEQmlCbkQyOTNFTEI4NGlaNXpBTnV5Uk9JVkU?oc=5",
+        "published_at": "2026-12-07T11:21:02Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "google news aggregator (bài dẫn lại)"
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Báo Nhân Dân",
+        "country": "Việt Nam",
+        "title": "Gỡ vướng giải ngân đầu tư công chặng cuối năm",
+        "url": "https://nhandan.vn/go-vuong-giai-ngan-dau-tu-cong-chang-cuoi-nam-post1007770.html",
+        "published_at": "2026-12-05T09:25:13Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "press"
+      },
+      {
+        "publisher": "Vietstock",
+        "country": "Việt Nam",
+        "title": "Phó Thủ tướng Nguyễn Văn Thắng: Phấn đấu giải ngân 100% vốn đầu tư công",
+        "url": "https://vietstock.vn/2026/11/pho-thu-tuong-nguyen-van-thang-phan-dau-giai-ngan-100-von-dau-tu-cong-dong-gop-them-17-tang-truong-kinh-te-761-1514122.htm",
+        "published_at": "2026-11-12T07:17:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "press"
+      }
+    ],
+    "official_sources": [
+      {
+        "publisher": "Chinhphu.vn – Báo Điện tử Chính phủ",
+        "country": "Việt Nam",
+        "title": "Nghị quyết Phiên họp Chính phủ thường kỳ tháng 11/2026: Phấn đấu giải ngân 100% kế hoạch vốn đầu tư công",
+        "url": "https://baochinhphu.vn/nghi-quyet-phien-hop-chinh-phu-thuong-ky-thang-11-2026-phan-dau-giai-ngan-100-ke-hoach-von-dau-tu-cong-102261207172901638.htm",
+        "published_at": "2026-12-07T10:37:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": true,
+        "source_type": "official government portal (Thủ tướng Lê Minh Hưng ký Nghị quyết 418/NQ-CP)"
+      }
+    ],
+    "unresolved_questions": [
+      "Cần tách 'phấn đấu giải ngân 100% kế hoạch vốn' (mục tiêu trong Nghị quyết) với số liệu thực tế: đến hết tháng 11/2026 giải ngân 809,39 nghìn tỷ đồng, bằng 83,5% kế hoạch (cao hơn cùng kỳ 22,9 điểm phần trăm).",
+      "Nghị quyết cũng nêu 29 dự án/thành phần trọng điểm giải ngân dưới 60% và giải ngân chương trình mục tiêu quốc gia mới đạt 29,2% — có thể dùng làm số liệu giải thích nếu cần.",
+      "URL RSS của Vietnam.vn là bài dẫn lại; đã đối chiếu trực tiếp nguyên văn Nghị quyết trên chinhphu.vn."
+    ],
+    "factual_conflicts": [],
+    "verification_status": "confirmed",
+    "editorial_angle": "Giải thích 'giải ngân 100% vốn đầu tư công' là mục tiêu tháng cuối năm, không phải kết quả đã đạt. Dùng cặp số 83,5% (thực tế hết tháng 11) và 100% (mục tiêu phấn đấu) trong cùng biểu đồ; nhấn mạnh yêu cầu 'gắn với bảo đảm chất lượng công trình, hiệu quả đầu tư', kiên quyết điều chuyển vốn từ dự án chậm sang dự án tốt.",
+    "recommended_style": "breaking",
+    "publication_status": "researching"
+  },
+  {
+    "candidate_id": "VN5-04",
+    "event_title": "Thủ tướng Séc Andrej Babis nêu ý tưởng thí điểm tiếp nhận lao động có tay nghề Việt Nam từ 2027",
+    "category": "society",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "Báo Tuổi Trẻ",
+        "country": "Việt Nam",
+        "title": "Czech thí điểm nhận lao động Việt Nam từ năm 2027",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejR6Umw1Q2t6NlNKYjcwM3FnT19RQ0pnaTNTVVNDSG13eFJabXBsMTJ3Q044Q0p6UVlGY0lXalJRNkVFel9VNGtud2xwMDVnSy1xRWVodW8tVHVHbDAtczRTeTRLQWh0dlJDYTNzN2dhTWRRY0FTS1FiaUEyd01SUEo1MEJUWUktOU1yc01JbE9FN2tkSWc?oc=5",
+        "published_at": "2026-12-07T11:32:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "google news aggregator (RSS discovery; đối chiếu qua TTXVN/VietnamPlus)"
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "VietnamPlus (TTXVN)",
+        "country": "Việt Nam",
+        "title": "Thúc đẩy hợp tác kinh tế Việt Nam-Séc theo hướng sâu rộng, thực chất và hiệu quả",
+        "url": "https://vietnamplus.vn/thuc-day-hop-tac-kinh-te-viet-nam-sec-theo-huong-sau-rong-thuc-chat-va-hieu-qua-post1152954.vnp",
+        "published_at": "2026-12-07T16:11:17+07:00",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "state news agency (nguồn gốc phát ngôn tại Diễn đàn)"
+      },
+      {
+        "publisher": "Báo Mới",
+        "country": "Việt Nam",
+        "title": "Việt Nam-Séc tăng cường hợp tác, tạo đột phá trong công nghiệp chế biến, chế tạo, phát triển chuỗi cung ứng",
+        "url": "https://baomoi.com/viet-nam-sec-tang-cuong-hop-tac-tao-dot-pha-trong-cong-nghiep-che-bien-che-tao-phat-trien-chuoi-cung-ung-c56695538.epi",
+        "published_at": "2026-12-07T10:56:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "aggregator / đăng lại cùng phát ngôn",
+        "republished_from": "cùng nguồn phát ngôn tại Diễn đàn Doanh nghiệp VN-Séc"
+      },
+      {
+        "publisher": "Tuổi Trẻ (dẫn TTXVN, bản tiếng Anh)",
+        "country": "Việt Nam",
+        "title": "Czech PM interested in boosting economic cooperation, elevating Vietnam-Czech ties to new heights",
+        "url": "https://news.tuoitre.vn/czech-pm-interested-in-boosting-economic-cooperation-elevating-vietnam-czech-ties-to-new-heights-103261206181820433.htm",
+        "published_at": "2026-12-06T11:18:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "wire-derived (TTXVN)"
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Đây mới là mong muốn/phát ngôn của Thủ tướng Séc tại Diễn đàn Doanh nghiệp chiều 7/12; chưa có văn bản hay thỏa thuận ký kết chính thức về chương trình thí điểm.",
+      "Không có số lượng lao động cụ thể được công bố cho chương trình thí điểm. Các con số '20-30 học viên/năm' và 'khoảng 60 học viên trong 3 năm' trong cùng bài thuộc chương trình đào tạo bay Vietnam Airlines - F AIR, KHÔNG phải chương trình nhận lao động — tuyệt đối không trộn.",
+      "Ngành nghề được nêu là 'an sinh/chăm sóc xã hội', đối tượng là 'lao động có tay nghề'; có thể mở rộng nếu mô hình hiệu quả.",
+      "Tin liên quan nhưng RIÊNG: Tuổi Trẻ 07/12 16:47 nhắc quyết định của Chính phủ Séc tiếp nhận 200 điều dưỡng, y tá, hộ lý — không gọi đây là con số của chương trình thí điểm 2027.",
+      "Không tìm thấy bài Tuổi Trẻ gốc qua URL RSS (bị chặn bởi trang consent Google News); nội dung được đối chiếu qua TTXVN/VietnamPlus và bản đăng lại."
+    ],
+    "factual_conflicts": [
+      {
+        "issue": "Khung thời gian thí điểm",
+        "versions": [
+          {
+            "source": "VietnamPlus/TTXVN 07/12 16:11",
+            "claim": "Giai đoạn 2027-2028"
+          },
+          {
+            "source": "Bản đăng lại Diễn đàn Doanh nghiệp 07/12 17:56",
+            "claim": "Giai đoạn 2027-2029"
+          }
+        ]
+      }
+    ],
+    "verification_status": "attributed_claim",
+    "editorial_angle": "Tin đời sống/lao động, chỉ mới là định hướng từ phát ngôn của Thủ tướng Séc. Viết: 'Séc muốn thí điểm nhận lao động có tay nghề từ Việt Nam, trước mắt tập trung an sinh/chăm sóc xã hội, dự kiến từ 2027'. Không gọi là 'visa hàng loạt', không bịa số lượng, không gộp với con số 200 điều dưỡng hay 20-30 học viên đào tạo bay. Nếu có mốc năm thì nói '(2027-2028 hoặc 2027-2029 tùy nguồn)' hoặc bỏ qua chi tiết này.",
+    "recommended_style": "breaking",
+    "publication_status": "researching"
+  },
+  {
+    "candidate_id": "VN5-05",
+    "event_title": "TP.HCM chỉ đạo xử lý loạt vấn đề dân sinh, đô thị từ dư luận xã hội tháng 11/2026",
+    "category": "society",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "Báo Tuổi Trẻ",
+        "country": "Việt Nam",
+        "title": "TP.HCM chỉ đạo xử lý loạt vấn đề về dân sinh, đô thị",
+        "url": "https://tuoitre.vn/tphcm-chi-dao-xu-ly-loat-van-de-ve-dan-sinh-do-thi-100261207161433589.htm",
+        "published_at": "2026-12-07T09:58:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "press"
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Báo VietNamNet",
+        "country": "Việt Nam",
+        "title": "TPHCM chỉ đạo kiểm tra cơ sở chiết nạp gas, xử lý loạt vấn đề dư luận quan tâm",
+        "url": "https://vietnamnet.vn/tphcm-chi-dao-kiem-tra-co-so-chiet-nap-gas-xu-ly-loat-van-de-du-luan-quan-tam-2582886.html",
+        "published_at": "2026-12-07T11:32:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": false,
+        "source_type": "press"
+      }
+    ],
+    "official_sources": [
+      {
+        "publisher": "Chinhphu.vn – chuyên trang TP.HCM",
+        "country": "Việt Nam",
+        "title": "Thành lập 4 tổ công tác giải quyết những điểm nghẽn lớn, kéo dài",
+        "url": "https://tphcm.chinhphu.vn/thanh-lap-4-to-cong-tac-giai-quyet-nhung-diem-nghen-lon-keo-dai-101261130140244636.htm",
+        "published_at": "2026-11-30T09:22:00Z",
+        "accessed_at": "2026-12-07T18:51:00+07:00",
+        "is_official": true,
+        "source_type": "official government portal (bối cảnh: quyết định 26/11/2026 của Chủ tịch UBND TP.HCM Lê Quốc Phong)"
+      }
+    ],
+    "unresolved_questions": [
+      "Cần phân biệt chỉ đạo ngày 7/12 (dựa trên báo cáo dư luận xã hội tháng 11 của Ban Tuyên giáo Thành ủy) với quyết định lập 4 tổ công tác ngày 26/11 (ùn tắc, ngập, ô nhiễm, ma túy) — hai nội dung liên quan nhưng không phải cùng một sự kiện.",
+      "Không có văn bản chỉ đạo ngày 7/12 được công bố trực tuyến; nội dung được xác nhận chéo giữa Tuổi Trẻ và VietNamNet (cùng nêu Văn phòng UBND TP truyền đạt chỉ đạo)."
+    ],
+    "factual_conflicts": [],
+    "verification_status": "confirmed",
+    "editorial_angle": "Tóm tắt đúng danh sách đã kiểm chứng, không bịa: (1) công khai bản đồ/ranh giới/lộ trình Quy hoạch tổng thể 2025-2050, tầm nhìn 100 năm; (2) đối thoại bồi thường, tái định cư dự án bờ Nam Kênh Đôi; (3) xử lý ngập ở phường Linh Xuân, phường Thủ Đức; di dời trụ điện đường Nguyễn Thị Định; thu hẹp rào chắn Trường Chinh; (4) rà soát nhà đất công dôi dư ưu tiên làm trường học, y tế, nhà ở xã hội; (5) nợ lương/trốn BHXH, chăm lo Tết Đinh Mùi 2027; (6) công bố phương án, môn và lịch thi lớp 10; công khai khoản thu; (7) khám sức khỏe/tầm soát miễn phí, giá sạc xe điện theo biểu giá từ 1/11/2026; (8) rà soát giá/tần suất thu gom rác ở khu vực Bình Dương cũ, rác nguy hại; (9) tổng kiểm tra PCCC cơ sở chiết nạp gas (theo VietNamNet), chống lừa đảo mạng. Hạn báo cáo trước ngày 25 hằng tháng.",
+    "recommended_style": "breaking",
+    "publication_status": "researching"
+  }
+]

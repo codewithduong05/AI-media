@@ -1,0 +1,137 @@
+{
+  "tone": "explainer",
+  "newsroomLabel": "THỜI TIẾT • 02/12",
+  "kicker": "DỰ BÁO HÀNG NGÀY • 2/12/2026",
+  "title": "Dự báo thời tiết 2/12/2026: Hà Nội mưa nhỏ, TP.HCM nắng 35 độ",
+  "subtitle": "Hai thành phố, hai kiểu thời tiết — chuẩn bị gì khi ra đường",
+  "source": "VietnamNet — 'Dự báo thời tiết 2/12/2026: Hà Nội mưa nhỏ, TP.HCM nắng nóng 35 độ' (2/12/2026)",
+  "verificationStatus": "Nguồn báo chí duy nhất · dự báo có thể thay đổi theo thời gian thực; kiểm tra bản tin cập nhật trước khi dùng",
+  "ticker": {
+    "enabled": false,
+    "reason": "Không có snapshot ticker verified cho ngày 2/12/2026 (data/ticker mới có 2026-11-30 và _demo). Không tự thêm giá vàng/xăng/thời tiết vào phụ đề (skill mục 3b)."
+  },
+  "safetyStatus": "GREEN — nội dung thời tiết, ngữ cảnh báo chí rõ; không ảnh hiện trường, không logo/base quyền, toàn bộ đồ họa tự dựng.",
+  "totalDurationSeconds": 69,
+  "sourceScript": "data/scripts/thoi-tiet-2-12-2026.md",
+  "safetyReport": "reports/youtube-safety/2026-12-02-editorial-review.md",
+  "safetyVerdict": "GREEN",
+  "editorialNote": "Kịch bản gốc có một số token lạ do lỗi nhập liệu; storyboard chỉ hiệu đính lỗi gõ/phát âm, giữ nguyên dự báo, nguồn và mốc ngày. Không thêm số liệu nhiệt độ/xác suất mưa/gió mới.",
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.06
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right, không chỉnh sửa file gốc"
+  },
+  "editingNotes": {
+    "cutRhythm": "Hook 8s → so sánh hai thành phố 14s → khung giờ 13s → con số 35°C 12s → chuẩn bị ra đường 12s → nguồn + CTA 10s = 69s. Nhịp nhẹ, đổi màu nhấn giữa mưa (xám bạc) và nắng (vàng) để tránh cảm giác chỉ là ảnh tĩnh + chữ.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 6%; surface #1A1D24 viền #2A2E37; chữ trắng #F3F4F6; mưa dùng #9CA3AF, nắng và số 35 dùng #F59E0B; đỏ #EF4444 chỉ dùng cho nhãn nhắc nắng nóng, không dùng cho thương vong. Không dùng xanh 'đã kiểm chứng' vì dự báo có thể đổi.",
+    "motionRules": "Motion graphic tự dựng: typography, hai cột so sánh, trục giờ 6h–18h, big number, sơ đồ chuẩn bị, end card. Không tải ảnh thời tiết có bản quyền, không dùng ảnh chụp màn hình dự báo của app khác, không nhạc nền ngoài.",
+    "subtitleLayout": "Nửa trên: nhãn chuyên mục + tiêu đề + đồ họa. Nửa dưới: khung phụ đề #1A1D24 chạy theo voiceover, tối đa 2 dòng; thanh nguồn #9CA3AF ở đáy. Dữ liệu thời tiết chỉ nằm trong đồ họa/phụ đề trung thực với lời đọc, không dùng ticker.",
+    "safety": "Luôn dùng từ 'dự báo', không khẳng định chắc chắn; hiển thị nguồn và ngày ngay khung hình; không dùng hình ảnh thiên tai, ngập lụt, tai nạn làm minh họa cho mưa nhỏ; không chèn số liệu mới."
+  },
+  "aiDisclosure": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "AI chỉ hỗ trợ outline/subtitle/đồ họa tự dựng; không người thật giả lập, không cảnh thời tiết giả làm ảnh hiện trường.",
+    "ai_generated_assets": []
+  },
+  "copyright": {
+    "unclearAssets": [],
+    "note": "Không dùng ảnh/footage/nhạc từ nguồn ngoài; icon mưa/nắng tự vẽ; logo từ file gốc assets/logo/logo.png; font hệ thống. Ghi nguồn VietnamNet không đồng nghĩa có quyền dùng lại bài."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 8,
+      "timeRange": "0:00–0:08",
+      "title": "Hook: hai thành phố, hai kiểu thời tiết",
+      "body": "THỜI TIẾT 2/12/2026\nHà Nội mưa nhỏ · TP.HCM nắng khoảng 35°C\nVietnamNet",
+      "visualType": "typography-hook",
+      "sourceLabel": "VietnamNet · 2/12/2026",
+      "voiceover": "Thời tiết hôm nay, ngày 2 tháng 12 năm 2026: Hà Nội có mưa rào nhỏ, TP.Hồ Chí Minh nắng nóng, nhiệt độ khoảng 35 độ C.",
+      "subtitle": "2/12/2026 · HÀ NỘI MƯA NHỎ · TP.HCM NẮNG 35 ĐỘ",
+      "layout": "Typography lớn trên nền #0E1013; chữ 'dự báo' tô vàng ngay dưới nhãn chuyên mục; hai dòng thành phố xếp dọc; nguồn chữ #9CA3AF ở đáy. Không ảnh chụp thời tiết thật.",
+      "motion": "Tiêu đề fade-in 0.4s; hai dòng thành phố hiện stagger 0:03 và 0:05; nguồn slide-up 0:07.",
+      "safety": "Hook đúng dự báo, không giật tít, không dùng từ 'kinh hoàng/sốc'; nguồn và ngày hiển thị ngay trong khung hình và lời dẫn."
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 14,
+      "timeRange": "0:08–0:22",
+      "title": "So sánh Hà Nội và TP.Hồ Chí Minh",
+      "body": "HÀ NỘI\nMưa rào nhỏ · mây\nLưu ý khi đi lại || TP.HCM\nNắng nóng · khoảng 35°C\nChuẩn bị nón, nước uống",
+      "visualType": "two-column-compare",
+      "sourceLabel": "VietnamNet · dự báo 2/12",
+      "voiceover": "Hà Nội được dự báo có mưa rào nhẹ, còn TP.Hồ Chí Minh trời nắng nóng. Đây là dự báo, có thể thay đổi theo thời gian thực.",
+      "subtitle": "HÀ NỘI · MƯA RÀO NHẸ || TP.HCM · NẮNG NÓNG",
+      "layout": "Hai cột xếp ngang trên nền #0E1013, giữa là đường kẻ #2A2E37; cột trái icon mây/mưa tự vẽ màu #9CA3AF, cột phải mặt trời tự vẽ màu #F59E0B; nhãn 'dự báo' đặt trên cả hai cột.",
+      "motion": "Cột trái slide-in 0:09, cột phải 0:13; đường kẻ draw-path 0:17; nhãn 'dự báo' fade-in 0:19 giữ đến hết. visualType 'two-column-compare' cố tình tránh chứa 'split'/'two-box' để rơi đúng template typography, không dùng template split-layer.",
+      "safety": "Không dùng ảnh mưa/ngập thật làm bằng chứng; nhãn 'dự báo' hiện liên tục trong khung hình và voiceover; không thêm xác suất mưa hay độ ẩm không có trong nguồn."
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 13,
+      "timeRange": "0:22–0:35",
+      "title": "Khung giờ trong ngày",
+      "body": "KHUNG GIỜ 6H–18H\nSáng: mưa nhẹ tại Hà Nội\nTrưa–chiều: ra đường tại TP.HCM cần chuẩn bị",
+      "visualType": "hourly-timeline",
+      "sourceLabel": "VietnamNet · khung giờ từ dự báo",
+      "voiceover": "Buổi sáng, mưa nhẹ ở Hà Nội có thể ảnh hưởng đến đi lại. Tại TP.Hồ Chí Minh, người dân nên chuẩn bị khi ra đường vào trưa và chiều.",
+      "subtitle": "6H–18H · SÁNG MƯA HÀ NỘI · TRƯA CHIỀU TP.HCM",
+      "layout": "Trục ngang 6h–18h tự dựng; mốc sáng tô #9CA3AF, mốc trưa–chiều tô #F59E0B; hai nhãn thành phố đặt sát trục. Không dùng biểu đồ nhiệt độ với số liệu tự chế.",
+      "motion": "Trục draw-path 0:23; mốc sáng bật 0:27; mốc trưa–chiều bật 0:31; nhãn nguồn giữ dưới trục đến hết cảnh.",
+      "safety": "Chỉ dùng khung giờ có trong kịch bản; không gán nhiệt độ từng giờ khi nguồn không nêu; không dùng hình ảnh giao thông tai nạn để minh họa 'ảnh hưởng đi lại'."
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 12,
+      "timeRange": "0:35–0:47",
+      "title": "Con số đáng chú ý: khoảng 35°C",
+      "body": "35°C\nTP.HCM · nhiệt độ dự báo khoảng 35 độ C\nNón mũ · đủ nước uống",
+      "visualType": "big-number-35",
+      "sourceLabel": "VietnamNet · dự báo TP.HCM",
+      "voiceover": "Con số đáng chú ý là khoảng 35 độ C tại TP.Hồ Chí Minh. Nên đội nón, mũ và giữ đủ nước uống khi ra đường trưa và chiều.",
+      "subtitle": "KHOẢNG 35°C TẠI TP.HCM",
+      "layout": "Số 35°C typography cực lớn màu #F59E0B trên nền #0E1013; chữ 'khoảng' và 'dự báo' đặt ngay trước số; nhãn nguồn #9CA3AF bên dưới.",
+      "motion": "Số đếm từ 30 lên 35 trong 0:36–0:39; nhãn 'khoảng/dự báo' fade-in 0:40; dòng nón mũ, nước uống slide-up 0:43.",
+      "safety": "Giữ chữ 'khoảng', không nói 35°C là nhiệt độ đo được chính xác; không dùng màu đỏ báo động; nguồn hiển thị trong khung."
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 12,
+      "timeRange": "0:47–0:59",
+      "title": "Chuẩn bị ra đường theo từng nơi",
+      "body": "CHUẨN BỊ RA ĐƯỜNG\nHà Nội: lưu ý mưa nhẹ khi đi lại\nTP.HCM: nón mũ, nước uống · xem lại dự báo",
+      "visualType": "preparation-flow",
+      "sourceLabel": "Khuyến nghị theo dự báo VietnamNet",
+      "voiceover": "Với Hà Nội, lưu ý mưa nhẹ khi đi lại. Với TP.Hồ Chí Minh, chuẩn bị nón mũ và nước uống. Nên xem lại dự báo trước khi ra đường.",
+      "subtitle": "CHUẨN BỊ · HÀ NỘI MƯA NHẸ · TP.HCM NÓN NƯỚC",
+      "layout": "Sơ đồ hai nhánh tự dựng từ một ô trung tâm 'ra đường'; nhánh trái xám #9CA3AF, nhánh phải vàng #F59E0B; ô 'xem lại dự báo' đặt cuối, viền #2A2E37.",
+      "motion": "Ô trung tâm bật 0:48; hai nhánh draw-path 0:51 và 0:54; ô 'xem lại dự báo' slide-up 0:57.",
+      "safety": "Không thêm đồ dùng hay mức cảnh báo không có trong nguồn; không dùng icon thiên tai; nhắc dự báo có thể đổi trong cả hình và tiếng."
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 10,
+      "timeRange": "0:59–1:09",
+      "title": "Nguồn tin + CTA",
+      "body": "NGUỒN: VIETNAMNET · 2/12/2026\nDự báo có thể thay đổi · xem bản tin mới nhất\nĐăng ký kênh · Bình luận cùng Mắt Kể",
+      "visualType": "verification-end-card",
+      "sourceLabel": "VietnamNet · MẮT KỂ MEDIA",
+      "voiceover": "Nguồn: VietnamNet, ngày 2 tháng 12 năm 2026. Dự báo thời tiết có thể thay đổi, hãy kiểm tra bản tin mới nhất. Bạn thấy thời tiết hôm nay thế nào? Đăng ký kênh hoặc bình luận để thảo luận cùng Mắt Kể.",
+      "subtitle": "NGUỒN · VIETNAMNET · DỰ BÁO CÓ THỂ THAY ĐỔI",
+      "layout": "End card nền #0E1013; thẻ nguồn #1A1D24 viền #2A2E37; nhãn vàng #F59E0B 'dự báo có thể đổi'; logo góc phải từ file gốc; CTA trắng #F3F4F6.",
+      "motion": "Thẻ nguồn fade-in 1:00; nhãn vàng bật 1:02; CTA slide-up 1:05 giữ đến hết 1:09.",
+      "safety": "Không dùng nhãn xanh 'đã kiểm chứng' cho dự báo; nguồn và ngày hiển thị rõ; CTA mời đăng ký/bình luận theo quy tắc dự án."
+    }
+  ]
+}

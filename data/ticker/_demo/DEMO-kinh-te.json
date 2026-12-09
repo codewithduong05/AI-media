@@ -1,0 +1,42 @@
+{
+  "_warning": "DỮ LIỆU MINH HỌA — CHỈ TEST GIAO DIỆN, KHÔNG DÙNG CHO BẢN XUẤT BẢN",
+  "storyId": "DEMO-kinh-te",
+  "edition": "vietnam",
+  "category": "kinh-te",
+  "generatedAt": "2026-11-30T01:00:00Z",
+  "tickerMode": "marquee",
+  "items": [
+    {
+      "id": "demo-gold",
+      "category": "gold",
+      "label": "GIÁ VÀNG SJC · DEMO",
+      "value": "MUA 000 · BÁN 000",
+      "detail": "DỮ LIỆU MINH HỌA",
+      "unit": "nghìn đồng/lượng",
+      "sourceName": "DEMO — thay bằng SJC",
+      "sourceUrl": "https://www.sjc.com.vn/bieu-do-gia-vang",
+      "observedAt": "2026-11-30T01:00:00Z",
+      "fetchedAt": "2026-11-30T01:00:00Z",
+      "validUntil": "2099-01-01T00:00:00Z",
+      "status": "verified",
+      "attribution": "DỮ LIỆU MINH HỌA — KHÔNG PHẢI SỐ LIỆU THẬT"
+    },
+    {
+      "id": "demo-fuel",
+      "category": "fuel",
+      "label": "RON95 · DEMO",
+      "value": "00000",
+      "detail": "DỮ LIỆU MINH HỌA",
+      "unit": "đồng/lít",
+      "sourceName": "DEMO — thay bằng Bộ Công Thương",
+      "sourceUrl": "https://moit.gov.vn/",
+      "observedAt": "2026-11-30T01:00:00Z",
+      "fetchedAt": "2026-11-30T01:00:00Z",
+      "validUntil": "2099-01-01T00:00:00Z",
+      "status": "verified",
+      "attribution": "DỮ LIỆU MINH HỌA — KHÔNG PHẢI SỐ LIỆU THẬT"
+    }
+  ],
+  "sourceCredits": [],
+  "disclaimer": "DỮ LIỆU MINH HỌA — CHỈ TEST GIAO DIỆN"
+}

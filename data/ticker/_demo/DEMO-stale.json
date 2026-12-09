@@ -1,0 +1,24 @@
+{
+  "_warning": "DỮ LIỆU MINH HỌA — test trường hợp stale: mọi item phải bị ẩn",
+  "storyId": "DEMO-stale",
+  "edition": "vietnam",
+  "category": "kinh-te",
+  "generatedAt": "2026-11-30T01:00:00Z",
+  "tickerMode": "marquee",
+  "items": [
+    {
+      "id": "demo-expired",
+      "category": "gold",
+      "label": "GIÁ VÀNG · DEMO HẾT HẠN",
+      "value": "000",
+      "sourceName": "DEMO",
+      "sourceUrl": "https://example.invalid/",
+      "observedAt": "2020-01-01T00:00:00Z",
+      "fetchedAt": "2020-01-01T00:00:00Z",
+      "validUntil": "2020-01-02T00:00:00Z",
+      "status": "verified"
+    }
+  ],
+  "sourceCredits": [],
+  "disclaimer": "DỮ LIỆU MINH HỌA — ticker phải tắt"
+}

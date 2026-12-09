@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-07",
+  "mode": "youtube",
+  "generated_at": "2026-12-07T00:56:50.238011Z",
+  "sources": [
+    {
+      "event_id": "SN20261207-YT-eisenkot-government",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=yYUcEFJM96Y",
+        "https://www.youtube.com/shorts/GHSgfDEHuAc",
+        "https://www.youtube.com/watch?v=PhFtpO0ek7A",
+        "https://www.youtube.com/watch?v=ew2hK10oZAk",
+        "https://www.youtube.com/shorts/s7aMJPG29EM",
+        "https://www.youtube.com/watch?v=KklF2pCDMKE"
+      ],
+      "original_source": "DW News + BBC News + Al Jazeera English (3 kênh, cùng sự kiện)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-hamas-chief-strike",
+      "source_urls": [
+        "https://www.youtube.com/shorts/Syk2K0HBCOQ",
+        "https://www.youtube.com/watch?v=ec77OQWSaj4"
+      ],
+      "original_source": "BBC News + DW News (cùng tuyên bố IDF, KHÔNG tính 2 nguồn độc lập)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-centcom-f16",
+      "source_urls": [
+        "https://www.youtube.com/shorts/6niG-gOdoCM"
+      ],
+      "original_source": "Al Jazeera English",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-balochistan-bomb",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=GSpG3w4boVw"
+      ],
+      "original_source": "Reuters",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-houthis-riyadh",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=4CDraemol9I"
+      ],
+      "original_source": "DW News",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-private-ai-chats",
+      "source_urls": [
+        "https://www.youtube.com/shorts/Xv5Ovu35moM"
+      ],
+      "original_source": "DW News",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-ai-agent-life",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=YkSK3-855xU"
+      ],
+      "original_source": "BBC News (The Global Story)",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-schumer-retire",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=NMG6tXHNFcQ"
+      ],
+      "original_source": "Reuters",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-lepen-europe-reform",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=OR487HoEkFA"
+      ],
+      "original_source": "DW News",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-ukraine-drone-nato",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=oKGFa9sSv_o"
+      ],
+      "original_source": "DW News",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-city-finances",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=yzQ_J3BsU3o"
+      ],
+      "original_source": "BBC News",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-tiger-zoo",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=JtuI4tom9vM"
+      ],
+      "original_source": "BBC News",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-hostages-mine",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=8LmpYcyZMXQ"
+      ],
+      "original_source": "Reuters",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-bowel-cancer",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=aQYWVx_qNLs"
+      ],
+      "original_source": "BBC News",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-indigenous-remains",
+      "source_urls": [
+        "https://www.youtube.com/shorts/b-2oRDlhZRU"
+      ],
+      "original_source": "DW News",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-somalia-fighting",
+      "source_urls": [
+        "https://www.youtube.com/shorts/bPgUqUFg_yY"
+      ],
+      "original_source": "DW News",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-24h-trading",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=SxElIoxiJrQ"
+      ],
+      "original_source": "Reuters",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-qatar-pm",
+      "source_urls": [
+        "https://www.youtube.com/shorts/FUU_pjAMcXI",
+        "https://www.youtube.com/shorts/9oW2iTxvBFk"
+      ],
+      "original_source": "Al Jazeera English",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-israel-prisons",
+      "source_urls": [
+        "https://www.youtube.com/shorts/YZXGTvi_O-g"
+      ],
+      "original_source": "Al Jazeera English",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-sudan-war",
+      "source_urls": [
+        "https://www.youtube.com/shorts/tsibIswNitk"
+      ],
+      "original_source": "Al Jazeera English",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-africa-debt",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=pYZyQR3HSIg"
+      ],
+      "original_source": "Al Jazeera English",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-cyber-safety",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=8-jHwH779j4"
+      ],
+      "original_source": "BBC News",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-fort-hood-execution-safe",
+      "source_urls": [
+        "https://www.youtube.com/shorts/TRfdM7CBKm8",
+        "https://www.youtube.com/watch?v=qvP4yyFr2u4",
+        "https://www.youtube.com/shorts/wER-m5NUwKk",
+        "https://www.youtube.com/watch?v=GggMuTg9RHU",
+        "https://www.youtube.com/watch?v=Qd6QKu9k5lg",
+        "https://www.youtube.com/watch?v=37XGBP4y9f4",
+        "https://www.youtube.com/watch?v=EUEcxbL1hp4",
+        "https://www.youtube.com/watch?v=8O-nlP12McE",
+        "https://www.youtube.com/watch?v=H9oaOXFIFfo"
+      ],
+      "original_source": "DW News + BBC News + Reuters (cùng sự kiện, KHÔNG tính nhiều nguồn độc lập)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-YT-man-united-chaos",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=9CsPey2TfwU"
+      ],
+      "original_source": "BBC News",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    }
+  ]
+}

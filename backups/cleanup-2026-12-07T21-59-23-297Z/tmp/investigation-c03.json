@@ -1,0 +1,46 @@
+{
+  "candidate_id": "C-03",
+  "event_title": "Bali ngập rác nhựa: cộng đồng tự phân loại trong khi chính quyền thiếu phương tiện",
+  "category": "Xã hội quốc tế / Môi trường",
+  "priority_score": 3,
+  "original_sources": [
+    {
+      "publisher": "DW News / DW Reporter", "country": "DE", "title": "Can locals save Bali from drowning in plastic bottles? (video) + Bali's garbage crisis: A paradise drowning in waste",
+      "url": "https://www.youtube.com/watch?v=-3as62ALwAM",
+      "published_at": "2026-12-06T10:00:13Z", "accessed_at": "2026-12-06T23:49:00+07:00",
+      "is_official": false, "source_type": "youtube video + bài DW cùng cơ quan (KHÔNG tính nguồn độc lập)"
+    },
+    {
+      "publisher": "The Straits Times", "country": "SG", "title": "Bali's waste crisis: Changemakers tackle the root of the problem",
+      "url": "https://www.straitstimes.com/life/travel/balis-waste-crisis-changemakers-tackle-the-root-of-the-problem",
+      "published_at": "2026-04-27T04:30:00Z", "accessed_at": "2026-12-07T00:10:00+07:00",
+      "is_official": false, "source_type": "báo (bối cảnh, mốc tháng 4 — không xác nhận tin 06/12)"
+    },
+    {
+      "publisher": "Inside Climate News", "country": "US", "title": "Bali Is Still Choking on Plastic",
+      "url": "https://insideclimatenews.org/news/07072026/bali-is-still-choking-on-plastic/",
+      "published_at": "2026-07-07T09:00:00Z", "accessed_at": "2026-12-07T00:10:00+07:00",
+      "is_official": false, "source_type": "báo (bối cảnh, mốc tháng 7 — không xác nhận tin 06/12)"
+    }
+  ],
+  "corroborating_sources": [
+    {
+      "publisher": "Deutsche Welle (bài web)", "country": "DE", "title": "Bali's garbage crisis: A paradise drowning in waste",
+      "url": "https://www.dw.com/en/balis-garbage-crisis-a-paradise-drowning-in-waste/video-80148935",
+      "published_at": "2026-12-05T10:37:47Z", "accessed_at": "2026-12-06T23:49:00+07:00",
+      "is_official": false, "source_type": "cùng tổ chức DW với video (republished — không tăng nguồn độc lập)"
+    }
+  ],
+  "official_sources": [],
+  "unresolved_questions": [
+    "Chỉ DW (cùng cơ quan) xác nhận mốc 06/12; Straits Times/Inside Climate News là bối cảnh cũ (tháng 4/7), không phải bằng chứng tin mới",
+    "Số 1,6 triệu tấn rác/năm (Straits Times, tháng 4) chỉ dùng làm bối cảnh, phải ghi rõ thời điểm",
+    "Chưa có nguồn độc lập thứ hai cho tin 06/12 → giữ unverified/attributed, nhãn 'chưa kiểm chứng đầy đủ' trong video"
+  ],
+  "factual_conflicts": [],
+  "verification_status": "attributed_claim",
+  "editorial_angle": "Giải thích vì sao Bali (điểm đến du lịch lớn) lại thiếu phương tiện phân loại rác; cộng đồng tự tổ chức trong khi chính quyền thiếu ngân sách — dùng sơ đồ tự vẽ, không dùng ảnh hiện trường.",
+  "recommended_style": "social",
+  "publication_status": "new",
+  "safety_note": "Trung tính (môi trường). Không nhạy cảm. Nhưng CHỈ 1 nguồn gốc cho mốc 06/12 → nhãn 'chưa kiểm chứng đầy đủ' trong video."
+}

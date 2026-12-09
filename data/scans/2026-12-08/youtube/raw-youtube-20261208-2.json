@@ -1,0 +1,350 @@
+{
+  "collected_at": "2026-12-08T07:11:17Z",
+  "mode": "youtube",
+  "note": "Lượt quét 14:11 GMT+7 (sau lượt 04:56 cùng ngày). Thu 48 item RSS từ 4 kênh đã đối chiếu; lọc theo News Radar, gom trùng với bản tin 04:56 và research 07/12.",
+  "items": [
+    {
+      "event_id": "SN20261208-YO-tesla-spacex-collapse",
+      "title": "Tesla và SpaceX chấm dứt đàm phán sáp nhập sau bất đồng định giá",
+      "category": "Kinh tế / Công nghệ quốc tế",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=GxpxwHk985w",
+      "source_urls": ["https://www.youtube.com/watch?v=GxpxwHk985w"],
+      "original_source": "DW News (video 08/12 02:33Z); nguồn gốc: hồ sơ SEC của Tesla và SpaceX ngày 07/12",
+      "discovered_at": "2026-12-08T07:11:17Z",
+      "published_at": "2026-12-08T02:33:23Z",
+      "engagement_metrics": null,
+      "trend_evidence": "DW News đăng video 'How Elon Musk's mammoth Tesla-SpaceX merger collapsed' lúc 02:33Z 08/12. Cùng ngày AP, BBC, AFP, Washington Post và hồ sơ SEC xác nhận hai bên không đạt thỏa thuận về giá.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {"publisher": "U.S. SEC — SpaceX Form 8-K", "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm", "published_at": "2026-12-07T12:33:04Z"},
+          {"publisher": "AP", "url": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428", "published_at": "2026-12-07T12:18:38Z"},
+          {"publisher": "BBC", "url": "https://www.bbc.com/news/articles/cmq5v9qpz638o", "published_at": "2026-12-07T12:11:54Z"},
+          {"publisher": "AFP", "url": "https://www.afp.com/en/musks-spacex-and-tesla-end-merger-talks", "published_at": "2026-12-07T23:19:35Z"}
+        ]
+      },
+      "unresolved_questions": [
+        "Không viết 'Musk phủ quyết thỏa thuận': hồ sơ SEC nói hai ủy ban chuyên biệt không đồng thuận về định giá; Musk tự xác định là bên có xung đột lợi ích và không tham gia đàm phán.",
+        "Phân biệt 'chấm dứt đàm phán hiện tại' với 'loại trừ khả năng tái khởi động' — một số nhà phân tích vẫn để ngỏ khả năng này."
+      ],
+      "relevance_score": 3,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "editorial_angle": "Giải thích bằng hồ sơ SEC: vì sao định giá là nút thắt của thương vụ lớn nhất từng được đề xuất, và hệ quả với AI/Starlink/Tesla.",
+      "recommended_video_style": "Giải thích kinh tế / Công nghệ dễ hiểu",
+      "priority": 5
+    },
+    {
+      "event_id": "SN20261208-YO-f16-hormuz",
+      "title": "Mỹ xác nhận F-16 rơi gần eo Hormuz do 'nhận diện sai' từ chính máy bay Mỹ",
+      "category": "Chính trị quốc tế / Trung Đông",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=-9e1UwjKl-E",
+      "source_urls": ["https://www.youtube.com/watch?v=-9e1UwjKl-E"],
+      "original_source": "BBC News (video 07/12 22:15Z); nguồn gốc: thông báo sơ bộ của CENTCOM ngày 06/12",
+      "discovered_at": "2026-12-08T07:11:17Z",
+      "published_at": "2026-12-07T22:15:03Z",
+      "engagement_metrics": null,
+      "trend_evidence": "BBC News công bố video lúc 22:15Z 07/12, sau bản tin 04:56 cùng ngày. CBS, AP, Washington Post và Air & Space Forces dẫn CENTCOM xác nhận phi công đã bung dù do 'incorrect targeting' từ một máy bay Mỹ khác.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {"publisher": "CENTCOM (qua CBS News)", "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/", "published_at": "2026-12-07T02:52:25Z"},
+          {"publisher": "BBC", "url": "https://www.bbc.com/news/articles/cje39dnq1lplo", "published_at": "2026-12-07T00:45:21Z"},
+          {"publisher": "AP", "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c", "published_at": "2026-12-06T20:44:15Z"},
+          {"publisher": "Air & Space Forces Magazine", "url": "https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/", "published_at": "2026-12-07T01:24:47Z"}
+        ]
+      },
+      "unresolved_questions": [
+        "Sự kiện xảy ra 04/12, CENTCOM công bố kết luận sơ bộ 06/12, video BBC đăng 07/12 — không trình bày như tin vừa xảy ra trong 24 giờ.",
+        "Dùng 'nhận diện sai / incorrect targeting' thay vì 'friendly fire' theo thông báo đổi thuật ngữ của Lầu Năm Góc; cuộc điều tra chính thức vẫn tiếp tục.",
+        "Phân biệt tuyên bố của Iran (máy bay Mỹ bắn rơi) với kết luận sơ bộ của Mỹ; giữ cả hai nếu nhắc tới."
+      ],
+      "relevance_score": 3,
+      "virality_score": 3,
+      "recency_score": 4,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "editorial_angle": "Giải thích cơ chế 'nhận diện sai' trong môi trường tác chiến đông đúc và vì sao Lầu Năm Góc đổi thuật ngữ.",
+      "recommended_video_style": "Phân tích sự kiện / Bản đồ eo Hormuz",
+      "priority": 5
+    },
+    {
+      "event_id": "SN20261208-YO-australia-china-spy",
+      "title": "Úc bắt giữ công dân bị cáo buộc thu thập thông tin cho tình báo Trung Quốc",
+      "category": "Chính trị quốc tế / An ninh",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/shorts/D6wphAyiWWM",
+      "source_urls": ["https://www.youtube.com/shorts/D6wphAyiWWM", "https://www.youtube.com/shorts/NqIisvrMOms"],
+      "original_source": "Al Jazeera (short 06:35Z) và Reuters (short 05:31Z) — cùng một vụ bắt giữ; nguồn gốc: thông cáo chung AFP–ASIO 08/12",
+      "discovered_at": "2026-12-08T07:11:17Z",
+      "published_at": "2026-12-08T06:35:13Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Hai kênh Al Jazeera và Reuters cùng đưa short trong khoảng 05:31–06:35Z 08/12; AFP/ASIO phát thông cáo lúc 03:05Z cùng ngày.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {"publisher": "Australian Federal Police / ASIO", "url": "https://www.afp.gov.au/news-centre/media-release/man-accused-collecting-information-china-charged-foreign-interference", "published_at": "2026-12-08T03:05:13Z"},
+          {"publisher": "Reuters", "url": "https://www.reuters.com/3fec1b0a85a0/world/china/man-arrested-australia-accused-spying-china-2026-12-08/", "published_at": "2026-12-08T00:15:40Z"},
+          {"publisher": "AP", "url": "https://apnews.com/article/australia-spy-china-foreign-interference-beijing-police-30d0b0da6ee52a397a0816ee1741185a", "published_at": "2026-12-08T01:45:10Z"}
+        ]
+      },
+      "unresolved_questions": [
+        "Đây là cáo buộc trong cáo trạng; người bị bắt dự kiến ra tòa 09/12, chưa có phán quyết — không viết 'đã làm gián điệp'.",
+        "AFP và Reuters không nêu tên trong thông cáo; Guardian dẫn hồ sơ tòa xác định Yixin Shen, 40 tuổi — ghi rõ nguồn tên nếu dùng.",
+        "AFP nói không có dấu hiệu đe dọa hay tiếp xúc với các cá nhân bị thu thập thông tin; giữ chi tiết này để tránh suy diễn."
+      ],
+      "relevance_score": 3,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "editorial_angle": "Giải thích tội danh 'can thiệp nước ngoài' và cách các cơ quan an ninh Úc xử lý thu thập thông tin nguồn mở.",
+      "recommended_video_style": "Tin quốc tế / Giải thích pháp lý",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-polymarket-maduro-trial",
+      "title": "Phiên xử đầu tiên về cá cược thông tin nội bộ trên thị trường dự đoán: lính Mỹ bị cáo buộc lợi thông tin vụ Maduro",
+      "category": "Kinh tế / Pháp lý quốc tế",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=wrjdODL6O0Q",
+      "source_urls": ["https://www.youtube.com/watch?v=wrjdODL6O0Q", "https://www.youtube.com/shorts/p3IM7zYSsd0"],
+      "original_source": "Reuters (video 05:52Z + short 02:51Z 08/12); nguồn gốc: cáo trạng Bộ Tư pháp Mỹ",
+      "discovered_at": "2026-12-08T07:11:17Z",
+      "published_at": "2026-12-08T05:52:14Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Reuters đăng hai video cùng sự kiện trong 3 giờ; ABC, NPR và Courthouse News đưa tin phiên chọn bồi thẩm bắt đầu 07/12 tại Manhattan.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {"publisher": "U.S. Department of Justice", "url": "https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets", "published_at": "2026-04-23T21:58:30Z"},
+          {"publisher": "ABC News", "url": "https://abcnews.com/US/jury-selection-starts-trial-soldier-polymarket-bets-maduro/story?id=138722113", "published_at": "2026-12-07T15:35:00Z"},
+          {"publisher": "NPR", "url": "https://www.npr.org/2026/12/07/nx-s1-6067181/soldier-accused-of-profiting-from-bet-on-nicolas-maduros-removal-goes-on-trial", "published_at": "2026-12-07T09:44:58Z"}
+        ]
+      },
+      "unresolved_questions": [
+        "Bị cáo đã phủ nhận mọi cáo buộc; phiên xử mới chỉ bắt đầu — không viết 'đã phạm tội' hay 'lợi 409.881 USD' như sự thật.",
+        "Con số 13 lệnh, ~33.000–33.934 USD vốn và ~409.881 USD lợi nhuận là cáo buộc trong cáo trạng DOJ; ABC và NPR có khác biệt nhỏ về số vốn — giữ nguyên từng nguồn.",
+        "Câu hỏi pháp lý: hợp đồng trên Polymarket có được tính là 'swap' theo Đạo luật Giao dịch Hàng hóa hay không — tòa chưa ra phán quyết."
+      ],
+      "relevance_score": 2,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "editorial_angle": "Giải thích thị trường dự đoán và lần đầu tiên một vụ 'giao dịch nội gián' kiểu này ra tòa án Mỹ.",
+      "recommended_video_style": "Giải thích chính sách / Pháp lý",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-uk-under16-ban",
+      "title": "Anh công bố cấm mạng xã hội với người dưới 16 tuổi, mốc khởi động còn khác nhau giữa các nguồn",
+      "category": "Chính trị quốc tế / Chính sách xã hội",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/shorts/6ma5OBrZCmg",
+      "source_urls": ["https://www.youtube.com/shorts/6ma5OBrZCmg"],
+      "original_source": "BBC News (short 22:45Z 07/12) — phát ngôn từ Bộ Văn hóa Anh",
+      "discovered_at": "2026-12-08T07:11:17Z",
+      "published_at": "2026-12-07T22:45:24Z",
+      "engagement_metrics": null,
+      "trend_evidence": "BBC đăng short lúc 22:45Z 07/12; tìm kiếm đối chiếu cho thấy BBC ghi '26 May', Reuters ghi 'May 2027', Guardian và Bloomberg cùng đưa tin trong 8 giờ qua.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "BBC", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15YnIwRnhSdWpHV2VPVW1CSXZRZktibllIRjc4SWdKcVF4QzVhR3Y5bmJfZ1BYc19XZWR6QU13R1NyTjJxaUZJTm1ZTVM4ZXdKUmpPYzhEQUdYTW8?oc=5", "published_at": "2026-12-07T22:45:24Z", "note": "link trung gian Google News; mở bài gốc trước khi dùng"},
+          {"publisher": "Reuters (Google News index)", "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVFQRkt1a2pzSzR4NnducFdtekdaUXg4b0o0TGZfclAySlA4Zjl4Y2NiZy1FOEJSNW1XV21lTS1ocFNHSnRiQTgtQWpjbkdYeEVXUjJKUU1YRkoyVTNoR3RuTzE3Ny1XUmd5WHBTU0p2TEVMdTdtbk9lVTYxbFpHbHNqQnZnbG1BOVdWQl9ocnFlZDdGX3Rpak9yU2xLNmR0Zk9STFI4b3BTaWdmY1FxN0lhVUM1ZVdFanc?oc=5", "published_at": "2026-12-07T23:00:00Z", "note": "link trung gian; ghi mốc 'May 2027' khác BBC"}
+        ]
+      },
+      "unresolved_questions": [
+        "BBC ghi '26 May', Reuters ghi 'May 2027' — giữ cả hai phiên bản, chờ văn bản chính thức của Bộ Văn hóa Anh trước khi khẳng định mốc.",
+        "Không nhầm với lệnh cấm tương tự của Úc đã có hiệu lực từ 2025 và đã xuất hiện trong bản tin 07/12 — đây là trường hợp Anh, sự kiện riêng.",
+        "Chưa rõ danh sách nền tảng bị áp dụng và cơ chế xác minh tuổi — không tự suy diễn."
+      ],
+      "relevance_score": 4,
+      "virality_score": 3,
+      "recency_score": 4,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "editorial_angle": "So sánh cách Anh và Úc tiếp cận lệnh cấm dưới 16 tuổi, chỉ ra điểm còn chưa rõ về mốc và cách xác minh tuổi.",
+      "recommended_video_style": "Tin xã hội / Phân tích chính sách",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-germany-china-trade",
+      "title": "Ngoại trưởng Đức nói thâm hụt thương mại với Trung Quốc 'không bền vững'",
+      "category": "Kinh tế quốc tế",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=-Ma-dmuroeg",
+      "source_urls": ["https://www.youtube.com/watch?v=-Ma-dmuroeg"],
+      "original_source": "DW News (video 07/12 22:30Z) — phát ngôn của ngoại trưởng Đức",
+      "discovered_at": "2026-12-08T07:11:17Z",
+      "published_at": "2026-12-07T22:30:05Z",
+      "engagement_metrics": null,
+      "trend_evidence": "DW News đăng video lúc 22:30Z 07/12; DW.com và Global Times cùng xác nhận cuộc đối thoại chiến lược Đức–Trung nhưng đóng khung khác nhau.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "DW.com", "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeDY0YzJhN0N3VklPQ0NkUlRwa01OeGUzdUxGLURucGJEeXV6SmpacWtGZHdodTlrWHkycFJhZ3V3Q0I2TldTX0J5ZkZwb191OEMxVnZveEpPYl9Lajd5bTluQUtaTGljZldiYUhrM1JHY0h1SEpqX3FYSkJ3TVBDQ0ZXX2RLRnRzUUdjX1JxUXd6Mlh5czVyM01VdXFzUGJ4T0ZDQ25Ldw?oc=5", "published_at": "2026-12-07T22:30:05Z", "note": "link trung gian Google News"},
+          {"publisher": "Global Times", "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oaWQweFlhVEFiU2FYWFBFZHA2RTVrNk9RcU1xbmhnbEh6YXk2MERzQVZZNVh3N2dtalJpNmRPZ2oxcnZBVnpXM2ctcHhQS3U5b1NlSHpCMV9PQjZndUgzSWdn?oc=5", "published_at": "2026-12-07T22:00:00Z", "note": "nguồn Trung Quốc; cùng sự kiện đối thoại, cách đóng khung khác"}
+        ]
+      },
+      "unresolved_questions": [
+        "Đây là phát ngôn trong khuôn khổ đối thoại, chưa có biện pháp thương mại cụ thể nào được công bố — không viết như một quyết định.",
+        "Giữ cả cách đóng khung của DW (thâm hụt 'không bền vững') và Global Times (đối thoại nhằm quản lý khác biệt); không chọn một phiên bản."
+      ],
+      "relevance_score": 3,
+      "virality_score": 2,
+      "recency_score": 4,
+      "credibility_score": 4,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "editorial_angle": "Giải thích thâm hụt thương mại Đức–Trung bằng biểu đồ và lý do các nền kinh tế xuất khẩu như Việt Nam theo dõi sát.",
+      "recommended_video_style": "Bản tin kinh tế / Đồ họa",
+      "priority": 3
+    },
+    {
+      "event_id": "SN20261208-YO-nvidia-huang",
+      "title": "Phó Tổng thống Mỹ nói đã báo cho CEO Nvidia rằng ông không bị điều tra",
+      "category": "Công nghệ quốc tế / Chính sách",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=iWayyLWRMFE",
+      "source_urls": ["https://www.youtube.com/watch?v=iWayyLWRMFE"],
+      "original_source": "Reuters (video 08/12 01:02Z) — phát ngôn của Phó Tổng thống Vance",
+      "discovered_at": "2026-12-08T07:11:17Z",
+      "published_at": "2026-12-08T01:02:32Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Reuters đăng video 01:02Z 08/12; ABC, Politico và Reuters cùng ghi nhận phát ngôn của Phó Tổng thống trong 11 giờ qua.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "Reuters (Google News index)", "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5", "published_at": "2026-12-08T01:02:32Z", "note": "link trung gian Google News"},
+          {"publisher": "ABC News (Google News index)", "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk9YNDJpTnJLWEQ3dU8wWFRiczctaHdyeS00Z0hIZHh1V01qVUFoMDVkNkticmtxc3pSNnR4cGZha3FNdEREY1FudUtNY2dRNXBKQzdwdFI3eWlnUk81UDByMDJWMUVYc1Y3MVF2S2l0LXhBcDFGNkhWeTA1REJuN280QW1tUl9RQ3JxdUxLcExuVmtEZEtnNXZVLUFOUk1SakFxV1h3bVRiZ9IBrwFBVV95cUxPLWllaHlIQTZYYm5HU3pQM3VnSUFUamd3bURzR0JrMllBcl9GQ2lGd2pVWk0yMUVHVENvZlpubXluVUFpX0lPUTA4eVRMRlppa1RqbmExcFR0QVNyZDBPeFU3UzJZeVpqbDlSU0thNVlOMHVfMDZ1VXhId292ckpiMTlibFpoNGt6RTV2ZEN0RmJCOHNTQVJPd2lwX3BEOFdCZDJfaURKbFdHbkw5aFN3?oc=5", "published_at": "2026-12-08T03:00:00Z", "note": "link trung gian; nhắc đến 'alleged Chinese spy'"},
+          {"publisher": "Politico (Google News index)", "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQblQxd091WGNVczh5V1VTTUJkbm5LRjlmQW05T2t0WkRFbmJ3dUJCVGtubnp2UzN4WldORlZlYzFYSDdsbzJjYUtTaFJxUElJR1hFUUhuZGdROTNXMmJRbWt1VHhlUlRmYlFtS1V6Y19IWVNqZy1UVDBKSG1Tbjk4LWRPNFM?oc=5", "published_at": "2026-12-07T20:00:00Z", "note": "link trung gian; Vance để ngỏ khả năng trao đổi với nghị sĩ"}
+        ]
+      },
+      "unresolved_questions": [
+        "Đây là lời Phó Tổng thống Vance, không phải thông báo chính thức của cơ quan điều tra — dùng tiền tố 'Vance nói'.",
+        "ABC nhắc đến 'người bị cáo buộc là gián điệp Trung Quốc' — không khẳng định quan hệ này là có thật khi chưa có bằng chứng độc lập.",
+        "Chưa rõ nội dung cuộc trao đổi giữa chính quyền và Nvidia — không tự diễn giải thành 'miễn trừ'."
+      ],
+      "relevance_score": 4,
+      "virality_score": 2,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "editorial_angle": "Giải thích vì sao một phát ngôn về điều tra lại quan trọng với chuỗi cung ứng chip và Việt Nam.",
+      "recommended_video_style": "Tin công nghệ / Phân tích ngắn",
+      "priority": 3
+    },
+    {
+      "event_id": "SN20261208-YO-somalia-baidoa",
+      "title": "Somalia: số người chết trong giao tranh ở miền nam cũng có các con số 40 và hơn 100",
+      "category": "Sự kiện thế giới / Xung đột",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/shorts/9ZYaDfSjXTk",
+      "source_urls": ["https://www.youtube.com/shorts/9ZYaDfSjXTk"],
+      "original_source": "Al Jazeera (short 02:12Z 08/12) — dẫn 'reports of up to 100 killed'",
+      "discovered_at": "2026-12-08T07:11:17Z",
+      "published_at": "2026-12-08T02:12:50Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Al Jazeera dùng từ 'reports' (lên tới 100). Cùng ngày Reuters/Hiiraan ghi 'ít nhất 40' tại Baidoa; hãng Qatar ghi 'hơn 100 chiến binh Al-Shabaab' — ba con số chưa thống nhất.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "Al Jazeera (Google News index)", "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalB5US04R3VCWXRsbld6VWtOeTBMR2VreTZvVE5LcGpkcWtoNS11a0lLWndfQlV1MTdtRXc5UnVIUzBXX3RiTU9qUG90MHVndXRrdmVoTEFwSl9aT3BncURVTkp5MVdnQXBIdk1WaUhEeW1CdjRJd2xJcHlqRUkxWWN6dWRnc21yNFhneGNlWjdFMVk0bVQ0b29RUGhyWXPSAaQBQVVfeXFMTkxSOVFsN1dGbFRYT3RPaHFMMGdwWVI0SjNKbFZtUEFocTNUODFNTE9DYmRWNUtndVU3NHBHXzd3OUp6RDYxNDRFZGsxcVJGWmpaNlp5a1FDNHBtVXBXdVdRTXo5VGw5MHFxbGRxT3dGSEFSb2NXcmllN1NlNWRtYkZ3X3JoVlk2d0ozQWxQc0xDcm5sQUtiYUdhaEIzN2ttbDZIUTQ?oc=5", "published_at": "2026-12-08T02:12:50Z", "note": "link trung gian; dùng từ 'reports'"},
+          {"publisher": "Reuters (Google News index)", "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2FsVW1vNlduRmxnblZPdkxxekZVc0dLd1VsM0F5WFBZOTZTQUE0ek52QTYyZ2tnOG02YlVvd3EzQUxpQ0JMT2lzaEhnRTk2SnBueERGeTk3b19CNVNUS2ZhSGRzY2JZRUx4REtIZ1BNUTNrdmh0bUVjWUZvZTE5TlRmcnB6ajhrYXBlYXc4YmtGbEdYNXNTdy1KXzVJai1vUWZfQnExa3lZWFZyd093?oc=5", "published_at": "2026-12-07T16:00:00Z", "note": "link trung gian; 'at least 40' tại Baidoa"},
+          {"publisher": "Qatar News Agency (Google News index)", "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdW9kY21jUy1SVW5leExId1VkSkRoY3JFTXN5d29IVDlCcEROM0dFT1RTLVJUeWdJbTJrZVRDRWRwYXJwdl9maEZCXzVrV0loQ0ltVXdBSWhPUmFYUDIxTkpWV2toYllqSGljaUFEUEk1ZzJEWUZqRFFtT2o1c1R6cU95Q0RhS1hqRGhJUUh2NnBhUzI0dHpPTE5UVF9reG1saHdCX3FYZDM2N1VUeXNrcXBrd3NKZnU5NFJHX1VVWEc0RzZSVGpzUnlMM3F6bjVwYUhqSA?oc=5", "published_at": "2026-12-07T15:00:00Z", "note": "link trung gian; '100-plus Al-Shabaab operatives'"}
+        ]
+      },
+      "unresolved_questions": [
+        "Ba con số khác nhau: Al Jazeera 'lên tới 100', QNA 'hơn 100 chiến binh Al-Shabaab', Reuters/Hiiraan 'ít nhất 40 ở Baidoa' — giữ tất cả, không tự chọn số liệu.",
+        "Chưa có xác minh độc lập tại hiện trường; phân biệt số chiến binh với số dân thường và phân biệt các địa điểm.",
+        "Dùng 'theo hãng tin X' cho từng con số; không viết 'đã có 100 người chết' như sự thật."
+      ],
+      "relevance_score": 2,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 2,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "editorial_angle": "Giải thích vì sao số liệu xung đột thường khác nhau giữa các bên và cách đọc tin có từ 'reports'.",
+      "recommended_video_style": "Tin thế giới / Giải thích số liệu",
+      "priority": 3
+    },
+    {
+      "event_id": "SN20261208-YO-lebanon-protests",
+      "title": "Liban: biểu tình ủng hộ Hezbollah tiếp diễn trong nhiều ngày, quân đội dùng hơi cay",
+      "category": "Chính trị quốc tế / Trung Đông",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/shorts/1_-sYzOKZf4",
+      "source_urls": ["https://www.youtube.com/shorts/1_-sYzOKZf4", "https://www.youtube.com/watch?v=LteNp3bt-n0"],
+      "original_source": "Al Jazeera (short 21:58Z + video 21:45Z 07/12) — diễn biến tiếp theo của cuộc biểu tình bắt đầu khoảng 5–6 ngày trước",
+      "discovered_at": "2026-12-08T07:11:17Z",
+      "published_at": "2026-12-07T21:58:55Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Al Jazeera đăng hai video cùng cụm trong 13 phút; AP và Al Jazeera đã đưa tin từ 5–6 ngày trước về quyết định chuyển vụ vũ khí ra tòa và một lính thiệt mạng.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "Al Jazeera (Google News index)", "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFhKWjMwNkt6WHFDeWtQNjJpRTY3Mm01YmtFYjhKVGk3TU0tMEJlVHRvTG9RbzdkWGRheTVNZk1GMXFYazBfWGFENnpFMEM3YVdHYzZOY1dTczNtaEhOaFBhUmdrWmIySl9ZY3ltcDFTOWhpX1N6SGV2UkxHVVdsbG05UGxWT05xN2szdUdEY0ZWS2RuQ0NJRnZmV1o1UVp2VlNhRdIBqgFBVV95cUxQTVgweld5Q3ZraGJneUx4RkZLeTlTZy1kcHQwZ1AxUmhfNG92dU10R1FmdnVqWV9NQTR3RkpOdVdlS1R6d25YODc1RGJsa1hjNmRkRlpMZjlYazFZRUI4eXB5cG12WExRNEJ0ZkVkUVhyM0w2UVFMVzBSRnZsLWUwLUhoUTYydGtSbm5pSUxfWml0NGg4bklsb3ZFTVloMy0xLU13cVptdXA4QQ?oc=5", "published_at": "2026-12-07T00:00:00Z", "note": "link trung gian; lời kêu gọi bình tĩnh của Tổng thống Aoun"},
+          {"publisher": "AP News (Google News index)", "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2pkQ2FkbXJlY1o4VW1mTVNpT2ZZU0JhN3NWM2U3NllmeTlZMS14SlZtdWFKYVhPbTVjZzBnSlUwTnNtTnlrVzVzN1l0R0pIb0luOFA0bWcyZnNyNXVtczl5dXgycXdXRl9hQnRQZFhxRmlsOE9ES3RIMTI2ZDBLcUpFYk53dnVzQW1VUDB0dC1iVEdXeFBScWFMNjZxNE9xTnBRY1plR04zMWZ0Y0E?oc=5", "published_at": "2026-12-02T00:00:00Z", "note": "link trung gian; một lính thiệt mạng"}
+        ]
+      },
+      "unresolved_questions": [
+        "Sự kiện bắt đầu khoảng 5–6 ngày trước; video 07/12 là diễn biến tiếp theo — không trình bày như tin mới phát sinh trong ngày.",
+        "AP ghi một người lính thiệt mạng; cần đối chiếu danh tính và nguyên nhân trước khi đưa vào kịch bản.",
+        "Phân biệt người biểu tình ủng hộ Hezbollah với quyết định của nội các Liban về vụ vũ khí — không gộp thành một hành động."
+      ],
+      "relevance_score": 2,
+      "virality_score": 3,
+      "recency_score": 3,
+      "credibility_score": 3,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "editorial_angle": "Giải thích bối cảnh vụ vũ khí và vì sao biểu tình kéo dài nhiều ngày; nhấn mạnh đây là diễn biến tiếp theo.",
+      "recommended_video_style": "Phân tích sự kiện",
+      "priority": 3
+    },
+    {
+      "event_id": "SN20261208-YO-mexico-election-rules",
+      "title": "Mexico: hàng nghìn người biểu tình phản đối quy định bầu cử bị cho là ưu ái đảng cầm quyền",
+      "category": "Chính trị quốc tế / Châu Mỹ",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/shorts/NbpnBFITWb8",
+      "source_urls": ["https://www.youtube.com/shorts/NbpnBFITWb8"],
+      "original_source": "Al Jazeera (short 21:51Z 07/12) — một nguồn duy nhất ở thời điểm quét",
+      "discovered_at": "2026-12-08T07:11:17Z",
+      "published_at": "2026-12-07T21:51:03Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Một short duy nhất của Al Jazeera lúc 21:51Z 07/12; chưa tìm thấy nguồn độc lập đối chiếu trong lượt quét này.",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      },
+      "unresolved_questions": [
+        "Mới một nguồn (Al Jazeera) — cần đối chiếu báo Mexico hoặc Reuters trước khi đưa vào kịch bản.",
+        "Chưa rõ quy định bầu cử cụ thể và cơ quan ban hành — không tự diễn giải hay gán tên đảng.",
+        "Chưa có số liệu người tham gia độc lập — giữ 'hàng nghìn' theo đúng nguồn."
+      ],
+      "relevance_score": 2,
+      "virality_score": 2,
+      "recency_score": 4,
+      "credibility_score": 2,
+      "explainer_score": 3,
+      "visual_score": 2,
+      "editorial_angle": "Chỉ giữ làm ứng viên chờ đối chiếu; nếu được xác minh thì giải thích cơ chế quy định bầu cử và phản ứng của người dân.",
+      "recommended_video_style": "Tin quốc tế (chờ xác minh)",
+      "priority": 2
+    }
+  ]
+}

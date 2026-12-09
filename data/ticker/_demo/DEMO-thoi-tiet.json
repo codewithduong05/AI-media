@@ -1,0 +1,51 @@
+{
+  "_warning": "DỮ LIỆU MINH HỌA — CHỈ TEST GIAO DIỆN, KHÔNG DÙNG CHO BẢN XUẤT BẢN",
+  "storyId": "DEMO-thoi-tiet",
+  "edition": "vietnam",
+  "category": "thoi-tiet",
+  "generatedAt": "2026-11-30T01:00:00Z",
+  "tickerMode": "marquee",
+  "items": [
+    {
+      "id": "demo-hn",
+      "category": "weather",
+      "label": "HÀ NỘI",
+      "value": "00°C",
+      "detail": "ĐẠI DIỆN · DỮ LIỆU MINH HỌA",
+      "sourceName": "DEMO — thay bằng WeatherAPI.com",
+      "sourceUrl": "https://www.weatherapi.com/",
+      "observedAt": "2026-11-30T01:00:00Z",
+      "fetchedAt": "2026-11-30T01:00:00Z",
+      "validUntil": "2099-01-01T00:00:00Z",
+      "status": "verified"
+    },
+    {
+      "id": "demo-dn",
+      "category": "weather",
+      "label": "ĐÀ NẴNG",
+      "value": "00°C",
+      "detail": "ĐẠI DIỆN · DỮ LIỆU MINH HỌA",
+      "sourceName": "DEMO — thay bằng WeatherAPI.com",
+      "sourceUrl": "https://www.weatherapi.com/",
+      "observedAt": "2026-11-30T01:00:00Z",
+      "fetchedAt": "2026-11-30T01:00:00Z",
+      "validUntil": "2099-01-01T00:00:00Z",
+      "status": "verified"
+    },
+    {
+      "id": "demo-hcm",
+      "category": "weather",
+      "label": "TP.HCM",
+      "value": "00°C",
+      "detail": "ĐẠI DIỆN · DỮ LIỆU MINH HỌA",
+      "sourceName": "DEMO — thay bằng WeatherAPI.com",
+      "sourceUrl": "https://www.weatherapi.com/",
+      "observedAt": "2026-11-30T01:00:00Z",
+      "fetchedAt": "2026-11-30T01:00:00Z",
+      "validUntil": "2099-01-01T00:00:00Z",
+      "status": "verified"
+    }
+  ],
+  "sourceCredits": [],
+  "disclaimer": "DỮ LIỆU MINH HỌA — CHỈ TEST GIAO DIỆN"
+}

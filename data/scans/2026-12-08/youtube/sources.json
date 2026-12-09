@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-08",
+  "mode": "youtube",
+  "generated_at": "2026-12-07T21:44:53.626546Z",
+  "sources": [
+    {
+      "event_id": "SN20261208-YO-eisenkot-chinh-phu-israel",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=pfbGe9atk-w",
+        "https://www.youtube.com/watch?v=x0gT9aQ-Dk8",
+        "https://www.youtube.com/shorts/kwvndvJMZvg",
+        "https://www.youtube.com/watch?v=6uL40oBxR7g"
+      ],
+      "original_source": "DW News (phân tích gốc 07/12 18:30Z), BBC News (giải thích 07/12 19:19Z), Reuters (short 20:50Z + video 19:34Z) — cùng một sự kiện, tính một nguồn gốc",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "DW News",
+            "url": "https://www.youtube.com/watch?v=pfbGe9atk-w",
+            "published_at": "2026-12-07T18:30:09Z"
+          },
+          {
+            "publisher": "BBC News",
+            "url": "https://www.youtube.com/watch?v=x0gT9aQ-Dk8",
+            "published_at": "2026-12-07T19:19:53Z"
+          },
+          {
+            "publisher": "Reuters",
+            "url": "https://www.youtube.com/watch?v=6uL40oBxR7g",
+            "published_at": "2026-12-07T19:34:15Z"
+          },
+          {
+            "publisher": "Research desk 07/12 (C-04, nguồn chính thức Văn phòng Tổng thống Israel)",
+            "url": "data/research/2026-12-07/candidates.json",
+            "published_at": "2026-12-07T00:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-zelensky-canh-bao-uk-vn",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=X9Fcu9oBA_0",
+        "https://www.youtube.com/watch?v=0xQcSXOdyNA",
+        "https://www.youtube.com/shorts/1_b_OSX8LJY"
+      ],
+      "original_source": "BBC News ( video 20:00Z + short 15:15Z) và Reuters (short 20:25Z) — ba video, hai kênh, cùng một phát ngôn",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "BBC News",
+            "url": "https://www.youtube.com/watch?v=X9Fcu9oBA_0",
+            "published_at": "2026-12-07T20:00:11Z"
+          },
+          {
+            "publisher": "Reuters",
+            "url": "https://www.youtube.com/shorts/1_b_OSX8LJY",
+            "published_at": "2026-12-07T20:25:42Z"
+          },
+          {
+            "publisher": "Reuters (Google News RSS index)",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMGlFUkNnQkxfcmNPVHJzYzVIMXVGN1ZVZlFxZ1pwZjBVRXVBYTd1cE11dDNvRngxYUJuRVYwaHZJVmJvS3ZHV2ZRRkh0cUJDem9nNDRHZkdlN1A1Z3pHbjJRTFA1UTFmcHpVWlRicFE4Z3lFYXlKeldaQ2Z6OWpITm5pUWQ3QjU4VDBvUW94WW1Nb3NxcE1xc1Y1bnFmbEE1ZTRhU19Sc05OUjZPWDZYQWN0UTQ4UXdYRnM4NmNhblFqRQ?oc=5",
+            "published_at": "2026-12-07T21:15:50Z",
+            "note": "link trung gian; phải mở bài gốc trước khi dùng"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-gaza-lu-lut-trai-di-cu",
+      "source_urls": [
+        "https://www.youtube.com/shorts/HSrDZtu-Tns",
+        "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again",
+        "https://www.nbcnews.com/world/middle-east/torrential-rain-damages-100000-tents-worsening-conditions-gazas-displa-rcna613284",
+        "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+      ],
+      "original_source": "Al Jazeera English (short 20:09Z + bài feature cùng hãng — tính một nguồn gốc); Reuters/NBC News và The Guardian đối chiếu độc lập",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Al Jazeera English",
+            "url": "https://www.youtube.com/shorts/HSrDZtu-Tns",
+            "published_at": "2026-12-07T20:09:17Z"
+          },
+          {
+            "publisher": "Reuters (via NBC News)",
+            "url": "https://www.nbcnews.com/world/middle-east/torrential-rain-damages-100000-tents-worsening-conditions-gazas-displa-rcna613284",
+            "published_at": "2026-12-07T17:24:53Z"
+          },
+          {
+            "publisher": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+            "published_at": "2026-12-07T18:07:21Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-mh370-tim-kiem-lai",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=u6M_80Rikb0",
+        "https://www.bbc.com/news/articles/cmz9d05ypvzqo",
+        "https://www.washingtonpost.com/world/2026/12/07/ocean-infinity-resumes-search-malaysia-airlines-plane-mh370/",
+        "https://www.malaymail.com/news/malaysia/2026/12/07/transport-ministry-says-malaysia-has-resumed-mh370-search-in-southern-indian-ocean/246260"
+      ],
+      "original_source": "DW News (video giải thích gốc 07/12 14:00Z); BBC, Washington Post, Malay Mail đối chiếu độc lập",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "DW News",
+            "url": "https://www.youtube.com/watch?v=u6M_80Rikb0",
+            "published_at": "2026-12-07T14:00:24Z"
+          },
+          {
+            "publisher": "BBC",
+            "url": "https://www.bbc.com/news/articles/cmz9d05ypvzqo",
+            "published_at": "2026-12-07T01:35:32Z"
+          },
+          {
+            "publisher": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/07/ocean-infinity-resumes-search-malaysia-airlines-plane-mh370/",
+            "published_at": "2026-12-07T13:31:00Z"
+          },
+          {
+            "publisher": "Malay Mail",
+            "url": "https://www.malaymail.com/news/malaysia/2026/12/07/transport-ministry-says-malaysia-has-resumed-mh370-search-in-southern-indian-ocean/246260",
+            "published_at": "2026-12-07T01:18:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-nasa-roman-anh-dau",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=7QU2CPQprTs",
+        "https://apnews.com/article/roman-space-telescope-nasa-stars-0168a7b1b98840cdd6f7f073f278fd6c",
+        "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope",
+        "https://www.bbc.com/news/articles/cq782zn2p104o"
+      ],
+      "original_source": "Reuters (livestream 07/12 20:26Z); AP, Guardian, BBC, Science đối chiếu độc lập",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "Reuters",
+            "url": "https://www.youtube.com/watch?v=7QU2CPQprTs",
+            "published_at": "2026-12-07T20:26:36Z"
+          },
+          {
+            "publisher": "AP",
+            "url": "https://apnews.com/article/roman-space-telescope-nasa-stars-0168a7b1b98840cdd6f7f073f278fd6c",
+            "published_at": "2026-12-07T21:27:56Z"
+          },
+          {
+            "publisher": "The Guardian",
+            "url": "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope",
+            "published_at": "2026-12-07T20:49:31Z"
+          },
+          {
+            "publisher": "BBC",
+            "url": "https://www.bbc.com/news/articles/cq782zn2p104o",
+            "published_at": "2026-12-07T20:47:19Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-uc-cam-mang-under16-1-nam",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=jS7M03FUMEk",
+        "https://www.youtube.com/shorts/ixK2xqdGuAY",
+        "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+        "https://theconversation.com/one-year-into-australias-social-media-ban-a-new-study-suggests-most-teens-are-still-scrolling-296931"
+      ],
+      "original_source": "BBC News (video 17:00Z + short 15:45Z); Guardian, SBS, The Conversation đối chiếu độc lập",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "BBC News",
+            "url": "https://www.youtube.com/watch?v=jS7M03FUMEk",
+            "published_at": "2026-12-07T17:00:00Z"
+          },
+          {
+            "publisher": "The Guardian",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+            "published_at": "2026-12-06T06:00:48Z"
+          },
+          {
+            "publisher": "The Conversation (nghiên cứu JAMA Pediatrics)",
+            "url": "https://theconversation.com/one-year-into-australias-social-media-ban-a-new-study-suggests-most-teens-are-still-scrolling-296931",
+            "published_at": "2026-12-07T19:10:35Z"
+          },
+          {
+            "publisher": "SBS News",
+            "url": "https://www.sbs.com.au/news/article/one-year-on-australias-social-media-ban-faces-its-biggest-test/pblq7fjdv",
+            "published_at": "2026-12-06T18:32:54Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-malaysia-truc-xuat-my-an",
+      "source_urls": [
+        "https://www.youtube.com/shorts/NjZvgAopROA",
+        "https://apnews.com/article/malaysia-myanmar-repatriation-refugees-8dc1740186817ef30db9cf9cc357e2e7",
+        "https://www.dw.com/en/malaysia-begins-deporting-1450-myanmar-nationals/a-80155639",
+        "https://www.amnesty.org/en/latest/news/2026/12/malaysia-authorities-must-stop-fresh-round-of-callous-myanmar-deportations/"
+      ],
+      "original_source": "DW News (short 20:30Z); AP, DW, Amnesty International đối chiếu độc lập",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "DW News",
+            "url": "https://www.youtube.com/shorts/NjZvgAopROA",
+            "published_at": "2026-12-07T20:30:25Z"
+          },
+          {
+            "publisher": "AP",
+            "url": "https://apnews.com/article/malaysia-myanmar-repatriation-refugees-8dc1740186817ef30db9cf9cc357e2e7",
+            "published_at": "2026-12-07T03:39:56Z"
+          },
+          {
+            "publisher": "DW (bài viết)",
+            "url": "https://www.dw.com/en/malaysia-begins-deporting-1450-myanmar-nationals/a-80155639",
+            "published_at": "2026-12-07T12:33:38Z"
+          },
+          {
+            "publisher": "Amnesty International",
+            "url": "https://www.amnesty.org/en/latest/news/2026/12/malaysia-authorities-must-stop-fresh-round-of-callous-myanmar-deportations/",
+            "published_at": "2026-12-07T13:17:14Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-schumer-nghi-huu",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=HQA-FD9tnmw",
+        "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+        "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html"
+      ],
+      "original_source": "DW News (video phân tích 07/12 21:30Z); NPR và The New York Times đối chiếu độc lập",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "DW News",
+            "url": "https://www.youtube.com/watch?v=HQA-FD9tnmw",
+            "published_at": "2026-12-07T21:30:14Z"
+          },
+          {
+            "publisher": "NPR",
+            "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+            "published_at": "2026-12-07T12:09:08Z"
+          },
+          {
+            "publisher": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
+            "published_at": "2026-12-06T22:42:13Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-wall-street-23h-giao-dich",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=10q2D3xuv3s",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmNoYVFYNUZLNExjdkptakF3ZG56TTdFN0Rkck8wY2JqVENNZF9GSnZvdEw4UmtKQmc0NDlVWkNwN1Z6X01wb2h2MmJMdGx5bXh3WFVUbmVEN2M4empIQkNFSi1fSG51U053eHdfOGlzT0NGMFpJWWdaZFVqcFdmalAtRHVKOTE2azJFMzBFU1VLTGJoeDlaSWpOckxWOU1G?oc=5"
+      ],
+      "original_source": "DW News (video giải thích 07/12 19:30Z); Reuters (Google News RSS search 17:45Z) đối chiếu",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "DW News",
+            "url": "https://www.youtube.com/watch?v=10q2D3xuv3s",
+            "published_at": "2026-12-07T19:30:26Z"
+          },
+          {
+            "publisher": "Reuters (Google News RSS search)",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmNoYVFYNUZLNExjdkptakF3ZG56TTdFN0Rkck8wY2JqVENNZF9GSnZvdEw4UmtKQmc0NDlVWkNwN1Z6X01wb2h2MmJMdGx5bXh3WFVUbmVEN2M4empIQkNFSi1fSG51U053eHdfOGlzT0NGMFpJWWdaZFVqcFdmalAtRHVKOTE2azJFMzBFU1VLTGJoeDlaSWpOckxWOU1G?oc=5",
+            "published_at": "2026-12-07T17:45:44Z",
+            "note": "link trung gian; phải mở bài Reuters gốc và kiểm tra con số 23h trước khi dùng"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-duc-tinh-bao-ukraine",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=_BGoxogibg0"
+      ],
+      "original_source": "DW News (video gốc 07/12 20:30Z, tiêu đề có tiền tố 'Report:')",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": [
+          {
+            "publisher": "DW News",
+            "url": "https://www.youtube.com/watch?v=_BGoxogibg0",
+            "published_at": "2026-12-07T20:30:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-sudan-tong-tham-muu-doi-rsf-giai-giap",
+      "source_urls": [
+        "https://www.youtube.com/shorts/dEbL-OUXlew"
+      ],
+      "original_source": "Al Jazeera English (short 07/12 19:05Z, dẫn phát ngôn của tướng lĩnh Sudan)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Al Jazeera English",
+            "url": "https://www.youtube.com/shorts/dEbL-OUXlew",
+            "published_at": "2026-12-07T19:05:18Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-libya-thuyen-di-cu-bi-dam",
+      "source_urls": [
+        "https://www.youtube.com/shorts/YKRLVkpA708"
+      ],
+      "original_source": "Al Jazeera English (short 07/12 19:30Z, dẫn cáo buộc của nhóm cứu hộ)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Al Jazeera English",
+            "url": "https://www.youtube.com/shorts/YKRLVkpA708",
+            "published_at": "2026-12-07T19:30:08Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-ai-giai-toan-160-nam",
+      "source_urls": [
+        "https://www.youtube.com/shorts/E9L7sz-0WvY",
+        "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
+        "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
+        "https://www.bbc.com/news/articles/c6pqr2g7w059o"
+      ],
+      "original_source": "BBC News (short đăng 07/12 14:30Z nhưng nói về sự kiện 20–21/11/2026); Scientific American, Guardian, BBC bài gốc tháng 11 đối chiếu",
+      "corroboration": {
+        "status": "corrected",
+        "official_sources": [
+          {
+            "publisher": "BBC News (short 07/12, nội dung cũ)",
+            "url": "https://www.youtube.com/shorts/E9L7sz-0WvY",
+            "published_at": "2026-12-07T14:30:37Z"
+          },
+          {
+            "publisher": "Scientific American",
+            "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
+            "published_at": "2026-11-20T21:00:00Z"
+          },
+          {
+            "publisher": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
+            "published_at": "2026-11-21T00:00:00Z"
+          },
+          {
+            "publisher": "BBC (bài gốc tháng 11)",
+            "url": "https://www.bbc.com/news/articles/c6pqr2g7w059o",
+            "published_at": "2026-11-20T23:08:57Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-phap-2ty-giao-duc",
+      "source_urls": [
+        "https://www.youtube.com/shorts/yzQGffLAcjo"
+      ],
+      "original_source": "Al Jazeera English (short 07/12 19:23Z)",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": [
+          {
+            "publisher": "Al Jazeera English",
+            "url": "https://www.youtube.com/shorts/yzQGffLAcjo",
+            "published_at": "2026-12-07T19:23:28Z"
+          }
+        ]
+      }
+    }
+  ]
+}

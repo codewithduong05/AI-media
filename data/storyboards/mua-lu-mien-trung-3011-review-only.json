@@ -1,0 +1,162 @@
+{
+  "tone": "explainer",
+  "newsroomLabel": "TRONG NƯỚC · GIẢI THÍCH DỮ LIỆU",
+  "kicker": "GIẢI THÍCH DỮ LIỆU • MƯA LŨ MIỀN TRUNG 30/11",
+  "title": "Mưa giảm, lũ vẫn rút chậm: hiểu đúng dữ liệu miền Trung 30/11",
+  "subtitle": "Số lũ là nguồn đơn, đã cũ — cần cập nhật trước phát sóng",
+  "source": "Tuổi Trẻ (Đài KTTV Trung Bộ) · VOV · Thanh Niên · VietnamPlus · Chi cục Thủy lợi Quảng Ngãi · baochinhphu.vn · VTV",
+  "verificationStatus": "attributed_claim / approved · SINGLE_SOURCE · không nâng thành 'đã kiểm chứng'",
+  "reviewLabel": "REVIEW ONLY",
+  "reviewReason": "Báo cáo safety script chấm YELLOW (false-positive lexicon 'lũ' ở 6/10 vị trí); manual-review 2026-11-30 chốt giữ nguyên từ 'lũ' vì là thuật ngữ thiên tai. Preview bắt buộc có watermark REVIEW ONLY, chờ biên tập duyệt. Không render production, không tự đăng YouTube.",
+  "safetyReport": "reports/youtube-safety/2026-11-30/mua-lu-mien-trung-3011-manual-review.md",
+  "sourceScript": "data/scripts/mua-lu-mien-trung-3011.md",
+  "totalDurationSeconds": 84,
+  "ticker": {
+    "enabled": false,
+    "reason": "Không có snapshot verified cho đề tài này — skill mục 3b. Không đưa giá vàng/thời tiết/xăng vào subtitle hay text overlay."
+  },
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right, không vẽ lại, không chỉnh sửa file gốc",
+    "reviewWatermark": {
+      "text": "REVIEW ONLY",
+      "placement": "fixed top-left",
+      "color": "#F59E0B",
+      "note": "Không che logo góc phải; chỉ dùng cho bản preview"
+    }
+  },
+  "editingNotes": {
+    "cutRhythm": "Hook 9s đặt marker ngữ cảnh ngay 0:00; cảnh 2 17s thang báo động mở dần theo lời; cảnh 3 18s chậm lại để đọc hai phạm vi thống kê, cắt rõ giữa hai thẻ; cảnh 4 20s sơ đồ bốn hồ stagger theo cặp; cảnh 5 12s timeline quét ngang; end card 8s giữ nguồn + trạng thái + CTA. Mỗi cảnh một ý, tối đa 2 dòng chữ trên màn hình, phụ đề chạy cố định nửa dưới, thanh nguồn ở đáy.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 7% xuyên suốt. Đỏ #EF4444 cho tiêu đề mục, số thứ tự và vạch BĐ3; vàng #F59E0B cho nhãn 'SINGLE_SOURCE', 'cần cập nhật' và watermark REVIEW ONLY; xanh #10B981 chỉ cho huy hiệu 'đã kiểm chứng' của Quyết định 2138 ở cảnh 5 và end card. Không dùng xanh cho số lũ chưa đối chiếu.",
+    "motionRules": "Motion graphic / typography / bản đồ và sơ đồ tự dựng: draw-line sông, thang mức nước trượt lên, mũi tên chảy chậm từ thượng nguồn, hai thẻ tách viền, mây phủ nửa lưu vực, timeline quét ngang. Không dùng ảnh hiện trường, ảnh báo chí, ảnh mạng xã hội, video báo, nhạc/SFX bản quyền. Không mô tả chi tiết thương tích hay sạt lở bằng hình ảnh đồ họa; dùng sơ đồ đường nét kèm ngữ cảnh báo chí ngay trong khung hình và lời dẫn.",
+    "safety": "Giữ nguyên cụm 'mưa lũ / báo động lũ' (thuật ngữ thiên tai, không miệt thị). Mọi số mực nước/lượng nước luôn kèm 'theo Tuổi Trẻ dẫn Đài KTTV Trung Bộ sáng 30/11' hoặc 'theo Tuổi Trẻ phỏng vấn đại diện doanh nghiệp'. Không dùng 'kỷ lục', 'cao nhất lịch sử', 'cạn nước đe dọa sinh hoạt Đà Nẵng'. Không gộp 213 nhà (cấp xã) với 2.500 nhà (toàn tỉnh). Không đưa đính chính Nha Trang. Cảnh có sạt lở/1 người bị thương có marker 'BÁO CÁO ĐỊA PHƯƠNG QUA BÁO CHÍ' ngay trên khung hình và trong audio. Không AI voice giả lập người thật; AI chỉ hỗ trợ outline/subtitle/đồ họa tự dựng → ai_disclosure_required: false.",
+    "preFlight": "Cập nhật mực nước sông Vệ/Trà Bồng/Trà Câu ngay trước phát sóng; nếu số mới khác, sửa VO cảnh 1–2 trước khi render. Bản tin gốc Đài KTTV và văn bản 2138 chưa mở trực tiếp — giữ nguyên mức attributed_claim."
+  },
+  "aiDisclosure": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "AI chỉ hỗ trợ outline, phụ đề và đồ họa tự dựng; không có người thật giả lập, không cảnh sự kiện chân thực giả tạo.",
+    "ai_generated_assets": []
+  },
+  "copyright": {
+    "unclearAssets": [],
+    "assets": [
+      { "name": "Logo MẮT KỂ", "type": "logo", "license": "own_created", "path": "assets/logo/logo.png" },
+      { "name": "Thang báo động, bản đồ sông Vệ, sơ đồ 4 hồ, timeline 2138", "type": "motion_graphic", "license": "own_created", "path": "data/scripts/mua-lu-mien-trung-3011.md" },
+      { "name": "Giọng Hải Đăng (TTS)", "type": "voice_over", "license": "own_created", "path": "scripts/tts-nam.sh" },
+      { "name": "System fonts", "type": "font", "license": "own_created", "path": "remotion/src/*.tsx" }
+    ],
+    "note": "Không dùng ảnh Tuổi Trẻ/Thanh Niên/Dân trí/VietnamPlus hay ảnh mạng xã hội. Ghi nguồn không đồng nghĩa có quyền."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 9,
+      "timeRange": "0:00–0:09",
+      "title": "MƯA GIẢM · LŨ CHƯA RÚT",
+      "body": "Giải thích dữ liệu: mưa ở miền Trung đã giảm, nhưng lũ vẫn chưa rút. Theo Tuổi Trẻ dẫn Đài Khí tượng thủy văn Trung Bộ sáng ba mươi tháng mười một, sông Vệ vẫn trên báo động ba.",
+      "visualType": "typography-water-level",
+      "sourceLabel": "Theo Tuổi Trẻ dẫn Đài KTTV Trung Bộ sáng 30/11 · SINGLE_SOURCE · REVIEW ONLY",
+      "voiceover": "Giải thích dữ liệu: mưa ở miền Trung đã giảm, nhưng lũ vẫn chưa rút. Theo Tuổi Trẻ dẫn Đài Khí tượng thủy văn Trung Bộ sáng ba mươi tháng mười một, sông Vệ vẫn trên báo động ba.",
+      "onscreenText": [
+        "GIẢI THÍCH DỮ LIỆU · MƯA LŨ MIỀN TRUNG 30/11",
+        "Theo Đài KTTV Trung Bộ sáng 30/11: sông Vệ trên BĐ3",
+        "Số liệu cũ — cập nhật trước phát sóng"
+      ],
+      "motion": "Typography lớn 'MƯA LŨ MIỀN TRUNG' fade-in 0.4s; thanh mực nước trượt lên tới vạch đỏ BĐ3 trong 3s; nhãn vàng 'DỰ KIẾN CẬP NHẬT' blink nhẹ. Lưới chấm 7% nền #0E1013."
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 17,
+      "timeRange": "0:09–0:26",
+      "title": "BÁO ĐỘNG 1 / 2 / 3 LÀ GÌ?",
+      "body": "Báo động một, hai, ba là mức nước báo hiệu rủi ro tăng dần, không phải dự báo trận lũ mới. Trà Bồng trên báo động một, Trà Câu trên báo động hai. Mưa giảm nhưng lũ rút chậm vì nước từ thượng nguồn còn đang dồn về.",
+      "visualType": "three-step-risk-scale",
+      "sourceLabel": "Theo Tuổi Trẻ dẫn Đài KTTV Trung Bộ 08:32 · VOV 05:24 · REVIEW ONLY",
+      "voiceover": "Báo động một, hai, ba là mức nước báo hiệu rủi ro tăng dần, không phải dự báo trận lũ mới. Cùng lúc, sông Trà Bồng trên báo động một, sông Trà Câu trên báo động hai. Mưa giảm nhưng lũ rút chậm vì nước từ thượng nguồn còn đang dồn về.",
+      "onscreenText": [
+        "BÁO ĐỘNG 1 / 2 / 3 — mức rủi ro, không phải lũ mới",
+        "Trà Bồng > BĐ1 · Trà Câu > BĐ2",
+        "Mưa giảm · lũ rút chậm"
+      ],
+      "motion": "Thang ba nấc tự dựng #10B981 → #F59E0B → #EF4444 mở dần theo lời dẫn; mũi tên mỏng chảy chậm từ thượng nguồn xuống hạ lưu; nhãn giải thích bạc #9CA3AF. Không icon có bản quyền."
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 18,
+      "timeRange": "0:26–0:44",
+      "title": "HAI PHẠM VI THỐNG KÊ — KHÔNG CỘNG DỒN",
+      "body": "Theo báo cáo địa phương được báo ghi nhận, sạt lở bờ sông Vệ khoảng một phút hai kilômét, đe dọa di tích Trường Lũy. Cấp xã ghi 213 nhà ngập, 2.415 hộ cô lập, 273 người sơ tán. Toàn tỉnh đến 19h ngày 29/11 ghi 2.500 nhà bị ảnh hưởng — hai phạm vi khác nhau, không cộng dồn.",
+      "visualType": "split-scope-map-cards",
+      "sourceLabel": "Báo cáo địa phương qua Thanh Niên/VOV/VietnamPlus + Chi cục Thủy lợi · REVIEW ONLY",
+      "voiceover": "Theo báo cáo địa phương được báo ghi nhận, sạt lở bờ sông Vệ khoảng một phút hai kilômét, đe dọa di tích Trường Lũy. Ở cấp xã có 213 nhà ngập, 2.415 hộ cô lập, 273 người được sơ tán. Con số toàn tỉnh tính đến chiều hai mươi chín tháng mười một là 2.500 nhà bị ảnh hưởng — hai phạm vi khác nhau, không cộng dồn.",
+      "onscreenText": [
+        "BÁO CÁO ĐỊA PHƯƠNG QUA BÁO CHÍ · NGỮ CẢNH TIN TỨC",
+        "Sạt lở bờ sông Vệ ~1,2 km · di tích Trường Lũy",
+        "Cấp xã: 213 nhà · 2.415 hộ · 273 người sơ tán",
+        "Toàn tỉnh đến 19h 29/11: 2.500 nhà — KHÔNG cộng dồn"
+      ],
+      "motion": "Bản đồ sông Vệ tự dựng bằng đường nét, không ảnh vệ tinh/hiện trường; vạch sạt lở mỏng màu vàng kèm dòng chữ 'BÁO CÁO ĐỊA PHƯƠNG QUA BÁO CHÍ' hiện liên tục. Hai thẻ 'cấp xã' và 'toàn tỉnh' trượt vào với viền khác nhau; chữ 'KHÔNG cộng dồn' nhấn vàng #F59E0B. Không hình ảnh thương vong hay cảnh sạt lở dựng lại."
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 20,
+      "timeRange": "0:44–1:04",
+      "title": "CÙNG LƯU VỰC, KHÁC LƯỢNG MƯA",
+      "body": "Cùng lưu vực Vu Gia – Thu Bồn, theo Tuổi Trẻ phỏng vấn đại diện doanh nghiệp, hồ Sông Bung Bốn thiếu hơn một trăm hai mươi triệu mét khối, hồ A Vương thiếu hơn một trăm mười tám triệu. Đăk Mi Bốn và Sông Tranh Hai lại phải xả điều tiết. Mưa không rải đều trên cùng một lưu vực.",
+      "visualType": "reservoir-network-diagram",
+      "sourceLabel": "Theo Tuổi Trẻ phỏng vấn đại diện doanh nghiệp 08:54 · attributed_claim · REVIEW ONLY",
+      "voiceover": "Cùng lưu vực Vu Gia – Thu Bồn, theo Tuổi Trẻ phỏng vấn đại diện doanh nghiệp, hồ Sông Bung Bốn thiếu hơn một trăm hai mươi triệu mét khối, hồ A Vương thiếu hơn một trăm mười tám triệu. Trong khi đó Đăk Mi Bốn và Sông Tranh Hai lại phải xả điều tiết. Mưa không rải đều trên cùng một lưu vực.",
+      "onscreenText": [
+        "CÙNG LƯU VỰC, KHÁC LƯỢNG MƯA",
+        "Sông Bung 4: thiếu >121 triệu m³ · A Vương: >118 triệu m³",
+        "Đăk Mi 4 / Sông Tranh 2: phải xả · theo đại diện doanh nghiệp"
+      ],
+      "motion": "Sơ đồ bốn hồ trên một lưu vực: hai hồ tô đỏ 'thiếu nước', hai hồ tô xanh 'đang xả' hiện theo cặp cách nhau 1s; mây mưa mờ chỉ phủ nửa bản đồ. Nhãn 'theo đại diện doanh nghiệp' giữ liên tục để không biến phát ngôn thành số đo độc lập."
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 12,
+      "timeRange": "1:04–1:16",
+      "title": "QUYẾT ĐỊNH 2138 — ĐÃ KIỂM CHỨNG",
+      "body": "Từ ngày sáu tháng mười một, Quyết định hai mốt ba tám thay quy trình cũ, kéo mùa lũ đến hai mươi tháng mười hai, tăng dung tích phòng lũ và giao địa phương điều hành linh hoạt hơn. Đây là mùa lũ đầu tiên áp dụng quy trình mới.",
+      "visualType": "horizontal-policy-timeline",
+      "sourceLabel": "baochinhphu.vn · VTV · CONFIRMED · REVIEW ONLY (preview)",
+      "voiceover": "Từ ngày sáu tháng mười một, Quyết định hai mốt ba tám thay quy trình cũ, kéo mùa lũ đến hai mươi tháng mười hai, tăng dung tích phòng lũ và giao địa phương điều hành linh hoạt hơn. Đây là mùa lũ đầu tiên áp dụng quy trình mới.",
+      "onscreenText": [
+        "QUYẾT ĐỊNH 2138/QĐ-TTg · 6/11/2026",
+        "Thay quy trình 2019 · mùa lũ đến 20/12",
+        "Đã kiểm chứng: cổng Chính phủ, VTV"
+      ],
+      "motion": "Timeline ngang quét 2019 → 6/11/2026 → 20/12/2026; huy hiệu xanh #10B981 'đã kiểm chứng' chỉ gắn cho văn bản/quy trình. Motion graphic tự dựng, không ảnh văn bản có bản quyền."
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 8,
+      "timeRange": "1:16–1:24",
+      "title": "THEO DÕI 12H TỚI · MẮT KỂ ĐI CÙNG BẠN",
+      "body": "Cần theo dõi mực nước sông Vệ trong mười hai giờ tới và cập nhật số liệu trước khi lên sóng. Mắt Kể sẽ theo dõi cùng bạn. Đăng ký kênh hoặc bình luận: khu vực của bạn mưa thế nào?",
+      "visualType": "end-card-verification-cta",
+      "sourceLabel": "Tổng hợp nguồn · SINGLE_SOURCE cho số lũ · 2138 CONFIRMED · REVIEW ONLY",
+      "voiceover": "Cần theo dõi mực nước sông Vệ trong mười hai giờ tới và cập nhật số liệu trước khi lên sóng. Mắt Kể sẽ theo dõi cùng bạn. Đăng ký kênh hoặc bình luận: khu vực của bạn mưa thế nào?",
+      "onscreenText": [
+        "Theo dõi 12h tới · cập nhật số liệu trước lên sóng",
+        "Nguồn: Đài KTTV Trung Bộ · VOV · Tuổi Trẻ · Chính phủ",
+        "SINGLE_SOURCE (số lũ) · 2138: đã kiểm chứng",
+        "Đăng ký · Bình luận"
+      ],
+      "motion": "End card nền #0E1013, danh sách nguồn chữ #9CA3AF hiện stagger; nhãn vàng 'SINGLE_SOURCE' cho số lũ, huy hiệu xanh chỉ cho Quyết định 2138; watermark 'REVIEW ONLY' góc trái. CTA trắng, logo MẮT KỂ góc phải từ file gốc."
+    }
+  ]
+}

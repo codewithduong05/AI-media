@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-08",
+  "mode": "youtube",
+  "generated_at": "2026-12-08T07:13:30.526085Z",
+  "topics": [
+    {
+      "rank": 1,
+      "event_id": "SN20261208-YO-tesla-spacex-collapse",
+      "title": "Tesla và SpaceX chấm dứt đàm phán sáp nhập sau bất đồng định giá",
+      "platforms": [
+        "YouTube"
+      ],
+      "virality_score": 3,
+      "credibility_score": 5
+    },
+    {
+      "rank": 2,
+      "event_id": "SN20261208-YO-f16-hormuz",
+      "title": "Mỹ xác nhận F-16 rơi gần eo Hormuz do 'nhận diện sai' từ chính máy bay Mỹ",
+      "platforms": [
+        "YouTube"
+      ],
+      "virality_score": 3,
+      "credibility_score": 5
+    },
+    {
+      "rank": 3,
+      "event_id": "SN20261208-YO-australia-china-spy",
+      "title": "Úc bắt giữ công dân bị cáo buộc thu thập thông tin cho tình báo Trung Quốc",
+      "platforms": [
+        "YouTube"
+      ],
+      "virality_score": 3,
+      "credibility_score": 5
+    },
+    {
+      "rank": 4,
+      "event_id": "SN20261208-YO-polymarket-maduro-trial",
+      "title": "Phiên xử đầu tiên về cá cược thông tin nội bộ trên thị trường dự đoán: lính Mỹ bị cáo buộc lợi thông tin vụ Maduro",
+      "platforms": [
+        "YouTube"
+      ],
+      "virality_score": 3,
+      "credibility_score": 5
+    },
+    {
+      "rank": 5,
+      "event_id": "SN20261208-YO-uk-under16-ban",
+      "title": "Anh công bố cấm mạng xã hội với người dưới 16 tuổi, mốc khởi động còn khác nhau giữa các nguồn",
+      "platforms": [
+        "YouTube"
+      ],
+      "virality_score": 3,
+      "credibility_score": 4
+    },
+    {
+      "rank": 6,
+      "event_id": "SN20261208-YO-somalia-baidoa",
+      "title": "Somalia: số người chết trong giao tranh ở miền nam cũng có các con số 40 và hơn 100",
+      "platforms": [
+        "YouTube"
+      ],
+      "virality_score": 3,
+      "credibility_score": 2
+    },
+    {
+      "rank": 7,
+      "event_id": "SN20261208-YO-lebanon-protests",
+      "title": "Liban: biểu tình ủng hộ Hezbollah tiếp diễn trong nhiều ngày, quân đội dùng hơi cay",
+      "platforms": [
+        "YouTube"
+      ],
+      "virality_score": 3,
+      "credibility_score": 3
+    },
+    {
+      "rank": 8,
+      "event_id": "SN20261208-YO-germany-china-trade",
+      "title": "Ngoại trưởng Đức nói thâm hụt thương mại với Trung Quốc 'không bền vững'",
+      "platforms": [
+        "YouTube"
+      ],
+      "virality_score": 2,
+      "credibility_score": 4
+    },
+    {
+      "rank": 9,
+      "event_id": "SN20261208-YO-nvidia-huang",
+      "title": "Phó Tổng thống Mỹ nói đã báo cho CEO Nvidia rằng ông không bị điều tra",
+      "platforms": [
+        "YouTube"
+      ],
+      "virality_score": 2,
+      "credibility_score": 4
+    },
+    {
+      "rank": 10,
+      "event_id": "SN20261208-YO-mexico-election-rules",
+      "title": "Mexico: hàng nghìn người biểu tình phản đối quy định bầu cử bị cho là ưu ái đảng cầm quyền",
+      "platforms": [
+        "YouTube"
+      ],
+      "virality_score": 2,
+      "credibility_score": 2
+    }
+  ]
+}

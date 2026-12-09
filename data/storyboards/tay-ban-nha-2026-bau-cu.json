@@ -1,0 +1,128 @@
+{
+  "tone": "explainer",
+  "newsroomLabel": "TIN THẾ GIỚI",
+  "kicker": "GIẢI THÍCH DỮ LIỆU · BẦU CỬ",
+  "title": "Bầu cử Tây Ban Nha 2026: số ghế đổi theo mốc kiểm phiếu",
+  "subtitle": "Ba mốc, một ngưỡng đa số — không chọn số chốt",
+  "source": "France24 · NYT · Guardian · AP",
+  "verificationStatus": "confirmed / approved · số ghế theo mốc · chưa có kết quả chính thức",
+  "totalDurationSeconds": 84,
+  "sourceScript": "data/scripts/tay-ban-nha-2026-bau-cu.md",
+  "safetyReport": "reports/youtube-safety/2026-11-30/tay-ban-nha-2026-bau-cu-v2.md",
+  "safetyVerdict": "GREEN",
+  "reviewWatermark": null,
+  "ticker": {
+    "enabled": false,
+    "reason": "Không có snapshot verified cho đề tài bầu cử — skill 3b."
+  },
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right"
+  },
+  "editingNotes": {
+    "cutRhythm": "Hook 9s → 4 nguồn 17s → 3 mốc ghế 19s (nhịp chậm) → timeline 17s → 2 thẻ 13s → end card 9s. Tổng 84s.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 7%. Đỏ cho tiêu đề/đường đa số; vàng cho nhãn mốc & 'dự kiến'; xám cho 'phân tích'. Không dùng xanh cho số lũ chưa chốt.",
+    "motionRules": "Motion graphic tự dựng; không ảnh/cờ có bản quyền; không watermark."
+  },
+  "aiDisclosure": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "AI chỉ hỗ trợ outline/subtitle/đồ họa tự dựng; không người thật giả lập.",
+    "ai_generated_assets": []
+  },
+  "copyright": {
+    "unclearAssets": [],
+    "note": "Logo file gốc, motion graphic tự dựng, TTS own_created, font hệ thống."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 9,
+      "title": "Số ghế đổi theo mốc",
+      "body": "GIẢI THÍCH DỮ LIỆU · BẦU CỬ TÂY BAN NHA / Số ghế đổi theo mốc kiểm phiếu / Không chọn một con số",
+      "visualType": "data-typography",
+      "sourceLabel": "C-02 · 4 nguồn",
+      "voiceover": "Giải thích dữ liệu: Tây Ban Nha vừa bầu cử, và con số ghế thay đổi theo từng mốc kiểm phiếu. Chúng ta cùng đọc lại ba mốc, không chọn một con số duy nhất.",
+      "subtitle": "GIẢI THÍCH DỮ LIỆU · BẦU CỬ TÂY BAN NHA",
+      "layout": "Typography lớn 'TÂY BAN NHA 2026' nền #0E1013, lưới chấm 7%; ba vạch mốc xếp ngang chưa điền số. Không cờ/ảnh chính trị.",
+      "motion": "Chữ fade-in 0.4s; ba vạch hiện stagger 0.5/0.7/0.9s; nhãn 'không chọn một con số' bật cuối.",
+      "safety": "Giữ cả 3 mốc ghế (178/186/184), không chọn số; cáo buộc 'shockwaves' đã đổi thành 'lan tỏa' nhưng vẫn ghi là phân tích; liên minh PP–Vox là dự kiến; chưa có kết quả ủy ban bầu cử; không ảnh chính trị có bản quyền."
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 17,
+      "title": "PP về nhất",
+      "body": "29/11/2026 · PP về nhất / Sánchez thừa nhận thua sau 8 năm / 4 nguồn độc lập · chưa có kết quả chính thức",
+      "visualType": "four-source-card",
+      "sourceLabel": "France24 · NYT · Guardian · AP",
+      "voiceover": "Ngày hai mươi chín tháng mười một, đảng Nhân dân về nhất. Thủ tướng Pedro Sánchez thừa nhận thua sau tám năm cầm quyền. France Hai Mươi Bốn, New York Times, Guardian và AP cùng đưa tin — đây là sự kiện được nhiều nguồn độc lập ghi nhận.",
+      "subtitle": "29/11/2026 · PP về nhất",
+      "layout": "Thẻ kết quả tự dựng, bốn chấm nguồn nhấn đỏ #EF4444; không cờ/ảnh có bản quyền.",
+      "motion": "Thẻ slide-in 0:09; bốn chấm stagger 0:12-0:18; nhãn 'chưa có kết quả chính thức' giữ đến hết.",
+      "safety": "Giữ cả 3 mốc ghế (178/186/184), không chọn số; cáo buộc 'shockwaves' đã đổi thành 'lan tỏa' nhưng vẫn ghi là phân tích; liên minh PP–Vox là dự kiến; chưa có kết quả ủy ban bầu cử; không ảnh chính trị có bản quyền."
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 19,
+      "title": "Ba mốc ghế",
+      "body": "178 (12,6%) → 186 (~80%) → 184 (99%) / PP 132 · Vox 52 ở mốc 99% / Ngưỡng đa số: 176/350",
+      "visualType": "three-seat-bars",
+      "sourceLabel": "Guardian live/analysis",
+      "voiceover": "Lúc mười hai phẩy sáu phần trăm phiếu được kiểm, khối cánh hữu có một trăm bảy mươi tám ghế. Đến khoảng tám mươi phần trăm, con số là một trăm tám mươi sáu. Ở mốc chín mươi chín phần trăm, Guardian ghi một trăm tám mươi bốn. Ngưỡng đa số là một trăm bảy mươi sáu trên ba trăm năm mươi.",
+      "subtitle": "178 (12,6%) → 186 (~80%) → 184 (99%)",
+      "layout": "Ba cột grow-width theo thứ tự, mỗi cột kèm nhãn mốc vàng #F59E0B; đường ngang đa số 176 nhấn đỏ #EF4444. Không làm tròn, không đổi số.",
+      "motion": "Cột 1/2/3 grow-width 0:26/0:32/0:38; đường 176 draw-line 0:41; nhãn mốc giữ liên tục.",
+      "safety": "Giữ cả 3 mốc ghế (178/186/184), không chọn số; cáo buộc 'shockwaves' đã đổi thành 'lan tỏa' nhưng vẫn ghi là phân tích; liên minh PP–Vox là dự kiến; chưa có kết quả ủy ban bầu cử; không ảnh chính trị có bản quyền."
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 17,
+      "title": "Kiểm phiếu tiếp diễn",
+      "body": "KIỂM PHIẾU CÒN TIẾP DIỄN / Thành thị đếm sau · mỗi số kèm mốc / Không gộp thành số chốt",
+      "visualType": "timeline-count",
+      "sourceLabel": "C-02 · Guardian",
+      "voiceover": "Không phải báo sai, mà là kiểm phiếu còn tiếp diễn. Khu vực thành thị thường đếm sau; mỗi mốc phản ánh một thời điểm. Vì thế chúng ta phải ghi số kèm mốc giờ, không gộp thành một con số chốt khi chưa có kết quả chính thức.",
+      "subtitle": "KIỂM PHIẾU CÒN TIẾP DIỄN",
+      "layout": "Timeline ngang 12,6% → 80% → 99% với mũi tên chậm; nhãn 'chưa chốt' vàng. Motion graphic tự dựng.",
+      "motion": "Mốc 1 fade 0:45, mốc 2 0:51, mốc 3 0:57; nhãn 'chưa chốt' blink nhẹ cuối cảnh.",
+      "safety": "Giữ cả 3 mốc ghế (178/186/184), không chọn số; cáo buộc 'shockwaves' đã đổi thành 'lan tỏa' nhưng vẫn ghi là phân tích; liên minh PP–Vox là dự kiến; chưa có kết quả ủy ban bầu cử; không ảnh chính trị có bản quyền."
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 13,
+      "title": "Dự kiến vs phân tích",
+      "body": "LIÊN MINH PP–Vox: DỰ KIẾN / Cực hữu vào chính phủ lần đầu sau Franco / Nhận định lan tỏa châu Âu = phân tích",
+      "visualType": "two-label-boundary",
+      "sourceLabel": "C-02 · Guardian analysis",
+      "voiceover": "Đảng Nhân dân được cho là sẽ đàm phán liên minh với Vox — đưa cực hữu vào chính phủ lần đầu sau thời Franco. Đó là dự kiến. Còn nhận định lan tỏa khắp châu Âu là phân tích của báo, không phải hệ quả đã xảy ra.",
+      "subtitle": "LIÊN MINH PP–Vox: DỰ KIẾN",
+      "layout": "Hai thẻ tách: 'dự kiến' (vàng, nét đứt) vs 'phân tích' (xám bạc); không dấu check/cross. Không ảnh chính trị.",
+      "motion": "Thẻ trái fade 1:02, phải 1:06; vạch ngăn draw-path 1:09; nhịp chậm.",
+      "safety": "Giữ cả 3 mốc ghế (178/186/184), không chọn số; cáo buộc 'shockwaves' đã đổi thành 'lan tỏa' nhưng vẫn ghi là phân tích; liên minh PP–Vox là dự kiến; chưa có kết quả ủy ban bầu cử; không ảnh chính trị có bản quyền."
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 9,
+      "title": "Chờ kết quả + CTA",
+      "body": "Chờ ủy ban bầu cử TBN công bố / Nguồn: France24 · NYT · Guardian · AP / Đăng ký · Bình luận",
+      "visualType": "verification-end-card",
+      "sourceLabel": "C-02 tổng hợp",
+      "voiceover": "Chúng ta chờ ủy ban bầu cử Tây Ban Nha công bố kết quả cuối. Mắt Kể sẽ cập nhật. Đăng ký kênh hoặc bình luận: bạn muốn làm rõ mốc ghế nào hơn?",
+      "subtitle": "Chờ ủy ban bầu cử TBN công bố",
+      "layout": "End card nền #0E1013; nguồn chữ #9CA3AF; nhãn vàng 'chưa có kết quả chính thức'; logo MẮT KỂ góc phải từ file gốc; CTA trắng. Không watermark.",
+      "motion": "Nguồn fade-in 1:15; nhãn vàng bật 1:18; CTA slide-up 1:20 giữ đến hết.",
+      "safety": "Giữ cả 3 mốc ghế (178/186/184), không chọn số; cáo buộc 'shockwaves' đã đổi thành 'lan tỏa' nhưng vẫn ghi là phân tích; liên minh PP–Vox là dự kiến; chưa có kết quả ủy ban bầu cử; không ảnh chính trị có bản quyền."
+    }
+  ]
+}

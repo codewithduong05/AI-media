@@ -1,0 +1,311 @@
+{
+  "collected_at": "2026-12-08T15:10:31Z",
+  "mode": "youtube",
+  "note": "Lượt quét 22:10 GMT+7 (sau lượt 21:32). RSS công khai: DW News, BBC News, Al Jazeera English, Reuters (15 item/kênh = 60) + VTV24, VTV News, VnExpress, Báo Tuổi Trẻ (10 item/kênh = 40) = 100 video thô. Lọc News Radar, gom trùng theo event_id, đối chiếu rss-vietnam + Exa. 'VTV News' (UCEfdEbmGU2A_nTRK89JxlLA) là kênh VHS cũ, loại. VnExpress không có video tin tức mới trong mẫu. engagement_metrics = null ở mọi item vì RSS không trả lượt xem/like thật — không ước lượng.",
+  "items": [
+    {
+      "event_id": "SN20261208-YO-nigeria-plateau-probe",
+      "title": "Nigeria điều tra vụ tấn công làm chết ít nhất 80 người ở bang Plateau",
+      "category": "Sự kiện thế giới / Chính trị – Xã hội",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/shorts/zj1BEU02HKo",
+      "source_urls": ["https://www.youtube.com/shorts/zj1BEU02HKo"],
+      "original_source": "DW News (short 15:00Z 08/12) — lệnh điều tra của Tổng thống Tinubu sau các cuộc tấn công ở Barkin Ladi",
+      "discovered_at": "2026-12-08T15:10:31Z",
+      "published_at": "2026-12-08T15:00:27Z",
+      "engagement_metrics": null,
+      "trend_evidence": "DW đăng short lúc 15:00:27Z, mới nhất trong mẫu 15 video của kênh; Africanews/AFP 07/12 14:07Z, RFI/AFP 08/12 13:12Z và Straits Times/Reuters 08/12 12:00Z cùng đưa tin về lệnh điều tra và điều động thêm quân.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "The Straits Times (AFP)", "url": "https://www.straitstimes.com/world/nigerias-tinubu-calls-for-order-and-sanity-after-plateau-attacks-kill-at-least-80", "published_at": "2026-12-07T09:19:24Z", "note": "trích thông cáo Văn phòng Tổng thống Nigeria"},
+          {"publisher": "RFI (AFP)", "url": "https://www.rfi.fr/en/africa/20261208-plateau-attacks-leave-scores-dead-as-nigerian-governor-blames-invasion", "published_at": "2026-12-08T13:12:50Z", "note": "cáo buộc 'invasion' của Thống đốc Mutfwang, chưa kèm bằng chứng"},
+          {"publisher": "Punch Nigeria", "url": "https://punchng.com/plateau-killings-tinubu-targets-sponsors-deploys-more-troops/", "published_at": "2026-12-08T00:28:53Z", "note": "Bộ trưởng Quốc phòng xác nhận điều động thêm tiểu đoàn; ghi các con số 72/80/98"},
+          {"publisher": "Africanews (AFP)", "url": "https://www.africanews.com/2026/12/07/nigerias-tinubu-orders-probe-after-gunmen-killed-at-least-80/", "published_at": "2026-12-07T14:07:09Z", "note": "lãnh đạo Barkin Ladi nói ít nhất 80 người chết"}
+        ]
+      },
+      "unresolved_questions": [
+        "Ba con số thương vong khác nhau: ít nhất 80 (lãnh đạo Barkin Ladi), 98 (Berom Youth Moulders Association), 72 (Amnesty International) — giữ cả ba, không tự chọn một.",
+        "Chưa có thông báo chính thức về thủ phạm; tuyên bố 'xâm lược' và gắn với nhóm chăn nuôi Fulani là cáo buộc của Thống đốc, chưa có bằng chứng công bố.",
+        "Sự kiện gốc xảy ra cuối tuần trước; video 08/12 là cập nhật điều tra, không trình bày như vụ việc vừa xảy ra."
+      ],
+      "relevance_score": 2,
+      "virality_score": 3,
+      "recency_score": 4,
+      "credibility_score": 5,
+      "explainer_score": 4,
+      "visual_score": 4,
+      "editorial_angle": "Giải thích vì sao bạo lực đất đai – sắc tộc ở Plateau tái diễn và cách đọc ba con số thương vong khác nhau trong cùng một vụ việc.",
+      "recommended_video_style": "Tin quốc tế / Góc nhìn hai chiều",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-papua-wamena-evacuation",
+      "title": "Indonesia di tản hơn 3.600 người khỏi Wamena sau bạo loạn ở Papua",
+      "category": "Sự kiện thế giới / Đông Nam Á – Nhân đạo",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/shorts/WqVJKnbO7iU",
+      "source_urls": ["https://www.youtube.com/shorts/WqVJKnbO7iU"],
+      "original_source": "Al Jazeera English (short 15:04Z 08/12) — phát ngôn của người phát ngôn Không quân Indonesia Feri Yunaldi",
+      "discovered_at": "2026-12-08T15:10:31Z",
+      "published_at": "2026-12-08T15:04:06Z",
+      "engagement_metrics": null,
+      "trend_evidence": "AJ short 15:04:06Z là video mới nhất trong mẫu; AJ bài 07:51Z, CNA 06:37Z, CNN Indonesia 08:36Z, Xinhua và SCMP cùng đưa tin trong ngày.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua", "published_at": "2026-12-08T07:51:31Z", "note": "AJ staff + Reuters; 3.664 dân thường được máy bay quân sự di tản"},
+          {"publisher": "CNA", "url": "https://www.channelnewsasia.com/asia/indonesia-evacuates-papua-riots-military-6620946", "published_at": "2026-12-08T06:37:44Z", "note": "wire-derived từ Reuters"},
+          {"publisher": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261208150844-20-1436350/3489-warga-tinggalkan-wamena-usai-kerusuhan-awal-desember", "published_at": "2026-12-08T08:36:58Z", "note": "dẫn TNI AU: 3.489 người tính đến 07/12; cảnh sát ghi 62 chết ở Papua"},
+          {"publisher": "Xinhua", "url": "https://english.news.cn/asiapacific/20261208/ac69e6ffe67e46c89559992cf9076494/c.html", "published_at": "2026-12-08T00:00:00Z", "note": "3.489 người, 62 chết và 69 bị thương"}
+        ]
+      },
+      "unresolved_questions": [
+        "Hai con số di tản 3.664 và 3.489 đều được cho là từ phát ngôn quân đội nhưng khác mốc thời điểm — giữ cả hai, không gộp.",
+        "Nguyên nhân được báo chí nêu là tin đồn sai về số sinh viên Papua thiệt mạng ở Kendari; chưa có kết luận chính thức về tổ chức kích động.",
+        "Không dùng ảnh/video bạo loạn từ mạng xã hội làm bằng chứng hay assets; ưu tiên bản đồ tự dựng."
+      ],
+      "relevance_score": 3,
+      "virality_score": 3,
+      "recency_score": 4,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "editorial_angle": "Giải thích vì sao một tin đồn về sinh viên thiệt mạng lại kích hoạt bạo loạn và di tản hàng ngàn người ở Papua, cùng cách đọc số liệu của quân đội và cảnh sát.",
+      "recommended_video_style": "Tin quốc tế / Bản đồ Đông Nam Á",
+      "priority": 5
+    },
+    {
+      "event_id": "SN20261208-YO-tam-hoan-xuat-canh-thue",
+      "title": "VTV24: Ngành thuế mở 'luồng xanh', gỡ vướng tạm hoãn xuất cảnh",
+      "category": "Tin xã hội Việt Nam / Chính sách – Thuế",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=8iBqCGiKoEE",
+      "source_urls": ["https://www.youtube.com/watch?v=8iBqCGiKoEE"],
+      "original_source": "VTV24 (video 14:33Z 08/12) — họp báo của Cục Thuế, Bộ Tài chính",
+      "discovered_at": "2026-12-08T15:10:31Z",
+      "published_at": "2026-12-08T14:33:29Z",
+      "engagement_metrics": null,
+      "trend_evidence": "VTV24 đăng video 14:33:29Z, mới nhất trong mẫu kênh; Chinhphu.vn đăng thông cáo cùng nội dung lúc 11:26Z ngày 08/12 và hướng dẫn chi tiết ngày 04/12.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {"publisher": "Chinhphu.vn (Cục Thuế)", "url": "https://baochinhphu.vn/nganh-thue-mo-luong-xanh-ho-tro-go-vuong-tam-hoan-xuat-canh-102261208182751783.htm", "published_at": "2026-12-08T11:26:00Z", "note": "họp báo 08/12: luồng xanh, đường dây 24/7, chia sẻ dữ liệu cảnh báo"},
+          {"publisher": "Chinhphu.vn (Cục Thuế)", "url": "https://baochinhphu.vn/tam-hoan-xuat-canh-nhung-dieu-nguoi-nop-thue-can-biet-102261203142756567.htm", "published_at": "2026-12-04T07:59:00Z", "note": "hướng dẫn theo Nghị định 252/2026/NĐ-CP và Thông tư 90/2026/TT-BTC"},
+          {"publisher": "Tuổi Trẻ Online", "url": "https://tuoitre.vn/bi-tam-hoan-xuat-canh-kieu-bao-lien-he-ngay-can-bo-thue-ghi-trong-thong-bao-100261207161342786.htm", "published_at": "2026-12-07T10:01:00Z", "note": "hướng dẫn cho kiều bào"}
+        ]
+      },
+      "unresolved_questions": [
+        "Mốc 'dự kiến triển khai cảnh báo trên VNeID trong tháng 12/2026' mới là kế hoạch; chưa có thông báo hoàn tất.",
+        "Ngưỡng nợ 50/500 triệu đồng và mốc quá hạn 120 ngày phải dẫn đúng Nghị định 252/2026/NĐ-CP, không tự gán sang nghị định khác.",
+        "3–5 phút là mục tiêu thời gian truyền nhận thông tin giữa hệ thống, không phải cam kết xử lý mọi trường hợp."
+      ],
+      "relevance_score": 5,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "editorial_angle": "Giải thích bằng sơ đồ ba bước: vì sao bị tạm hoãn xuất cảnh do thuế, tra cứu ở đâu và làm gì để được hủy nhanh.",
+      "recommended_video_style": "Tin xã hội / Giải thích chính sách",
+      "priority": 5
+    },
+    {
+      "event_id": "SN20261208-YO-hai-phong-ban-3-nguoi",
+      "title": "Hải Phòng khởi tố người nổ súng bắn 3 phụ nữ, một người tử vong",
+      "category": "Tin xã hội Việt Nam / Pháp luật",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=wSAatTN9O2o",
+      "source_urls": ["https://www.youtube.com/watch?v=wSAatTN9O2o", "https://www.youtube.com/watch?v=rEqECP_X2hA"],
+      "original_source": "Báo Tuổi Trẻ (video 11:00Z và bản tin 30s 13:10Z 08/12) — thông báo của Cơ quan CSĐT Công an TP Hải Phòng",
+      "discovered_at": "2026-12-08T15:10:31Z",
+      "published_at": "2026-12-08T11:00:25Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Tuổi Trẻ đăng video 11:00Z và bản tin 30s lúc 13:10Z; Thanh Niên 09:35Z, Tiền Phong 10:04Z và Tuổi Trẻ 09:52Z cùng đưa tin sau thông báo của công an.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {"publisher": "Tuổi Trẻ Online", "url": "https://tuoitre.vn/hai-phong-nguoi-dan-ong-no-sung-ban-3-phu-nu-bi-khoi-to-ve-2-toi-danh-100261208163214023.htm", "published_at": "2026-12-08T09:52:00Z", "note": "dẫn Công an TP Hải Phòng: khởi tố 2 tội danh"},
+          {"publisher": "Thanh Niên", "url": "https://thanhnien.vn/khoi-to-bat-tam-giam-bi-can-ban-3-phu-nu-o-hai-phong-185261208083521996.htm", "published_at": "2026-12-08T09:35:00Z", "note": "cùng thông cáo công an"},
+          {"publisher": "Tiền Phong", "url": "https://tienphong.vn/khoi-to-bat-giam-ke-no-sung-ban-3-nguoi-phu-nu-o-hai-phong-post1901081.tpo", "published_at": "2026-12-08T10:04:50Z", "note": "cùng thông cáo công an; có khác biệt nhỏ về tuổi nạn nhân"}
+        ]
+      },
+      "unresolved_questions": [
+        "Ba bài báo cùng dẫn một thông cáo của Công an TP Hải Phòng → chỉ tính một nguồn gốc chính thức, không nhân ba lần.",
+        "Có khác biệt về tuổi của nạn nhân giữa các bài; không đưa tên/tuổi cụ thể vào kịch bản khi chưa thống nhất.",
+        "YouTube safety: không mô tả chi tiết bạo lực, không dùng ảnh hiện trường chưa rõ quyền; chỉ nói quy trình khởi tố và trạng thái điều tra."
+      ],
+      "relevance_score": 5,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 3,
+      "visual_score": 2,
+      "editorial_angle": "Chỉ trình bày mốc thủ tục: công an đã khởi tố vụ án, khởi tố bị can và bắt tạm giam; phân biệt cáo buộc với kết luận của tòa.",
+      "recommended_video_style": "Tin xã hội / Cập nhật pháp lý",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-lop10-2-mon",
+      "title": "29/34 tỉnh, thành chọn thi lớp 10 bằng Toán và Ngữ văn",
+      "category": "Tin xã hội Việt Nam / Giáo dục",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=pMznHLqF8_I",
+      "source_urls": ["https://www.youtube.com/watch?v=pMznHLqF8_I"],
+      "original_source": "VTV24 - Thời sự toàn cảnh tối 08/12 (video 13:29Z) — phát ngôn đại diện Vụ Giáo dục phổ thông, Bộ GDĐT ngày 07/12",
+      "discovered_at": "2026-12-08T15:10:31Z",
+      "published_at": "2026-12-08T13:29:43Z",
+      "engagement_metrics": null,
+      "trend_evidence": "VTV24 đưa tin trong bản tin toàn cảnh 13:29Z; VnExpress 07/12 10:46Z dẫn phát ngôn Bộ GDĐT, cho biết kế hoạch dự kiến công bố trong tuần này.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "VnExpress", "url": "https://vnexpress.net/29-34-tinh-thanh-chon-thi-lop-10-voi-hai-mon-toan-van-5153412.html", "published_at": "2026-12-07T10:46:00Z", "note": "dẫn đại diện Vụ Giáo dục phổ thông; chưa có văn bản chính thức"}
+        ]
+      },
+      "unresolved_questions": [
+        "Con số 29/34 là phát ngôn ngày 07/12; cần đối chiếu kế hoạch chính thức của Bộ GDĐT trước khi khẳng định.",
+        "Không suy diễn bỏ môn thi thứ ba trên toàn quốc khi chưa có quyết định; phân biệt đề xuất với quy định hiện hành."
+      ],
+      "relevance_score": 5,
+      "virality_score": 3,
+      "recency_score": 4,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "editorial_angle": "Giải thích sự khác nhau giữa đề xuất hai môn thi và quy định hiện hành gồm môn thứ ba, vì sao phụ huynh quan tâm.",
+      "recommended_video_style": "Tin xã hội / Giải thích chính sách",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-phao-hoa-gia-mao",
+      "title": "Cảnh báo lừa đảo bán 'pháo hoa Bộ Công an' dịp Tết 2027",
+      "category": "Tin xã hội Việt Nam / An toàn – Tiêu dùng",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=oGxlgvEsDUk",
+      "source_urls": ["https://www.youtube.com/watch?v=oGxlgvEsDUk"],
+      "original_source": "VTV24 (video 12:00Z 08/12) — khuyến cáo của cơ quan Công an",
+      "discovered_at": "2026-12-08T15:10:31Z",
+      "published_at": "2026-12-08T12:00:16Z",
+      "engagement_metrics": null,
+      "trend_evidence": "VTV24 đăng video lúc 12:00Z; Báo Tin tức và Dân tộc đăng cảnh báo 08/12 02:08Z; Công an Khánh Hòa 03/12 và Hưng Yên 01/12 đã có cảnh báo tương tự.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {"publisher": "Báo Tin tức và Dân tộc (TTXVN)", "url": "https://baotintuc.vn/canh-giac-lua-dao-ban-phao-hoa-cong-an-ve-xe-re-dip-tet-2027-post1409249.html", "published_at": "2026-12-08T02:08:12Z", "note": "dẫn cơ quan Công an; Nghị định 58/2026/NĐ-CP"},
+          {"publisher": "Công an tỉnh Khánh Hòa", "url": "https://congan.khanhhoa.gov.vn/vi/canh-bao-canh-giac-truoc-thu-doan-gia-mao-phao-hoa-bo-cong-an-de-truc-loi", "published_at": "2026-12-03T00:00:00Z", "note": "nguồn: Cục CSQLHC về TTXH - Bộ Công an"},
+          {"publisher": "UBND Hưng Yên", "url": "https://thaithuy.hungyen.gov.vn/canh-giac-truoc-thu-doan-gia-mao-phao-hoa-cua-bo-cong-an-de-lua-dao-chiem-doat-tai-san-c22200.html", "published_at": "2026-12-01T00:00:00Z", "note": "cảnh báo từ 28/11/2026"}
+        ]
+      },
+      "unresolved_questions": [
+        "Cảnh báo xuất hiện từ cuối tháng 11 và được đăng lại 08/12 — không trình bày như cảnh báo mới lần đầu.",
+        "Chưa có số liệu thiệt hại chính thức; không tự ước lượng số nạn nhân hay tiền bị chiếm đoạt."
+      ],
+      "relevance_score": 5,
+      "virality_score": 3,
+      "recency_score": 4,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "editorial_angle": "Ba dấu hiệu nhận diện quảng cáo giả mạo và bốn việc không nên làm khi mua pháo hoa online dịp Tết.",
+      "recommended_video_style": "Tin xã hội / An toàn tiêu dùng",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-rac-thai-chon-lap",
+      "title": "Nghịch lý xử lý rác thải: thừa rác chôn lấp, thiếu rác phát điện",
+      "category": "Tin xã hội Việt Nam / Đô thị – Môi trường",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=OqYCpBZSh-s",
+      "source_urls": ["https://www.youtube.com/watch?v=OqYCpBZSh-s"],
+      "original_source": "VTV24 (video 10:15Z 08/12)",
+      "discovered_at": "2026-12-08T15:10:31Z",
+      "published_at": "2026-12-08T10:15:39Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Một video VTV24 lúc 10:15Z trong mẫu 10 item; chưa tìm thấy bài báo độc lập đối chiếu trong lượt này.",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": [
+          {"publisher": "VTV24", "url": "https://www.youtube.com/watch?v=OqYCpBZSh-s", "published_at": "2026-12-08T10:15:39Z", "note": "nguồn gốc video duy nhất trong mẫu"}
+        ]
+      },
+      "unresolved_questions": [
+        "Cần số liệu từ cơ quan quản lý trước khi đưa con số vào đồ họa; không tự ước lượng tỷ lệ rác chôn lấp.",
+        "Phân biệt công nghệ đốt phát điện với chôn lấp; không suy diễn mọi địa phương đều 'thiếu rác'."
+      ],
+      "relevance_score": 5,
+      "virality_score": 2,
+      "recency_score": 3,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "editorial_angle": "Giải thích vì sao cùng một thành phố vừa quá tải bãi chôn lấp vừa thiếu đầu vào cho nhà máy đốt rác phát điện.",
+      "recommended_video_style": "Phóng sự giải thích / Đồ họa",
+      "priority": 3
+    },
+    {
+      "event_id": "SN20261208-YO-el-nino-ilo-756-trieu",
+      "title": "ILO: 756 triệu việc làm ở châu Á – Thái Bình Dương nhạy cảm với El Niño",
+      "category": "Sự kiện thế giới / Khí hậu – Lao động",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=ixbdKtU5hRk",
+      "source_urls": ["https://www.youtube.com/watch?v=ixbdKtU5hRk"],
+      "original_source": "VTV24 (video 11:22Z 08/12) — dẫn báo cáo của Tổ chức Lao động quốc tế (ILO) công bố 04/12",
+      "discovered_at": "2026-12-08T15:10:31Z",
+      "published_at": "2026-12-08T11:22:35Z",
+      "engagement_metrics": null,
+      "trend_evidence": "VTV24 đưa tin 11:22Z; The Hindu 04/12 17:59Z dẫn bản brief của ILO về 756 triệu việc làm tiếp xúc với rủi ro liên quan El Niño.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "The Hindu (ILO brief)", "url": "https://www.thehindu.com/news/national/756-million-jobs-in-asia-pacific-exposed-to-el-nino-linked-risks-ilo-study/article71778341.ece", "published_at": "2026-12-04T17:59:32Z", "note": "ILO đo mức tiếp xúc rủi ro, KHÔNG dự báo mất việc làm"}
+        ]
+      },
+      "unresolved_questions": [
+        "ILO nói '756 triệu việc làm có mức độ tiếp xúc cao với rủi ro', không phải dự báo 756 triệu người mất việc — giữ đúng cách diễn đạt.",
+        "Cần đọc bản gốc ILO trước khi đưa con số vào infographic; không tự gán mức độ ảnh hưởng tới Việt Nam."
+      ],
+      "relevance_score": 4,
+      "virality_score": 2,
+      "recency_score": 4,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "editorial_angle": "Giải thích thế nào là 'mức độ tiếp xúc với rủi ro' và vì sao El Niño được ILO coi là vấn đề việc làm, không chỉ là thời tiết.",
+      "recommended_video_style": "Công nghệ/Kinh tế dễ hiểu / Đồ họa",
+      "priority": 3
+    },
+    {
+      "event_id": "SN20261208-YO-lanh-mien-bac-812",
+      "title": "Miền Bắc chuẩn bị đón đợt không khí lạnh mạnh sau nắng nóng 31–34 độ",
+      "category": "Tin xã hội Việt Nam / Thời tiết",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=LBGu9tXFsX8",
+      "source_urls": ["https://www.youtube.com/watch?v=LBGu9tXFsX8"],
+      "original_source": "VTV24 (video 12:30Z 08/12)",
+      "discovered_at": "2026-12-08T15:10:31Z",
+      "published_at": "2026-12-08T12:30:29Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Một video VTV24 lúc 12:30Z trong mẫu 10 item; chưa có bản tin dự báo độc lập được đối chiếu trong lượt này.",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": [
+          {"publisher": "VTV24", "url": "https://www.youtube.com/watch?v=LBGu9tXFsX8", "published_at": "2026-12-08T12:30:29Z", "note": "nguồn duy nhất trong mẫu"}
+        ]
+      },
+      "unresolved_questions": [
+        "Cần bản tin của Trung tâm Dự báo khí tượng thủy văn quốc gia trước khi nêu mốc thời gian và mức nhiệt cụ thể.",
+        "Dự báo thay đổi nhanh; phải cập nhật ngay trước khi viết kịch bản."
+      ],
+      "relevance_score": 5,
+      "virality_score": 2,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 3,
+      "visual_score": 3,
+      "editorial_angle": "Giải thích ngắn vì sao nắng nóng tháng 12 lại có thể đi kèm đợt lạnh mạnh ngay sau đó.",
+      "recommended_video_style": "Tin xã hội / Thời tiết",
+      "priority": 3
+    }
+  ]
+}

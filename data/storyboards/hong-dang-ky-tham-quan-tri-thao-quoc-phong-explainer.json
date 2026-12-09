@@ -1,0 +1,207 @@
+{
+  "tone": "explainer",
+  "newsroomLabel": "HƯỚNG DẪN",
+  "kicker": "HƯỚNG DẪN • CHƯA KIỂM CHỨNG",
+  "title": "Đăng ký tham quan Triển lãm Quốc phòng Quốc tế Việt Nam 2026",
+  "subtitle": "Quy trình 4 bước theo hướng dẫn công bố; chi tiết còn lại chưa được xác minh",
+  "source": "Laodong.vn RSS · candidate SN20261201-RS-Hướngdẫnđăng",
+  "verificationStatus": "chưa kiểm chứng · chưa có nguồn độc lập xác nhận ngày giờ/chi phí",
+  "safetyStatus": "GREEN — explainer, không có hình ảnh bạo lực/hiện trường; cần giữ nhãn CHƯA KIỂM CHỨNG",
+  "totalDurationSeconds": 72,
+  "sourceScript": "data/scripts/hong-dang-ky-tham-quan-tri-thao-quoc-phong.md",
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right, không chỉnh sửa file gốc"
+  },
+  "editingNotes": {
+    "cutRhythm": "Hook 6s tiêu đề + nhãn CHƯA KIỂM CHỨNG; cảnh 2 9s tổng quan mục tiêu; cảnh 3 13s hai bước đầu; cảnh 4 11s mã xác nhận; cảnh 5 12s check-in; cảnh 6 9s lưu ý hotline; end card 12s nguồn + CTA. Tổng 72s, phù hợp 60–90s. Mỗi cảnh đúng một ý, tối đa 2 dòng chữ lớn trên màn hình.",
+    "colorLogic": "Nền đen than #0E1013 + lưới chấm 7%. Vàng #F59E0B cho nhãn 'CHƯA KIỂM CHỨNG', bước đang đọc và thông tin cần theo dõi. Đỏ #EF4444 chỉ dùng cho số thứ tự bước và dấu nhấn cảnh báo 'Lưu ý'. Xanh #10B981 không dùng cho sự thật chưa xác nhận; chỉ giữ ở end card cho nhãn 'nguồn công bố' nếu đã xác minh lại.",
+    "motionRules": "Toàn bộ motion graphic: sơ đồ 4 bước, icon tự vẽ (điện thoại, email, mã số, cổng check-in), timeline chạy chữ. Không dùng ảnh triển lãm, không dùng ảnh vũ khí/nhiều người, không dùng video hiện trường, không dùng AI image. Không chụp màn hình trang web thật.",
+    "subtitleLayout": "Nửa trên: nhãn chuyên mục + tiêu đề cảnh + đồ họa bước. Nửa dưới: khung phụ đề #1A1D24 viền #2A2E37 chạy theo voiceover; thanh nguồn chữ nhỏ #9CA3AF ở đáy. Ticker giá/thị trường tắt vì không có snapshot verified và không liên quan.",
+    "safety": "Không khẳng định ngày mở cửa, giờ tham quan, chi phí miễn phí hay dịch vụ hướng dẫn khi nguồn chưa rõ. Không mô tả trang thiết bị quốc phòng chi tiết. Giữ ngôn ngữ trung tính, không kích thích an ninh/quân sự. Không biến hướng dẫn RSS thành thông tin chính thức; mọi chi tiết đều gắn 'theo nguồn công bố'."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 6,
+      "timeRange": "0:00–0:06",
+      "title": "Hook: hướng dẫn tham quan",
+      "body": "TRIỂN LÃM QUỐC PHÒNG QUỐC TẾ VIỆT NAM 2026\nCHƯA KIỂM CHỨNG · theo nguồn công bố",
+      "visualType": "typography-hook",
+      "sourceLabel": "Nguồn công bố: Laodong.vn RSS (chưa kiểm chứng)",
+      "voiceover": "Triển lãm Quốc phòng Quốc tế Việt Nam 2026 được công bố có hướng dẫn đăng ký tham quan cho công chúng. Hiện đây là thông tin theo nguồn, chưa có xác minh độc lập.",
+      "kicker": "HƯỚNG DẪN • CHƯA KIỂM CHỨNG",
+      "subtitle": "Một hướng dẫn, chưa xác nhận độc lập",
+      "layout": "Full-frame typography trên nền #0E1013. Tiêu đề lớn hai dòng, nhãn vàng 'CHƯA KIỂM CHỨNG' góc trên trái, khung phụ đề nửa dưới. Logo Mắt Kể góc trên phải.",
+      "motion": "Tiêu đề scale-in spring nhẹ trong 1,2s; nhãn vàng hiện bằng fade-in kèm gạch dưới; dòng phụ đề chạy chữ ở 0:03. Không dùng logo sự kiện thật, không vẽ huy hiệu quốc gia.",
+      "onScreen": [
+        "TRIỂN LÃM QUỐC PHÒNG QUỐC TẾ VIỆT NAM 2026",
+        "CHƯA KIỂM CHỨNG · theo nguồn công bố"
+      ],
+      "statusBadge": { "label": "chưa kiểm chứng", "color": "#F59E0B" }
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 9,
+      "timeRange": "0:06–0:15",
+      "title": "Mục tiêu của hướng dẫn",
+      "body": "ĐĂNG KÝ TRƯỚC · XÁC NHẬN CÓ MÃ · THAM QUAN DỄ DÀNG\nGiúp tổ chức sự kiện sắp xếp chỗ ngồi và dịch vụ hướng dẫn",
+      "visualType": "three-goal-card",
+      "sourceLabel": "Theo hướng dẫn đăng ký (chưa kiểm chứng)",
+      "voiceover": "Hướng dẫn này tập trung vào ba việc: đăng ký trước, nhận mã xác nhận, rồi mang mã đến tham quan. Mục đích là giúp ban tổ chức sắp xếp chỗ ngồi và dịch vụ tốt hơn.",
+      "kicker": "MỤC TIÊU • 3 ĐIỂM CẦN NHỚ",
+      "subtitle": "Không cần hiểu chuyên sâu, chỉ cần đúng bước",
+      "layout": "Ba thẻ ngang #1A1D24 viền #2A2E37: 'ĐĂNG KÝ TRƯỚC', 'NHẬN MÃ', 'THAM QUAN'. Mỗi thẻ có icon tự vẽ nhỏ màu vàng. Dòng mục tiêu chung nằm dưới phụ đề.",
+      "motion": "Ba thẻ stagger từ trái sang phải, mỗi thẻ 0,8s; icon scale-in theo thẻ; dòng chung fade-in ở 0:07. Không dùng icon người thật.",
+      "onScreen": [
+        "ĐĂNG KÝ TRƯỚC · XÁC NHẬN CÓ MÃ · THAM QUAN DỄ DÀNG",
+        "Giúp sắp xếp chỗ ngồi và dịch vụ hướng dẫn"
+      ],
+      "cards": [
+        { "label": "ĐĂNG KÝ TRƯỚC", "icon": "calendar-check" },
+        { "label": "NHẬN MÃ", "icon": "code-badge" },
+        { "label": "THAM QUAN", "icon": "gate" }
+      ]
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 13,
+      "timeRange": "0:15–0:28",
+      "title": "Bước 1–2: truy cập và điền thông tin",
+      "body": "Bước 1: Mở trang đăng ký\nBước 2: Điền tên, liên hệ, đơn vị công tác\nThông tin chỉ để tổ chức sự kiện xác nhận",
+      "visualType": "numbered-steps-form",
+      "sourceLabel": "Theo hướng dẫn đăng ký (chưa kiểm chứng)",
+      "voiceover": "Bước một, bạn mở trang đăng ký tham quan của sự kiện. Bước hai, điền các thông tin cơ bản như tên, cách liên hệ và đơn vị công tác. Không cần chia sẻ thêm thông tin cá nhân nhạy cảm.",
+      "kicker": "QUY TRÌNH • BƯỚC 1–2",
+      "subtitle": "Hai thao tác đầu tiên",
+      "layout": "Nửa trên là sơ đồ 2 ô số 1 và 2 màu đỏ. Bên cạnh ô 2 có biểu mẫu tự vẽ với ba trường: tên, liên hệ, đơn vị. Dòng chú thích vàng 'chưa kiểm chứng' nằm gần góc trên trái.",
+      "motion": "Ô 1 hiện ở 0:00 với mũi tên vẽ đường; biểu mẫu hiện ở 0:04, các trường gõ chữ lần lượt mỗi 1,5s; số 2 sáng viền khi được nhắc tới. Không mô phỏng trang web thật.",
+      "onScreen": [
+        "Bước 1: Mở trang đăng ký tham quan",
+        "Bước 2: Điền tên, liên hệ, đơn vị công tác"
+      ],
+      "steps": [
+        { "n": 1, "label": "Trang đăng ký", "icon": "browser-window" },
+        { "n": 2, "label": "Thông tin cơ bản", "icon": "form-fields" }
+      ]
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 11,
+      "timeRange": "0:28–0:39",
+      "title": "Bước 3: nhận mã xác nhận",
+      "body": "Mã xác nhận có thể gửi qua email hoặc SMS\nCần lưu lại mã để sử dụng khi tham quan",
+      "visualType": "code-badge-flow",
+      "sourceLabel": "Theo hướng dẫn đăng ký (chưa kiểm chứng)",
+      "voiceover": "Sau khi gửi, hệ thống sẽ gửi mã xác nhận qua email hoặc SMS. Bạn nên lưu lại mã này vì đây là thông tin cần mang theo khi đến tham quan.",
+      "kicker": "QUY TRÌNH • BƯỚC 3",
+      "subtitle": "Mã là điểm quan trọng nhất",
+      "layout": "Giữa khung là thẻ mã tự vẽ dạng 'MÃ THAM QUAN' với ba khối ký tự xám; hai mũi tên từ icon email và icon điện thoại chạy vào thẻ. Thẻ có viền vàng #F59E0B nhẹ để nhấn 'chưa kiểm chứng' nhưng không gây sốc.",
+      "motion": "Icon email hiện trái, icon điện thoại hiện phải; đường vẽ path vào thẻ mã trong 2s; khối ký tự count-in lần lượt; dòng 'lưu lại mã' gõ chữ ở 0:08. Không dùng mã QR thật của sự kiện.",
+      "onScreen": [
+        "Mã xác nhận có thể gửi qua email hoặc SMS",
+        "LƯU LẠI MÃ ĐỂ THAM QUAN"
+      ],
+      "nodes": [
+        { "id": "email", "label": "Email", "icon": "envelope" },
+        { "id": "sms", "label": "SMS", "icon": "phone-message" },
+        { "id": "code", "label": "Mã tham quan", "icon": "code-badge" }
+      ]
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 12,
+      "timeRange": "0:39–0:51",
+      "title": "Bước 4: mang mã đến check-in",
+      "body": "Đến đúng sự kiện, mang mã xác nhận\nTheo hướng dẫn công bố, có thể kèm giấy tờ theo yêu cầu",
+      "visualType": "venue-check-in-map",
+      "sourceLabel": "Theo hướng dẫn đăng ký (chưa kiểm chứng)",
+      "voiceover": "Bước cuối là mang mã xác nhận đến nơi tham quan để check-in. Nguồn công bố có nêu việc mang theo giấy tờ tùy theo hướng dẫn, nhưng chi tiết cụ thể vẫn chưa được xác minh.",
+      "kicker": "QUY TRÌNH • BƯỚC 4",
+      "subtitle": "Mang mã, không mang sự lo lắng",
+      "layout": "Bản đồ tự vẽ tối giản: cổng chính là hình chữ nhật đỏ, mũi tên từ icon mã về cổng. Góc phải có thẻ 'GIẤY TỜ?' màu vàng kèm dấu hỏi, nhấn đây là chi tiết chưa rõ. Không vẽ tên địa điểm thật nếu chưa kiểm chứng.",
+      "motion": "Cổng check-in hiện bằng draw-path; icon mã bay từ trái vào; thẻ giấy tờ trượt vào phải ở 0:07; dấu hỏi spring nhẹ. Giữ bản đồ trừu tượng, không dùng ảnh bản đồ thật.",
+      "onScreen": [
+        "Mang mã xác nhận đến cổng tham quan",
+        "GIẤY TỜ? · chưa rõ theo nguồn"
+      ],
+      "mapElements": [
+        { "id": "gate", "label": "Cổng check-in", "color": "#EF4444" },
+        { "id": "code", "label": "Mã xác nhận", "color": "#F59E0B" },
+        { "id": "docs", "label": "Giấy tờ chưa rõ", "color": "#F59E0B" }
+      ]
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 9,
+      "timeRange": "0:51–1:00",
+      "title": "Khi cần thêm thông tin",
+      "body": "Liên hệ bộ phận hỗ trợ bằng hotline hoặc email công bố\nNgày giờ, chi phí và dịch vụ hướng dẫn cần xác minh thêm",
+      "visualType": "support-contact-panel",
+      "sourceLabel": "Theo nguồn công bố (chưa kiểm chứng)",
+      "voiceover": "Nếu cần thêm chi tiết, hướng dẫn gợi ý liên hệ bộ phận hỗ trợ qua hotline hoặc email công bố. Tuy nhiên, ngày giờ chính thức, chi phí và dịch vụ hướng dẫn vẫn là những điểm cần xác minh tiếp.",
+      "kicker": "HỖ TRỢ • ĐIỂM CHƯA RÕ",
+      "subtitle": "Chưa rõ ≠ chưa quan trọng",
+      "layout": "Bên trái: hai ô liên hệ 'HOTLINE' và 'EMAIL' với icon tự vẽ. Bên phải: danh sách 3 dòng vàng 'ngày giờ', 'chi phí', 'dịch vụ hướng dẫn' mỗi dòng kèm icon dấu hỏi. Nền giữ tối để tránh cảm giác quảng cáo.",
+      "motion": "Hai ô liên hệ slide-in từ trái; ba dòng chưa rõ stagger từ phải với dấu hỏi hiện chậm; dòng kết luận fade-in cuối cảnh. Không hiển thị số hotline/email cụ thể nếu chưa có dữ liệu xác minh.",
+      "onScreen": [
+        "Hỏi thêm qua hotline hoặc email công bố",
+        "CHƯA RÕ: ngày giờ · chi phí · dịch vụ hướng dẫn"
+      ],
+      "watchItems": ["ngày giờ chính thức", "chi phí tham quan", "dịch vụ hướng dẫn"]
+    },
+    {
+      "scene": 7,
+      "durationSeconds": 12,
+      "timeRange": "1:00–1:12",
+      "title": "Nguồn, trạng thái và CTA",
+      "body": "Nguồn: Laodong.vn RSS · chưa kiểm chứng độc lập\nTrạng thái: unverified candidate · Mắt Kể sẽ cập nhật khi có nguồn rõ\nĐăng ký kênh · Bình luận: bạn muốn xác minh điểm nào?",
+      "visualType": "end-card-status",
+      "sourceLabel": "Laodong.vn RSS · candidate SN20261201-RS-Hướngdẫnđăng",
+      "voiceover": "Nguồn hiện có là bài RSS trên Laodong.vn, trạng thái chưa kiểm chứng độc lập. Mắt Kể sẽ cập nhật khi có thông tin rõ hơn. Bạn muốn chúng tôi xác minh điểm nào? Đăng ký kênh hoặc để lại bình luận.",
+      "kicker": "CUỐI BẢN TIN • TRẠNG THÁI & CTA",
+      "subtitle": "Không tự đăng · chờ người duyệt",
+      "layout": "End card nền tối: tiêu đề 'Nguồn & trạng thái' trên cùng; thẻ vàng 'CHƯA KIỂM CHỨNG' giữa khung; danh sách nguồn chạy chữ nhỏ #9CA3AF ở đáy; CTA cuối cùng. Logo góc trên phải.",
+      "motion": "Thẻ vàng scale-in spring; nguồn chạy marquee chậm; ba trạng thái: 'nguồn công bố', 'chưa xác minh', 'sẽ cập nhật' hiện stagger; CTA 'Đăng ký kênh · Bình luận' scale-in ở 0:09.",
+      "onScreen": [
+        "Nguồn: Laodong.vn RSS · chưa kiểm chứng độc lập",
+        "MẮT KỂ sẽ cập nhật khi có nguồn rõ hơn",
+        "Đăng ký kênh · Bình luận: bạn muốn xác minh điểm nào?"
+      ],
+      "statusBadges": [
+        { "label": "Hướng dẫn đăng ký", "status": "nguồn công bố", "color": "#F59E0B" },
+        { "label": "Xác minh độc lập", "status": "chưa kiểm chứng", "color": "#F59E0B" },
+        { "label": "Cập nhật tiếp theo", "status": "sẽ theo dõi", "color": "#9CA3AF" }
+      ],
+      "cta": "Đăng ký kênh hoặc để lại bình luận: bạn muốn Mắt Kể xác minh điểm nào?"
+    }
+  ],
+  "aiDisclosure": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "Storyboard chỉ dùng motion graphic, typography, sơ đồ và icon tự vẽ; không mô phỏng người thật, không tạo ảnh/video sự kiện không có thật. AI có thể hỗ trợ outline nhưng không thay thế kiểm chứng nguồn.",
+    "ai_generated_assets": []
+  },
+  "copyrightGuard": {
+    "assetPolicy": "Không dùng ảnh triển lãm, logo sự kiện, trang web thật, bản đồ thật, video hiện trường, nhạc nền có bản quyền hoặc clip mạng xã hội.",
+    "safeAssets": ["motion graphic tự dựng", "typography", "icon tự vẽ", "sơ đồ 4 bước", "bản đồ trừu tượng"],
+    "unknownRightsAssets": [],
+    "licenseNotes": "Tất cả đồ họa trong storyboard đều là phần tự tạo cho video; không yêu cầu license bên thứ ba."
+  },
+  "originalityGuard": {
+    "narrativeAngle": "Giọng dẫn của Mắt Kể tập trung vào 'điểm chưa rõ' và cách kiểm chứng, không đọc lại hướng dẫn RSS.",
+    "newValue": "Phân loại 3 điểm chưa xác minh (ngày giờ, chi phí, dịch vụ), kèm CTA kiểm chứng theo từng điểm.",
+    "avoidMassProduction": "Không dùng cùng mẫu với các video hướng dẫn khác; storyboard có riêng sơ đồ mã tham quan và thẻ giấy tờ chưa rõ."
+  }
+}

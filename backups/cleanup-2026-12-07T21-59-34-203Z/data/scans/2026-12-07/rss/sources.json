@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-07",
+  "mode": "rss",
+  "generated_at": "2026-12-07T11:47:50.186446Z",
+  "sources": [
+    {
+      "event_id": "SN20261207-RS-long-tenh-kktb",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdzlNOUdZUTdlWFM1c1pFTjdVcXZvZ3hmQkVHSUVuSkN6WGw0VFBqMTNQMzllSTMxZWNWVFhpSWJLaG84S0Y1YlFOSDlaRzJVVlRPdll4b2xFSFRRSGJzWUk3WlBrUElaNXdOUE1OaDlkWU9JWVRxRTV6bTU3THIxa09SNUVwTG5zcGJKQjk2cW5kamR3T1FHbGhGVTJlc2U4LUJKNjBVamUtQ1BVSktfNTBCcGpodTVaNzVBelA1MWQ?oc=5"
+      ],
+      "original_source": "Báo Tuổi Trẻ",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-RS-vn-czech-5b",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQzlOLWJ6VldjSmk3MVhEU3Q4WXkwQWd1SzV6b1hPLXRVYkJNQV8wbHRjQnB3TmpUYzlMWXJRY1RRUlJ0MDMzT2FRNFlxSGEyMzJnT05CQWRwZERjVzRuSlZxaDhVN0dHLXFJZW9jT0g1SjVybHhXQm13MUhFVTM2V3RhSlZBMzZ1LU9yQkxlWDlLeEZYR3diTlhLdmpoWjZieXRkanpB?oc=5",
+        "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMGpCVFk0OHd5UjRWdUc5SHdBQVg5b0VOX3lSamFPM1FZS0VSeEswWDFSU1QwRUxIdG1uam5laWxNZ0NQRFNqVk5nY0lSU0EzSnJZTllSRlRqa0hSblFIR1FwMUdsSUQ4OEdfOVVBVVVrdWU3M29JMjRQa0RXR202eUdvb3BKalgtSmRLTkJmTXZtM29ZX1Y5WkczWVdYVkJCeTdKM2sxQUxrTEE1cWk1eW1XczBHZENidXdSaFc4N1BjVzVuT3o0QnlDZlQzMElJNWNGWWNidWlBQlNRM1NCWXdlZkR2VVg2QWtCazBaRUdtT0ZmUjVlMzNqcTJOckU?oc=5"
+      ],
+      "original_source": "Báo Thanh Niên + TTXVN (2 nguồn, cùng sự kiện)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-RS-giainhuan-100",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMEREakxYR3pyeW1reFVNTEZWVUlWWlRlNVZhalVHVG1xQUlZYXFLTjAxTlNBeVIyanJiX1JuTnYzMm5iSnNHblpmOFN1Q3NUb29nTmluS1VsWlMtSzgySGNleTc2MG1ybFV6TEJvb0xzYVQxMmo1RTFPZmxrVW5pSDNScTU2RzFEbEZVbVZMbDFTZHdfOUwyX2wtdzFWMllPUWhxbTIyTDZEQmlCbkQyOTNFTEI4NGlaNXpBTnV5Uk9JVkU?oc=5"
+      ],
+      "original_source": "Vietnam.vn (dẫn Nghị quyết 418/NQ-CP)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          "Nghị quyết 418/NQ-CP (chinhphu.vn)"
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261207-RS-czech-lao-dong",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejR6Umw1Q2t6NlNKYjcwM3FnT19RQ0pnaTNTVVNDSG13eFJabXBsMTJ3Q044Q0p6UVlGY0lXalJRNkVFel9VNGtud2xwMDVnSy1xRWVodW8tVHVHbDAtczRTeTRLQWh0dlJDYTNzN2dhTWRRY0FTS1FiaUEyd01SUEo1MEJUWUktOU1yc01JbE9FN2tkSWc?oc=5"
+      ],
+      "original_source": "Báo Tuổi Trẻ",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261207-RS-thanh-hcm-dan-sinh",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2xfOE5KMEpOODJ2UGtXMjlGVE1IU01SRnppaTRWcTRuZ2dOYWt6YzdXcHVrYlk5SzFDbEVnVUZXdzVTX3dvbThuSkZRMzNCUGJlb05GSzlGZFpyVUVycVJRTjVZZ0hnWkdGbllsYmtUM3BpWTNqdHJIc01zZ3VGSklaZnlqVzlKT0NyVkRxeHZIOEhrcFQ4?oc=5"
+      ],
+      "original_source": "Báo Tuổi Trẻ",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    }
+  ]
+}

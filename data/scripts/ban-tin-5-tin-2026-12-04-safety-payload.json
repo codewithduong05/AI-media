@@ -1,0 +1,43 @@
+{
+  "positions": {
+    "youtube_title": "5 tin 04/12: theo báo cáo, 1 đã kiểm chứng, 4 còn chờ đối chiếu | MẮT KỂ",
+    "thumbnail_text": "BÁO CÁO • 5 TIN • 1 ĐÃ KIỂM CHỨNG / 4 CHƯA",
+    "hook_0_5s": "Bản tin hôm nay: năm tin — theo báo cáo, chỉ một tin đã kiểm chứng.",
+    "voiceover": "Xem data/scripts/ban-tin-5-tin-2026-12-04.md, phần B. Ngữ cảnh báo chí, trung tính, phân biệt rõ cáo buộc và xác nhận.",
+    "subtitle": "Trung thực với lời đọc; không lược bỏ cụm 'theo giới chức', 'cáo buộc', 'chưa kiểm chứng'.",
+    "text_overlay": "BÁO CÁO TÌNH TRẠNG: nhãn xanh #10B981 tin #1; nhãn vàng #F59E0B tin #2-#5; số thứ tự đỏ #EF4444.",
+    "infographic": "Đồ họa báo cáo tự dựng: thẻ 50:50, dòng thời gian 15/1/2027, bảng 5 trạng thái. Không ảnh hiện trường.",
+    "footage": "Không dùng footage. Theo quy tắc báo chí: không ảnh/video báo chí, không clip mạng xã hội.",
+    "description": "5 tin 04/12/2026. Tin #1 confirmed (3 báo + thông cáo Vingroup). Tin #2-#5 unverified/disputed. Nguồn đầy đủ trong kịch bản. Không tự đăng.",
+    "hashtags_tags": "#MắtKể #TinTức #BáoCáo #KiểmChứng #ViệtNam #theo dõi"
+  },
+  "context": "news",
+  "ai": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "AI chỉ hỗ trợ outline/phụ đề/đồ họa typography tự dựng; không có người thật giả lập, không cảnh sự kiện không có thật, không ảnh AI làm ảnh hiện trường.",
+    "ai_generated_assets": [
+      "Kịch bản nháp (biên tập viên rà soát)",
+      "Motion graphic tự dựng bằng SVG/CSS trong Remotion"
+    ]
+  },
+  "originality": {
+    "has_own_narration": true,
+    "has_analysis": true,
+    "has_context": true,
+    "has_storyboard": true,
+    "not_synonym_rewrite": true,
+    "note": "Dẫn chuyện riêng theo góc 'năm tin nhưng bốn trạng thái'; có giải thích mức tối đa vs mặc định, phân biệt sources. Không copy bài báo."
+  },
+  "copyright": {
+    "images": "Không dùng ảnh bên ngoài. Logo MẮT KỂ từ file gốc assets/logo/logo.png (đã copy remotion/public/brand/).",
+    "footage": "Không có.",
+    "music": "Không dùng nhạc có bản quyền; nếu có nhạc hiệu thì tự tạo/từ thư viện được phép — hiện chưa gắn.",
+    "voiceover": "Giọng TTS local VieNeu-TTS v3 Turbo 'Hải Đăng' qua scripts/tts-nam.sh (adapter địa phương, không giọng người thật).",
+    "quotes": "Trích ngắn phát ngôn Bộ trưởng Vũ Hải Quân và ông Nguyễn Việt Quang từ thông cáo chính thức; không copy nguyên bài."
+  },
+  "sensitive_review": {
+    "war_terms": "Tin #2/#3: bạo lực/chiến tranh/xung đột — xử lý dưới dạng tin tức tài liệu, ngắn gọn, không mô tả chi tiết thương tích, không ảnh.",
+    "violence_terms": "'nổ', 'thiệt mạng' dùng đúng ngữ cảnh báo chí, không giật tít, không thêm chi tiết.",
+    "accusation_terms": "Giữ 'cáo buộc', 'theo giới chức', 'chưa kiểm chứng' trong cả voiceover lẫn subtitle."
+  }
+}

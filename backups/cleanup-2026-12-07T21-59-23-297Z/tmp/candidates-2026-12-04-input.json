@@ -1,0 +1,135 @@
+[
+  {
+    "candidate_id": "VN-20261204-01",
+    "event_title": "Bộ Khoa học và Công nghệ ký với Vingroup: đồng tài trợ tối đa 1,5 triệu USD cho mỗi nhà khoa học trẻ Việt về nước, giai đoạn 2027-2035",
+    "category": "technology",
+    "priority_score": 5,
+    "original_sources": [
+      {
+        "publisher": "VnExpress",
+        "country": "Vietnam",
+        "title": "Mỗi nhà khoa học trẻ người Việt về nước được hỗ trợ đến 1,5 triệu USD",
+        "url": "https://vnexpress.net/moi-nha-khoa-hoc-tre-nguoi-viet-ve-nuoc-duoc-ho-tro-den-1-5-trieu-usd-5152530.html",
+        "published_at": "2026-12-04T11:50:21Z",
+        "accessed_at": "2026-12-04T13:10:00Z",
+        "is_official": false,
+        "source_type": "news",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "VTC News",
+        "country": "Vietnam",
+        "title": "Hỗ trợ tới 1,5 triệu USD thu hút nhà khoa học trẻ Việt về nước làm việc",
+        "url": "https://vtcnews.vn/ho-tro-toi-1-5-trieu-usd-thu-hut-nha-khoa-hoc-tre-viet-ve-nuoc-lam-viec-ar1055478.html",
+        "published_at": "2026-12-04T12:51:00Z",
+        "accessed_at": "2026-12-04T13:12:00Z",
+        "is_official": false,
+        "source_type": "news",
+        "wire_derived": false,
+        "counts_as_independent": true
+      },
+      {
+        "publisher": "Người Quan Sát",
+        "country": "Vietnam",
+        "title": "Vingroup cùng Bộ Khoa học và Công nghệ sẽ tài trợ tối đa 1,5 triệu USD cho mỗi nhà khoa học trẻ xuất sắc",
+        "url": "https://nguoiquansat.vn/vingroup-cung-bo-khoa-hoc-va-cong-nghe-se-tai-tro-toi-da-1-5-trieu-usd-cho-moi-nha-khoa-hoc-tre-xuat-sac-331790.html",
+        "published_at": "2026-12-04T13:08:01Z",
+        "accessed_at": "2026-12-04T13:12:00Z",
+        "is_official": false,
+        "source_type": "news",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Chưa truy được thông cáo chính thức trên cổng Bộ KH&CN (most.gov.vn) hoặc VinFuture để xác nhận văn bản ký kết; hiện mới chỉ có 3 báo độc lập trích dẫn lễ ký."
+    ],
+    "factual_conflicts": [],
+    "verification_status": "confirmed",
+    "editorial_angle": "Đề án VFS 2027-2035: Nhà nước + doanh nghiệp đồng tài trợ 50:50, tối đa 1,5 triệu USD/người trong 3 năm đầu; nhận hồ sơ từ 15/1/2027, thí điểm 2027-2029. Cần nhấn mạnh 'tối đa', không phải mức mặc định.",
+    "recommended_style": "explainer",
+    "publication_status": "verified",
+    "status_history": [
+      {
+        "at": "2026-12-04T13:12:00Z",
+        "action": "verify",
+        "from": "new",
+        "note": "3 nguồn báo độc lập khớp số liệu 1,5 triệu USD / 750.000 USD mỗi bên / 50:50 / 15-1-2027 / 2027-2035 / NAFOSTED + VinFuture. Chưa có thông cáo chính thức nên giữ unresolved_questions."
+      }
+    ]
+  },
+  {
+    "candidate_id": "INTL-20261204-01",
+    "event_title": "Vụ nổ tại trung tâm vũ khí hạt nhân Sarov, Nga: 5 người thiệt mạng theo giới chức",
+    "category": "world_breaking",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "The New York Times",
+        "country": "US",
+        "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+        "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+        "published_at": "2026-12-04T13:08:09Z",
+        "accessed_at": "2026-12-04T13:10:00Z",
+        "is_official": false,
+        "source_type": "news",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "corroborating_sources": [],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Chưa có nguồn độc lập thứ hai. RSS đánh dấu SINGLE_SOURCE. Cần đối chiếu Reuters/AP hoặc thông cáo chính thức Nga trước khi đưa vào kịch bản."
+    ],
+    "factual_conflicts": [],
+    "verification_status": "unverified",
+    "editorial_angle": "Tin nóng quốc tế nhưng chỉ một nguồn; giữ nguyên mức khẳng định 'theo giới chức', không tự nâng thành xác nhận.",
+    "recommended_style": "breaking",
+    "publication_status": "researching",
+    "status_history": []
+  },
+  {
+    "candidate_id": "INTL-20261204-02",
+    "event_title": "Nga phủ nhận cuộc gọi 'fake' Burnham-Macron; Ngoại trưởng Anh gọi là 'vô lý'",
+    "category": "international_politics",
+    "priority_score": 3,
+    "original_sources": [
+      {
+        "publisher": "The Guardian",
+        "country": "GB",
+        "title": "Russia's claims over 'fake' Burnham-Macron call are 'ridiculous nonsense', says UK foreign minister",
+        "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+        "published_at": "2026-12-04T12:56:09Z",
+        "accessed_at": "2026-12-04T13:10:00Z",
+        "is_official": false,
+        "source_type": "news",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "corroborating_sources": [],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Tin chính trị nhạy cảm, mới 1 nguồn (The Guardian live blog). Cần 2+ nguồn độc lập và phân biệt tuyên bố hai bên."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Tính xác thực của cuộc gọi Burnham-Macron",
+        "versions": [
+          "Phía Nga: bản ghi cuộc gọi là 'fake' (dựa trên tài liệu bị rò rỉ).",
+          "Phía Anh (Ngoại trưởng): nhận định của Nga là 'ridiculous nonsense'."
+        ]
+      }
+    ],
+    "verification_status": "disputed",
+    "editorial_angle": "Tranh chấp phiên bản giữa Nga và Anh; trình bày dưới dạng cáo buộc/đáp trả, không khẳng định sự thật.",
+    "recommended_style": "breaking",
+    "publication_status": "on_hold",
+    "status_history": []
+  }
+]

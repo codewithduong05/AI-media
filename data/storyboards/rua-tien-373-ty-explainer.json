@@ -1,0 +1,187 @@
+{
+  "title": "Vì sao tiền 'rửa' được qua tài khoản mở thuê và xác thực khuôn mặt theo ca?",
+  "tone": "explainer",
+  "kicker": "RỬA TIỀN 373 TỈ · GIẢI THÍCH BẰNG SƠ ĐỒ",
+  "subtitle": "Mô tả của cơ quan điều tra — chưa phải bản án",
+  "totalDurationSeconds": 78,
+  "visualPolicy": "Chỉ dùng motion graphic, sơ đồ và typography tự dựng. Không dùng ảnh hiện trường, ảnh bị can hay ảnh chụp màn hình báo chưa rõ quyền.",
+  "source": {
+    "verificationStatus": "Đã đối chiếu ≥2 nguồn độc lập gồm 1 nguồn chính thức + 4 báo độc lập; mức khẳng định tối đa: 'Theo Công an TP.HCM và báo chí'.",
+    "items": [
+      {
+        "name": "Báo Công an TP.HCM",
+        "title": "Công an TPHCM: Xóa số đường dây rửa tiền 373 tỉ đồng do người nước ngoài cầm đầu, khởi tố 26 bị can",
+        "publishedAt": "2026-11-29T16:45:00+07:00",
+        "accessedAt": "2026-11-29T18:30–19:00+07:00",
+        "url": "https://congan.com.vn/vu-an/cong-an-tphcm-triet-xoa-duong-day-rua-tien-hon-373-ty-dong-tu-hoat-dong-danh-bac_200562.html",
+        "role": "Nguồn chính thức"
+      },
+      {
+        "name": "Tuổi Trẻ",
+        "title": "Đường dây rửa tiền 373 tỉ đồng tại TP.HCM: Thuê người mở tài khoản, xác thực khuôn mặt theo ca",
+        "publishedAt": "2026-11-29T17:50:00+07:00",
+        "accessedAt": "2026-11-29T18:30–19:00+07:00",
+        "url": "https://tuoitre.vn/duong-day-rua-tien-373-ti-dong-tai-tphcm-thue-nguoi-mo-tai-khoan-xac-thuc-khuon-mat-theo-ca-100261129171613667.htm",
+        "role": "Độc lập, đã đối chiếu"
+      },
+      {
+        "name": "Thanh Niên",
+        "title": "Công an TPHCM triệt phá đường dây rửa tiền hơn 373 tỉ đồng",
+        "publishedAt": "2026-11-29T17:20:00+07:00",
+        "accessedAt": "2026-11-29T18:30–19:00+07:00",
+        "url": "https://thanhnien.vn/cong-an-tphcm-triet-pha-duong-day-rua-tien-hon-373-ti-dong-185261129170726819.htm",
+        "role": "Độc lập, đã đối chiếu"
+      },
+      {
+        "name": "VnExpress",
+        "title": "Lộ đường dây 'rửa' 373 tỷ đồng đánh bạc ở TP HCM",
+        "publishedAt": "2026-11-29T18:01:00+07:00",
+        "accessedAt": "2026-11-29T18:30–19:00+07:00",
+        "url": "https://vnexpress.net/lo-duong-day-rua-373-ty-dong-danh-bac-o-tp-hcm-5150259.html",
+        "role": "Độc lập; dùng cách diễn đạt 'bước đầu xác định'"
+      },
+      {
+        "name": "Tiền Phong",
+        "title": "Thủ đoạn của kẻ cầm đầu người Đài Loan trong vụ rửa tiền 373 tỷ đồng đánh bạc",
+        "publishedAt": "2026-11-29T18:03:00+07:00",
+        "accessedAt": "2026-11-29T18:30–19:00+07:00",
+        "url": "https://tienphong.vn/thu-doan-cua-ong-trum-nguoi-dai-loan-trong-vu-rua-tien-373-ty-dong-danh-bac-o-tphcm-post1898598.tpo",
+        "role": "Độc lập; nêu số chính xác 373.115.468.666 đồng"
+      }
+    ]
+  },
+  "guardrails": [
+    "373.115.468.666 đồng là điều tra bước đầu, không phải bản án.",
+    "Chen Chien Yu bị cáo buộc cầm đầu, không gọi là 'trùm' như kết luận.",
+    "8 tỉ đồng/ngày là lời khai, không phải số liệu đối soát độc lập.",
+    "Không nói hệ thống sinh trắc học ngân hàng bị hack.",
+    "Không gộp với vụ 42 bị can / hơn 9.000 tỉ đồng công bố ngày 23/11/2026.",
+    "Không khẳng định VKS đã phê chuẩn 26 bị can."
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 9,
+      "title": "Hook — quét mặt theo ca",
+      "body": "103 TÀI KHOẢN · QUÉT MẶT THEO CA / Theo cơ quan điều tra",
+      "visualType": "hook/phone-scan",
+      "sourceLabel": "Theo cơ quan điều tra",
+      "voiceover": "Một đường dây bị cáo buộc rửa tiền qua 103 tài khoản ngân hàng. Theo cơ quan điều tra, chủ tài khoản không tự quét mặt — họ được thuê, đến theo ca để quét thay.",
+      "motion": "Nền tối; ô điện thoại sáng dần, biểu tượng quét mặt quét ngang một lần; chữ hiện dần từng dòng; nhãn góc trái 'MÔ TẢ CỦA CƠ QUAN ĐIỀU TRA' mờ dần vào.",
+      "timeline": "0:00–0:09"
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 11,
+      "title": "Chuyện gì xảy ra — 26 bị can",
+      "body": "29/11/2026 · 26 bị can · 24 tạm giam · 2 tại ngoại",
+      "visualType": "big-number",
+      "sourceLabel": "Theo Công an TP.HCM",
+      "voiceover": "Ngày 29 tháng 11, Công an TP.HCM công bố đã khởi tố vụ án và khởi tố 26 bị can. Hai mươi bốn người bị tạm giam, hai người tại ngoại. Chen Chien Yu, người Đài Loan, bị cáo buộc cầm đầu đường dây tại Việt Nam.",
+      "motion": "Thẻ bảng tin trượt nhẹ từ trái; số '26' phóng to rồi tách ra hai ô '24 tạm giam' và '2 tại ngoại' hiện dần; mốc '29/11/2026' gõ ở đầu thẻ; dòng 'bị cáo buộc cầm đầu' hiện nhỏ dưới cùng. Không chân dung.",
+      "timeline": "0:09–0:20"
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 10,
+      "title": "Rửa tiền là gì",
+      "body": "RỬA TIỀN = che giấu nguồn gốc tiền · Nguồn: đánh bạc (theo công an)",
+      "visualType": "two-box",
+      "sourceLabel": "Theo công an",
+      "voiceover": "Rửa tiền, nói đơn giản, là đưa tiền có nguồn gốc phạm pháp vào hệ thống tài chính để che giấu dấu vết. Ở đây, theo công an, tiền có nguồn gốc từ đánh bạc trực tuyến.",
+      "motion": "Hộp trái 'TIỀN ĐÁNH BẠC' nét đứt, mờ; mũi tên chảy sang phải liên tục; chữ 'che giấu dấu vết' trượt dọc mũi tên; hộp phải 'TÀI KHOẢN NGÂN HÀNG' sáng dần khi mũi tên chạm tới.",
+      "timeline": "0:20–0:30"
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 11,
+      "title": "Quy mô — con số điều tra bước đầu",
+      "body": "373.115.468.666 đồng · điều tra bước đầu · chưa phải bản án",
+      "visualType": "big-number",
+      "sourceLabel": "Theo điều tra",
+      "voiceover": "Kết quả điều tra bước đầu xác định số tiền luân chuyển là 373.115.468.666 đồng — hơn 373 tỉ. Lưu ý: đây là con số điều tra, chưa phải bản án.",
+      "motion": "Con số đếm tăng dần từ 0 đến 373.115.468.666 rồi dừng; nhịp đếm chậm dần ở ba giây cuối; dòng gạch dưới màu đỏ 'ĐIỀU TRA BƯỚC ĐẦU — CHƯA PHẢI BẢN ÁN' mờ dần hiện ra. Màu trung tính, không dùng màu khẳng định tội.",
+      "timeline": "0:30–0:41"
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 14,
+      "title": "Thủ đoạn — 5 nút luân chuyển",
+      "body": "14 người đứng tên → 103 tài khoản → quét mặt theo ca → lệnh từ xa",
+      "visualType": "flow-diagram",
+      "sourceLabel": "Theo điều tra",
+      "voiceover": "Theo mô tả của cơ quan điều tra, có mười bốn người được thuê đứng tên mở tài khoản. Điện thoại cài app ngân hàng đặt cố định tại căn hộ. Lệnh chuyển tiền được thao tác từ xa. Còn chủ tài khoản có mặt theo ca để quét khuôn mặt khi app yêu cầu. Xác thực sinh trắc học là việc đối chiếu khuôn mặt thật với ảnh trong hồ sơ ngân hàng — không phải hệ thống bị hack.",
+      "motion": "Năm nút hiện dần theo dòng ngang: TIỀN ĐÁNH BẠC (theo điều tra) → 14 NGƯỜI ĐƯỢC THUÊ ĐỨNG TÊN → 103 TÀI KHOẢN → QUÉT MẶT THEO CA (icon mặt + đồng hồ ca) → LỆNH CHUYỂN TỪ XA (icon điện thoại cố định + mũi tên điều khiển). Mũi tên giữa các nút chảy liên tục, sau đó cong lại về nút 3 thành vòng luân chuyển; chú thích góc dưới 'Không phải hệ thống sinh trắc học bị hack' hiện mờ ở cuối cảnh.",
+      "nodes": [
+        "TIỀN ĐÁNH BẠC",
+        "14 NGƯỜI ĐƯỢC THUÊ ĐỨNG TÊN",
+        "103 TÀI KHOẢN",
+        "QUÉT MẶT THEO CA",
+        "LỆNH CHUYỂN TỪ XA"
+      ],
+      "timeline": "0:41–0:55"
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 9,
+      "title": "Chi phí và nhịp giao dịch",
+      "body": "25 triệu đồng/tháng/người + 0,3% · 8 tỉ đồng/ngày (lời khai Chen)",
+      "visualType": "cost-cards",
+      "sourceLabel": "Lời khai",
+      "voiceover": "Thù lao, theo hồ sơ điều tra: hai mươi lăm triệu đồng mỗi tháng cho mỗi người, cộng thêm phần trăm tiền chuyển. Theo lời khai của Chen, mỗi ngày giao dịch khoảng tám tỉ đồng.",
+      "motion": "Ba thẻ hiện dần cách nhau nửa giây, cùng kích thước, không cạnh tranh thị giác: '25 triệu đồng/tháng/người' và '0,3% tiền chuyển' gắn nhãn 'theo hồ sơ điều tra'; thẻ thứ ba '≈ 8 tỉ đồng/ngày' gắn nhãn 'lời khai Chen' và giữ viền mờ để phân biệt mức xác minh.",
+      "timeline": "0:55–1:04"
+    },
+    {
+      "scene": 7,
+      "durationSeconds": 6,
+      "title": "Vì sao quan trọng — tách người đứng tên",
+      "body": "Tách 'người đứng tên' khỏi 'người thao tác'",
+      "visualType": "split-layer",
+      "sourceLabel": "Theo điều tra",
+      "voiceover": "Cách làm này tách người đứng tên khỏi người điều khiển lệnh. Với cơ quan điều tra, đó là điểm then chốt để truy dòng tiền.",
+      "motion": "Sơ đồ cảnh 5 thu nhỏ ở góc; cột trái 'NGƯỜI ĐỨNG TÊN' và cột phải 'NGƯỜI THAO TÁC LỆNH' trượt tách ra hai bên; đường kẻ đứt giữa hai cột hiện chữ 'bị tách'; mũi tên truy dòng tiền chạy dọc đường kẻ đó một nhịp rồi dừng.",
+      "timeline": "1:04–1:10"
+    },
+    {
+      "scene": 8,
+      "durationSeconds": 8,
+      "title": "Điều cần theo dõi + nguồn",
+      "body": "Đang điều tra · Chưa có VKS phê chuẩn / bản án · Nguồn cuối video",
+      "visualType": "end-card",
+      "sourceLabel": "Chưa biết",
+      "voiceover": "Chưa có thông tin VKS phê chuẩn hay bản án cho 26 bị can này; vụ vẫn đang mở rộng. Nguồn: Công an TP.HCM, Tuổi Trẻ, Thanh Niên, VnExpress, Tiền Phong. Xem mô tả dòng tiền và trạng thái xác minh ở cuối video.",
+      "motion": "Bảng ba lớp hiện dần theo thứ tự: xanh dương 'Đã xác nhận' (khởi tố 26 bị can; 14 người / 103 tài khoản; cơ chế quét mặt theo ca — theo công an), vàng 'Theo điều tra / lời khai' (373.115.468.666 đồng; 8 tỉ đồng/ngày — lời khai), xám 'Chưa biết' (VKS phê chuẩn, bản án, quan hệ với vụ 23/11). Dòng nguồn 5 tên chữ nhỏ trượt lên cuối; CTA 'Đợi bản án trước khi kết luận.' mờ dần vào.",
+      "layers": [
+        {
+          "color": "blue",
+          "label": "Đã xác nhận",
+          "items": [
+            "Khởi tố 26 bị can",
+            "14 người / 103 tài khoản",
+            "Cơ chế quét mặt theo ca (theo công an)"
+          ]
+        },
+        {
+          "color": "yellow",
+          "label": "Theo điều tra / lời khai",
+          "items": [
+            "373.115.468.666 đồng",
+            "8 tỉ đồng/ngày (lời khai)"
+          ]
+        },
+        {
+          "color": "gray",
+          "label": "Chưa biết",
+          "items": [
+            "VKS phê chuẩn",
+            "Bản án",
+            "Quan hệ với vụ 23/11"
+          ]
+        }
+      ],
+      "cta": "Đợi bản án trước khi kết luận.",
+      "timeline": "1:10–1:18"
+    }
+  ]
+}

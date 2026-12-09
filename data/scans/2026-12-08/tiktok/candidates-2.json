@@ -1,0 +1,523 @@
+{
+  "schema_version": "1.0",
+  "mode": "tiktok",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-07T21:56:56.479585Z",
+  "note": "Discovery only. Chưa kiểm chứng, chưa viết kịch bản, chưa đăng.",
+  "candidates": [
+    {
+      "event_id": "SN20261208-TT-long-thanh-lui-khai-thac",
+      "title": "Sân bay Long Thành lùi khai thác: 3 hãng bay đề xuất dời mốc 24/12, Bộ Xây dựng nói chỉ khai thác khi đủ điều kiện an toàn",
+      "category": "A. Tin tức - Kinh tế/Giao thông",
+      "platforms": [
+        "tiktok",
+        "news_rss"
+      ],
+      "source_urls": [
+        "https://www.tiktok.com/discover/%EB%B2%A0%ED%8A%B8%EB%82%A8-%EC%9B%90%EC%A0%84-%EA%B4%80%EB%A0%A8%EC%A3%BC",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd203Zi1iaUVYUmJORFZvV3lPUG9NV1NBZF9Bemo4cDUwOWxkdUpsV2l6YUsyM3VYc2lMMlptbzFOZVBHRTRmVWFObWFucVdocG1iYUg2bmw3ckMwQW9HUUVoNkw2d19PMzE0c3ZXa1lwVzNmc2R5NERxWFBwU284Tks1ZjlkMUlyQ0FRUDgxTHNrYWdKRmxiQkREZFdNNjZhNS1rT3ROLTFZTnEzRmhZ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlFRa2czOVczdDVEaDdOc0RLVXZtcWtKOEtwZ0ZuMjFwQ3hWNGpKMjVUMVNydXM0blFoRnBvRlJBVVU5eVpIencxa3ZHajFtanNLRHZncHJPQnRkYkF4U0E0SjNnTWpiV2lNNWQ4S21TN01NakxLVF91QUJMSmZkUm9XcER1cTFjYW1DcmRMaEZZYlNoVERWN0xGUXV6YkpuYlA4bElXeWE?oc=5"
+      ],
+      "original_source": "TikTok discover (Tara Review) + Fili.vn / Tạp chí Kinh tế - Tài chính (Google News RSS)",
+      "discovered_at": "2026-12-07T21:56:56.477633Z",
+      "published_at": "2026-12-07T06:44:47Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Exa trả TikTok discover snippet (phát hiện 2026-12-07T21:55Z): 'Sân Bay Long Thành Gặp Biến? 3 Hãng Bay Việt Nam Đề Xuất Lùi Lịch Khai Thác! Sát ngày dự kiến 24/12/2026...' kèm hashtag #sanbaylongthanh #tinnong. RSS 07/12: Fili.vn 'Bộ Xây dựng: Chỉ khai thác sân bay Long Thành khi đủ điều kiện an toàn'; Tạp chí KT-TC 'Sân bay Long Thành lùi khai thác 10 tháng'."
+      ],
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "name": "Fili.vn (dẫn phát ngôn Bộ Xây dựng) - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd203Zi1iaUVYUmJORFZvV3lPUG9NV1NBZF9Bemo4cDUwOWxkdUpsV2l6YUsyM3VYc2lMMlptbzFOZVBHRTRmVWFObWFucVdocG1iYUg2bmw3ckMwQW9HUUVoNkw2d19PMzE0c3ZXa1lwVzNmc2R5NERxWFBwU284Tks1ZjlkMUlyQ0FRUDgxTHNrYWdKRmxiQkREZFdNNjZhNS1rT3ROLTFZTnEzRmhZ?oc=5",
+            "published": "2026-12-07T06:44:47Z"
+          },
+          {
+            "name": "Tạp chí Kinh tế - Tài chính Online - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlFRa2czOVczdDVEaDdOc0RLVXZtcWtKOEtwZ0ZuMjFwQ3hWNGpKMjVUMVNydXM0blFoRnBvRlJBVVU5eVpIencxa3ZHajFtanNLRHZncHJPQnRkYkF4U0E0SjNnTWpiV2lNNWQ4S21TN01NakxLVF91QUJMSmZkUm9XcER1cTFjYW1DcmRMaEZZYlNoVERWN0xGUXV6YkpuYlA4bElXeWE?oc=5",
+            "published": "2026-12-07T03:45:07Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Bộ Xây dựng ra văn bản chính thức hay chỉ phát ngôn? Ngày nào?",
+        "3 hãng bay gồm những hãng nào, đề xuất bằng văn bản hay phỏng vấn?",
+        "Mốc khai thác mới cụ thể là tháng nào, có quyết định phê duyệt chưa?"
+      ],
+      "relevance_score": 5,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "verification_status": "confirmed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích 3 nút thắt khiến siêu sân bay hơn 16 tỷ USD chưa kịp vận hành; phân biệt đề xuất của hãng bay với phát ngôn của Bộ Xây dựng.",
+      "recommended_video_style": "Tin nóng 60s + sơ đồ timeline mốc 24/12 và mốc lùi",
+      "priority": 5,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-TT-boc-dau-bi-tich-thu-xe",
+      "title": "Clip '100 ngày tập bốc đầu' lên TikTok, ngày thứ tư CSGT tịch thu xe máy điện",
+      "category": "A. Tin tức - Pháp luật/Giao thông + D. Viral",
+      "platforms": [
+        "tiktok",
+        "news_rss"
+      ],
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS19VOGJETm4wTkU4dDFYX3RGaExhNFZOQ3BzWjJWS1htamFNVk11QnJURmc5NlBJa2ZhYmlFQkhvamRSRER0cW5vUlE4Qm1EUXNBS1NSVEE4RXRsSXpoNkYtYThXdzlDRk9vUlVhbHJTSXdHdUFUX0NGRkVrXzJ1T3RNa0xuamo4R2hIM3FfbndXLVZBalZVeGE5TDJTX2p3bnczWHlMa25CVEYtREZfbDBEVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSHRiMVF5X2pydm0zVF9tZ1pidS1Ya1ZCY09fT1pFak9FbG1MbnRoUkFVbTVHVmFqaS1oa1VvUjY3bG53NG44S1ktakM0enU2MXFWdEdCbHVHSEJDNU5obUlMMHVoWENMN2lLWE5wZEhMUExxV2RObnFoY25zZEw4V3Fya3UwZjNaYWVpcmtDWXJTb3MzeWRYUEt3Wk1pMk5ZZTNrcWVPekkxUlVoeUxsUUVTQ0pwREw3TFp2bHB3?oc=5"
+      ],
+      "original_source": "Thanh Niên + Báo Tuổi Trẻ (Google News RSS), 07/12/2026",
+      "discovered_at": "2026-12-07T21:56:56.477794Z",
+      "published_at": "2026-12-07T09:51:00Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "RSS 07/12/2026: Thanh Niên 'Đăng clip 100 ngày tập bốc đầu, đến ngày thứ tư đã bị CSGT tịch thu xe' (09:51Z); Tuổi Trẻ 'Tịch thu xe máy điện của thiếu niên bốc đầu xe gần cầu Ba Son hơn 2 tháng trước' (10:12Z). Tín hiệu gốc là clip mạng xã hội đã lan trước khi báo chí đưa tin."
+      ],
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "name": "Thanh Niên - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS19VOGJETm4wTkU4dDFYX3RGaExhNFZOQ3BzWjJWS1htamFNVk11QnJURmc5NlBJa2ZhYmlFQkhvamRSRER0cW5vUlE4Qm1EUXNBS1NSVEE4RXRsSXpoNkYtYThXdzlDRk9vUlVhbHJTSXdHdUFUX0NGRkVrXzJ1T3RNa0xuamo4R2hIM3FfbndXLVZBalZVeGE5TDJTX2p3bnczWHlMa25CVEYtREZfbDBEVQ?oc=5",
+            "published": "2026-12-07T09:51:00Z"
+          },
+          {
+            "name": "Báo Tuổi Trẻ - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSHRiMVF5X2pydm0zVF9tZ1pidS1Ya1ZCY09fT1pFak9FbG1MbnRoUkFVbTVHVmFqaS1oa1VvUjY3bG53NG44S1ktakM0enU2MXFWdEdCbHVHSEJDNU5obUlMMHVoWENMN2lLWE5wZEhMUExxV2RObnFoY25zZEw4V3Fya3UwZjNaYWVpcmtDWXJTb3MzeWRYUEt3Wk1pMk5ZZTNrcWVPekkxUlVoeUxsUUVTQ0pwREw3TFp2bHB3?oc=5",
+            "published": "2026-12-07T10:12:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Clip gốc đăng trên nền tảng nào, ngày nào, tài khoản nào?",
+        "CSGT đơn vị nào xác nhận tịch thu xe, căn cứ xử phạt cụ thể?",
+        "Thiếu niên có bị xử phạt hành chính hay chỉ nhắc nhở?"
+      ],
+      "relevance_score": 5,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "verification_status": "confirmed",
+      "recency_error": false,
+      "editorial_angle": "Từ thử thách 100 ngày đến bị tịch thu xe: bốc đầu là vi phạm gì, CSGT xử lý theo căn cứ nào và vì sao clip 'thử thách' không làm giảm trách nhiệm.",
+      "recommended_video_style": "Câu chuyện cộng đồng + thẻ luật ngắn, không chiếu lại clip gốc khi chưa rõ quyền",
+      "priority": 5,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-TT-ai-gan-nhan-voice-clone",
+      "title": "Ảnh, video, âm thanh do AI tạo phải gắn nhãn; TikTok cảnh báo giả giọng nói lừa đảo mượn tiền qua Zalo",
+      "category": "A. Tin tức - Chính sách + C. Công nghệ",
+      "platforms": [
+        "tiktok",
+        "news_rss"
+      ],
+      "source_urls": [
+        "https://www.tiktok.com/@thuvienphapluat.vn/video/7655288249010752769",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXFDSzRmVTZhbFIwVVBxWE16dllRRjdhRHlIWnFfR1BqaklXVXFyRGduRmo2cGNJRFQtaFJfS3NKUlBWX29UYUVwc2tIM3FNWDIxMkpxUlRiRjRkVzMxZXFBclg4ZVJPSUtJS19hM28wS0pwcE9FdzNsb1dJekdSZ0pWVm9lRGxGOUZVXy1ya2pPRGI1QkdBUHcteHlfSXJOZlZhdFpn?oc=5"
+      ],
+      "original_source": "Thư Viện Pháp Luật (TikTok) + Thanh Niên (Google News RSS)",
+      "discovered_at": "2026-12-07T21:56:56.477800Z",
+      "published_at": "2026-12-07T14:55:00Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Trang TikTok @thuvienphapluat.vn hiển thị video 'Cảnh báo: giả mạo giọng nói, lừa đảo mượn tiền qua zalo!' (không đọc được ngày đăng/lượt xem). RSS 07/12/2026 14:55Z: Thanh Niên 'Ảnh, video, âm thanh do AI tạo ra phải đánh dấu, gắn nhãn'. Phát hiện 2026-12-07T21:55Z."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "name": "Thanh Niên - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXFDSzRmVTZhbFIwVVBxWE16dllRRjdhRHlIWnFfR1BqaklXVXFyRGduRmo2cGNJRFQtaFJfS3NKUlBWX29UYUVwc2tIM3FNWDIxMkpxUlRiRjRkVzMxZXFBclg4ZVJPSUtJS19hM28wS0pwcE9FdzNsb1dJekdSZ0pWVm9lRGxGOUZVXy1ya2pPRGI1QkdBUHcteHlfSXJOZlZhdFpn?oc=5",
+            "published": "2026-12-07T14:55:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Quy định gắn nhãn nằm ở văn bản nào, hiệu lực từ ngày nào?",
+        "Có trường hợp lừa đảo giả giọng nói qua Zalo được cơ quan chức năng xác nhận gần đây không?",
+        "Video TikTok cảnh báo đăng ngày nào, có phải nội dung cũ được đẩy lại?"
+      ],
+      "relevance_score": 5,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích voice-clone hoạt động ra sao, cách tạo mã từ gia đình, và quy định gắn nhãn nội dung AI áp dụng thế nào với tin nhắn giả giọng người thân.",
+      "recommended_video_style": "Công nghệ dễ hiểu + sơ đồ cuộc gọi giả mạo; dùng motion graphic, không dùng giọng AI giả lập",
+      "priority": 5,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-TT-pantone-2027-mau-nam",
+      "title": "Pantone 2027 'Aqua Splash' gây tranh cãi: TikTok / WGSN lại nhắc 'Luminous Blue'",
+      "category": "B. Đời sống - Văn hóa/Tiêu dùng + D. Viral",
+      "platforms": [
+        "tiktok",
+        "news_rss"
+      ],
+      "source_urls": [
+        "https://www.tiktok.com/discover/2027-color-trends",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVRLdHRJb2h3Q3NFR2s4R01CdEhxOUg3bnFFQzV4VkxkcmdyNlZldTBsVnhPLUZYX0o2YzJPMThueG5RTDdIellQY2tHNUZLMXRIUzRWOEhOMThGQ3pxa2MtWW9nRk1sUEhmbFRUY0taRk1BUWp1b2xkZC1lNi1lX2xR?oc=5",
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdDBWUGNEYThFTVZqLWh5M001ZEFuS1dqVUY0V0d6RzBGb3MwSGxkWjBmaVVuUEJlN2dRRzBPOXJOMDVDMV96WmZKZE9FZG5ZeVEtdkk0M05LVkpiUENOb2JyRnJVc215YmNKWlRaRG5VSWU5bGNVd3VSMXhlZUx0MGliQzlBbEMza2Q0OVQ5MThMenUxbkprZ2U2UTRoYTZXWWFobk5ZSWtIZllfQW5MV0JsSEduX3E4a25rU0NzWUZraVlGWWpYSVJWWnQtSjhvTTVQVVFzVDEydHhXd0E?oc=5"
+      ],
+      "original_source": "TikTok discover / @thuvienphapluat.vn + Vietnam.vn, Eva.vn, Advertising Vietnam (Google News RSS)",
+      "discovered_at": "2026-12-07T21:56:56.477804Z",
+      "published_at": "2026-12-06T23:30:16Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "TikTok trang @thuvienphapluat.vn có video 'Pantone công bố màu sắc của năm 2027, nhìn là muốn đi biển!' (hiện trong danh sách video liên quan, không đọc được ngày). Exa trả TikTok discover '2027 Color Trends' với tóm tắt AI 'Luminous Blue - Color of the Year' (cập nhật 2026-02-16) và video WGSN. RSS 06-07/12: Vietnam.vn 'Aqua Splash - màu sắc của năm 2027', Eva.vn hướng dẫn phối đồ, Advertising Vietnam điểm tin tuần. Phát hiện 2026-12-07T21:55Z."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "name": "Vietnam.vn - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVRLdHRJb2h3Q3NFR2s4R01CdEhxOUg3bnFFQzV4VkxkcmdyNlZldTBsVnhPLUZYX0o2YzJPMThueG5RTDdIellQY2tHNUZLMXRIUzRWOEhOMThGQ3pxa2MtWW9nRk1sUEhmbFRUY0taRk1BUWp1b2xkZC1lNi1lX2xR?oc=5",
+            "published": "2026-12-07T04:50:23Z"
+          },
+          {
+            "name": "Advertising Vietnam - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTkVKd19oOUU0dHN0RVJiZ0ZYc1dIMnduSGQxQWRCZWFOVllCeUpmcUtDRy13bG9fWmJ1OEs5S1dIdmR1UVZpZU1iaXZMdGZna0I4c2F6Yko3dUpyUUtQLUpGVHNrRmFxVkpVT2I4TVVzdEl4SFBzeUxma0k0TFJidkRLS3V6OUlyUnNwaFJPOGFnNlNRUS1GZDQ5aVJmajFUVDl1QlktMmwxR0EtSWdmWlE2MXFvRk1JTEVZNEloMG12X3A3V0E?oc=5",
+            "published": "2026-12-06T23:30:16Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Pantone đã công bố chính thức tên và mã màu 2027 chưa, ở trang nào?",
+        "WGSN khác Pantone thế nào; 'Luminous Blue' là dự báo của tổ chức nào?",
+        "'Aqua Splash' trong kết quả TikTok là tên màu hay tên primer của Catrice?"
+      ],
+      "relevance_score": 3,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 3,
+      "explainer_score": 4,
+      "visual_score": 5,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Phân biệt dự báo màu của Pantone và WGSN, đồng thời kiểm tra tên 'Aqua Splash' có phải tên sản phẩm mỹ phẩm hay tên chính thức - đừng lấy tóm tắt AI của TikTok làm bằng chứng.",
+      "recommended_video_style": "Giải thích hiện tượng + bảng màu tự dựng trên nền #0E1013",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-TT-nvidia-tesla-ai-stock",
+      "title": "Cổ phiếu Nvidia, Tesla lao dốc; Tesla, SpaceX dừng đàm phán sáp nhập, kế hoạch AI của Musk bị ảnh hưởng",
+      "category": "E. Quốc tế - Công nghệ/Kinh tế",
+      "platforms": [
+        "news_rss"
+      ],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+        "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-ai-tesla-6618636",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5"
+      ],
+      "original_source": "BBC News + Channel NewsAsia + Reuters (Google News aggregator)",
+      "discovered_at": "2026-12-07T21:56:56.477806Z",
+      "published_at": "2026-12-07T21:16:30Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "get_global_trending 48h, phát hiện 2026-12-07T21:55Z: BBC 'Nvidia shares fall further as Huang's affair delays financial filing' (21:16Z), CNA 'Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%' (21:47Z), Reuters 'Tesla, SpaceX slam brakes on merger talks' (20:40Z). Reuters ở đây là aggregator Google News, không phải RSS chính thức - chỉ tính là một nguồn."
+      ],
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-07T21:16:30Z"
+          },
+          {
+            "name": "Channel NewsAsia",
+            "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-ai-tesla-6618636",
+            "published": "2026-12-07T21:47:11Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "'Huang's affair' được BBC mô tả cụ thể thế nào, có phải cáo buộc cá nhân chưa được xác minh?",
+        "Tesla giảm đúng 10% hay con số làm tròn của CNA?",
+        "Tesla-SpaceX dừng đàm phán sáp nhập có xác nhận của cả hai bên không?"
+      ],
+      "relevance_score": 3,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "verification_status": "confirmed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích vì sao một tin cá nhân ở lãnh đạo Nvidia lại dời lịch báo cáo tài chính và kéo cả nhóm cổ phiếu AI đi xuống; tác động tới chuỗi cung ứng và nhà đầu tư Việt Nam.",
+      "recommended_video_style": "Tin quốc tế + biểu đồ giá tự dựng (không chụp ảnh biểu đồ có bản quyền)",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-TT-zelensky-trump-uk-missiles",
+      "title": "Zelensky nói Nga yếu nhất trên chiến trường; Anh cam kết tên lửa tầm xa, Trump đe dọa cắt viện trợ nếu chính phủ Mỹ đóng cửa",
+      "category": "E. Quốc tế - Chính trị/Xung đột",
+      "platforms": [
+        "news_rss"
+      ],
+      "source_urls": [
+        "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
+        "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+        "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+      ],
+      "original_source": "France 24 + The Guardian + The New York Times",
+      "discovered_at": "2026-12-07T21:56:56.477812Z",
+      "published_at": "2026-12-07T21:44:09Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "get_global_trending 48h, phát hiện 2026-12-07T21:55Z: France 24 'Zelensky: Russia now at its weakest...' (21:44Z), Guardian live 'Trump threatens to withdraw troops and halt foreign aid...' (21:40Z), NYT 'Trump Threatens to Halt Foreign Aid if the Government Shuts Down' (21:42Z)."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
+            "published": "2026-12-07T21:44:09Z"
+          },
+          {
+            "name": "The Guardian (live)",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+            "published": "2026-12-07T21:40:10Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "'Yếu nhất trong nhiều năm' là đánh giá của Zelensky hay của cơ quan tình báo độc lập?",
+        "Anh cam kết loại tên lửa nào, số lượng và thời gian chuyển giao?",
+        "Đe dọa cắt viện trợ là phát ngôn tranh cử hay văn bản chính thức?"
+      ],
+      "relevance_score": 3,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 4,
+      "visual_score": 4,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Tách ba lớp: phát ngôn của Zelensky, cam kết của Anh và đe dọa của Trump; không dùng số liệu thương vong của một bên làm sự thật.",
+      "recommended_video_style": "Tin quốc tế + bản đồ/bảng phân biệt tuyên bố các bên",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-TT-nasa-roman-first-images",
+      "title": "NASA công bố ảnh đầu tiên từ kính thiên văn Nancy Grace Roman",
+      "category": "E. Quốc tế - Khoa học/Công nghệ",
+      "platforms": [
+        "news_rss"
+      ],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+        "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEJMWnB0WjRPb3BrX3IxdzJlLXFnNFhfMnZ5VWRVaWJsZU4yOENBbVY3UGNLLUpsQ1JRRzhQYzBLdl9Ua2hhdjlqcVRPY2lQQ3ctTlg1OVpmN09qX0s3VHVNTmY3NFZXMGM5SnN2SFNXTG12TmItMkx4cFFhSDg5SEprWHYzUmlhS3ZMQWtyNmhUT2RwVWJhTUt1V0NENFM5V0dZMWR3?oc=5"
+      ],
+      "original_source": "BBC Science & Environment + WIRED + Reuters (Google News aggregator)",
+      "discovered_at": "2026-12-07T21:56:56.477809Z",
+      "published_at": "2026-12-07T21:42:06Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "get_global_trending 48h, phát hiện 2026-12-07T21:55Z: BBC Science 'Nasa publishes first images of the Universe from new space telescope' (21:42Z), WIRED (21:50Z), Reuters (21:34Z)."
+      ],
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "name": "BBC Science & Environment",
+            "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-07T21:42:06Z"
+          },
+          {
+            "name": "WIRED",
+            "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+            "published": "2026-12-07T21:50:54Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "NASA công bố ảnh này chính thức ngày nào trên trang nào?",
+        "Ảnh có dùng được trong video không (quyền sử dụng hình ảnh NASA)?",
+        "Roman sẽ đo gì khác với James Webb?"
+      ],
+      "relevance_score": 2,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "verification_status": "confirmed",
+      "recency_error": false,
+      "editorial_angle": "Roman khác JWST ở điểm nào, vì sao ảnh đầu tiên quan trọng; dùng đồ họa tự dựng, không tải ảnh NASA khi chưa rõ điều kiện sử dụng.",
+      "recommended_video_style": "Công nghệ dễ hiểu + infographic tự dựng về bước sóng và trường nhìn",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-TT-vingroup-thep-ray-80000ty",
+      "title": "TikTok bàn Vingroup làm thép ray đường sắt, xây trạm cấp điện cho dự án 80.000 tỷ - số liệu báo chí lại khác nhau",
+      "category": "A. Tin tức - Kinh tế",
+      "platforms": [
+        "tiktok",
+        "news_rss"
+      ],
+      "source_urls": [
+        "https://www.tiktok.com/discover/%EB%B2%A0%ED%8A%B8%EB%82%A8-%EC%9B%90%EC%A0%84-%EA%B4%80%EB%A0%A8%EC%A3%BC",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSXYzVzZlYlNZN3JDZFF0NmpVd2VvUEJmWjB4c1N0a1NGYThOWWRUY2dSbTBtNTN4UUR2N2xONV9hNVBvbHlkaVdTcWVrcjZ5VUxYdEFtSGtiMnAzSVVEZjFSUjdva3RxUUxTUGptR0kzSHJwTzBZZWdTUmRuSm80cFhOUzBxdjk5RFV5ZWJzZ3RYY1lnNmU0YXUxNWZJTFd3RzJtUmE4YXFFUXRMelR0V3pQVE9rYjduWmxqSmR4X3dsbzV4T0hadmFtTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdGstaEwtam1XTjdfVmVLQTRiVHUxUnRJZTVyOWdsSU0yemNPVTlscUFrNF90Vy1mb0plbENwUWNXZGp4ck54ckZyV1ZwUFk4MTU2M0VUbXFobTJTZ2RBVEFpd1M4OUxYUXAzSlcwYjJ0SW5VeW50cXVVTlp4cjZZbTkwenc2cXoxMlhqaWQzX0tMaTc3XzlYX1ZROGh5ajNLSEd6a1NKRjBWR0hrUFZkRnpQcnFFTTVYYmZLeElneDNISjZOOWd5eW4wLVlTUFBRVWNhQ1ZHTUdFNWlwdk4yR3h5d3hNVDAtZ1ljZThwZw?oc=5"
+      ],
+      "original_source": "TikTok discover (Tara Review / Phokobe Bo) + Người Quan Sát (Google News RSS)",
+      "discovered_at": "2026-12-07T21:56:56.477817Z",
+      "published_at": "2026-12-03T08:34:01Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "TikTok discover snippet: 'Sau tuyên bố làm thép ray đường sắt, tỷ phú Phạm Nhật Vượng xây ngay trạm cấp điện cho siêu dự án 80.000 tỷ đồng' kèm #xuhuongtiktok #kinhdoanh #kinhte. RSS: Người Quan Sát 18/11 'hơn 21.000 tỷ đồng xây công trình trên biển, cấp điện trực tiếp cho nhà máy thép'; 03/12 'dự án hơn 23.400 tỷ đồng của Vingroup...'. Phát hiện 2026-12-07T21:55Z."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "name": "Người Quan Sát - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSXYzVzZlYlNZN3JDZFF0NmpVd2VvUEJmWjB4c1N0a1NGYThOWWRUY2dSbTBtNTN4UUR2N2xONV9hNVBvbHlkaVdTcWVrcjZ5VUxYdEFtSGtiMnAzSVVEZjFSUjdva3RxUUxTUGptR0kzSHJwTzBZZWdTUmRuSm80cFhOUzBxdjk5RFV5ZWJzZ3RYY1lnNmU0YXUxNWZJTFd3RzJtUmE4YXFFUXRMelR0V3pQVE9rYjduWmxqSmR4X3dsbzV4T0hadmFtTQ?oc=5",
+            "published": "2026-12-03T08:34:01Z"
+          },
+          {
+            "name": "Người Quan Sát - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdGstaEwtam1XTjdfVmVLQTRiVHUxUnRJZTVyOWdsSU0yemNPVTlscUFrNF90Vy1mb0plbENwUWNXZGp4ck54ckZyV1ZwUFk4MTU2M0VUbXFobTJTZ2RBVEFpd1M4OUxYUXAzSlcwYjJ0SW5VeW50cXVVTlp4cjZZbTkwenc2cXoxMlhqaWQzX0tMaTc3XzlYX1ZROGh5ajNLSEd6a1NKRjBWR0hrUFZkRnpQcnFFTTVYYmZLeElneDNISjZOOWd5eW4wLVlTUFBRVWNhQ1ZHTUdFNWlwdk4yR3h5d3hNVDAtZ1ljZThwZw?oc=5",
+            "published": "2026-11-18T08:00:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "80.000 tỷ là tổng quy mô dự án hay riêng nhà máy thép? Ai công bố?",
+        "Vingroup hay Phạm Nhật Vượng có xác nhận chính thức tuyên bố làm thép ray không?",
+        "21.000 tỷ và 23.400 tỷ là hai dự án khác nhau hay cùng một dự án cập nhật?"
+      ],
+      "relevance_score": 5,
+      "virality_score": 3,
+      "recency_score": 3,
+      "credibility_score": 3,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích chuỗi dự án thép ray - điện - cảng và làm rõ ba con số 80.000 / 23.400 / 21.000 tỷ đang bị trộn trên mạng.",
+      "recommended_video_style": "Kinh tế dễ hiểu + sơ đồ chuỗi dự án; giữ cả ba con số, không tự chọn",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-TT-tiktokshop1212-sale",
+      "title": "TikTok Việt ngập hashtag #tiktokshop1212 và #saletochotnam dịp 12/12",
+      "category": "D. Viral - Tiêu dùng",
+      "platforms": [
+        "tiktok"
+      ],
+      "source_urls": [
+        "https://tokconnect.com/trends/vietnam/",
+        "https://endless.app/radar/tiktok/vietnam"
+      ],
+      "original_source": "Tokconnect (tracker bên thứ 3 đọc TikTok trending-hashtag list) + Endless Social radar",
+      "discovered_at": "2026-12-07T21:56:56.477820Z",
+      "published_at": "2026-12-04T00:00:00Z",
+      "engagement_metrics": {
+        "tiktokshop1212": {
+          "posts": 255625,
+          "views_7d": 508100000,
+          "metric_source": "tokconnect.com / TikTok trending-hashtag list, 7 ngày đến 04/12/2026"
+        },
+        "saletochotnam": {
+          "posts": 112279,
+          "views_7d": 453600000,
+          "metric_source": "tokconnect.com / TikTok trending-hashtag list, 7 ngày đến 04/12/2026"
+        }
+      },
+      "trend_evidence": [
+        "Tokconnect cập nhật 06/12/2026: tuần 28/11-04/12 #tiktokshop1212 255.625 bài / 508,1 triệu lượt xem (đang tăng), #saletochotnam 112.279 bài / 453,6 triệu (đứng đầu bảng Local, đang tăng); 44/49 hashtag chỉ trend tại VN. Endless radar 07/12: #xuhuong 6,4T, #tintuc 151,1B. Phát hiện 2026-12-07T21:55Z. Đây là tracker bên thứ 3, không phải số liệu TikTok công bố trực tiếp."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "name": "Tokconnect - tracker bên thứ 3 (dẫn TikTok trending-hashtag list)",
+            "url": "https://tokconnect.com/trends/vietnam/",
+            "published": "2026-12-06T00:00:00Z"
+          },
+          {
+            "name": "Endless Social radar - tracker bên thứ 3",
+            "url": "https://endless.app/radar/tiktok/vietnam",
+            "published": "2026-12-07T18:47:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Có khiếu nại người tiêu dùng hoặc cảnh báo gian lận giá nào trong đợt sale này không?",
+        "Số liệu đến từ tracker bên thứ 3; TikTok VN có công bố riêng không?",
+        "#saletochotnam là chiến dịch của TikTok hay của người bán lẻ?"
+      ],
+      "relevance_score": 4,
+      "virality_score": 5,
+      "recency_score": 4,
+      "credibility_score": 3,
+      "explainer_score": 4,
+      "visual_score": 4,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Nhận diện quảng cáo trong luồng trending: cơ chế sale 12/12, cách phân biệt mã giảm giá thật và chiêu giá ảo - không dùng lượt xem để suy ra chất lượng hàng.",
+      "recommended_video_style": "Giải thích hiện tượng + thẻ checklist tiêu dùng",
+      "priority": 3,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-TT-video-phap-luat-cu-tra-lai",
+      "title": "Search trả video cũ làm tin mới: Bộ Công an đề xuất xử phạt không lập biên bản (video Thư Viện Pháp Luật 25/06/2026)",
+      "category": "A. Tin tức - Pháp luật (đã hiệu chỉnh mốc)",
+      "platforms": [
+        "tiktok"
+      ],
+      "source_urls": [
+        "https://www.tiktok.com/@thuvienphapluat.vn/video/7655288249010752769"
+      ],
+      "original_source": "Thư Viện Pháp Luật (TikTok)",
+      "discovered_at": "2026-12-07T21:56:56.477822Z",
+      "published_at": "2026-06-25T11:08:10Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Exa trả video TikTok @thuvienphapluat.vn/video/7655288249010752769 trong kết quả tin nóng; giải mã video ID (id >> 32) cho thời điểm tạo 2026-06-25T11:08:10Z - cũ hơn ~5 tháng so với lượt scan 2026-12-07. Trang còn gắn video 'Cục CSGT nghiên cứu Nghị định xử phạt mới thay thế Nghị định 168' nhưng không đọc được ngày. Phát hiện 2026-12-07T21:55Z. Đánh dấu corrected: không trình bày như tin mới."
+      ],
+      "corroboration": {
+        "status": "corrected",
+        "official_sources": []
+      },
+      "unresolved_questions": [
+        "Đề xuất tháng 6/2026 đã được ban hành thành văn bản chính thức chưa?",
+        "Có bản cập nhật mới hơn về Nghị định thay thế 168 không?"
+      ],
+      "relevance_score": 4,
+      "virality_score": 2,
+      "recency_score": 1,
+      "credibility_score": 2,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "verification_status": "corrected",
+      "recency_error": true,
+      "editorial_angle": "Nếu đưa vào kịch bản, chỉ dùng làm ví dụ về tin cũ bị thuật toán đẩy lại; không khẳng định đây là đề xuất mới tháng 12/2026.",
+      "recommended_video_style": "Không ưu tiên sản xuất; nếu dùng thì thẻ 'thông tin cũ, đã kiểm tra mốc thời gian'",
+      "priority": 2,
+      "already_in_research": null
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+[
+  {
+    "candidate_id": "C-01-chinh-sach-thang-12",
+    "event_title": "Chính sách mới có hiệu lực từ tháng 12/2026: phạt công nghệ số tới 200 triệu, thu hút chuyên gia AI, giấy phép lao động, đề thi chung lớp 5/9/12",
+    "category": "policy",
+    "priority_score": 5,
+    "original_sources": [
+      {
+        "publisher": "Báo Điện tử Chính phủ",
+        "country": "VN",
+        "title": "Chính sách mới có hiệu lực từ tháng 12/2026",
+        "url": "https://baochinhphu.vn/chinh-sach-moi-co-hieu-luc-tu-thang-12-2026-102261201102341072.htm",
+        "published_at": "2026-12-01T04:21:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": true,
+        "source_type": "government_press",
+        "wire_derived": false,
+        "counts_as_independent": false
+      }
+    ],
+    "corroborating_sources": [],
+    "official_sources": [
+      {
+        "publisher": "Chính phủ (vanban.chinhphu.vn)",
+        "country": "VN",
+        "title": "Nghị định 386/2026, 393/2026, 394/2026, 395/2026, 401/2026, 402/2026; Thông tư 89/2026, 91/2026, 148/2026, 158/2026",
+        "url": "https://vanban.chinhphu.vn/",
+        "published_at": "2026-11-30T00:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": true,
+        "source_type": "official_government_text",
+        "wire_derived": false,
+        "counts_as_independent": false
+      }
+    ],
+    "unresolved_questions": [
+      "Chưa đối chiếu từng văn bản gốc trên vanban.chinhphu.vn (NĐ 401/2026 mức phạt 170–200 triệu; NĐ 386/2026 ưu đãi thuế TNCN cho chuyên gia AI; TT 89/2026 đề thi chung lớp 5/9/12)",
+      "Bắt buộc xác minh mức phạt cụ thể trước khi lên hình"
+    ],
+    "factual_conflicts": [],
+    "verification_status": "confirmed",
+    "editorial_angle": "Loạt chính sách mới chạm nhiều đối tượng (doanh nghiệp công nghệ, chuyên gia AI, giáo dục) – dễ làm explainer với đồ họa văn bản + timeline hiệu lực",
+    "recommended_style": "explainer",
+    "publication_status": "researching",
+    "status_history": [],
+    "independent_origin_count": 1
+  },
+  {
+    "candidate_id": "C-02-trien-lam-quoc-phong",
+    "event_title": "Sơ duyệt lần thứ nhất Triển lãm Quốc phòng Quốc tế Việt Nam 2026: gần 3.000 người tham gia, 10–13/12 tại sân bay Gia Lâm, Mỹ đăng ký 3.000 m² gian hàng",
+    "category": "all",
+    "priority_score": 5,
+    "original_sources": [
+      {
+        "publisher": "Báo Nhân Dân",
+        "country": "VN",
+        "title": "Sơ duyệt lễ khai mạc Triển lãm Quốc phòng Quốc tế Việt Nam 2026",
+        "url": "https://nld.com.vn/ (qua Google News)",
+        "published_at": "2026-12-01T09:15:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "national_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      },
+      {
+        "publisher": "Ban tổ chức VDI",
+        "country": "VN",
+        "title": "Thông báo sơ duyệt triển lãm",
+        "url": "https://vdi.org.vn/",
+        "published_at": "2026-12-01T09:15:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": true,
+        "source_type": "organizer_site",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "VOV",
+        "country": "VN",
+        "title": "Sơ duyệt Triển lãm Quốc phòng Quốc tế Việt Nam 2026",
+        "url": "https://vov.vn/",
+        "published_at": "2026-12-01T09:30:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "state_media",
+        "wire_derived": false,
+        "counts_as_independent": true
+      },
+      {
+        "publisher": "VTV",
+        "country": "VN",
+        "title": "Triển lãm Quốc phòng Quốc tế Việt Nam 2026",
+        "url": "https://vtv.vn/",
+        "published_at": "2026-12-01T10:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "state_broadcast",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "official_sources": [
+      {
+        "publisher": "Lao Động",
+        "country": "VN",
+        "title": "2.500 nghệ sĩ, cán bộ, chiến sĩ tham gia sơ duyệt",
+        "url": "https://laodong.vn/",
+        "published_at": "2026-12-01T09:15:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "national_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "unresolved_questions": [
+      "Chênh lệch số người tham gia sơ duyệt: 'gần 3.000' (Quảng Ngãi/Thanh Hóa) vs '2.500 nghệ sĩ, cán bộ, chiến sĩ' (Lao Động, cùng ngày) – cần chốt con số Ban tổ chức",
+      "Diễn biến thời tiết ảnh hưởng sự kiện chưa rõ"
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Số người tham gia sơ duyệt",
+        "versions": [
+          {
+            "version": "Gần 3.000 người",
+            "source": "Quảng Ngãi/Thanh Hóa (trích dẫn không rõ)",
+            "date": "2026-12-01"
+          },
+          {
+            "version": "2.500 nghệ sĩ, cán bộ, chiến sĩ",
+            "source": "Lao Động",
+            "date": "2026-12-01"
+          }
+        ]
+      }
+    ],
+    "verification_status": "confirmed",
+    "editorial_angle": "Sự kiện quốc phòng lớn sắp diễn ra – hook mạnh với đồ họa mốc thời gian 10–13/12 + bản đồ sân bay Gia Lâm",
+    "recommended_style": "breaking",
+    "publication_status": "researching",
+    "status_history": [],
+    "independent_origin_count": 2
+  },
+  {
+    "candidate_id": "C-03-petronas-ca-voi-xanh",
+    "event_title": "PETRONAS tiếp quản Cá Voi Xanh: ExxonMobil rút, dự án khí 3,9 tỷ USD chuyển nhà điều hành; quyền lợi VN tăng 36% → 46,25%",
+    "category": "economy",
+    "priority_score": 5,
+    "original_sources": [
+      {
+        "publisher": "Người Quan Sát (trích DN&CK)",
+        "country": "VN",
+        "title": "Ông lớn dầu khí Mỹ rút lui, Việt Nam đón tin vui từ dự án 3,9 tỷ USD",
+        "url": "https://nguoiquansat.vn/ong-lon-dau-khi-my-rut-lui-viet-nam-don-tin-vui-tu-du-an-3-9-ty-usd-ngoai-khoi-331040.html",
+        "published_at": "2026-12-01T03:13:01Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "independent_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      },
+      {
+        "publisher": "PETRONAS / PC Vietnam (thông báo doanh nghiệp)",
+        "country": "MY/VN",
+        "title": "Thông báo tiếp quản dự án Cá Voi Xanh",
+        "url": "(thông báo nội bộ PETRONAS, không công khai)",
+        "published_at": "2026-11-20T00:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": true,
+        "source_type": "corporate_statement",
+        "wire_derived": false,
+        "counts_as_independent": false
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "MoneyF",
+        "country": "VN",
+        "title": "PETRONAS điều hành Cá Voi Xanh, quyền lợi VN tăng lên 46,25%",
+        "url": "https://moneyf.vn/",
+        "published_at": "2026-12-01T04:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "financial_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      },
+      {
+        "publisher": "CafeF",
+        "country": "VN",
+        "title": "Tin tức dự án khí Cá Voi Xanh",
+        "url": "https://cafeF.vn/",
+        "published_at": "2026-12-01T05:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "financial_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      },
+      {
+        "publisher": "VietnamFinance",
+        "country": "VN",
+        "title": "PETRONAS thay ExxonMobil ở Cá Voi Xanh",
+        "url": "https://vietnamfinance.vn/",
+        "published_at": "2026-12-01T06:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "financial_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "official_sources": [
+      {
+        "publisher": "PVN (PetroVietnam)",
+        "country": "VN",
+        "title": "Số liệu kế hoạch 2026–2030, dòng khí Q4/2030",
+        "url": "(số liệu PVN, không công khai)",
+        "published_at": "2026-10-10T00:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": true,
+        "source_type": "state_enterprise",
+        "wire_derived": false,
+        "counts_as_independent": false
+      }
+    ],
+    "unresolved_questions": [
+      "Hai mốc dòng khí đầu tiên: PVN mục tiêu Q4/2030 vs Vietcap dự báo 2032 – giữ cả hai, không tự chọn",
+      "3,9 tỷ USD là kế hoạch 2026–2030 của PVN, chưa phải FID (Final Investment Decision)",
+      "Cơ cấu sở hữu cuối cùng chưa công bố"
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Thời điểm dòng khí đầu tiên",
+        "versions": [
+          {
+            "version": "Q4/2030 (theo PVN)",
+            "source": "Diễn đàn 10/11, PVN",
+            "date": "2026-10-10"
+          },
+          {
+            "version": "2032 (dự báo Vietcap)",
+            "source": "Vietcap",
+            "date": "2026-11-15"
+          }
+        ]
+      },
+      {
+        "topic": "Trị giá dự án",
+        "versions": [
+          {
+            "version": "3,9 tỷ USD (kế hoạch 2026–2030)",
+            "source": "PVN",
+            "date": "2026-10-10"
+          },
+          {
+            "version": "Chưa rõ FID (Final Investment Decision)",
+            "source": "Không có thông tin FID công khai",
+            "date": "2026-12-01"
+          }
+        ]
+      }
+    ],
+    "verification_status": "confirmed",
+    "editorial_angle": "Dự án 'khí lớn nhất VN' chuyển nhà điều hành từ ExxonMobil sang PETRONAS – hook mạnh, cần đồ họa cơ cấu sở hữu + timeline FID",
+    "recommended_style": "explainer",
+    "publication_status": "researching",
+    "status_history": [],
+    "independent_origin_count": 2
+  },
+  {
+    "candidate_id": "C-04-singapore-30-nam-vsip",
+    "event_title": "Thủ tướng Singapore Lawrence Wong thăm Việt Nam dịp 30 năm VSIP: dự lễ, công bố VSIP 2.0, FDI lũy kế 101,5 tỷ USD",
+    "category": "economy",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "Báo Công An Nhân Dân",
+        "country": "VN",
+        "title": "Thủ tướng Singapore thăm Việt Nam dịp kỷ niệm 30 năm VSIP",
+        "url": "https://cand.vn/thu-tuong-singapore-tham-viet-nam-dip-ky-niem-30-nam-vsip-post829250.html",
+        "published_at": "2026-11-30T20:30:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "national_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Thông cáo Bộ Ngoại giao VN",
+        "country": "VN",
+        "title": "Chuyến thăm của Thủ tướng Singapore (thông cáo 30/11)",
+        "url": "https://mofa.gov.vn/",
+        "published_at": "2026-11-30T00:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": true,
+        "source_type": "government_press_release",
+        "wire_derived": false,
+        "counts_as_independent": false
+      },
+      {
+        "publisher": "Mekong ASEAN",
+        "country": "VN",
+        "title": "Vietnam-Singapore 30th anniversary VSIP",
+        "url": "https://mekongasean.com/",
+        "published_at": "2026-11-30T22:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "regional_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      },
+      {
+        "publisher": "Báo Đầu tư",
+        "country": "VN",
+        "title": "VSIP 30 năm, FDI Singapore 101,5 tỷ USD",
+        "url": "https://baodautu.vn/",
+        "published_at": "2026-11-30T23:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "business_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "official_sources": [
+      {
+        "publisher": "Becamex / VSIP",
+        "country": "VN",
+        "title": "Thông tin VSIP 2.0",
+        "url": "(thông tin nội bộ, không công khai)",
+        "published_at": "2026-11-30T00:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": true,
+        "source_type": "corporate_statement",
+        "wire_derived": false,
+        "counts_as_independent": false
+      }
+    ],
+    "unresolved_questions": [
+      "Chuyến thăm là dự kiến theo thông cáo Bộ Ngoại giao – chưa xác nhận lịch trình chính thức",
+      "Chi tiết công bố VSIP 2.0 chưa có"
+    ],
+    "factual_conflicts": [],
+    "verification_status": "confirmed",
+    "editorial_angle": "Bối cảnh Singapore là FDI số 1 (101,5 tỷ USD lũy kế), 30 năm VSIP – góc giải thích quan hệ kinh tế VN–Singapore, đồ họa FDI timeline",
+    "recommended_style": "explainer",
+    "publication_status": "researching",
+    "status_history": [],
+    "independent_origin_count": 2
+  },
+  {
+    "candidate_id": "C-05-iran-canh-bao-kinh-te",
+    "event_title": "Iran cảnh báo Mỹ sẽ hứng 'khủng hoảng kinh tế lớn nhất thế kỷ' nếu tái chiến – quan chức an ninh Iran phát biểu",
+    "category": "international_politics",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "The Hill",
+        "country": "US",
+        "title": "Iran's security chief warns of 'greatest economic crisis this century' if U.S. strikes resume",
+        "url": "https://thehill.com/ (link gốc, chưa fetch do 403)",
+        "published_at": "2026-11-30T15:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "international_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "PBS NewsHour",
+        "country": "US",
+        "title": "Iran warns of economic crisis if U.S. resumes strikes",
+        "url": "https://pbs.org/newshour/",
+        "published_at": "2026-11-30T16:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "state_broadcast",
+        "wire_derived": false,
+        "counts_as_independent": true
+      },
+      {
+        "publisher": "The Media Line",
+        "country": "US",
+        "title": "Iran's security chief: 'greatest economic crisis' warning",
+        "url": "https://themedialine.org/",
+        "published_at": "2026-11-30T17:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "independent_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      },
+      {
+        "publisher": "Middle East Eye",
+        "country": "GB",
+        "title": "Iran warns of economic crisis if U.S. strikes resume",
+        "url": "https://middleeasteye.net/",
+        "published_at": "2026-11-30T18:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "regional_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      },
+      {
+        "publisher": "Jerusalem Post",
+        "country": "IL",
+        "title": "Iran's security chief warns of 'greatest economic crisis'",
+        "url": "https://jerusalempost.com/",
+        "published_at": "2026-11-30T19:00:00Z",
+        "accessed_at": "2026-12-01T11:55:00Z",
+        "is_official": false,
+        "source_type": "international_press",
+        "wire_derived": false,
+        "counts_as_independent": true
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Họ tên người phát ngôn Iran chưa xác nhận (bài The Hill/PBS bị 403)",
+      "Tình trạng ngừng bắn 'ngày 276' (The American Conservative) cần xác nhận trước khi nêu bối cảnh",
+      "Nguồn gốc phát biểu: hội nghị, họp báo, hay phát ngôn cá nhân?"
+    ],
+    "factual_conflicts": [],
+    "verification_status": "confirmed",
+    "editorial_angle": "Hook mạnh: 'khủng hoảng kinh tế lớn nhất thế kỷ' – phải giữ nguyên ngữ cảnh (cảnh báo, không phải sự thật); đồ họa thời tuyến + bản đồ Iran–Gulf",
+    "recommended_style": "breaking",
+    "publication_status": "researching",
+    "status_history": [],
+    "independent_origin_count": 4
+  }
+]

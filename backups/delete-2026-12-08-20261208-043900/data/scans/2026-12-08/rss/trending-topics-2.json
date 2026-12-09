@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-08",
+  "mode": "rss",
+  "generated_at": "2026-12-07T21:29:13.148916Z",
+  "topics": [
+    {
+      "rank": 1,
+      "event_id": "SN20261208-RS-TRUMP-UKRAINE-SHUTDOWN",
+      "title": "Trump dọa rút viện trợ và quân Mỹ tại Ukraine nếu Quốc hội không tránh được shutdown",
+      "platforms": [
+        "rss"
+      ],
+      "virality_score": 5,
+      "credibility_score": 3
+    },
+    {
+      "rank": 2,
+      "event_id": "SN20261208-RS-NVIDIA-BEIJING-DEAL",
+      "title": "TechCrunch: thỏa thuận bí mật giữa Nvidia và cơ quan quản lý Bắc Kinh giúp lab AI Trung Quốc bắt kịp",
+      "platforms": [
+        "rss"
+      ],
+      "virality_score": 4,
+      "credibility_score": 3
+    },
+    {
+      "rank": 3,
+      "event_id": "SN20261208-RS-NASA-TELESCOPE",
+      "title": "NASA công bố những hình ảnh đầu tiên của vũ trụ từ kính thiên văn mới",
+      "platforms": [
+        "rss"
+      ],
+      "virality_score": 4,
+      "credibility_score": 3
+    },
+    {
+      "rank": 4,
+      "event_id": "SN20261208-RS-USD-GIAM",
+      "title": "Giá USD tại ngân hàng liên tục đi xuống sau các đợt hoán đổi ngoại tệ",
+      "platforms": [
+        "rss"
+      ],
+      "virality_score": 3,
+      "credibility_score": 3
+    },
+    {
+      "rank": 5,
+      "event_id": "SN20261208-RS-VN-SG-PARLIAMENT",
+      "title": "Việt Nam – Singapore thúc đẩy hợp tác Quốc hội, tạo khuôn khổ pháp lý cho thỏa thuận cấp cao",
+      "platforms": [
+        "rss"
+      ],
+      "virality_score": 3,
+      "credibility_score": 3
+    }
+  ]
+}

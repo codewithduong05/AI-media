@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-08",
+  "mode": "youtube",
+  "generated_at": "2026-12-08T14:36:42.691332Z",
+  "sources": [
+    {
+      "event_id": "SN20261208-YO-afd-saxony-anhalt",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=I0ncYQhM9sY",
+        "https://www.youtube.com/shorts/vQofOghUfWg",
+        "https://www.youtube.com/shorts/OXbgFw21ZBQ",
+        "https://www.youtube.com/watch?v=Sd-zwE6zBTo",
+        "https://www.youtube.com/shorts/8K6SSBEHN8E"
+      ],
+      "original_source": "DW News (live 13:31Z, short 13:00Z và 14:00Z) và Reuters (video 14:13Z, short 13:23Z) — cùng cụm bầu cử/tuyên thệ Thủ hiến Saxony-Anhalt",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "The Guardian (live Europe)",
+            "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+            "published_at": "2026-12-08T14:13:10Z"
+          },
+          {
+            "publisher": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+            "published_at": "2026-12-08T13:44:12Z"
+          },
+          {
+            "publisher": "The New York Times (live)",
+            "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+            "published_at": "2026-12-08T14:11:42Z"
+          },
+          {
+            "publisher": "NPR",
+            "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+            "published_at": "2026-12-08T13:45:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-qatar-iran-lng-tanker",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=NX5jDLAl16Q"
+      ],
+      "original_source": "Al Jazeera English (video 13:54Z 08/12) — dẫn phát ngôn của Bộ Ngoại giao Qatar",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "The National (UAE)",
+            "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/",
+            "published_at": "2026-12-08T10:36:35Z",
+            "note": "ghi Qatar cáo buộc Iran; Nakilat xác nhận tàu bị vật thể không xác định bắn trúng"
+          },
+          {
+            "publisher": "The Peninsula Qatar",
+            "url": "https://thepeninsulaqatar.com/article/08/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-gas-carrier-umm-slal",
+            "published_at": "2026-12-08T10:41:49Z",
+            "note": "trích thông cáo Bộ Ngoại giao Qatar"
+          },
+          {
+            "publisher": "The Peninsula Qatar",
+            "url": "https://thepeninsulaqatar.com/article/08/12/2026/nakilat-confirms-attack-on-umm-slal-vessel-in-arabian-gulf",
+            "published_at": "2026-12-08T10:44:45Z",
+            "note": "Nakilat xác nhận tàu hư hại, không thuyền viên thiệt mạng"
+          },
+          {
+            "publisher": "Arab News (Reuters)",
+            "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-qatari-lng-tanker-3015623",
+            "published_at": "2026-12-08T11:01:22Z",
+            "note": "wire-derived, không tính là nguồn độc lập"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-uk-under16-ban",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=WKxE3ohEk8s",
+        "https://www.youtube.com/watch?v=feKovKjxPCQ",
+        "https://www.youtube.com/shorts/6ma5OBrZCmg"
+      ],
+      "original_source": "Reuters (live 13:50Z) và BBC News (video 14:00Z, short 22:45Z 07/12) — cập nhật lệnh cấm mạng xã hội với người dưới 16 tuổi",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "BBC News (short)",
+            "url": "https://www.youtube.com/shorts/6ma5OBrZCmg",
+            "published_at": "2026-12-07T22:45:24Z",
+            "note": "nguồn gốc video, nêu mốc 26/5; chưa đọc văn bản chính thức trong lượt này"
+          },
+          {
+            "publisher": "BBC News",
+            "url": "https://www.youtube.com/watch?v=feKovKjxPCQ",
+            "published_at": "2026-12-08T14:00:18Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-tesla-spacex-collapse",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=iC2A3lufws8",
+        "https://www.youtube.com/shorts/2vKTU8ZTAII",
+        "https://www.youtube.com/watch?v=GxpxwHk985w"
+      ],
+      "original_source": "Reuters (video 14:05Z và short 12:39Z) và DW News (video 02:33Z 08/12)",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "Reuters",
+            "url": "https://www.youtube.com/watch?v=iC2A3lufws8",
+            "published_at": "2026-12-08T14:05:20Z",
+            "note": "đã đối chiếu ở lượt quét 14:11 cùng ngày"
+          },
+          {
+            "publisher": "DW News",
+            "url": "https://www.youtube.com/watch?v=GxpxwHk985w",
+            "published_at": "2026-12-08T02:33:23Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-hormuz-iran-conditions",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=U8Ce3UIX1zw",
+        "https://www.youtube.com/shorts/_h840al6_w4"
+      ],
+      "original_source": "Al Jazeera English (video 12:16Z và short 14:07Z 08/12) — phát ngôn của Bộ trưởng Ngoại giao Iran Araghchi",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/defence/irans-araghchi-puts-peace-deal-on-the-table-but-warns-it-remains-ready-for-war/articleshow/136546080.cms",
+            "published_at": "2026-12-08T02:50:00Z",
+            "note": "dẫn phát ngôn Araghchi; chưa có văn bản chính thức"
+          },
+          {
+            "publisher": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/world-news/iran-offers-to-reopen-strait-of-hormuz-in-2-days-if-us-meets-7-demands-101796621226730.html",
+            "published_at": "2026-12-07T06:04:32Z",
+            "note": "ghi 7 điều kiện và mốc 2 ngày"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-pakistan-afghanistan-mine-strike",
+      "source_urls": [
+        "https://www.youtube.com/shorts/Xm_5hC0GDCg"
+      ],
+      "original_source": "Al Jazeera English (short 08:00Z 08/12)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5",
+            "published_at": "2026-12-08T14:03:22Z",
+            "note": "link trung gian, wire-derived"
+          },
+          {
+            "publisher": "AP (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0c5Wmlwb0JSeUp3ZzZhMDdvTXprTEp1X3NEMENweWJuNUdPZHpRaGgwU3dyd2VQVWFjcHM1UjFOd2R6QnBiSVE0RE1SLUs1UXRLZnRuZF92QmNjVDNEaGxwdV9tR1dzZ0g1R3ZTUnhGNHFQbmZhank0TVV5UWtrY0pTYnhiNnVmRWc5RUx4ODcxTVpOUUk1MDBhWDdpa0hoa295UkdVbVJQd2REUlNmRmI4Y2ZLMXFlS0c0?oc=5",
+            "published_at": "2026-12-08T13:32:37Z",
+            "note": "ghi cả hai phiên bản thương vong"
+          },
+          {
+            "publisher": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+            "published_at": "2026-12-08T11:24:11Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-eisenkot-chinh-phu-israel",
+      "source_urls": [
+        "https://www.youtube.com/shorts/H7pQ2CCb7k0",
+        "https://www.youtube.com/watch?v=qDBXBy1qy28"
+      ],
+      "original_source": "Al Jazeera English (short 14:27Z 08/12); BBC News (podcast 21:30Z 07/12)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+            "published_at": "2026-12-08T14:09:41Z",
+            "note": "dùng 'said to reach', chưa thông báo chính thức"
+          },
+          {
+            "publisher": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+            "published_at": "2026-12-08T14:12:05Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-gaza-lu-lut-trai-di-cu",
+      "source_urls": [
+        "https://www.youtube.com/shorts/N3l6CORwdbI",
+        "https://www.youtube.com/watch?v=Ke2Pm1Q28W8"
+      ],
+      "original_source": "Al Jazeera English (short 14:26Z 08/12) và BBC News (video 23:33Z 07/12)",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+            "published_at": "2026-12-07T18:07:21Z"
+          },
+          {
+            "publisher": "BBC News",
+            "url": "https://www.youtube.com/watch?v=Ke2Pm1Q28W8",
+            "published_at": "2026-12-07T23:33:30Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-syria-rebuild",
+      "source_urls": [
+        "https://www.youtube.com/shorts/Es-m8rmxWV4",
+        "https://www.youtube.com/watch?v=GJPcw-kRKFA",
+        "https://www.youtube.com/watch?v=FcQteXSAibY"
+      ],
+      "original_source": "Al Jazeera English (short 14:06Z), BBC News (video 10:14Z) và Al Jazeera (video 07:00Z)",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "BBC News",
+            "url": "https://www.youtube.com/watch?v=GJPcw-kRKFA",
+            "published_at": "2026-12-08T10:14:16Z"
+          },
+          {
+            "publisher": "Al Jazeera English",
+            "url": "https://www.youtube.com/watch?v=FcQteXSAibY",
+            "published_at": "2026-12-08T07:00:37Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-google-andhra-datacenter",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=gITHaKIWRjU"
+      ],
+      "original_source": "DW News (video 12:06Z 08/12) — sự kiện gốc là thông báo tháng 10/2025, khởi công tháng 4/2026 và phản ứng địa phương tháng 10–11/2026",
+      "corroboration": {
+        "status": "corrected",
+        "official_sources": [
+          {
+            "publisher": "DW News",
+            "url": "https://www.dw.com/en/google-to-invest-15-billion-in-india-ai-data-center/a-74345832",
+            "published_at": "2025-10-14T10:30:58Z",
+            "note": "thông báo đầu tư gốc"
+          },
+          {
+            "publisher": "DW News",
+            "url": "https://www.dw.com/en/india-news-google-starts-work-on-largest-ai-hub-outside-us-in-vizag/live-76959597",
+            "published_at": "2026-04-28T08:11:43Z",
+            "note": "khởi công"
+          },
+          {
+            "publisher": "DW Hindi",
+            "url": "https://www.dw.com/hi/google-faces-backlash-against-india-data-centre/a-79632149",
+            "published_at": "2026-10-11T09:26:11Z",
+            "note": "phản ứng địa phương"
+          }
+        ]
+      }
+    }
+  ]
+}

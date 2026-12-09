@@ -1,0 +1,36 @@
+{
+  "video_id": "mua-lu-mien-trung-3011-full-payload",
+  "date": "2026-11-30",
+  "context": "explain",
+  "positions": {
+    "youtube_title": "GIẢI THÍCH DỮ LIỆU · Mưa giảm, lũ vẫn rút chậm: hiểu đúng dữ liệu miền Trung 30/11 — số liệu cần cập nhật trước phát sóng",
+    "thumbnail_text": "GIẢI THÍCH DỮ LIỆU · MƯA LŨ MIỀN TRUNG 30/11 · Số liệu cũ — cập nhật trước phát sóng · Theo Đài KTTV Trung Bộ sáng 30/11: sông Vệ trên BĐ3",
+    "hook_0_5s": "Giải thích dữ liệu: mưa ở miền Trung đã giảm, nhưng lũ vẫn chưa rút. Theo Tuổi Trẻ dẫn Đài Khí tượng thủy văn Trung Bộ sáng ba mươi tháng mười một, sông Vệ vẫn trên báo động ba.",
+    "voiceover": "Giải thích dữ liệu: mưa ở miền Trung đã giảm, nhưng lũ vẫn chưa rút. Theo Tuổi Trẻ dẫn Đài Khí tượng thủy văn Trung Bộ sáng ba mươi tháng mười một, sông Vệ vẫn trên báo động ba. Báo động một, hai, ba là mức nước báo hiệu rủi ro tăng dần, không phải dự báo trận lũ mới. Theo báo cáo địa phương được báo ghi nhận, sạt lở bờ sông Vệ khoảng một phút hai kilômét, đe dọa di tích Trường Lũy. Ở cấp xã có 213 nhà ngập, 2.415 hộ cô lập, 273 người được sơ tán. Con số toàn tỉnh tính đến chiều hai mươi chín tháng mười một là 2.500 nhà bị ảnh hưởng — hai phạm vi khác nhau, không cộng dồn. Theo Tuổi Trẻ phỏng vấn đại diện doanh nghiệp, hồ Sông Bung Bốn thiếu hơn một trăm hai mươi triệu mét khối, hồ A Vương thiếu hơn một trăm mười tám triệu. Từ ngày sáu tháng mười một, Quyết định hai mốt ba tám thay quy trình cũ, kéo mùa lũ đến hai mươi tháng mười hai.",
+    "subtitle": "Phụ đề bám subtitleSegments từ aligner giọng nói: 'Giải thích dữ liệu… mưa đã giảm nhưng lũ vẫn chưa rút… theo Tuổi Trẻ dẫn Đài KTTV Trung Bộ sáng 30/11… sông Vệ trên báo động ba… cấp xã 213 nhà, toàn tỉnh 2.500 nhà — không cộng dồn… theo đại diện doanh nghiệp…'. Giữ nguyên cụm nguồn và 'cần cập nhật'; không chèn ticker.",
+    "text_overlay": "GIẢI THÍCH DỮ LIỆU · MƯA LŨ MIỀN TRUNG 30/11 / BÁO ĐỘNG 1/2/3 — mức rủi ro / Sạt lở bờ sông Vệ ~1,2 km · di tích Trường Lũy / Cấp xã: 213 nhà · 2.415 hộ · 273 người sơ tán / Toàn tỉnh: 2.500 nhà — KHÔNG cộng dồn / Sông Bung 4: thiếu >121 triệu m³ · A Vương: >118 triệu m³ (theo đại diện doanh nghiệp) / QUYẾT ĐỊNH 2138/QĐ-TTg · đã kiểm chứng: cổng Chính phủ, VTV / SINGLE_SOURCE · số liệu cũ — cập nhật trước phát sóng",
+    "infographic": "Đồ họa tự dựng trên nền #0E1013: thang báo động 3 nấc, bản đồ sông Vệ đường nét, hai thẻ 'cấp xã'/'toàn tỉnh' tách viền, sơ đồ 4 hồ kèm nhãn 'theo đại diện doanh nghiệp', timeline 2019 → 6/11/2026 → 20/12/2026. Ngữ cảnh giải thích dữ liệu thiên tai; không ảnh hiện trường.",
+    "footage": "Không dùng footage. Chỉ motion graphic, bản đồ và sơ đồ tự dựng; không ảnh Tuổi Trẻ/Thanh Niên/Dân trí/VietnamPlus, không ảnh mạng xã hội, không AI ảnh giả hiện trường.",
+    "description": "Giải thích dữ liệu mưa lũ miền Trung 30/11. Nguồn: Tuổi Trẻ dẫn Đài KTTV Trung Bộ (30/11 08:32+07) — số lũ SINGLE_SOURCE, đã cũ; Tuổi Trẻ phỏng vấn đại diện doanh nghiệp (30/11 08:54+07) — attributed_claim; VOV (28/11, 30/11 05:24+07); Thanh Niên/VOV/VietnamPlus (29/11); Chi cục Thủy lợi Quảng Ngãi qua VOV (29/11 21:33+07); baochinhphu.vn/VTV (7/11, 27/11) — Quyết định 2138/QĐ-TTg CONFIRMED. Truy cập 30/11 ~02:20–03:20Z. Cập nhật mực nước trước phát sóng; 213 nhà (cấp xã) và 2.500 nhà (toàn tỉnh) là hai phạm vi, không cộng dồn.",
+    "hashtags_tags": "Giai thich du lieu · Theo nguon chinh thuc · Mua lu mien Trung · #GiaiThichDuLieu #ThoiTiet #QuangNgai — không giật tít, không kêu gọi chia sẻ tin chưa kiểm chứng"
+  },
+  "assets": [
+    {"name": "Logo MẮT KỂ", "type": "logo", "rights": "own_created", "license": "own_created", "source_url": "assets/logo/logo.png", "clip_duration_seconds": null},
+    {"name": "Thang báo động, bản đồ sông Vệ, sơ đồ 4 hồ, timeline 2138", "type": "motion_graphic", "rights": "own_created", "license": "own_created", "source_url": "data/scripts/mua-lu-mien-trung-3011.md", "clip_duration_seconds": null},
+    {"name": "Giọng Hải Đăng (TTS)", "type": "voice_over", "rights": "own_created", "license": "own_created", "source_url": "scripts/tts-nam.sh", "clip_duration_seconds": 84},
+    {"name": "System fonts", "type": "font", "rights": "own_created", "license": "own_created", "source_url": "remotion/src/*.tsx", "clip_duration_seconds": null}
+  ],
+  "ai_generated_assets": [],
+  "ai_simulated_real_person": false,
+  "ai_fabricated_event_scene": false,
+  "originality_flags": {
+    "own_storytelling": true,
+    "editorial_analysis": true,
+    "data_comparison_or_context": true,
+    "new_value_for_viewer": true,
+    "custom_storyboard": true,
+    "evidence_based_commentary": true,
+    "verbatim_source_text": false,
+    "template_mass_production": false
+  }
+}

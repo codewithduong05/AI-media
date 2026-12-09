@@ -1,0 +1,161 @@
+{
+  "tone": "data",
+  "newsroomLabel": "KINH TẾ · GIẢI THÍCH DỮ LIỆU",
+  "kicker": "GIẢI THÍCH DỮ LIỆU · THEO NGUỒN CHÍNH THỨC",
+  "title": "APEC 2027: hơn 200 hoạt động là dự kiến, không phải thành tích",
+  "subtitle": "Đọc ba ưu tiên cùng lộ trình để hiểu đúng con số và chủ đề năm chủ nhà",
+  "source": "Cổng APEC 2027 · VOV · VietNamNet · Công Luận/TTXVN",
+  "verificationStatus": "Chủ đề & 3 ưu tiên: đã kiểm chứng · Số hoạt động/đại biểu/nhà báo: dự kiến, một nguồn gốc họp báo",
+  "totalDurationSeconds": 84,
+  "sourceScript": "data/scripts/apec-2027-3-uu-tien-safe-v2.md",
+  "safetyReport": "reports/youtube-safety/2026-11-30/apec-2027-3-uu-tien-safe-v2b.md",
+  "safetyVerdict": "GREEN",
+  "reviewWatermark": null,
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right, không chỉnh sửa file gốc"
+  },
+  "editingNotes": {
+    "cutRhythm": "Hook 9s: typography '200' nhấn đỏ + nhãn vàng DỰ KIẾN dựng lên, cắt nhanh vào nhánh ba ưu tiên. Cảnh 2 18s: ba thẻ đánh số stagger 1,2s, đường cong vàng nối dần theo lời dẫn. Cảnh 3 14s: khung phụ đề giữ nguyên, từ 'resilience' highlight vàng, dòng dịch của báo gạch chéo mảnh. Cảnh 4 18s: biểu cột grow-width so sánh 'hơn 200'/'khoảng 200' rồi timeline quét 2026 → 12/2026 → 11/2027. Cảnh 5 13s: sơ đồ vòng ba nút draw-path, nhịp chậm để đọc mối liên hệ. End card 12s: giữ nguồn + huy hiệu xanh cho mục đã kiểm chứng, nhãn vàng cho số dự kiến, CTA. Tổng 84s; mỗi cảnh một ý, tối đa 3 dòng chữ trên màn hình.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 7% xuyên suốt. Đỏ #EF4444 cho nhãn chuyên mục, số thứ tự 1–3 và con số 200; vàng #F59E0B chỉ cho trạng thái 'dự kiến', đường nối đan xen và dòng dịch của báo bị gạch chéo; xanh #10B981 chỉ cho huy hiệu 'đã kiểm chứng' ở end card (chủ đề + ưu tiên).",
+    "motionRules": "Motion graphic/typography/sơ đồ/biểu đồ tự dựng bằng code: scale-in spring cho số, stagger cho danh sách, draw-path cho đường cong và mũi tên vòng, grow-width cho cột biểu đồ, scan-line cho mốc timeline. Không dùng ảnh AI giả hiện trường, ảnh hội nghị/cờ/người thật khi chưa rõ quyền, không chụp bài báo, không nhạc/SFX có bản quyền. Mọi cảnh đều có marker ngữ cảnh báo chí ngay trong khung hình hoặc lời dẫn ('giải thích dữ liệu', 'theo nguồn chính thức', 'số liệu', 'bối cảnh', 'nguồn số liệu').",
+    "subtitleLayout": "Nửa trên: nhãn chuyên mục + tiêu đề lớn + đồ họa. Nửa dưới cố định khung phụ đề #1A1D24 viền #2A2E37 chạy theo voiceover; thanh nguồn mỏng màu #9CA3AF ở đáy. Subtitle trung thực với lời đọc, không bỏ cụm 'dự kiến'.",
+    "safety": "Báo cáo safe-check mới nhất phân loại GREEN trên cả 10 vị trí (youtube_title, thumbnail_text, hook_0_5s, voiceover, subtitle, text_overlay, infographic, footage, description, hashtags_tags), không asset quyền không rõ, ai_disclosure_required false, Originality OK. Không YELLOW/RED nên không thêm nhãn REVIEW ONLY và không dừng. Không đưa '21 dự án hạ tầng' hay tên 7 địa phương (chưa đối chiếu cổng), không gọi hoạt động tương lai là 'đã diễn ra', không làm tròn 'hơn 200' thành số chính xác, không cộng dồn ba báo cùng một họp báo thành ba nguồn độc lập. Vẫn do biên tập duyệt cuối; không tự đăng YouTube."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 9,
+      "timeRange": "0:00–0:09",
+      "title": "Con số 200 là dự kiến",
+      "body": "GIẢI THÍCH DỮ LIỆU · APEC 2027\nHơn 200 hoạt động — DỰ KIẾN, không phải đã diễn ra\nPhát biểu tại họp báo 27/11/2026",
+      "visualType": "data-typography-reveal",
+      "sourceLabel": "Theo phát biểu tại họp báo 27/11/2026 · VOV · VietNamNet · Công Luận",
+      "voiceover": "Giải thích dữ liệu: một năm làm chủ nhà APEC, Việt Nam sẽ làm gì? Theo phát biểu tại họp báo ngày hai mươi bảy tháng mười một, hơn hai trăm hoạt động là dự kiến.",
+      "kicker": "GIẢI THÍCH DỮ LIỆU · THEO NGUỒN CHÍNH THỨC",
+      "subtitle": "Hơn 200 hoạt động là dự kiến",
+      "layout": "Full-frame typography trên nền #0E1013 + lưới chấm 7%. Chữ 'APEC 2027' khổ lớn giữa khung; số '200' nhấn #EF4444, ngay trên là nhãn vàng 'DỰ KIẾN'. Dòng nhỏ 'Phát biểu tại họp báo 27/11/2026' dưới cùng. Khung phụ đề cố định nửa dưới; logo góc trên phải.",
+      "motion": "Lưới chấm fade-in 0,4s. 'APEC 2027' slide-up 0,6s; số '200' scale-in spring kèm nhãn vàng 'DỰ KIẾN' bật theo nhịp 0:03; dòng nguồn fade-in 0:05. Không dùng ảnh hội nghị hay ảnh có bản quyền — đồ họa giải thích, không phải hình ảnh hiện trường.",
+      "onScreen": [
+        "GIẢI THÍCH DỮ LIỆU · APEC 2027",
+        "Hơn 200 hoạt động — DỰ KIẾN, không phải đã diễn ra",
+        "Phát biểu tại họp báo 27/11/2026"
+      ],
+      "statusBadge": { "label": "dự kiến — một nguồn gốc họp báo", "color": "#F59E0B" }
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 18,
+      "timeRange": "0:09–0:27",
+      "title": "Ba ưu tiên, theo cổng chính thức",
+      "body": "3 ƯU TIÊN (theo apec2027.vn)\n1 Năng suất · 2 Thương mại & đầu tư · 3 Tự cường, năng động, đời sống\nĐịnh hướng — chưa phải kết quả",
+      "visualType": "staggered-priority-cards",
+      "sourceLabel": "Theo cổng thông tin chính thức apec2027.vn/vi",
+      "voiceover": "Theo cổng thông tin chính thức APEC 2027, ba ưu tiên được nêu là: Một: nâng năng suất nền kinh tế. Hai: thúc đẩy thương mại và đầu tư khu vực. Ba: tăng tự cường, năng động và cải thiện đời sống người dân. Đây là định hướng, không phải kết quả.",
+      "kicker": "THEO CỔNG CHÍNH THỨC · ĐỊNH HƯỚNG",
+      "subtitle": "Ba ưu tiên — định hướng, không phải kết quả",
+      "layout": "Ba thẻ dọc #1A1D24 viền #2A2E37 xếp ngang, đánh số 1–2–3 màu #EF4444; chữ chính #F3F4F6, dòng giải thích #9CA3AF. Đường cong #F59E0B nối ba thẻ thể hiện đan xen. Dòng 'Định hướng — chưa phải kết quả' nằm ngay dưới nhóm thẻ.",
+      "motion": "Thẻ 1 slide-in 0:09, thẻ 2 stagger +1,2s, thẻ 3 +2,4s theo đúng lời đọc 'Một/Hai/Ba'. Đường cong vàng draw-path từ thẻ 1 → 2 → 3 trong 2s, dòng 'chưa phải kết quả' fade-in cuối cảnh. Nhịp cắt khớp ba mốc 0:09 / 0:15 / 0:21.",
+      "onScreen": [
+        "3 ƯU TIÊN (theo apec2027.vn)",
+        "1 Năng suất · 2 Thương mại & đầu tư · 3 Tự cường, năng động, đời sống",
+        "Định hướng — chưa phải kết quả"
+      ],
+      "statusBadge": { "label": "đã kiểm chứng", "color": "#10B981" }
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 14,
+      "timeRange": "0:27–0:41",
+      "title": "Chủ đề: nguyên văn và bản dịch",
+      "body": "CHỦ ĐỀ NGUYÊN VĂN · theo cổng chính thức\nCùng kiến tạo một kỷ nguyên mới tự cường, đổi mới sáng tạo và thịnh vượng chung\nEN: Jointly Forging a New Era of Resilience, Innovation and Prosperity",
+      "visualType": "bilingual-quote-frame",
+      "sourceLabel": "Theo apec2027.vn/vi · apec2027.vn/en/about",
+      "voiceover": "Giải thích nguyên văn chủ đề tiếng Việt: \"Cùng kiến tạo một kỷ nguyên mới tự cường, đổi mới sáng tạo và thịnh vượng chung\". Bản tiếng Anh chính thức dùng \"resilience\" — khả năng chống chịu. Một số báo dịch thành \"self-reliance\"; đó là cách dịch của báo, không phải nguyên văn.",
+      "kicker": "NGUYÊN VĂN · KHÔNG PHẢI CÁCH DỊCH CỦA BÁO",
+      "subtitle": "Resilience là nguyên văn; self-reliance là cách dịch của báo",
+      "layout": "Khung phụ đề #1A1D24 viền #2A2E37 chiếm nửa trên. Dòng tiếng Việt trắng #F3F4F6, dòng tiếng Anh xám bạc #9CA3AF bên dưới. Từ 'resilience' highlight vàng #F59E0B; dòng 'self-reliance' bị gạch chéo mảnh cùng màu vàng kèm nhãn 'Bản dịch báo ≠ nguyên văn'.",
+      "motion": "Khung fade-in 0,3s; dòng tiếng Việt typewriter nhẹ theo lời đọc 0:28–0:35; dòng tiếng Anh trượt lên 0:36; highlight 'resilience' bật sáng 0:38; gạch chéo 'self-reliance' kéo ngang 0:39. Giữ khung lâu hơn các cảnh khác để khán giả kịp đọc nguyên văn — không thêm icon hay hình ảnh.",
+      "onScreen": [
+        "CHỦ ĐỀ NGUYÊN VĂN · theo cổng chính thức",
+        "Cùng kiến tạo một kỷ nguyên mới tự cường, đổi mới sáng tạo và thịnh vượng chung",
+        "EN: Jointly Forging a New Era of Resilience, Innovation and Prosperity",
+        "Bản dịch báo ≠ nguyên văn"
+      ],
+      "statusBadge": { "label": "đã kiểm chứng (nguyên văn)", "color": "#10B981" }
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 18,
+      "timeRange": "0:41–0:59",
+      "title": "Số liệu từ một họp báo",
+      "body": ">200 hoạt động · 7 địa phương · 11 cuộc họp bộ trưởng\nTháng 11/2027 · Phú Quốc · >10.000 đại biểu · >3.000 nhà báo\nMỘT nguồn gốc: họp báo 27/11 — không cộng dồn 3 báo",
+      "visualType": "data-bar-and-timeline",
+      "sourceLabel": "Đồ họa giải thích dữ liệu · theo nguồn chính thức · VOV · VietNamNet · Công Luận",
+      "voiceover": "Số liệu từ cùng một họp báo: hơn hai trăm hoạt động tại bảy địa phương, mười một cuộc họp bộ trưởng. Tuần lễ cấp cao dự kiến tháng mười một năm hai nghìn hai mươi bảy tại Phú Quốc, với hơn mười nghìn đại biểu và hơn ba nghìn nhà báo. Tất cả là dự kiến. Cùng một nguồn họp báo, nên không cộng dồn thành nhiều nguồn độc lập.",
+      "kicker": "SỐ LIỆU · DỰ KIẾN · MỘT NGUỒN GỐC",
+      "subtitle": "Cùng một họp báo — ba báo không thành ba nguồn độc lập",
+      "layout": "Nửa trên: biểu đồ cột ngang tự dựng — cột 'hơn 200' màu #EF4444 và mốc 'khoảng 200' màu #F59E0B cùng chiều dài gần đúng (không làm tròn), nhãn '7 địa phương · 11 cuộc họp bộ trưởng'. Nửa dưới timeline ngang 2026 → 12/2026 (Gia Lai) → 11/2027 (Phú Quốc), mọi mốc tương lai mang nhãn vàng 'DỰ KIẾN'. Dòng 'MỘT nguồn gốc: họp báo 27/11' nằm trên thanh nguồn đáy.",
+      "motion": "Hai cột grow-width từ trái sang phải trong 1,5s, 'khoảng 200' hiện sau 0,5s để thể hiện hai cách diễn đạt cùng gốc. Timeline scan-line trượt từ 2026 sang 12/2026 (0:52) rồi 11/2027 (0:56); mỗi mốc dừng đúng 1s. Nhãn 'DỰ KIẾN' bật vàng ở mọi điểm tương lai. Không dùng ảnh Phú Quốc hay ảnh hiện trường chưa rõ quyền.",
+      "onScreen": [
+        ">200 hoạt động · 7 địa phương · 11 cuộc họp bộ trưởng",
+        "Tháng 11/2027 · Phú Quốc · >10.000 đại biểu · >3.000 nhà báo",
+        "MỘT nguồn gốc: họp báo 27/11 — không cộng dồn 3 báo"
+      ],
+      "statusBadge": { "label": "dự kiến — attributed_claim", "color": "#F59E0B" }
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 13,
+      "timeRange": "0:59–1:12",
+      "title": "Ba ưu tiên đan xen, không tách rời",
+      "body": "BỐI CẢNH · ĐAN XEN, KHÔNG TÁCH RỜI\nNăng suất → Thương mại → Chống chịu & đời sống\nGiá trị mới: đọc số cùng lộ trình",
+      "visualType": "circular-relationship-diagram",
+      "sourceLabel": "Phân tích của biên tập · theo apec2027.vn/vi (không phải dữ kiện mới)",
+      "voiceover": "Bối cảnh cần lưu ý: ba ưu tiên đan vào nhau. Năng suất cần thương mại; thương mại cần năng lực chống chịu. Đọc ba con số rời rạc dễ hiểu lầm; đọc cùng lộ trình này mới thấy ý nghĩa của năm chủ nhà.",
+      "kicker": "BỐI CẢNH · PHÂN TÍCH CỦA BIÊN TẬP",
+      "subtitle": "Đọc số cùng lộ trình, không đọc rời rạc",
+      "layout": "Sơ đồ vòng tròn ba nút tự dựng giữa khung: 'Năng suất' (trên), 'Thương mại & đầu tư' (phải), 'Chống chịu & đời sống' (trái); mũi tên #EF4444 nối theo chiều kim đồng hồ. Tâm vòng có nhãn trắng 'NĂM CHỦ NHÀ'. Dòng 'Giá trị mới: đọc số cùng lộ trình' dưới sơ đồ.",
+      "motion": "Ba nút scale-in lần lượt 0:59 / 1:02 / 1:05; mũi tên draw-path nối vòng trong 2s theo lời dẫn 'cần... cần...'. Nhãn tâm 'NĂM CHỦ NHÀ' fade-in 1:08. Nhịp chậm, không stagger dồn dập như cảnh 2 — đây là đoạn giải thích, không phải liệt kê. Đồ họa giải thích, không phải hình ảnh hiện trường; không icon/phim có bản quyền.",
+      "onScreen": [
+        "BỐI CẢNH · ĐAN XEN, KHÔNG TÁCH RỜI",
+        "Năng suất → Thương mại → Chống chịu & đời sống",
+        "Giá trị mới: đọc số cùng lộ trình"
+      ],
+      "statusBadge": { "label": "phân tích biên tập", "color": "#9CA3AF" }
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 12,
+      "timeRange": "1:12–1:24",
+      "title": "Nguồn, trạng thái và lời mời thảo luận",
+      "body": "Nguồn số liệu: apec2027.vn · VOV · VietNamNet · Công Luận/TTXVN\n✓ Chủ đề & 3 ưu tiên: đã kiểm chứng · Số hoạt động: dự kiến\nĐăng ký kênh · Bình luận: ưu tiên nào?",
+      "visualType": "verification-end-card",
+      "sourceLabel": "Nguồn số liệu: apec2027.vn · VOV · VietNamNet · Công Luận/TTXVN",
+      "voiceover": "Nguồn số liệu: cổng APEC 2027, VOV, VietNamNet, Công Luận, TTXVN. Đã kiểm chứng chủ đề và ưu tiên; con số hoạt động vẫn là dự kiến. Mắt Kể sẽ cập nhật. Đăng ký kênh hoặc bình luận: bạn muốn làm rõ ưu tiên nào?",
+      "kicker": "NGUỒN SỐ LIỆU · TRẠNG THÁI XÁC MINH",
+      "subtitle": "Đã kiểm chứng chủ đề & ưu tiên; số hoạt động vẫn dự kiến",
+      "layout": "End card nền #0E1013 + lưới chấm. Danh sách nguồn chữ #9CA3AF xếp một dòng; huy hiệu xanh #10B981 'đã kiểm chứng' chỉ đặt cạnh cụm 'Chủ đề & 3 ưu tiên'; nhãn vàng #F59E0B 'dự kiến' đặt cạnh 'Số hoạt động'. Dòng CTA trắng 'Đăng ký kênh · Bình luận: ưu tiên nào?' nằm dưới. Logo MẮT KỂ cố định góc trên phải từ file gốc.",
+      "motion": "Danh sách nguồn fade-in 1:12; huy hiệu xanh scale-in 1:15; nhãn vàng 'dự kiến' bật 1:17 để giữ nguyên ranh giới xác minh; CTA slide-up 1:20 và giữ đến hết 1:24. Không thêm watermark REVIEW ONLY (báo cáo safe-check mới nhất là GREEN). Không tự đăng YouTube.",
+      "onScreen": [
+        "Nguồn số liệu: apec2027.vn · VOV · VietNamNet · Công Luận/TTXVN",
+        "✓ Chủ đề & 3 ưu tiên: đã kiểm chứng · Số hoạt động: dự kiến",
+        "Đăng ký kênh · Bình luận: ưu tiên nào?"
+      ],
+      "statusBadge": { "label": "đã kiểm chứng", "color": "#10B981" },
+      "secondaryStatusBadge": { "label": "dự kiến", "color": "#F59E0B" }
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "tone": "breaking",
+  "newsroomLabel": "TIN NÓNG • BREAKING",
+  "kicker": "5 TIN NÓNG • 01/12 • BREAKING",
+  "title": "Bản tin nhanh 5 tin – Mắt Kể Media",
+  "subtitle": "5 tin nóng nhất 01/12/2026: Chính sách, Quốc phòng, Dầu khí, Đầu tư, Quốc tế",
+  "source": "Hồ sơ investigation desk: C-01 đến C-05 (data/research/2026-12-01/candidates.json)",
+  "verificationStatus": "5/5 tin confirmed – nguồn chính phủ + báo chí quốc gia + quốc tế độc lập",
+  "safetyStatus": "GREEN – không ảnh hiện trường, không logo sự kiện thật, chỉ motion graphic",
+  "totalDurationSeconds": 115,
+  "sourceScript": "output/ban-tin-nhanh-5-tin-2026-12-01.md",
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.06
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right, không chỉnh sửa file gốc"
+  },
+  "editingNotes": {
+    "cutRhythm": "Mở đầu 5s (hook + 5 ô số) + 5 tin × 20s + kết 10s = 115s. Mỗi tin: tiêu đề 3s, dữ kiện 12s, nguồn 3s, chuyển cảnh 2s. Nhịp nhanh, không dồn dập, nhấn vào tên riêng và con số.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 6%. Số thứ tự 1–5 (ô đỏ #EF4444) + nhãn 'TIN NÓNG' (đỏ). Từ khóa phụ đề (số liệu, tên riêng) tô vàng #F59E0B. Nền phụ đề #1A1D24, chữ trắng #F3F4F6. Chân màn hình nguồn chữ nhỏ #9CA3AF.",
+    "motionRules": "Toàn bộ motion graphic: timeline, bản đồ trừu tượng, icon tự vẽ (văn bản, máy bay, FDI, quốc kỳ), biểu đồ tròn. Không dùng ảnh hiện trường, ảnh lãnh đạo, logo sự kiện thật, video báo chí. Không tạo hình ảnh AI.",
+    "subtitleLayout": "Nửa trên: nhãn chuyên mục + tiêu đề + đồ họa. Nửa dưới: khung phụ đề #1A1D24, chữ trắng, từ khóa vàng, chạy theo voiceover; thanh nguồn chữ nhỏ #9CA3AF ở đáy. Mỗi khung tối đa 2 dòng chữ.",
+    "safety": "Tin #5 (Iran–Mỹ): giữ nguyên ngữ cảnh 'cảnh báo', không khẳng định 'sự thật'. Tin #3 (Cá Voi Xanh): ghi rõ 'kế hoạch' vs 'FID', 'PVN Q4/2030' vs 'Vietcap 2032'. Không dùng ảnh vũ khí, hiện trường triển lãm, lãnh đạo. Bản đồ trừu tượng, quốc kỳ tự vẽ trung tính."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 5,
+      "timeRange": "0:00–0:05",
+      "title": "Mở đầu: Hook + 5 ô số",
+      "body": "5 TIN NÓNG • 01/12 • BREAKING\n1 | 2 | 3 | 4 | 5",
+      "visualType": "intro-hook",
+      "sourceLabel": "MẮT KỂ MEDIA",
+      "voiceover": "Chào mừng đến với Bản tin nhanh từ Mắt Kể Media – 5 tin nóng nhất hôm nay.",
+      "kicker": "TIN NÓNG • BREAKING",
+      "subtitle": "5 tin nóng nhất 01/12",
+      "layout": "Full-frame trên nền #0E1013. Header: 'VN / NEWSROOM' (góc trên trái), 'TIN NÓNG' (nhãn đỏ, góc trên giữa), logo MẮT KỂ (góc trên phải). Giữa: 5 ô số thứ tự (nền đỏ #EF4444, chữ trắng), chạy stagger từ trái sang phải. Chân màn hình: 'Nguồn: Mắt Kể Media' (chữ nhỏ #9CA3AF).",
+      "motion": "Nhãn 'TIN NÓNG' scale-in spring (1,2s); 5 ô số stagger (mỗi ô 0,4s, tổng 2s); logo fade-in; dòng chữ '5 tin nóng nhất' chạy chữ ở 0:03. Nhạc hiệu ngắn, dứt khoát.",
+      "onScreen": [
+        "5 TIN NÓNG • 01/12 • BREAKING",
+        "1 | 2 | 3 | 4 | 5"
+      ],
+      "statusBadge": {
+        "label": "BREAKING",
+        "color": "#EF4444"
+      }
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 20,
+      "timeRange": "0:05–0:25",
+      "title": "Tin #1: Chính sách tháng 12",
+      "body": "TIN #1 | CHÍNH SÁCH\nChính sách mới có hiệu lực từ tháng 12\nNĐ 401/2026: Phạt công nghệ số 170–200 triệu\nNĐ 386/2026: Ưu đãi thuế TNCN chuyên gia AI\nTT 89/2026: Đề thi chung lớp 5/9/12",
+      "visualType": "three-policy-card",
+      "sourceLabel": "Nguồn: baochinhphu.vn, vanban.chinhphu.vn",
+      "voiceover": "Trước hết, loạt chính sách mới có hiệu lực từ ngày 1/12. Nghị định 401/2026 quy định mức phạt vi phạm an toàn công nghệ số tới 200 triệu đồng. Cùng với đó, ưu đãi thuế TNCN cho chuyên gia AI theo NĐ 386/2026, và đề thi chung lớp 5, 9, 12 theo Thông tư 89/2026. Nguồn: Báo Chính phủ.",
+      "kicker": "TIN #1 | CHÍNH SÁCH",
+      "subtitle": "3 văn bản mới hiệu lực từ 01/12",
+      "layout": "Nửa trên: nhãn 'TIN #1 | CHÍNH SÁCH' (trắng) + tiêu đề lớn 'Chính sách mới có hiệu lực từ tháng 12'. Ba thẻ ngang #1A1D24, viền #2A2E37: mỗi thẻ có icon (văn bản, đồng tiền, giáo dục – tự vẽ, màu vàng) + dòng dữ kiện. Số '1' (ô đỏ, góc trên trái). Chân màn hình: 'Nguồn: baochinhphu.vn' (chữ nhỏ #9CA3AF).",
+      "motion": "Ba thẻ stagger từ trên xuống (mỗi thẻ 1,5s, tổng 4,5s); icon scale-in theo thẻ; số '1' spring nhẹ; dòng nguồn chạy chữ ở 0:03. Không dùng ảnh văn bản thật, chỉ icon + chữ.",
+      "onScreen": [
+        "TIN #1 | CHÍNH SÁCH",
+        "Chính sách mới có hiệu lực từ tháng 12",
+        "NĐ 401/2026: Phạt công nghệ số 170–200 triệu",
+        "NĐ 386/2026: Ưu đãi thuế TNCN chuyên gia AI",
+        "TT 89/2026: Đề thi chung lớp 5/9/12"
+      ],
+      "cards": [
+        {
+          "label": "NĐ 401/2026",
+          "icon": "document",
+          "detail": "Phạt công nghệ số 170–200 triệu"
+        },
+        {
+          "label": "NĐ 386/2026",
+          "icon": "money",
+          "detail": "Ưu đãi thuế TNCN chuyên gia AI"
+        },
+        {
+          "label": "TT 89/2026",
+          "icon": "education",
+          "detail": "Đề thi chung lớp 5/9/12"
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 20,
+      "timeRange": "0:25–0:45",
+      "title": "Tin #2: Triển lãm Quốc phòng",
+      "body": "TIN #2 | QUỐC PHÒNG\nSơ duyệt Triển lãm Quốc phòng Quốc tế 2026\n10–13/12 • Sân bay Gia Lâm\nGần 3.000 người sơ duyệt\nMỹ: 3.000 m² gian hàng",
+      "visualType": "timeline",
+      "sourceLabel": "Nguồn: VDI, Báo Nhân Dân, VOV, VTV",
+      "voiceover": "Triển lãm Quốc phòng Quốc tế Việt Nam lần thứ 3 sẽ diễn ra từ 10 đến 13/12 tại sân bay Gia Lâm. Gần 3.000 người đã tham gia sơ duyệt lễ khai mạc. Mỹ đăng ký 3.000 m² gian hàng. Nguồn: Ban tổ chức VDI, Báo Nhân Dân.",
+      "kicker": "TIN #2 | QUỐC PHÒNG",
+      "subtitle": "Triển lãm 10–13/12 • Gia Lâm",
+      "layout": "Nửa trên: nhãn 'TIN #2 | QUỐC PHÒNG' + tiêu đề 'Sơ duyệt Triển lãm Quốc phòng Quốc tế 2026'. Timeline: mốc 10/12 (mở cửa) → 13/12 (đóng cửa), draw-path. Bản đồ trừu tượng sân bay Gia Lâm (không dùng ảnh thật): cổng chính (hình chữ nhật đỏ), máy bay (icon tự vẽ). Số '2' (ô đỏ). Chân màn hình: 'Nguồn: VDI, Báo Nhân Dân' (chữ nhỏ #9CA3AF).",
+      "motion": "Timeline draw-path (2s); bản đồ fade-in (1,5s); icon máy bay scale-in; số '2' spring; dòng nguồn chạy chữ. Không dùng ảnh triển lãm thật, chỉ bản đồ trừu tượng + icon.",
+      "onScreen": [
+        "TIN #2 | QUỐC PHÒNG",
+        "Sơ duyệt Triển lãm Quốc phòng Quốc tế 2026",
+        "10–13/12 • Sân bay Gia Lâm",
+        "Gần 3.000 người sơ duyệt",
+        "Mỹ: 3.000 m² gian hàng"
+      ],
+      "timeline": [
+        {
+          "date": "10/12",
+          "event": "Mở cửa triển lãm",
+          "color": "#EF4444"
+        },
+        {
+          "date": "13/12",
+          "event": "Đóng cửa",
+          "color": "#F3F4F6"
+        }
+      ],
+      "mapElements": [
+        {
+          "id": "gate",
+          "label": "Cổng chính",
+          "color": "#EF4444"
+        },
+        {
+          "id": "plane",
+          "label": "Máy bay",
+          "color": "#F59E0B"
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 20,
+      "timeRange": "0:45–1:05",
+      "title": "Tin #3: Cá Voi Xanh",
+      "body": "TIN #3 | DẦU KHÍ\nPETRONAS tiếp quản dự án Cá Voi Xanh\n3,9 tỷ USD • Kế hoạch 2026–2030\nExxonMobil rút → PETRONAS tiếp quản\nQuyền lợi VN: 36% → 46,25%\nMốc dòng khí: PVN Q4/2030 vs Vietcap 2032 (ghi chú: giữ cả hai)",
+      "visualType": "flow-diagram",
+      "sourceLabel": "Nguồn: Người Quan Sát, PETRONAS, MoneyF",
+      "voiceover": "Dự án khí Cá Voi Xanh – lớn nhất Việt Nam với trị giá 3,9 tỷ USD – vừa có bước ngoặt. ExxonMobil rút khỏi, PETRONAS tiếp quản điều hành. Quyền lợi Việt Nam tăng từ 36% lên 46,25%. Ghi chú: mốc dòng khí đầu tiên còn chênh lệch giữa PVN (Q4/2030) và Vietcap (2032). Nguồn: Người Quan Sát, PETRONAS.",
+      "kicker": "TIN #3 | DẦU KHÍ",
+      "subtitle": "3,9 tỷ USD • Chuyển nhà điều hành",
+      "layout": "Nửa trên: nhãn 'TIN #3 | DẦU KHÍ' + tiêu đề 'PETRONAS tiếp quản dự án Cá Voi Xanh'. Sơ đồ chuyển giao: ExxonMobil (rút, mũi tên sang phải) → PETRONAS (tiếp quản). Biểu đồ tròn: cơ cấu sở hữu (36% → 46,25%, màu vàng). Timeline: GCN 20/11 → FID (chưa rõ) → dòng khí (Q4/2030 vs 2032, 2 mốc song song). Số '3' (ô đỏ). Chân màn hình: 'Nguồn: Người Quan Sát' (chữ nhỏ #9CA3AF).",
+      "motion": "Mũi tên ExxonMobil → PETRONAS draw-path (2s); biểu đồ tròn scale-in (1,5s), con số 36% → 46,25% count-up; timeline chạy chữ (mốc 2 song song); số '3' spring. Ghi chú 'giữ cả hai' hiện ở 0:15 (font nhỏ, vàng).",
+      "onScreen": [
+        "TIN #3 | DẦU KHÍ",
+        "PETRONAS tiếp quản dự án Cá Voi Xanh",
+        "3,9 tỷ USD • Kế hoạch 2026–2030",
+        "ExxonMobil rút → PETRONAS tiếp quản",
+        "Quyền lợi VN: 36% → 46,25%"
+      ],
+      "pieChart": {
+        "label": "Quyền lợi VN",
+        "before": 36,
+        "after": 46.25,
+        "color": "#F59E0B"
+      },
+      "flowDiagram": [
+        {
+          "id": "exxon",
+          "label": "ExxonMobil (rút)",
+          "color": "#9CA3AF"
+        },
+        {
+          "id": "petronas",
+          "label": "PETRONAS (tiếp quản)",
+          "color": "#F59E0B"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "20/11",
+          "event": "GCN đầu tư",
+          "color": "#EF4444"
+        },
+        {
+          "date": "FID",
+          "event": "Chưa rõ",
+          "color": "#9CA3AF"
+        },
+        {
+          "date": "Q4/2030",
+          "event": "Dòng khí (PVN)",
+          "color": "#F59E0B"
+        },
+        {
+          "date": "2032",
+          "event": "Dòng khí (Vietcap)",
+          "color": "#F59E0B"
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 20,
+      "timeRange": "1:05–1:25",
+      "title": "Tin #4: Singapore–VN 30 năm",
+      "body": "TIN #4 | ĐẦU TƯ\nThủ tướng Singapore thăm VN, kỷ niệm 30 năm VSIP\nLawrence Wong • 3/12 (dự kiến)\nLễ 30 năm VSIP • Công bố VSIP 2.0\nFDI Singapore: 101,5 tỷ USD (số 1 tại VN)",
+      "visualType": "typography",
+      "sourceLabel": "Nguồn: Báo Công An Nhân Dân, Bộ Ngoại giao",
+      "voiceover": "Thủ tướng Singapore Lawrence Wong dự kiến thăm Việt Nam ngày 3/12, dự lễ kỷ niệm 30 năm VSIP. Singapore hiện là nhà đầu tư FDI lớn nhất tại VN với 101,5 tỷ USD lũy kế. Công bố VSIP 2.0 đang được chờ đợi. Nguồn: Báo Công An Nhân Dân, Bộ Ngoại giao.",
+      "kicker": "TIN #4 | ĐẦU TƯ",
+      "subtitle": "30 năm VSIP • FDI số 1",
+      "layout": "Nửa trên: nhãn 'TIN #4 | ĐẦU TƯ' + tiêu đề 'Thủ tướng Singapore thăm VN, kỷ niệm 30 năm VSIP'. Bản đồ VN–Singapore (trừu tượng, không dùng ảnh thật): 2 chấm (VN vàng, Singapore đỏ) + đường bay (mũi tên). Icon: máy bay (tự vẽ), FDI (số 101,5 tỷ USD, chữ vàng), VSIP (icon công nghiệp). Timeline: 1996 (VSIP đầu tiên) → 2026 (30 năm). Số '4' (ô đỏ). Chân màn hình: 'Nguồn: Bộ Ngoại giao' (chữ nhỏ #9CA3AF).",
+      "motion": "Bản đồ draw-path (2s); icon máy bay scale-in; số 101,5 tỷ USD count-up (vàng); timeline chạy chữ (mốc 1996 → 2026); số '4' spring. Ghi chú 'dự kiến' hiện ở 0:10 (font nhỏ, vàng).",
+      "onScreen": [
+        "TIN #4 | ĐẦU TƯ",
+        "Thủ tướng Singapore thăm VN, kỷ niệm 30 năm VSIP",
+        "Lawrence Wong • 3/12 (dự kiến)",
+        "Lễ 30 năm VSIP • Công bố VSIP 2.0",
+        "FDI Singapore: 101,5 tỷ USD (số 1 tại VN)"
+      ],
+      "mapElements": [
+        {
+          "id": "vn",
+          "label": "Việt Nam",
+          "color": "#F59E0B"
+        },
+        {
+          "id": "sg",
+          "label": "Singapore",
+          "color": "#EF4444"
+        },
+        {
+          "id": "flight",
+          "label": "Chuyến bay 3/12",
+          "color": "#F3F4F6"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1996",
+          "event": "VSIP đầu tiên",
+          "color": "#F59E0B"
+        },
+        {
+          "date": "2026",
+          "event": "30 năm VSIP",
+          "color": "#EF4444"
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 20,
+      "timeRange": "1:25–1:45",
+      "title": "Tin #5: Iran–Mỹ",
+      "body": "TIN #5 | QUỐC TẾ\nIran cảnh báo Mỹ: 'khủng hoảng kinh tế lớn nhất thế kỷ'\nQuan chức an ninh Iran (họ tên chưa xác nhận)\nBối cảnh: căng thẳng Iran–Mỹ, ngừng bắn chưa xác nhận\nGhi chú: cảnh báo, không phải sự thật",
+      "visualType": "alert",
+      "sourceLabel": "Nguồn: The Hill, PBS, The Media Line",
+      "voiceover": "Cận Đông: Theo The Hill và PBS, một quan chức an ninh Iran (họ tên chưa xác nhận) cảnh báo: nếu căng thẳng tiếp diễn, khu vực sẽ đối mặt 'khủng hoảng kinh tế lớn nhất thế kỷ này'. Phát biểu trong bối cảnh ngoại giao căng thẳng. Ghi chú: đây là cảnh báo, không phải sự thật đã xảy ra. Nguồn: The Hill, PBS, The Media Line.",
+      "kicker": "TIN #5 | QUỐC TẾ",
+      "subtitle": "Cảnh báo từ Iran • Trung Đông",
+      "layout": "Nửa trên: nhãn 'TIN #5 | QUỐC TẾ' + tiêu đề 'Iran cảnh báo Mỹ: khủng hoảng kinh tế lớn nhất thế kỷ'. Bản đồ Trung Đông (trừu tượng, không dùng ảnh thật): chấm Iran (vàng), chấm Mỹ (đỏ, cách xa), đường nối (mũi tên). Icon: Iran (quốc kỳ tự vẽ, trung tính), Mỹ (quốc kỳ tự vẽ, trung tính). Dấu '!' lớn (màu vàng #F59E0B) ở góc phải. Số '5' (ô đỏ). Chân màn hình: 'Nguồn: The Hill, PBS' (chữ nhỏ #9CA3AF). Ghi chú 'cảnh báo, không phải sự thật' (font nhỏ, vàng) ở 0:15.",
+      "motion": "Bản đồ fade-in (1,5s); icon Iran–Mỹ scale-in; dấu '!' spring (0:05); mũi tên draw-path; ghi chú 'cảnh báo' hiện ở 0:15 (font nhỏ, vàng, fade-in). Không dùng ảnh hiện trường chiến tranh, chỉ bản đồ trừu tượng.",
+      "onScreen": [
+        "TIN #5 | QUỐC TẾ",
+        "Quan chức Iran cảnh báo khủng hoảng kinh tế",
+        "'Khủng hoảng kinh tế lớn nhất thế kỷ này' (trích dẫn)",
+        "Bối cảnh: căng thẳng ngoại giao, chưa xác nhận ngừng bắn",
+        "Ghi chú: đây là CẢNH BÁO, không phải sự thật"
+      ],
+      "warningBadge": {
+        "label": "CẢNH BÁO",
+        "color": "#F59E0B",
+        "position": "top-right"
+      },
+      "mapElements": [
+        {
+          "id": "iran",
+          "label": "Iran",
+          "color": "#F59E0B"
+        },
+        {
+          "id": "usa",
+          "label": "Mỹ",
+          "color": "#EF4444"
+        },
+        {
+          "id": "alert",
+          "label": "!",
+          "color": "#F59E0B"
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "durationSeconds": 10,
+      "timeRange": "1:45–1:55",
+      "title": "Kết: Nhận diện MẮT KỂ",
+      "body": "MẮT KỂ MEDIA\nNguồn đầy đủ • Trạng thái xác minh\nCảm ơn bạn đã xem",
+      "visualType": "end-card-brand",
+      "sourceLabel": "MẮT KỂ MEDIA",
+      "voiceover": "Đó là 5 tin nóng nhất hôm nay. Nguồn đầy đủ và trạng thái xác minh đã được ghi rõ. Cảm ơn bạn đã xem.",
+      "kicker": "MẮT KỂ MEDIA",
+      "subtitle": "Bản tin nhanh • 01/12/2026",
+      "layout": "End card nền #0E1013: logo MẮT KỂ (góc trên phải, không chỉnh sửa) + tiêu đề 'MẮT KỂ MEDIA' (chữ trắng, font lớn). Danh sách 5 tin (chữ nhỏ, #9CA3AF, chạy chữ). Dòng 'Cảm ơn bạn đã xem' (trắng, font chính). Nhạc kết ngắn, kết thúc.",
+      "motion": "Logo MẮT KỂ scale-in spring (1s); danh sách 5 tin chạy chữ (2s); dòng 'Cảm ơn bạn đã xem' fade-in (1,5s); nhạc kết fade-out. Không dùng hình ảnh thật, chỉ logo + typography.",
+      "onScreen": [
+        "MẮT KỂ MEDIA",
+        "Nguồn đầy đủ • Trạng thái xác minh",
+        "Cảm ơn bạn đã xem"
+      ],
+      "cta": "Đăng ký kênh • Chia sẻ bản tin"
+    }
+  ],
+  "aiDisclosure": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "Storyboard chỉ dùng motion graphic, typography, bản đồ trừu tượng, icon tự vẽ; không mô phỏng người thật (không dùng ảnh lãnh đạo), không tạo ảnh/video sự kiện không có thật (không dùng ảnh hiện trường). AI có thể hỗ trợ outline nhưng không thay thế kiểm chứng nguồn.",
+    "ai_generated_assets": []
+  },
+  "copyrightGuard": {
+    "assetPolicy": "Không dùng ảnh hiện trường (triển lãm, chiến tranh, chính phủ thật), logo sự kiện thật, trang web thật, bản đồ thật, video báo chí, nhạc nền có bản quyền, clip mạng xã hội. Chỉ dùng motion graphic, typography, icon tự vẽ, bản đồ trừu tượng.",
+    "safeAssets": [
+      "Motion graphic tự dựng (timeline, biểu đồ tròn, sơ đồ chuyển giao)",
+      "Typography (tiêu đề, phụ đề, nguồn)",
+      "Icon tự vẽ (văn bản, máy bay, FDI, quốc kỳ, dấu hỏi)",
+      "Bản đồ trừu tượng (sân bay Gia Lâm, VN–Singapore, Trung Đông)",
+      "Nhạc hiệu + nhạc nền tự dựng hoặc CC (không có bản quyền)"
+    ],
+    "unknownRightsAssets": [],
+    "licenseNotes": "Tất cả đồ họa trong storyboard đều là phần tự tạo cho video; không yêu cầu license bên thứ ba. Logo MẮT KỂ dùng file gốc (không chỉnh sửa)."
+  },
+  "originalityGuard": {
+    "narrativeAngle": "Giọng dẫn của Mắt Kể tập trung vào '5 tin nóng nhất' với hook nhanh, nhịp dứt khoát, nhấn vào con số và tên riêng. Không đọc lại bài báo; mỗi tin có góc riêng (chính sách, quốc phòng, dầu khí, đầu tư, quốc tế).",
+    "newValue": "Phân loại 5 lĩnh vực (chính sách, quốc phòng, dầu khí, đầu tư, quốc tế) + ghi rõ 'điểm chưa rõ' (mốc dòng khí, FID, họ tên người phát ngôn Iran) – tạo giá trị mới cho người xem muốn biết gì đã xác minh, gì chưa.",
+    "avoidMassProduction": "Không dùng cùng mẫu với các bản tin 5 tin khác; storyboard có riêng sơ đồ chuyển giao ExxonMobil → PETRONAS, biểu đồ tròn 36% → 46,25%, bản đồ VN–Singapore (30 năm VSIP)."
+  }
+}

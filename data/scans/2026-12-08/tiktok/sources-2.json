@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-08",
+  "mode": "tiktok",
+  "generated_at": "2026-12-07T21:56:56.480088Z",
+  "sources": [
+    {
+      "event_id": "SN20261208-TT-long-thanh-lui-khai-thac",
+      "source_urls": [
+        "https://www.tiktok.com/discover/%EB%B2%A0%ED%8A%B8%EB%82%A8-%EC%9B%90%EC%A0%84-%EA%B4%80%EB%A0%A8%EC%A3%BC",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd203Zi1iaUVYUmJORFZvV3lPUG9NV1NBZF9Bemo4cDUwOWxkdUpsV2l6YUsyM3VYc2lMMlptbzFOZVBHRTRmVWFObWFucVdocG1iYUg2bmw3ckMwQW9HUUVoNkw2d19PMzE0c3ZXa1lwVzNmc2R5NERxWFBwU284Tks1ZjlkMUlyQ0FRUDgxTHNrYWdKRmxiQkREZFdNNjZhNS1rT3ROLTFZTnEzRmhZ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlFRa2czOVczdDVEaDdOc0RLVXZtcWtKOEtwZ0ZuMjFwQ3hWNGpKMjVUMVNydXM0blFoRnBvRlJBVVU5eVpIencxa3ZHajFtanNLRHZncHJPQnRkYkF4U0E0SjNnTWpiV2lNNWQ4S21TN01NakxLVF91QUJMSmZkUm9XcER1cTFjYW1DcmRMaEZZYlNoVERWN0xGUXV6YkpuYlA4bElXeWE?oc=5"
+      ],
+      "original_source": "TikTok discover (Tara Review) + Fili.vn / Tạp chí Kinh tế - Tài chính (Google News RSS)",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "name": "Fili.vn (dẫn phát ngôn Bộ Xây dựng) - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd203Zi1iaUVYUmJORFZvV3lPUG9NV1NBZF9Bemo4cDUwOWxkdUpsV2l6YUsyM3VYc2lMMlptbzFOZVBHRTRmVWFObWFucVdocG1iYUg2bmw3ckMwQW9HUUVoNkw2d19PMzE0c3ZXa1lwVzNmc2R5NERxWFBwU284Tks1ZjlkMUlyQ0FRUDgxTHNrYWdKRmxiQkREZFdNNjZhNS1rT3ROLTFZTnEzRmhZ?oc=5",
+            "published": "2026-12-07T06:44:47Z"
+          },
+          {
+            "name": "Tạp chí Kinh tế - Tài chính Online - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlFRa2czOVczdDVEaDdOc0RLVXZtcWtKOEtwZ0ZuMjFwQ3hWNGpKMjVUMVNydXM0blFoRnBvRlJBVVU5eVpIencxa3ZHajFtanNLRHZncHJPQnRkYkF4U0E0SjNnTWpiV2lNNWQ4S21TN01NakxLVF91QUJMSmZkUm9XcER1cTFjYW1DcmRMaEZZYlNoVERWN0xGUXV6YkpuYlA4bElXeWE?oc=5",
+            "published": "2026-12-07T03:45:07Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-TT-boc-dau-bi-tich-thu-xe",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS19VOGJETm4wTkU4dDFYX3RGaExhNFZOQ3BzWjJWS1htamFNVk11QnJURmc5NlBJa2ZhYmlFQkhvamRSRER0cW5vUlE4Qm1EUXNBS1NSVEE4RXRsSXpoNkYtYThXdzlDRk9vUlVhbHJTSXdHdUFUX0NGRkVrXzJ1T3RNa0xuamo4R2hIM3FfbndXLVZBalZVeGE5TDJTX2p3bnczWHlMa25CVEYtREZfbDBEVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSHRiMVF5X2pydm0zVF9tZ1pidS1Ya1ZCY09fT1pFak9FbG1MbnRoUkFVbTVHVmFqaS1oa1VvUjY3bG53NG44S1ktakM0enU2MXFWdEdCbHVHSEJDNU5obUlMMHVoWENMN2lLWE5wZEhMUExxV2RObnFoY25zZEw4V3Fya3UwZjNaYWVpcmtDWXJTb3MzeWRYUEt3Wk1pMk5ZZTNrcWVPekkxUlVoeUxsUUVTQ0pwREw3TFp2bHB3?oc=5"
+      ],
+      "original_source": "Thanh Niên + Báo Tuổi Trẻ (Google News RSS), 07/12/2026",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "name": "Thanh Niên - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS19VOGJETm4wTkU4dDFYX3RGaExhNFZOQ3BzWjJWS1htamFNVk11QnJURmc5NlBJa2ZhYmlFQkhvamRSRER0cW5vUlE4Qm1EUXNBS1NSVEE4RXRsSXpoNkYtYThXdzlDRk9vUlVhbHJTSXdHdUFUX0NGRkVrXzJ1T3RNa0xuamo4R2hIM3FfbndXLVZBalZVeGE5TDJTX2p3bnczWHlMa25CVEYtREZfbDBEVQ?oc=5",
+            "published": "2026-12-07T09:51:00Z"
+          },
+          {
+            "name": "Báo Tuổi Trẻ - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSHRiMVF5X2pydm0zVF9tZ1pidS1Ya1ZCY09fT1pFak9FbG1MbnRoUkFVbTVHVmFqaS1oa1VvUjY3bG53NG44S1ktakM0enU2MXFWdEdCbHVHSEJDNU5obUlMMHVoWENMN2lLWE5wZEhMUExxV2RObnFoY25zZEw4V3Fya3UwZjNaYWVpcmtDWXJTb3MzeWRYUEt3Wk1pMk5ZZTNrcWVPekkxUlVoeUxsUUVTQ0pwREw3TFp2bHB3?oc=5",
+            "published": "2026-12-07T10:12:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-TT-ai-gan-nhan-voice-clone",
+      "source_urls": [
+        "https://www.tiktok.com/@thuvienphapluat.vn/video/7655288249010752769",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXFDSzRmVTZhbFIwVVBxWE16dllRRjdhRHlIWnFfR1BqaklXVXFyRGduRmo2cGNJRFQtaFJfS3NKUlBWX29UYUVwc2tIM3FNWDIxMkpxUlRiRjRkVzMxZXFBclg4ZVJPSUtJS19hM28wS0pwcE9FdzNsb1dJekdSZ0pWVm9lRGxGOUZVXy1ya2pPRGI1QkdBUHcteHlfSXJOZlZhdFpn?oc=5"
+      ],
+      "original_source": "Thư Viện Pháp Luật (TikTok) + Thanh Niên (Google News RSS)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "name": "Thanh Niên - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXFDSzRmVTZhbFIwVVBxWE16dllRRjdhRHlIWnFfR1BqaklXVXFyRGduRmo2cGNJRFQtaFJfS3NKUlBWX29UYUVwc2tIM3FNWDIxMkpxUlRiRjRkVzMxZXFBclg4ZVJPSUtJS19hM28wS0pwcE9FdzNsb1dJekdSZ0pWVm9lRGxGOUZVXy1ya2pPRGI1QkdBUHcteHlfSXJOZlZhdFpn?oc=5",
+            "published": "2026-12-07T14:55:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-TT-pantone-2027-mau-nam",
+      "source_urls": [
+        "https://www.tiktok.com/discover/2027-color-trends",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVRLdHRJb2h3Q3NFR2s4R01CdEhxOUg3bnFFQzV4VkxkcmdyNlZldTBsVnhPLUZYX0o2YzJPMThueG5RTDdIellQY2tHNUZLMXRIUzRWOEhOMThGQ3pxa2MtWW9nRk1sUEhmbFRUY0taRk1BUWp1b2xkZC1lNi1lX2xR?oc=5",
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdDBWUGNEYThFTVZqLWh5M001ZEFuS1dqVUY0V0d6RzBGb3MwSGxkWjBmaVVuUEJlN2dRRzBPOXJOMDVDMV96WmZKZE9FZG5ZeVEtdkk0M05LVkpiUENOb2JyRnJVc215YmNKWlRaRG5VSWU5bGNVd3VSMXhlZUx0MGliQzlBbEMza2Q0OVQ5MThMenUxbkprZ2U2UTRoYTZXWWFobk5ZSWtIZllfQW5MV0JsSEduX3E4a25rU0NzWUZraVlGWWpYSVJWWnQtSjhvTTVQVVFzVDEydHhXd0E?oc=5"
+      ],
+      "original_source": "TikTok discover / @thuvienphapluat.vn + Vietnam.vn, Eva.vn, Advertising Vietnam (Google News RSS)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "name": "Vietnam.vn - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVRLdHRJb2h3Q3NFR2s4R01CdEhxOUg3bnFFQzV4VkxkcmdyNlZldTBsVnhPLUZYX0o2YzJPMThueG5RTDdIellQY2tHNUZLMXRIUzRWOEhOMThGQ3pxa2MtWW9nRk1sUEhmbFRUY0taRk1BUWp1b2xkZC1lNi1lX2xR?oc=5",
+            "published": "2026-12-07T04:50:23Z"
+          },
+          {
+            "name": "Advertising Vietnam - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTkVKd19oOUU0dHN0RVJiZ0ZYc1dIMnduSGQxQWRCZWFOVllCeUpmcUtDRy13bG9fWmJ1OEs5S1dIdmR1UVZpZU1iaXZMdGZna0I4c2F6Yko3dUpyUUtQLUpGVHNrRmFxVkpVT2I4TVVzdEl4SFBzeUxma0k0TFJidkRLS3V6OUlyUnNwaFJPOGFnNlNRUS1GZDQ5aVJmajFUVDl1QlktMmwxR0EtSWdmWlE2MXFvRk1JTEVZNEloMG12X3A3V0E?oc=5",
+            "published": "2026-12-06T23:30:16Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-TT-nvidia-tesla-ai-stock",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+        "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-ai-tesla-6618636",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5"
+      ],
+      "original_source": "BBC News + Channel NewsAsia + Reuters (Google News aggregator)",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-07T21:16:30Z"
+          },
+          {
+            "name": "Channel NewsAsia",
+            "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-ai-tesla-6618636",
+            "published": "2026-12-07T21:47:11Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-TT-zelensky-trump-uk-missiles",
+      "source_urls": [
+        "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
+        "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+        "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+      ],
+      "original_source": "France 24 + The Guardian + The New York Times",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
+            "published": "2026-12-07T21:44:09Z"
+          },
+          {
+            "name": "The Guardian (live)",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+            "published": "2026-12-07T21:40:10Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-TT-nasa-roman-first-images",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+        "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEJMWnB0WjRPb3BrX3IxdzJlLXFnNFhfMnZ5VWRVaWJsZU4yOENBbVY3UGNLLUpsQ1JRRzhQYzBLdl9Ua2hhdjlqcVRPY2lQQ3ctTlg1OVpmN09qX0s3VHVNTmY3NFZXMGM5SnN2SFNXTG12TmItMkx4cFFhSDg5SEprWHYzUmlhS3ZMQWtyNmhUT2RwVWJhTUt1V0NENFM5V0dZMWR3?oc=5"
+      ],
+      "original_source": "BBC Science & Environment + WIRED + Reuters (Google News aggregator)",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "name": "BBC Science & Environment",
+            "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+            "published": "2026-12-07T21:42:06Z"
+          },
+          {
+            "name": "WIRED",
+            "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+            "published": "2026-12-07T21:50:54Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-TT-vingroup-thep-ray-80000ty",
+      "source_urls": [
+        "https://www.tiktok.com/discover/%EB%B2%A0%ED%8A%B8%EB%82%A8-%EC%9B%90%EC%A0%84-%EA%B4%80%EB%A0%A8%EC%A3%BC",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSXYzVzZlYlNZN3JDZFF0NmpVd2VvUEJmWjB4c1N0a1NGYThOWWRUY2dSbTBtNTN4UUR2N2xONV9hNVBvbHlkaVdTcWVrcjZ5VUxYdEFtSGtiMnAzSVVEZjFSUjdva3RxUUxTUGptR0kzSHJwTzBZZWdTUmRuSm80cFhOUzBxdjk5RFV5ZWJzZ3RYY1lnNmU0YXUxNWZJTFd3RzJtUmE4YXFFUXRMelR0V3pQVE9rYjduWmxqSmR4X3dsbzV4T0hadmFtTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdGstaEwtam1XTjdfVmVLQTRiVHUxUnRJZTVyOWdsSU0yemNPVTlscUFrNF90Vy1mb0plbENwUWNXZGp4ck54ckZyV1ZwUFk4MTU2M0VUbXFobTJTZ2RBVEFpd1M4OUxYUXAzSlcwYjJ0SW5VeW50cXVVTlp4cjZZbTkwenc2cXoxMlhqaWQzX0tMaTc3XzlYX1ZROGh5ajNLSEd6a1NKRjBWR0hrUFZkRnpQcnFFTTVYYmZLeElneDNISjZOOWd5eW4wLVlTUFBRVWNhQ1ZHTUdFNWlwdk4yR3h5d3hNVDAtZ1ljZThwZw?oc=5"
+      ],
+      "original_source": "TikTok discover (Tara Review / Phokobe Bo) + Người Quan Sát (Google News RSS)",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "name": "Người Quan Sát - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSXYzVzZlYlNZN3JDZFF0NmpVd2VvUEJmWjB4c1N0a1NGYThOWWRUY2dSbTBtNTN4UUR2N2xONV9hNVBvbHlkaVdTcWVrcjZ5VUxYdEFtSGtiMnAzSVVEZjFSUjdva3RxUUxTUGptR0kzSHJwTzBZZWdTUmRuSm80cFhOUzBxdjk5RFV5ZWJzZ3RYY1lnNmU0YXUxNWZJTFd3RzJtUmE4YXFFUXRMelR0V3pQVE9rYjduWmxqSmR4X3dsbzV4T0hadmFtTQ?oc=5",
+            "published": "2026-12-03T08:34:01Z"
+          },
+          {
+            "name": "Người Quan Sát - Google News RSS",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdGstaEwtam1XTjdfVmVLQTRiVHUxUnRJZTVyOWdsSU0yemNPVTlscUFrNF90Vy1mb0plbENwUWNXZGp4ck54ckZyV1ZwUFk4MTU2M0VUbXFobTJTZ2RBVEFpd1M4OUxYUXAzSlcwYjJ0SW5VeW50cXVVTlp4cjZZbTkwenc2cXoxMlhqaWQzX0tMaTc3XzlYX1ZROGh5ajNLSEd6a1NKRjBWR0hrUFZkRnpQcnFFTTVYYmZLeElneDNISjZOOWd5eW4wLVlTUFBRVWNhQ1ZHTUdFNWlwdk4yR3h5d3hNVDAtZ1ljZThwZw?oc=5",
+            "published": "2026-11-18T08:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-TT-tiktokshop1212-sale",
+      "source_urls": [
+        "https://tokconnect.com/trends/vietnam/",
+        "https://endless.app/radar/tiktok/vietnam"
+      ],
+      "original_source": "Tokconnect (tracker bên thứ 3 đọc TikTok trending-hashtag list) + Endless Social radar",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "name": "Tokconnect - tracker bên thứ 3 (dẫn TikTok trending-hashtag list)",
+            "url": "https://tokconnect.com/trends/vietnam/",
+            "published": "2026-12-06T00:00:00Z"
+          },
+          {
+            "name": "Endless Social radar - tracker bên thứ 3",
+            "url": "https://endless.app/radar/tiktok/vietnam",
+            "published": "2026-12-07T18:47:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-TT-video-phap-luat-cu-tra-lai",
+      "source_urls": [
+        "https://www.tiktok.com/@thuvienphapluat.vn/video/7655288249010752769"
+      ],
+      "original_source": "Thư Viện Pháp Luật (TikTok)",
+      "corroboration": {
+        "status": "corrected",
+        "official_sources": []
+      }
+    }
+  ]
+}

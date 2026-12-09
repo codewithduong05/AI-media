@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-08",
+  "mode": "youtube",
+  "generated_at": "2026-12-08T15:12:55.949730Z",
+  "sources": [
+    {
+      "event_id": "SN20261208-YO-papua-wamena-evacuation",
+      "source_urls": [
+        "https://www.youtube.com/shorts/WqVJKnbO7iU"
+      ],
+      "original_source": "Al Jazeera English (short 15:04Z 08/12) — phát ngôn của người phát ngôn Không quân Indonesia Feri Yunaldi",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua",
+            "published_at": "2026-12-08T07:51:31Z",
+            "note": "AJ staff + Reuters; 3.664 dân thường được máy bay quân sự di tản"
+          },
+          {
+            "publisher": "CNA",
+            "url": "https://www.channelnewsasia.com/asia/indonesia-evacuates-papua-riots-military-6620946",
+            "published_at": "2026-12-08T06:37:44Z",
+            "note": "wire-derived từ Reuters"
+          },
+          {
+            "publisher": "CNN Indonesia",
+            "url": "https://www.cnnindonesia.com/nasional/20261208150844-20-1436350/3489-warga-tinggalkan-wamena-usai-kerusuhan-awal-desember",
+            "published_at": "2026-12-08T08:36:58Z",
+            "note": "dẫn TNI AU: 3.489 người tính đến 07/12; cảnh sát ghi 62 chết ở Papua"
+          },
+          {
+            "publisher": "Xinhua",
+            "url": "https://english.news.cn/asiapacific/20261208/ac69e6ffe67e46c89559992cf9076494/c.html",
+            "published_at": "2026-12-08T00:00:00Z",
+            "note": "3.489 người, 62 chết và 69 bị thương"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-tam-hoan-xuat-canh-thue",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=8iBqCGiKoEE"
+      ],
+      "original_source": "VTV24 (video 14:33Z 08/12) — họp báo của Cục Thuế, Bộ Tài chính",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "Chinhphu.vn (Cục Thuế)",
+            "url": "https://baochinhphu.vn/nganh-thue-mo-luong-xanh-ho-tro-go-vuong-tam-hoan-xuat-canh-102261208182751783.htm",
+            "published_at": "2026-12-08T11:26:00Z",
+            "note": "họp báo 08/12: luồng xanh, đường dây 24/7, chia sẻ dữ liệu cảnh báo"
+          },
+          {
+            "publisher": "Chinhphu.vn (Cục Thuế)",
+            "url": "https://baochinhphu.vn/tam-hoan-xuat-canh-nhung-dieu-nguoi-nop-thue-can-biet-102261203142756567.htm",
+            "published_at": "2026-12-04T07:59:00Z",
+            "note": "hướng dẫn theo Nghị định 252/2026/NĐ-CP và Thông tư 90/2026/TT-BTC"
+          },
+          {
+            "publisher": "Tuổi Trẻ Online",
+            "url": "https://tuoitre.vn/bi-tam-hoan-xuat-canh-kieu-bao-lien-he-ngay-can-bo-thue-ghi-trong-thong-bao-100261207161342786.htm",
+            "published_at": "2026-12-07T10:01:00Z",
+            "note": "hướng dẫn cho kiều bào"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-nigeria-plateau-probe",
+      "source_urls": [
+        "https://www.youtube.com/shorts/zj1BEU02HKo"
+      ],
+      "original_source": "DW News (short 15:00Z 08/12) — lệnh điều tra của Tổng thống Tinubu sau các cuộc tấn công ở Barkin Ladi",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "The Straits Times (AFP)",
+            "url": "https://www.straitstimes.com/world/nigerias-tinubu-calls-for-order-and-sanity-after-plateau-attacks-kill-at-least-80",
+            "published_at": "2026-12-07T09:19:24Z",
+            "note": "trích thông cáo Văn phòng Tổng thống Nigeria"
+          },
+          {
+            "publisher": "RFI (AFP)",
+            "url": "https://www.rfi.fr/en/africa/20261208-plateau-attacks-leave-scores-dead-as-nigerian-governor-blames-invasion",
+            "published_at": "2026-12-08T13:12:50Z",
+            "note": "cáo buộc 'invasion' của Thống đốc Mutfwang, chưa kèm bằng chứng"
+          },
+          {
+            "publisher": "Punch Nigeria",
+            "url": "https://punchng.com/plateau-killings-tinubu-targets-sponsors-deploys-more-troops/",
+            "published_at": "2026-12-08T00:28:53Z",
+            "note": "Bộ trưởng Quốc phòng xác nhận điều động thêm tiểu đoàn; ghi các con số 72/80/98"
+          },
+          {
+            "publisher": "Africanews (AFP)",
+            "url": "https://www.africanews.com/2026/12/07/nigerias-tinubu-orders-probe-after-gunmen-killed-at-least-80/",
+            "published_at": "2026-12-07T14:07:09Z",
+            "note": "lãnh đạo Barkin Ladi nói ít nhất 80 người chết"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-hai-phong-ban-3-nguoi",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=wSAatTN9O2o",
+        "https://www.youtube.com/watch?v=rEqECP_X2hA"
+      ],
+      "original_source": "Báo Tuổi Trẻ (video 11:00Z và bản tin 30s 13:10Z 08/12) — thông báo của Cơ quan CSĐT Công an TP Hải Phòng",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "Tuổi Trẻ Online",
+            "url": "https://tuoitre.vn/hai-phong-nguoi-dan-ong-no-sung-ban-3-phu-nu-bi-khoi-to-ve-2-toi-danh-100261208163214023.htm",
+            "published_at": "2026-12-08T09:52:00Z",
+            "note": "dẫn Công an TP Hải Phòng: khởi tố 2 tội danh"
+          },
+          {
+            "publisher": "Thanh Niên",
+            "url": "https://thanhnien.vn/khoi-to-bat-tam-giam-bi-can-ban-3-phu-nu-o-hai-phong-185261208083521996.htm",
+            "published_at": "2026-12-08T09:35:00Z",
+            "note": "cùng thông cáo công an"
+          },
+          {
+            "publisher": "Tiền Phong",
+            "url": "https://tienphong.vn/khoi-to-bat-giam-ke-no-sung-ban-3-nguoi-phu-nu-o-hai-phong-post1901081.tpo",
+            "published_at": "2026-12-08T10:04:50Z",
+            "note": "cùng thông cáo công an; có khác biệt nhỏ về tuổi nạn nhân"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-lop10-2-mon",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=pMznHLqF8_I"
+      ],
+      "original_source": "VTV24 - Thời sự toàn cảnh tối 08/12 (video 13:29Z) — phát ngôn đại diện Vụ Giáo dục phổ thông, Bộ GDĐT ngày 07/12",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "VnExpress",
+            "url": "https://vnexpress.net/29-34-tinh-thanh-chon-thi-lop-10-voi-hai-mon-toan-van-5153412.html",
+            "published_at": "2026-12-07T10:46:00Z",
+            "note": "dẫn đại diện Vụ Giáo dục phổ thông; chưa có văn bản chính thức"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-phao-hoa-gia-mao",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=oGxlgvEsDUk"
+      ],
+      "original_source": "VTV24 (video 12:00Z 08/12) — khuyến cáo của cơ quan Công an",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "Báo Tin tức và Dân tộc (TTXVN)",
+            "url": "https://baotintuc.vn/canh-giac-lua-dao-ban-phao-hoa-cong-an-ve-xe-re-dip-tet-2027-post1409249.html",
+            "published_at": "2026-12-08T02:08:12Z",
+            "note": "dẫn cơ quan Công an; Nghị định 58/2026/NĐ-CP"
+          },
+          {
+            "publisher": "Công an tỉnh Khánh Hòa",
+            "url": "https://congan.khanhhoa.gov.vn/vi/canh-bao-canh-giac-truoc-thu-doan-gia-mao-phao-hoa-bo-cong-an-de-truc-loi",
+            "published_at": "2026-12-03T00:00:00Z",
+            "note": "nguồn: Cục CSQLHC về TTXH - Bộ Công an"
+          },
+          {
+            "publisher": "UBND Hưng Yên",
+            "url": "https://thaithuy.hungyen.gov.vn/canh-giac-truoc-thu-doan-gia-mao-phao-hoa-cua-bo-cong-an-de-lua-dao-chiem-doat-tai-san-c22200.html",
+            "published_at": "2026-12-01T00:00:00Z",
+            "note": "cảnh báo từ 28/11/2026"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-rac-thai-chon-lap",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=OqYCpBZSh-s"
+      ],
+      "original_source": "VTV24 (video 10:15Z 08/12)",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": [
+          {
+            "publisher": "VTV24",
+            "url": "https://www.youtube.com/watch?v=OqYCpBZSh-s",
+            "published_at": "2026-12-08T10:15:39Z",
+            "note": "nguồn gốc video duy nhất trong mẫu"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-el-nino-ilo-756-trieu",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=ixbdKtU5hRk"
+      ],
+      "original_source": "VTV24 (video 11:22Z 08/12) — dẫn báo cáo của Tổ chức Lao động quốc tế (ILO) công bố 04/12",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "The Hindu (ILO brief)",
+            "url": "https://www.thehindu.com/news/national/756-million-jobs-in-asia-pacific-exposed-to-el-nino-linked-risks-ilo-study/article71778341.ece",
+            "published_at": "2026-12-04T17:59:32Z",
+            "note": "ILO đo mức tiếp xúc rủi ro, KHÔNG dự báo mất việc làm"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-lanh-mien-bac-812",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=LBGu9tXFsX8"
+      ],
+      "original_source": "VTV24 (video 12:30Z 08/12)",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": [
+          {
+            "publisher": "VTV24",
+            "url": "https://www.youtube.com/watch?v=LBGu9tXFsX8",
+            "published_at": "2026-12-08T12:30:29Z",
+            "note": "nguồn duy nhất trong mẫu"
+          }
+        ]
+      }
+    }
+  ]
+}

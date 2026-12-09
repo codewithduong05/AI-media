@@ -1,0 +1,172 @@
+{
+  "tone": "explainer",
+  "newsroomLabel": "QUỐC TẾ",
+  "kicker": "QUỐC TẾ • GIẢI THÍCH DỄ HIỂU",
+  "title": "Ngân hàng Mỹ đóng cửa: FDIC làm gì tiếp?",
+  "subtitle": "Cùng một vụ, hai cách đưa tin — điều cần hiểu nằm ở cơ chế tiếp quản",
+  "source": "FDIC · NPR · Thanh Niên · VnExpress · CafeF",
+  "verificationStatus": "đã kiểm chứng · nguyên nhân cụ thể chưa rõ",
+  "totalDurationSeconds": 65,
+  "sourceScript": "data/scripts/ngan-hang-my-dong-cua-fdic-explainer.md",
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right, không chỉnh sửa file gốc"
+  },
+  "editingNotes": {
+    "cutRhythm": "Hook 8s dồn dập hai nhãn hội tụ; cảnh 2 11s sơ đồ kéo ngang theo lời dẫn; cảnh 3 13s ba ô stagger 1,2s; cảnh 4 15s chậm lại để đọc số, thanh biểu đồ grow-width; cảnh 5 11s lịch năm quét từng ô; end card 7s giữ nguồn và CTA. Tổng 65s, mỗi cảnh đúng một ý, không quá 2 dòng chữ trên màn hình.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 7% xuyên suốt. Đỏ #EF4444 cho tiêu đề mục, số thứ tự 1–3 và ô thứ 7 trong lịch; vàng #F59E0B chỉ cho 'chưa rõ' và 'có ngoại lệ'; xanh #10B981 chỉ cho huy hiệu 'đã kiểm chứng' ở đầu cảnh 1 và end card.",
+    "motionRules": "Motion graphic/typography/sơ đồ tự dựng: draw-path cho mũi tên quy trình, scale-in spring cho số, stagger cho danh sách, grow-width cho biểu thanh, scan-line nhẹ cho ô lịch. Không dùng ảnh hiện trường, ảnh ngân hàng/người thật, cờ quốc gia hay ảnh AI giả; không chụp màn hình bài báo.",
+    "subtitleLayout": "Nửa trên: nhãn chuyên mục + tiêu đề lớn + đồ họa. Nửa dưới cố định khung phụ đề #1A1D24 viền #2A2E37, chạy theo voiceover; thanh nguồn mỏng màu #9CA3AF ở đáy.",
+    "safety": "Không nói 'toàn bộ tuyệt đối' (có ngoại lệ tiền gửi môi giới); 1,83 tỉ USD là chi phí DIF, không phải tiền người gửi mất; 'lớn nhất từ 2024' và 'thứ 7' là hai góc của cùng một vụ; ngày đóng cửa dùng 27/11 theo FDIC/OCC; không gọi là khủng hoảng ngân hàng, không dự đoán lan sang ngân hàng khác; phát ngôn First Citizens chỉ ghi là theo First Citizens."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 8,
+      "timeRange": "0:00–0:08",
+      "title": "Một vụ, hai tiêu đề",
+      "body": "NGÂN HÀNG MỸ ĐÓNG CỬA · ĐÃ KIỂM CHỨNG\n\"Lớn nhất từ 2024\" = \"thứ 7 trong năm\" — cùng một vụ",
+      "visualType": "converging-typography",
+      "sourceLabel": "Theo FDIC · NPR · báo chí (đã kiểm chứng)",
+      "voiceover": "Gần sáu tỉ USD tài sản, một ngân hàng Mỹ vừa đóng cửa. 'Lớn nhất từ 2024' hay 'thứ bảy trong năm' — cùng một vụ. Điều đáng hiểu là chuyện gì xảy ra sau đó.",
+      "kicker": "TIN ĐÃ KIỂM CHỨNG • 27/11/2026",
+      "subtitle": "Hai cách gọi, một sự kiện",
+      "layout": "Full-frame typography. Hai dòng tiêu đề đỏ trượt từ trái/phải vào một điểm hội tụ giữa khung; huy hiệu xanh 'đã kiểm chứng' góc trên trái; khung phụ đề cố định nửa dưới; logo góc trên phải.",
+      "motion": "Huy hiệu xanh scale-in lúc 0:00. Hai nhãn 'LỚN NHẤT TỪ 2024' và 'THỨ 7 TRONG NĂM' slide-in đối xứng trong 1,2s, gạch chân đỏ kéo ngang gặp nhau tại tâm; dòng 'cùng một vụ' fade-in theo nhịp cắt ở 0:05. Không dùng ảnh.",
+      "onScreen": [
+        "NGÂN HÀNG MỸ ĐÓNG CỬA · ĐÃ KIỂM CHỨNG",
+        "\"Lớn nhất từ 2024\" = \"thứ 7 trong năm\"",
+        "Cùng một vụ"
+      ],
+      "statusBadge": { "label": "đã kiểm chứng", "color": "#10B981" }
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 11,
+      "timeRange": "0:08–0:19",
+      "title": "Ai làm gì",
+      "body": "27/11/2026 · OCC đóng cửa → FDIC tiếp quản → First Citizens nhận tiền gửi\nUnited Fidelity Bank, fsb · Evansville, Indiana · 22 chi nhánh",
+      "visualType": "process-diagram",
+      "sourceLabel": "Theo FDIC/OCC (thông cáo chính thức)",
+      "voiceover": "Ngày 27 tháng 11, cơ quan quản lý OCC đóng cửa United Fidelity Bank, ở bang Indiana. FDIC tiếp quản. First Citizens nhận tiền gửi và tài sản; 22 chi nhánh mở lại dưới tên mới.",
+      "kicker": "CHUYỆN GÌ XẢY RA",
+      "subtitle": "Ba tổ chức, một chuỗi tiếp quản",
+      "layout": "Sơ đồ ngang 3 node chiếm nửa trên: OCC → FDIC → First Citizens, mỗi node là thẻ #1A1D24 viền #2A2E37. Thẻ nhỏ dưới cùng: '22 chi nhánh · 5 bang + Quần đảo Virgin'. Không vẽ cờ Mỹ.",
+      "motion": "Draw-path mũi tên đứt nét chạy lần lượt giữa các node theo lời dẫn (1,0s mỗi đoạn); nhãn ngày '27/11/2026' fade-in đầu cảnh; thẻ 22 chi nhánh trượt lên từ dưới ở 0:08. Mỗi node sáng viền đỏ khi được nhắc tới.",
+      "onScreen": [
+        "27/11/2026 · OCC đóng cửa → FDIC tiếp quản → First Citizens nhận tiền gửi",
+        "United Fidelity Bank, fsb · Evansville, Indiana",
+        "22 chi nhánh · 5 bang + Quần đảo Virgin"
+      ],
+      "nodes": [
+        { "id": "occ", "label": "OCC", "sub": "đóng cửa" },
+        { "id": "fdic", "label": "FDIC", "sub": "tiếp quản" },
+        { "id": "first-citizens", "label": "First Citizens", "sub": "nhận tiền gửi + tài sản" }
+      ]
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 13,
+      "timeRange": "0:19–0:32",
+      "title": "Ba bước, không cần xếp hàng",
+      "body": "1 OCC đóng cửa → 2 FDIC bảo vệ người gửi → 3 First Citizens nhận lại tài khoản\nTài khoản tự động chuyển sang ngân hàng mới",
+      "visualType": "numbered-steps",
+      "sourceLabel": "Theo FDIC (cơ chế bảo hiểm tiền gửi)",
+      "voiceover": "Ba bước thôi. Một, OCC đóng cửa. Hai, FDIC vào bảo vệ người gửi. Ba, ngân hàng khỏe hơn nhận lại tài khoản. Bạn không phải xếp hàng rút tiền — tài khoản tự động chuyển sang First Citizens.",
+      "kicker": "CƠ CHẾ • 3 BƯỚC",
+      "subtitle": "Giải thích bằng sơ đồ, không suy diễn",
+      "layout": "Ba ô vuông đánh số 1–2–3 màu đỏ xếp ngang, nối bằng mũi tên đỏ. Ô giữa chứa icon khiên tự dựng (biểu tượng bảo hiểm tiền gửi). Dòng kết luận nằm ngay dưới phụ đề: 'NGƯỜI GỬI KHÔNG PHẢI XẾP HÀNG RÚT TIỀN'.",
+      "motion": "Stagger: ô 1 hiện 0:00, ô 2 kèm icon khiên scale-in 0:02, ô 3 hiện 0:04; mũi tên draw-line nối sau mỗi ô. Dòng 'tự động chuyển' gõ chữ theo nhịp 0:08–0:11. Không dùng icon người thật.",
+      "onScreen": [
+        "3 BƯỚC: OCC đóng cửa → FDIC tiếp quản → First Citizens nhận lại",
+        "Tài khoản tự động chuyển sang ngân hàng mới",
+        "NGƯỜI GỬI KHÔNG PHẢI XẾP HÀNG RÚT TIỀN"
+      ],
+      "steps": [
+        { "n": 1, "label": "OCC", "detail": "đóng cửa" },
+        { "n": 2, "label": "FDIC", "detail": "bảo vệ người gửi", "icon": "self-drawn-shield" },
+        { "n": 3, "label": "First Citizens", "detail": "nhận lại tài khoản" }
+      ]
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 15,
+      "timeRange": "0:32–0:47",
+      "title": "Đọc số cho đúng",
+      "body": "5,9 tỉ USD tài sản · 5,4 tỉ USD tiền gửi *(tại 30/9/2026)*\n1,83 tỉ USD = chi phí DIF, KHÔNG PHẢI tiền người gửi mất\nLý do: \"không bảo đảm an toàn\" *(theo OCC/FDIC)*",
+      "visualType": "horizontal-bar-chart",
+      "sourceLabel": "Theo FDIC · dữ liệu tại 30/9/2026",
+      "voiceover": "Tài sản 5,9 tỉ USD, tiền gửi 5,4 tỉ USD, tính đến 30 tháng 9. FDIC ước tính 1,83 tỉ USD chi phí cho quỹ bảo hiểm — không phải tiền người gửi mất. Lý do đóng cửa: ngân hàng không bảo đảm an toàn. Chưa có chi tiết hơn.",
+      "kicker": "CON SỐ • ĐỌC ĐÚNG",
+      "subtitle": "Ba thanh, một ranh giới phải nhớ",
+      "layout": "Biểu thanh ngang 3 thanh: xám đỏ '5,9 tỉ tài sản', xám đỏ '5,4 tỉ tiền gửi', vàng '#F59E0B' '1,83 tỉ chi phí DIF' tách biệt bằng gạch chéo và chú thích 'không phải tiền mất'. Nhãn '30/9/2026' nhỏ góc phải. Khung trích dẫn #1A1D24 chứa câu lý do ở cuối cảnh.",
+      "motion": "Grow-width từ trái sang phải theo lời dẫn; số đếm lên (count-up) khi thanh đạt độ dài; thanh vàng tách ra khỏi nhóm bằng dịch chuyển 12px sang phải, gạch chéo vẽ sau đó. Câu trích dẫn hiện bằng fade-in chậm ở 0:11; 'Chưa có chi tiết hơn' màu vàng nhấp nháy nhẹ ở cuối.",
+      "metrics": [
+        { "label": "Tài sản", "value": 5.9, "display": "5,9 tỉ USD", "color": "#EF4444" },
+        { "label": "Tiền gửi", "value": 5.4, "display": "5,4 tỉ USD", "color": "#EF4444" },
+        { "label": "Chi phí DIF", "value": 1.83, "display": "1,83 tỉ USD", "color": "#F59E0B" }
+      ],
+      "onScreen": [
+        "5,9 tỉ USD tài sản · 5,4 tỉ USD tiền gửi (30/9/2026)",
+        "1,83 tỉ USD = chi phí DIF · KHÔNG PHẢI tiền người gửi mất",
+        "Lý do: \"không bảo đảm an toàn\" (theo OCC/FDIC) · Chưa có chi tiết hơn"
+      ]
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 11,
+      "timeRange": "0:47–0:58",
+      "title": "Vì sao quan trọng",
+      "body": "Thứ 7 trong năm 2026 · lớn nhất từ 2024\nFDIC giữ quyền lợi bảo hiểm — có ngoại lệ tiền gửi môi giới\nTheo dõi: báo cáo nguyên nhân · lịch mở lại chi nhánh",
+      "visualType": "year-calendar",
+      "sourceLabel": "Theo FDIC · báo chí đối chiếu",
+      "voiceover": "Vụ thứ bảy trong năm, lớn nhất từ 2024. Tiền gửi được giữ lại, nhưng có ngoại lệ với một số khoản môi giới. Cần theo dõi báo cáo nguyên nhân và lịch mở lại chi nhánh.",
+      "kicker": "BỐI CẢNH • CẦN THEO DÕI",
+      "subtitle": "Giữ quyền lợi ≠ không có ngoại lệ",
+      "layout": "Lịch năm 2026 tự dựng bên trái: 6 ô đã tô, ô thứ 7 nhấn đỏ; bên phải thẻ vàng 'CÓ NGOẠI LỆ · tiền gửi môi giới'. Dòng 'CẦN THEO DÕI' với hai gạch đầu dòng ở dưới cùng.",
+      "motion": "Scan-line quét ngang qua 7 ô lịch trong 2s, ô thứ 7 bật đỏ spring; thẻ ngoại lệ trượt vào từ phải kèm dấu chấm than vàng; hai gạch đầu dòng hiện stagger. Không dùng cờ, không khẳng định 'khủng hoảng' hay lan sang ngân hàng khác.",
+      "onScreen": [
+        "Thứ 7 trong năm 2026 · lớn nhất từ 2024",
+        "CÓ NGOẠI LỆ · một số tiền gửi môi giới",
+        "CẦN THEO DÕI: báo cáo nguyên nhân · lịch mở lại chi nhánh"
+      ],
+      "watchItems": ["báo cáo nguyên nhân từ FDIC/OCC", "lịch mở lại từng chi nhánh"]
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 7,
+      "timeRange": "0:58–1:05",
+      "title": "Nguồn & trạng thái",
+      "body": "Nguồn: FDIC · NPR · Thanh Niên · VnExpress · CafeF\nĐã kiểm chứng · nguyên nhân cụ thể chưa rõ\nĐăng ký kênh · Bình luận: bạn muốn Mắt Kể làm rõ phần nào?",
+      "visualType": "end-card-status",
+      "sourceLabel": "FDIC · NPR · Thanh Niên · VnExpress · CafeF",
+      "voiceover": "Nguồn: FDIC, NPR, Thanh Niên, VnExpress, CafeF. Đã kiểm chứng; nguyên nhân vẫn chưa rõ. Mắt Kể sẽ cập nhật. Đăng ký kênh hoặc để lại bình luận: bạn muốn làm rõ phần nào?",
+      "kicker": "CUỐI BẢN TIN • KIỂM CHỨNG & CẬP NHẬT",
+      "subtitle": "Không tự đăng · chờ người duyệt",
+      "layout": "End card nền tối. Tiêu đề trên, huy hiệu xanh 'đã kiểm chứng' giữa, dòng vàng 'nguyên nhân cụ thể chưa rõ' ngay dưới; danh sách nguồn chữ nhỏ #9CA3AF chạy marquee chậm ngang đáy; CTA cuối cùng. Logo góc trên phải.",
+      "motion": "Huy hiệu xanh bật lên trước, dòng vàng fade-in sau 1s; marquee nguồn chạy chậm đều; CTA 'Đăng ký kênh · Bình luận' scale-in nhẹ ở 0:05; thanh progress chạy về 100%. Không thêm nguồn ngoài hồ sơ (không MoneyWise).",
+      "onScreen": [
+        "Nguồn: FDIC · NPR · Thanh Niên · VnExpress · CafeF",
+        "Đã kiểm chứng · nguyên nhân cụ thể chưa rõ",
+        "Đăng ký kênh · Bình luận: bạn muốn Mắt Kể làm rõ phần nào?"
+      ],
+      "statusBadges": [
+        { "label": "Sự kiện đóng cửa & tiếp quản", "status": "đã kiểm chứng", "color": "#10B981" },
+        { "label": "Nguyên nhân cụ thể", "status": "chưa rõ", "color": "#F59E0B" }
+      ],
+      "cta": "Đăng ký kênh hoặc để lại bình luận: bạn muốn Mắt Kể làm rõ phần nào?"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "tone": "breaking",
+  "newsroomLabel": "VIỆT NAM · 5 TIN NÓNG",
+  "kicker": "5 TIN NÓNG · VIỆT NAM 07/12 · THEO NGUỒN",
+  "title": "Bản tin Nóng 5 Tin Việt Nam 07/12 — MẮT KỂ MEDIA",
+  "subtitle": "5 tin nóng Việt Nam 07/12/2026: Long Thành, VN–Séc, giải ngân, lao động Séc, TP.HCM — 4 đã kiểm chứng, 1 cáo buộc",
+  "source": "Hồ sơ: data/research/2026-12-07/candidates.json (VN5-01..05); nguồn đầy đủ ở phần mô tả",
+  "verificationStatus": "4/5 confirmed (nguồn chính thức + nhiều báo); 1/5 attributed_claim (phát ngôn Thủ tướng Séc, chưa ký kết) — không nâng cấp trạng thái",
+  "safetyStatus": "YELLOW — chỉ hook_0_5s thiếu marker ngữ cảnh; 9/10 vị trí GREEN; 0 asset rủi; preview bắt buộc watermark REVIEW ONLY",
+  "safetyReport": "reports/youtube-safety/2026-12-07/ban-tin-5-tin-vn-2026-12-07.md",
+  "safetyPayload": "data/scripts/ban-tin-5-tin-vn-2026-12-07-safety-payload.json",
+  "safetyVerdict": "YELLOW",
+  "reviewWatermark": "REVIEW ONLY",
+  "totalDurationSeconds": 126,
+  "sourceScript": "data/scripts/ban-tin-5-tin-vn-2026-12-07.md",
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right, không vẽ lại, không chỉnh sửa file gốc"
+  },
+  "editingNotes": {
+    "cutRhythm": "7s intro + 23s tin1 + 22s tin2 + 22s tin3 + 20s tin4 + 20s tin5 + 12s end-card = 126s. Mỗi tin: ô số/sticker 2s, dòng 1 (nội dung) 6s, dòng 2 (số liệu/mốc) 7s, dòng 3 (trạng thái) 5s, chuyển cảnh 2s. Nhịp breaking nhưng không dồn; mỗi cảnh tối đa 3 dòng chữ (riêng intro/end-card nhiều hơn).",
+    "colorLogic": "Dark Newsroom: nền #0E1013 + lưới chấm mờ 7%; thẻ/khung phụ đề #1A1D24, viền #2A2E37; chữ chính #F3F4F6, chữ nguồn #9CA3AF; số thứ tự 1–5 và nhãn TIN NÓNG đỏ #EF4444; từ khóa/số liệu và nhãn cáo buộc vàng #F59E0B; chỉ huy hiệu đã kiểm chứng dùng xanh #10B981.",
+    "motionRules": "Chỉ motion graphic tự dựng, typography và sticker có sẵn của template number-boxes. KHÔNG ảnh AI giả hiện trường, KHÔNG ảnh/video báo chí, KHÔNG cờ, KHÔNG người thật, KHÔNG nhạc nền/SFX, KHÔNG footage. Sticker renderer cố định [⛽,🌦️,📰,🛢️,🥇] theo thứ tự cảnh 2–6 — dùng nguyên, không đổi. Ticker bối cảnh: TẮT (không truyền tickerItems/tickerSnapshotAt; không snapshot verified 07/12 cho bản tin này). Render concurrency 1; preview có watermark REVIEW ONLY; không tự render production, không tự đăng.",
+    "subtitleLayout": "Nửa trên: nhãn kicker + tiêu đề ngắn + ô số/sticker. Nửa dưới: khung phụ đề #1A1D24, chữ #F3F4F6, từ khóa nhấn #F59E0B, chạy đúng voiceover; thanh nguồn #9CA3AF ở đáy. Mỗi cảnh tin tối đa 3 dòng onScreen; marker ngữ cảnh ('theo nguồn'/'giải thích'/'bối cảnh') xuất hiện ở mọi cảnh (kicker, onScreen hoặc sourceLabel).",
+    "safety": "Hook 0–5s giữ nguyên voiceover trung tính của kịch bản; bù marker 'THEO NGUỒN' ngay kicker + onScreen intro để xử lý vị trí YELLOW mà không sửa lời dẫn. Tin #2: KHÔNG đưa 9 tỷ USD (VOV conflict) — chỉ 5 tỷ USD (mục tiêu 2030) và 2,3 (2025)/2,4 (9T/2026). Tin #3: giữ 83,5% thực tế vs 100% mục tiêu, không viết 'đã đạt'. Tin #4: KHÔNG mốc kết thúc 2027–28/29, KHÔNG số lao động, KHÔNG 'visa', giữ 'cáo buộc/chưa ký kết'. Tin #5: PCCC trong ngữ cảnh chỉ đạo chính sách. Không nâng cấp trạng thái tin nào. Preview YELLOW bắt buộc reviewLabel='REVIEW ONLY'."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 7,
+      "timeRange": "0:00–0:07",
+      "kicker": "5 TIN NÓNG · VIỆT NAM 07/12 · THEO NGUỒN",
+      "title": "5 TIN NÓNG · VIỆT NAM 07/12",
+      "body": "5 TIN NÓNG · VIỆT NAM 07/12\n4 ĐÃ KIỂM CHỨNG · 1 CÁO BUỘC\nMẮT KỂ MEDIA · THEO NGUỒN",
+      "visualType": "number-boxes",
+      "introLabels": [
+        "LONG THÀNH",
+        "VN–SÉC 5T",
+        "GIẢI NGÂN",
+        "LAO ĐỘNG SÉC",
+        "TP.HCM"
+      ],
+      "sourceLabel": "MẮT KỂ MEDIA • 07/12/2026 • THEO NGUỒN",
+      "voiceover": "Năm tin nóng Việt Nam hôm nay. Bốn tin đã kiểm chứng, một tin chúng tôi ghi rõ là mới chỉ là phát ngôn.",
+      "subtitle": "5 TIN NÓNG VIỆT NAM 07/12 · THEO NGUỒN · 4 ĐÃ KIỂM CHỨNG / 1 CÁO BUỘC",
+      "contextMarker": "theo nguồn",
+      "layout": "Full-frame nền #0E1013 + lưới chấm 7%. Header: nhãn 'VIỆT NAM · 5 TIN NÓNG' (đỏ) + logo MẮT KỂ góc trên phải + watermark REVIEW ONLY góc trên trái. Giữa: 5 ô số 1–5 xếp hàng ngang, viền #EF4444, nền #1A1D24; sticker renderer cố định theo thứ tự [⛽,🌦️,📰,🛢️,🥇]. Ba dòng chữ ngắn ở dưới ô số, khung phụ đề #1A1D24, thanh nguồn đáy.",
+      "motion": "Nhãn kicker scale-in spring 1s; 5 ô số stagger mỗi ô 0,4s; sticker bounce nhẹ; watermark REVIEW ONLY giữ cố định. Không nhạc hiệu, không SFX. Lưu ý renderer: nhãn 5 ô intro đang hardcode (GIÁ XĂNG/GIÁ DẦU/THỜI TIẾT/GIÁ VÀNG/5 TIN NÓNG) và bỏ qua onScreen — cần sửa runtime trước khi render để khớp 5 tin này.",
+      "onScreen": [
+        "5 TIN NÓNG · VIỆT NAM 07/12",
+        "4 ĐÃ KIỂM CHỨNG · 1 CÁO BUỘC",
+        "MẮT KỂ MEDIA · THEO NGUỒN"
+      ],
+      "statusBadges": [
+        {
+          "label": "THEO NGUỒN",
+          "status": "bản tin tóm tắt",
+          "color": "#F59E0B"
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 23,
+      "timeRange": "0:07–0:30",
+      "kicker": "TIN 1 · CHÍNH SÁCH",
+      "title": "KKT ĐẶC BIỆT LONG THÀNH",
+      "body": "KKT ĐẶC BIỆT LONG THÀNH\nKết luận 138-KL/TW · 6 trụ cột · dự kiến trước 31/12\nGiải thích: mới đồng ý chủ trương, CHƯA thành lập",
+      "visualType": "number-boxes",
+      "sourceLabel": "Nguồn: dangcongsan.vn/TTXVN • Kết luận 138-KL/TW (05/12/2026) • đã kiểm chứng",
+      "voiceover": "Tin một, chính sách lớn. Bộ Chính trị đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành, Đồng Nai, theo Kết luận 138-KL/TW. Sân bay Long Thành là hạt nhân, với sáu trụ cột từ bán dẫn, trí tuệ nhân tạo đến logistics hàng không. Nhưng mới chỉ là đồng ý chủ trương — Chính phủ dự kiến công nhận khu kinh tế này trước cuối năm nay.",
+      "subtitle": "TIN 1 · CHÍNH SÁCH · KKT LONG THÀNH (ĐỒNG Ý CHỦ TRƯƠNG) · THEO KẾT LUẬN 138-KL/TW",
+      "contextMarker": "theo nguồn / giải thích",
+      "layout": "Ô số 1 lớn bên trái (viền #EF4444, nền #1A1D24), sticker renderer ⛽ ở góc phải ô số. Bên phải: tiêu đề ngắn + đúng 3 dòng onScreen; dòng 3 nhấn 'CHƯA thành lập' màu vàng #F59E0B. Khung phụ đề nửa dưới, thanh nguồn đáy. Không ảnh sân bay, không ảnh lãnh đạo, không cờ.",
+      "motion": "Ô số 1 fade-in + scale spring; sticker cố định bounce nhẹ; tiêu đề typewriter 2s; 3 dòng onScreen hiện stagger cách 0,8s; badge xanh slide-in; dòng nguồn slide-up cuối cảnh.",
+      "onScreen": [
+        "Theo nguồn: Bộ Chính trị đồng ý chủ trương KKT Long Thành",
+        "Kết luận 138-KL/TW · 6 trụ cột · dự kiến trước 31/12",
+        "Giải thích: mới đồng ý chủ trương, CHƯA thành lập"
+      ],
+      "statusBadges": [
+        {
+          "label": "ĐÃ KIỂM CHỨNG",
+          "status": "confirmed",
+          "color": "#10B981"
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 22,
+      "timeRange": "0:30–0:52",
+      "kicker": "TIN 2 · KINH TẾ",
+      "title": "VN–SÉC 5 TỶ USD / 2030",
+      "body": "VN–SÉC 5 TỶ USD / 2030\nHiện: 2,3 tỷ (2025) · 2,4 tỷ (9T/2026)\nGiải thích: 5 tỷ là MỤC TIÊU, chưa phải thực tế",
+      "visualType": "number-boxes",
+      "sourceLabel": "Nguồn: TTXVN/VietnamPlus • hội đàm 07/12/2026 • đã kiểm chứng",
+      "voiceover": "Tin hai, kinh tế. Hai Thủ tướng Việt Nam và Séc nhất trí phấn đấu đưa kim ngạch thương mại hai chiều lên năm tỷ đô la vào năm hai nghìn không ba mươi. Con số hiện tại đã kiểm chứng: hai tỷ ba vào hai nghìn không hai mươi lăm, hai tỷ bốn trong chín tháng đầu năm nay. Năm tỷ là mục tiêu, chưa phải thực tế.",
+      "subtitle": "TIN 2 · KINH TẾ · VN–SÉC 5 TỶ USD (MỤC TIÊU 2030) · THEO NGUỒN",
+      "contextMarker": "theo nguồn / giải thích",
+      "layout": "Ô số 2 + sticker renderer 🌦️. Ba cột dữ liệu tự dựng dạng chữ: 2,3 (2025) / 2,4 (9T/2026) / 5 (mục tiêu 2030), cột 5 tô vàng #F59E0B kèm chữ 'MỤC TIÊU'. KHÔNG hiển thị 9 tỷ USD (xung đột VOV); KHÔNG ảnh hai Thủ tướng, KHÔNG cờ.",
+      "motion": "Ô số 2 fade-in; sticker bounce; ba cột count-up ngắn 1,5s; dòng 3 'MỤC TIÊU, chưa phải thực tế' nhấp nháy nhẹ màu vàng; badge xanh giữ cố định; không nhạc/SFX.",
+      "onScreen": [
+        "Theo nguồn: VN–Séc phấn đấu 5 tỷ USD vào 2030",
+        "Hiện: 2,3 tỷ (2025) · 2,4 tỷ (9T/2026)",
+        "Giải thích: 5 tỷ là MỤC TIÊU, chưa phải thực tế"
+      ],
+      "statusBadges": [
+        {
+          "label": "ĐÃ KIỂM CHỨNG",
+          "status": "confirmed",
+          "color": "#10B981"
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 22,
+      "timeRange": "0:52–1:14",
+      "kicker": "TIN 3 · NGÂN SÁCH",
+      "title": "GIẢI NGÂN 100% VỐN ĐẦU TƯ CÔNG",
+      "body": "GIẢI NGÂN 100% VỐN ĐẦU TƯ CÔNG\nThực tế: 809,39 nghìn tỷ = 83,5% (hết T11)\nGiải thích: mục tiêu 100%, thực tế mới 83,5%",
+      "visualType": "number-boxes",
+      "sourceLabel": "Nguồn: chinhphu.vn • Nghị quyết 418/NQ-CP • đã kiểm chứng",
+      "voiceover": "Tin ba, ngân sách. Chính phủ yêu cầu phấn đấu giải ngân một trăm phần trăm vốn đầu tư công năm nay, theo Nghị quyết bốn một tám. Đến hết tháng mười một, đã giải ngân tám trăm lẻ chín nghìn tỷ, bằng tám mươi ba phẩy năm phần trăm kế hoạch. Mục tiêu là một trăm, thực tế mới tám mươi ba phẩy năm.",
+      "subtitle": "TIN 3 · NGÂN SÁCH · 100% (MỤC TIÊU) VS 83,5% (THỰC TẾ) · THEO NGHỊ QUYẾT 418/NQ-CP",
+      "contextMarker": "theo nguồn / giải thích",
+      "layout": "Ô số 3 + sticker renderer 📰. Vạch so sánh ngang tự dựng: thanh 100% (viền trắng #F3F4F6, nhãn 'MỤC TIÊU') và thanh 83,5% (vàng #F59E0B, nhãn 'THỰC TẾ T11'). KHÔNG gộp hai con số thành 'đã đạt 100%'. Không ảnh công trình, không biểu tượng nhà nước thật.",
+      "motion": "Ô số 3 fade-in; sticker bounce; vạch 100% draw-path 1s rồi vạch 83,5% chạy đến 83,5% trong 1,5s; dòng 3 hiện màu vàng; badge xanh slide-in; không nhạc/SFX.",
+      "onScreen": [
+        "Theo Nghị quyết 418/NQ-CP: phấn đấu giải ngân 100%",
+        "Thực tế: 809,39 nghìn tỷ = 83,5% (hết T11)",
+        "Giải thích: mục tiêu 100%, thực tế mới 83,5%"
+      ],
+      "statusBadges": [
+        {
+          "label": "ĐÃ KIỂM CHỨNG",
+          "status": "confirmed",
+          "color": "#10B981"
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 20,
+      "timeRange": "1:14–1:34",
+      "kicker": "TIN 4 · LAO ĐỘNG",
+      "title": "SÉC NHẬN LAO ĐỘNG VN TỪ 2027",
+      "body": "SÉC NHẬN LAO ĐỘNG VN TỪ 2027\nTheo phát ngôn: ngành chăm sóc xã hội, dự kiến 2027\nCáo buộc: chưa ký kết, chưa có con số",
+      "visualType": "number-boxes",
+      "sourceLabel": "Nguồn: TTXVN/VietnamPlus • phát ngôn tại Diễn đàn VN–Séc 07/12 • cáo buộc",
+      "voiceover": "Tin bốn, lao động. Thủ tướng Séc nêu ý tưởng thí điểm nhận lao động có tay nghề từ Việt Nam, trước mắt trong ngành chăm sóc xã hội, dự kiến từ hai nghìn không hai mươi bảy. Lưu ý: đây mới là phát ngôn, chưa có văn bản ký kết, chưa có con số cụ thể — chúng tôi giữ đúng trạng thái cáo buộc, không biến thành chính sách đã có.",
+      "subtitle": "TIN 4 · LAO ĐỘNG · SÉC NÊU Ý TƯỞNG (CÁO BUỘC, CHƯA KÝ KẾT) · THEO NGUỒN",
+      "contextMarker": "theo nguồn / giải thích",
+      "layout": "Ô số 4 + sticker renderer 🛢️. Nhãn vàng #F59E0B 'CÁO BUỘC · CHƯA KÝ KẾT' ngay dưới tiêu đề. Ba dòng onScreen giữ đúng phát ngôn, KHÔNG mốc kết thúc 2027–28/29, KHÔNG số lao động, KHÔNG 'visa', KHÔNG ảnh người lao động/Thủ tướng, không cờ.",
+      "motion": "Ô số 4 fade-in; sticker bounce; nhãn vàng border 3px nhấp nháy nhẹ 0,6s rồi giữ cố định; 3 dòng onScreen stagger; badge vàng slide-in; không nhạc/SFX.",
+      "onScreen": [
+        "Theo phát ngôn Thủ tướng Séc: thí điểm lao động VN",
+        "Ngành chăm sóc xã hội · dự kiến từ 2027",
+        "Cáo buộc: chưa ký kết, chưa có con số"
+      ],
+      "statusBadges": [
+        {
+          "label": "CÁO BUỘC",
+          "status": "chưa ký kết",
+          "color": "#F59E0B"
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 20,
+      "timeRange": "1:34–1:54",
+      "kicker": "TIN 5 · ĐỜI SỐNG",
+      "title": "TP.HCM XỬ LÝ DÂN SINH",
+      "body": "TP.HCM XỬ LÝ DÂN SINH\nQuy hoạch · Kênh Đôi · ngập · lớp 10 · PCCC gas\nBối cảnh: hạn báo cáo trước ngày 25 hằng tháng",
+      "visualType": "number-boxes",
+      "sourceLabel": "Nguồn: Tuổi Trẻ/VietNamNet • báo cáo dư luận T11/2026 • đã kiểm chứng",
+      "voiceover": "Tin cuối, đời sống. Thành phố Hồ Chí Minh chỉ đạo xử lý một loạt vấn đề dân sinh từ dư luận tháng trước: công khai quy hoạch tổng thể, bồi thường dự án Kênh Đôi, xử lý ngập, rà soát nhà đất công dôi dư, lịch thi lớp mười và kiểm tra an toàn phòng cháy cơ sở chiết nạp gas. Hạn báo cáo trước ngày hai lăm hằng tháng.",
+      "subtitle": "TIN 5 · ĐỜI SỐNG · TP.HCM XỬ LÝ DÂN SINH (THEO BÁO CÁO T11) · ĐÃ KIỂM CHỨNG",
+      "contextMarker": "theo nguồn / bối cảnh",
+      "layout": "Ô số 5 + sticker renderer 🥇. Danh sách ngắn dạng bullet chữ, không ảnh hiện trường, không bản đồ thật, không người thật. 'PCCC gas' đặt trong ngữ cảnh 'kiểm tra an toàn' theo chỉ đạo; không giật tít 'cháy nổ'.",
+      "motion": "Ô số 5 fade-in; sticker bounce; 5 bullet chữ hiện stagger 0,6s; dòng 'Bối cảnh' mờ hơn (#9CA3AF) hiện cuối; badge xanh slide-in; không nhạc/SFX.",
+      "onScreen": [
+        "Theo báo cáo T11: TP.HCM chỉ đạo xử lý dân sinh",
+        "Quy hoạch · Kênh Đôi · ngập · lớp 10 · PCCC gas",
+        "Bối cảnh: hạn báo cáo trước ngày 25 hằng tháng"
+      ],
+      "statusBadges": [
+        {
+          "label": "ĐÃ KIỂM CHỨNG",
+          "status": "confirmed",
+          "color": "#10B981"
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "durationSeconds": 12,
+      "timeRange": "1:54–2:06",
+      "kicker": "MẮT KỂ MEDIA · TỔNG KẾT THEO NGUỒN",
+      "title": "4 ĐÃ KIỂM CHỨNG · 1 CÁO BUỘC",
+      "body": "4 ĐÃ KIỂM CHỨNG · 1 CÁO BUỘC\nNguồn: dangcongsan.vn · TTXVN · chinhphu.vn · Tuổi Trẻ · VietNamNet\nĐăng ký kênh · Bình luận: đào sâu tin nào?",
+      "visualType": "end-card",
+      "endCardDate": "5 TIN NÓNG • VIỆT NAM 07/12/2026",
+      "endCardBadge": { "label": "4 ĐÃ KIỂM CHỨNG · 1 CÁO BUỘC", "color": "#10B981" },
+      "sourceLabel": "Nguồn đầy đủ ở phần mô tả • MẮT KỂ MEDIA • chờ biên tập duyệt",
+      "voiceover": "Bốn tin đã kiểm chứng, một tin là phát ngôn chưa ký kết — đó là năm tin nóng Việt Nam hôm nay. Nguồn đầy đủ ở phần mô tả. Đăng ký kênh hoặc bình luận: bạn muốn Mắt Kể đào sâu tin nào?",
+      "subtitle": "TỔNG KẾT THEO NGUỒN · 4 ĐÃ KIỂM CHỨNG / 1 CÁO BUỘC · MẮT KỂ MEDIA",
+      "contextMarker": "theo nguồn",
+      "layout": "End card nền #0E1013: logo MẮT KỂ file gốc góc trên phải (không chỉnh sửa), watermark REVIEW ONLY góc trái. Huy hiệu xanh '4 tin đã kiểm chứng' (#10B981) và nhãn vàng '1 tin cáo buộc' (#F59E0B) đặt cạnh nhau; dòng nguồn ngắn; CTA 'Đăng ký kênh · Bình luận: đào sâu tin nào?'. Không ảnh, không cờ, không người thật, không nhạc kết.",
+      "motion": "Logo giữ cố định; hai huy hiệu fade-in stagger 0,5s; dòng nguồn chạy chữ 2s; CTA fade-in cuối 1s; watermark REVIEW ONLY giữ đến hết. Lưu ý renderer: nhánh end-card hardcode tiêu đề '02/12/2026' và KHÔNG render statusBadges — các huy hiệu và CTA đã được đưa vào onScreen; cần sửa runtime trước khi render bản 07/12.",
+      "onScreen": [
+        "4 ĐÃ KIỂM CHỨNG · 1 CÁO BUỘC",
+        "Nguồn: dangcongsan.vn · TTXVN · chinhphu.vn · Tuổi Trẻ · VietNamNet",
+        "THEO NGUỒN · Đăng ký kênh · Bình luận: đào sâu tin nào?"
+      ],
+      "statusBadges": [
+        {
+          "label": "4 TIN ĐÃ KIỂM CHỨNG",
+          "status": "confirmed",
+          "color": "#10B981"
+        },
+        {
+          "label": "1 TIN CÁO BUỘC",
+          "status": "attributed_claim",
+          "color": "#F59E0B"
+        }
+      ],
+      "cta": "Đăng ký kênh · Bình luận: đào sâu tin nào?"
+    }
+  ],
+  "aiDisclosure": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "Storyboard chỉ dùng typography, motion graphic tự dựng và sticker có sẵn của template; không mô phỏng người thật, không tạo ảnh/video sự kiện không có thật. AI hỗ trợ outline/storyboard không thay thế kiểm chứng nguồn.",
+    "ai_generated_assets": []
+  },
+  "copyrightGuard": {
+    "assetPolicy": "Không dùng ảnh hiện trường, ảnh/video báo chí, clip mạng xã hội, cờ, người thật, nhạc/SFX có bản quyền. Chỉ dùng motion graphic tự dựng, typography và logo MẮT KỂ file gốc.",
+    "safeAssets": [
+      "5 ô số + sticker cố định của renderer number-boxes",
+      "Biểu cột 2,3/2,4/5 tỷ USD và vạch so sánh 83,5% vs 100% (tự dựng)",
+      "Typography tiêu đề, phụ đề, thanh nguồn, end card",
+      "Logo MẮT KỂ: assets/logo/logo.png (own_created, file gốc)"
+    ],
+    "unknownRightsAssets": [],
+    "licenseNotes": "Ghi nguồn chỉ để minh bạch, không đồng nghĩa có quyền dùng ảnh/bài. Không tải/lưu toàn văn bài báo."
+  },
+  "originalityGuard": {
+    "narrativeAngle": "Bản tin 5 tin Việt Nam 07/12 với dẫn chuyện riêng: mỗi tin một nhãn trạng thái ngay trên màn hình, nhấn mạnh ranh giới giữa 'mục tiêu/đồng ý chủ trương/phát ngôn' và 'thực tế đã kiểm chứng'.",
+    "newValue": "Bảng so sánh 2,3/2,4/5 tỷ USD, vạch 83,5% vs 100%, và phân loại 4 confirmed / 1 attributed_claim giúp người xem biết điều gì đã chắc và điều gì chưa.",
+    "avoidMassProduction": "Storyboard riêng cho bản tin Việt Nam 07/12; không dùng lại cụm sticker/layout của bản quốc tế cùng ngày; voiceover lấy nguyên kịch bản đã duyệt."
+  }
+}

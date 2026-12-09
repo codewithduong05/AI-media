@@ -1,0 +1,128 @@
+{
+  "tone": "explainer",
+  "newsroomLabel": "TIN VIỆT NAM",
+  "kicker": "GIẢI THÍCH DỮ LIỆU · KINH TẾ",
+  "title": "56.000 shop online: doanh số tăng, người bán giảm",
+  "subtitle": "Giảm gian hàng có đơn ≠ phá sản",
+  "source": "Metric · Znews · Hanoionline",
+  "verificationStatus": "confirmed / approved · 2 nguồn · định nghĩa sàn chưa có",
+  "totalDurationSeconds": 84,
+  "sourceScript": "data/scripts/56000-shop-online.md",
+  "safetyReport": "reports/youtube-safety/2026-11-30/56000-shop-online.md",
+  "safetyVerdict": "GREEN",
+  "reviewWatermark": null,
+  "ticker": {
+    "enabled": false,
+    "reason": "Không có snapshot verified cho đề tài này — skill 3b."
+  },
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right"
+  },
+  "editingNotes": {
+    "cutRhythm": "Hook 9s → số thật 18s → nghịch lý 18s → ai bán 17s → mốc 13s → end card 9s. Tổng 84s.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 7%. Đỏ cho doanh số/tên mục; vàng cho nhãn nguồn & 'cần đối chiếu'; xanh chỉ cho tỷ trọng Shop Mall. Không dùng xanh cho số chưa đối chiếu.",
+    "motionRules": "Motion graphic tự dựng; không ảnh/video bản quyền; không watermark."
+  },
+  "aiDisclosure": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "AI chỉ hỗ trợ outline/subtitle/đồ họa tự dựng.",
+    "ai_generated_assets": []
+  },
+  "copyright": {
+    "unclearAssets": [],
+    "note": "Logo file gốc, motion graphic tự dựng, TTS own_created, font hệ thống. Không dùng ảnh HTV/Znews."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 9,
+      "title": "Không phải phá sản",
+      "body": "GIẢI THÍCH DỮ LIỆU · TMĐT VIỆT NAM / 56.000 gian hàng không còn đơn / KHÔNG PHẢI phá sản",
+      "visualType": "data-typography",
+      "sourceLabel": "C-15 · Metric/Znews",
+      "voiceover": "Giải thích dữ liệu: hơn năm mươi sáu nghìn gian hàng online biến mất khỏi danh sách bán được hàng. Nhưng đây không phải năm mươi sáu nghìn shop phá sản. Chúng ta đọc lại số liệu.",
+      "subtitle": "GIẢI THÍCH DỮ LIỆU · TMĐT VIỆT NAM",
+      "layout": "Typography lớn '56.000' nền #0E1013, lưới chấm 7%; nhãn vàng 'không phải phá sản' gạch dưới. Không ảnh sàn có bản quyền.",
+      "motion": "Chữ scale-in 0.4s; nhãn vàng bật 0:06; giữ đến hết.",
+      "safety": "Không nói 'phá sản' — dùng 'giảm 56.209 gian có đơn' theo Metric/Znews; tỷ lệ 51%→37% quy cho Hanoionline, cần đối chiếu; không dùng ảnh/video HTV/Znews; không logo sàn."
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 18,
+      "title": "Số thật",
+      "body": "526.509 → 470.300 gian có đơn (Q2 → Q3) / Giảm 56.209 · gần 11% · theo Metric/Znews / Không còn đơn ≠ đóng cửa",
+      "visualType": "two-shrinking-bars",
+      "sourceLabel": "Metric · Znews 28/10",
+      "voiceover": "Theo báo cáo Metric mà Znews trích ngày hai mươi tám tháng mười, số gian hàng có phát sinh đơn giảm từ năm trăm hai mươi sáu nghìn, quý hai, xuống bốn trăm bảy mươi nghìn, quý ba. Giảm năm mươi sáu nghìn hai trăm chín gian, gần mười một phần trăm. Đây là gian hàng không còn đơn, không phải doanh nghiệp đóng cửa.",
+      "subtitle": "526.509 → 470.300 gian có đơn (Q2 → Q3)",
+      "layout": "Hai cột ngang thu nhỏ dần, mũi tên đỏ #EF4444; nhãn vàng 'theo Metric/Znews'; dòng '≠ đóng cửa' nhấn. Tự dựng.",
+      "motion": "Cột Q2 grow 0:09, Q3 0:14; mũi tên draw 0:18; nhãn nguồn giữ đến hết.",
+      "safety": "Không nói 'phá sản' — dùng 'giảm 56.209 gian có đơn' theo Metric/Znews; tỷ lệ 51%→37% quy cho Hanoionline, cần đối chiếu; không dùng ảnh/video HTV/Znews; không logo sàn."
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 18,
+      "title": "Nghịch lý",
+      "body": "DOANH SỐ VẪN TĂNG / 150.380 tỷ · +45% YoY · 4 sàn / Lớn hơn nhưng ít người bán được hơn",
+      "visualType": "opposing-lines",
+      "sourceLabel": "Metric · Znews",
+      "voiceover": "Điều lạ là cùng lúc doanh số lại tăng. Bốn sàn ghi nhận một trăm năm mươi nghìn tỷ đồng trong quý ba, tăng khoảng bốn mươi lăm phần trăm so với cùng kỳ. Nghĩa là thị trường lớn hơn, nhưng số người bán được hàng lại ít đi.",
+      "subtitle": "DOANH SỐ VẪN TĂNG",
+      "layout": "Hai đường ngược hướng: doanh số lên (đỏ), số gian xuống (xám bạc); tự dựng, không logo sàn.",
+      "motion": "Đường đỏ draw-up 0:27, đường xám draw-down 0:33; nhãn 'ngược hướng' bật 0:40.",
+      "safety": "Không nói 'phá sản' — dùng 'giảm 56.209 gian có đơn' theo Metric/Znews; tỷ lệ 51%→37% quy cho Hanoionline, cần đối chiếu; không dùng ảnh/video HTV/Znews; không logo sàn."
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 17,
+      "title": "Ai đang bán",
+      "body": "320 triệu/gian (từ 272 triệu) / Shop Mall: 3,54% gian · 36,8% doanh số / Gấp >10 lần tỷ trọng",
+      "visualType": "two-ratio-rings",
+      "sourceLabel": "Metric · Znews",
+      "voiceover": "Doanh số bình quân mỗi gian hàng tăng từ hai trăm bảy mươi hai triệu lên ba trăm hai mươi triệu. Nhóm gian hàng chính hãng, Shop Mall, chỉ chiếm ba phẩy năm phần trăm số gian hàng nhưng đóng góp ba mươi sáu phẩy tám phần trăm doanh số — gấp hơn mười lần tỷ trọng.",
+      "subtitle": "320 triệu/gian (từ 272 triệu)",
+      "layout": "Hai vòng tròn tỷ lệ tự dựng: 3,54% (xám) vs 36,8% (xanh #10B981); nhãn 'gấp >10 lần' giữa.",
+      "motion": "Vòng trái draw 0:45, phải 0:50; nhãn giữa scale-in 0:57; nhịp chậm.",
+      "safety": "Không nói 'phá sản' — dùng 'giảm 56.209 gian có đơn' theo Metric/Znews; tỷ lệ 51%→37% quy cho Hanoionline, cần đối chiếu; không dùng ảnh/video HTV/Znews; không logo sàn."
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 13,
+      "title": "Mốc tăng trưởng",
+      "body": "HANOIONLINE 30/11 / Tăng trưởng 51% (tháng 7) → 37% (tháng 9) / Theo bài báo · cần đối chiếu",
+      "visualType": "declining-trend",
+      "sourceLabel": "Hanoionline 30/11",
+      "voiceover": "Bài Hanoionline ngày ba mươi tháng mười một nêu tốc độ tăng trưởng hạ từ năm mươi mốt phần trăm tháng bảy xuống ba mươi bảy phần trăm tháng chín. Đây là nhận định của bài báo, cần đối chiếu thêm với báo cáo gốc trước khi dùng làm kết luận.",
+      "subtitle": "HANOIONLINE 30/11",
+      "layout": "Đường trend giảm dần, nhãn vàng 'theo bài báo · cần đối chiếu'; không dấu check/cross.",
+      "motion": "Đường draw-down 1:02-1:08; nhãn vàng blink nhẹ 1:10.",
+      "safety": "Không nói 'phá sản' — dùng 'giảm 56.209 gian có đơn' theo Metric/Znews; tỷ lệ 51%→37% quy cho Hanoionline, cần đối chiếu; không dùng ảnh/video HTV/Znews; không logo sàn."
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 9,
+      "title": "Theo dõi + CTA",
+      "body": "Theo dõi định nghĩa 'không phát sinh đơn' / Nguồn: Metric · Znews · Hanoionline / Đăng ký · Bình luận",
+      "visualType": "verification-end-card",
+      "sourceLabel": "C-15 tổng hợp",
+      "voiceover": "Điều cần theo dõi: định nghĩa 'gian hàng không phát sinh đơn' của từng sàn, và liệu xu hướng có tiếp diễn trong quý tư. Mắt Kể sẽ cập nhật. Đăng ký kênh hoặc bình luận: bạn có bán online không?",
+      "subtitle": "Theo dõi định nghĩa 'không phát sinh đơn'",
+      "layout": "End card nền #0E1013; nguồn chữ #9CA3AF; nhãn vàng 'chưa có định nghĩa sàn'; logo MẮT KỂ góc phải; CTA trắng. Không watermark.",
+      "motion": "Nguồn fade 1:15; nhãn vàng bật 1:18; CTA slide-up 1:20 giữ đến hết.",
+      "safety": "Không nói 'phá sản' — dùng 'giảm 56.209 gian có đơn' theo Metric/Znews; tỷ lệ 51%→37% quy cho Hanoionline, cần đối chiếu; không dùng ảnh/video HTV/Znews; không logo sàn."
+    }
+  ]
+}

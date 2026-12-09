@@ -1,0 +1,145 @@
+{
+  "tone": "explainer",
+  "newsroomLabel": "GIAO THÔNG • TẾT 2027",
+  "kicker": "DỊCH VỤ • LỘ TRÌNH TẾT 2027",
+  "title": "Hà Nội hướng dẫn lộ trình tránh ùn tắc dịp Tết 2027",
+  "subtitle": "Lộ trình đề xuất theo VietNamNet: bản đồ, khung giờ và điều cần kiểm tra lại",
+  "source": "VietNamNet — 'Hà Nội hướng dẫn lộ trình tránh ùn tắc dịp Tết 2027' (2/12/2026)",
+  "verificationStatus": "attributed_claim · một nguồn chính thống · chưa đối chiếu nguồn độc lập thứ hai",
+  "ticker": {
+    "enabled": false,
+    "reason": "Không có snapshot ticker verified cho ngày 2/12/2026; đề tài giao thông không có dữ liệu ticker hợp lệ (skill mục 3b)."
+  },
+  "reviewLabel": "REVIEW ONLY",
+  "reviewReason": "Báo cáo safety xếp YELLOW: chủ đề dự báo hành chính/Tết, khả năng kiếm tiền chưa chắc. Chỉ render bản preview có watermark; chưa render bản xuất bản.",
+  "safetyStatus": "YELLOW — watermark REVIEW ONLY ở góc trái trong bản preview; không dùng ảnh hiện trường, không ảnh tai nạn giao thông, chỉ motion graphic tự dựng.",
+  "totalDurationSeconds": 72,
+  "sourceScript": "data/scripts/hanoi-tet-2027.md",
+  "safetyReport": "reports/youtube-safety/2026-12-02-editorial-review.md",
+  "safetyVerdict": "YELLOW",
+  "editorialNote": "Kịch bản gốc có một số token lạ do lỗi nhập liệu (ví dụ 'Tết'hiver'); storyboard chỉ hiệu đính lỗi gõ/phát âm, giữ nguyên sự kiện, nguồn và mốc thời gian. Không thêm số liệu hay phát ngôn mới.",
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right, không chỉnh sửa file gốc",
+    "reviewWatermark": {
+      "text": "REVIEW ONLY",
+      "placement": "fixed top-left",
+      "color": "#F59E0B",
+      "note": "Chỉ bản preview; không che logo góc phải; không áp dụng bản xuất bản khi chưa duyệt."
+    }
+  },
+  "editingNotes": {
+    "cutRhythm": "Hook 8s → lộ trình 14s → so sánh khung giờ 14s → 3 bước trước khi đi 14s → điều cần theo dõi 12s → nguồn + CTA 10s = 72s. Nhịp dịch vụ, chậm vừa phải để đọc được tên đường/khung giờ.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 7%; surface thẻ #1A1D24 viền #2A2E37; chữ trắng #F3F4F6, nguồn #9CA3AF; vàng #F59E0B cho 'kiểm tra lại' và 'chưa có thông tin'; đỏ #EF4444 chỉ dùng cho nhãn cảnh báo nhẹ về giờ cao điểm. Xanh #10B981 không dùng vì chưa có xác minh độc lập.",
+    "motionRules": "Motion graphic tự dựng: typography, timeline, ô xếp ngang, sơ đồ 3 bước, thẻ nguồn. Không dùng ảnh AI giả hiện trường, ảnh tai nạn, video báo chí, logo cơ quan nhà nước. Logo MẮT KỂ lấy từ file gốc.",
+    "subtitleLayout": "Nửa trên: nhãn chuyên mục + tiêu đề + đồ họa. Nửa dưới: khung phụ đề #1A1D24 chạy theo voiceover, tối đa 2 dòng; thanh nguồn #9CA3AF ở đáy. Watermark REVIEW ONLY góc trái xuyên suốt bản preview.",
+    "safety": "Giữ nguyên tính 'đề xuất' của lộ trình, không nói đã thành quy định. Không dùng ảnh hiện trường hay ảnh tai nạn. Đưa nguồn và mốc '2/12/2026' ngay trong khung hình và lời dẫn. Phần chưa biết (cập nhật hằng năm, tàu/xe buýt) để dạng câu hỏi, không tự trả lời."
+  },
+  "aiDisclosure": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "AI chỉ hỗ trợ outline/phụ đề/đồ họa tự dựng; không có người thật giả lập, không tái tạo sự kiện không có thật.",
+    "ai_generated_assets": []
+  },
+  "copyright": {
+    "unclearAssets": [],
+    "note": "Không dùng ảnh/footage/nhạc ngoài; toàn bộ đồ họa tự dựng; logo từ file gốc assets/logo/logo.png; font hệ thống. Ghi nguồn VietNamNet không đồng nghĩa có quyền dùng lại nội dung bài."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 8,
+      "timeRange": "0:00–0:08",
+      "title": "Hook: Tết 2027 và lộ trình tránh ùn tắc",
+      "body": "HÀ NỘI · TẾT 2027\nLộ trình mới được đề xuất để tránh ùn tắc\nTheo VietNamNet · 2/12/2026",
+      "visualType": "typography-hook",
+      "sourceLabel": "VietNamNet · 2/12/2026",
+      "voiceover": "Dịp Tết 2027 sắp tới, Hà Nội đề xuất lộ trình mới giúp người dân tránh ùn tắc khi đi lại. Thông tin vừa đăng trên VietNamNet ngày 2 tháng 12 năm 2026.",
+      "subtitle": "HÀ NỘI · TẾT 2027 · LỘ TRÌNH ĐƯỢC ĐỀ XUẤT",
+      "layout": "Typography lớn trên nền #0E1013, lưới chấm 7%; nhãn vàng 'đề xuất' ngay cạnh tiêu đề; nguồn chữ #9CA3AF dưới cùng. Không ảnh đường phố thật, không ảnh Tết có bản quyền.",
+      "motion": "Chữ fade-in 0.4s; dòng 'đề xuất' bật 0:04; nguồn slide-up 0:06. Watermark REVIEW ONLY giữ liên tục góc trái.",
+      "safety": "Hook đúng sự thật, không giật tít; dùng từ 'đề xuất', không nói lộ trình đã có hiệu lực; nguồn và mốc ngày hiển thị ngay khung hình; watermark REVIEW ONLY cho bản preview."
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 14,
+      "timeRange": "0:08–0:22",
+      "title": "Lộ trình đi kèm bản đồ và khung giờ",
+      "body": "LỘ TRÌNH ĐỀ XUẤT\nBản đồ chi tiết · thời gian di chuyển phù hợp\nGiờ cao điểm lễ Tết vs giờ bình thường",
+      "visualType": "route-timeline",
+      "sourceLabel": "VietNamNet · bản đồ/khung giờ theo bài đăng",
+      "voiceover": "Theo bài đăng, lộ trình đi kèm bản đồ chi tiết và khung giờ phù hợp để di chuyển. Đây là nội dung đề xuất được công bố; người dân nên kiểm tra lại thông tin mới nhất trước khi đi.",
+      "subtitle": "LỘ TRÌNH · BẢN ĐỒ CHI TIẾT · KHUNG GIỜ PHÙ HỢP",
+      "layout": "Timeline tự dựng: trục ngang với hai mốc 'giờ cao điểm' và 'giờ bình thường'; ô bản đồ trừu tượng bằng đường nét, không phải bản đồ thực địa có bản quyền; nhãn vàng 'kiểm tra lại' ở cuối trục.",
+      "motion": "Trục draw-path 0:09; hai mốc hiện stagger 0:12 và 0:16; nhãn 'kiểm tra lại' bật 0:19. visualType dùng 'route-timeline' để vào template timeline, KHÔNG dùng 'map' (tránh template bản đồ hardcoded).",
+      "safety": "Không dùng ảnh hiện trường, ảnh tai nạn hay bản đồ thương mại. Không tự vẽ tên đường/tọa độ không có trong nguồn. Nhắc 'đề xuất' và 'kiểm tra lại' trong cả hình lẫn tiếng."
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 14,
+      "timeRange": "0:22–0:36",
+      "title": "Vì sao khung giờ quan trọng",
+      "body": "GIỜ CAO ĐIỂM vs GIỜ BÌNH THƯỜNG\nCao tốc · đường nội thành\nMục tiêu: giảm chậm trễ dịp lễ Tết",
+      "visualType": "two-column-boundary",
+      "sourceLabel": "VietNamNet · mục tiêu lộ trình",
+      "voiceover": "Lộ trình được thiết kế nhằm giảm chậm trễ trên cao tốc và đường nội thành trong những giờ cao điểm lễ Tết. Với nhiều gia đình đi thăm nhà hoặc dự tiệc Tết, biết trước khung giờ di chuyển là điều cần thiết.",
+      "subtitle": "GIỜ CAO ĐIỂM vs GIỜ BÌNH THƯỜNG",
+      "layout": "Hai ô xếp ngang, viền #2A2E37; ô trái nền #1A1D24 nhấn đỏ nhẹ cho 'giờ cao điểm', ô phải xám bạc cho 'giờ bình thường'; dấu '≠' giữa hai ô. Không dùng icon xe cảnh báo giật gân.",
+      "motion": "Ô trái fade-in 0:23, ô phải 0:28; dấu '≠' draw-path 0:32; dòng 'giảm chậm trễ' typewriter 0:34. Nhịp chậm để đọc sắc thái so sánh.",
+      "safety": "Ngữ cảnh báo chí/dịch vụ có trong khung hình và voiceover; không mô tả tai nạn, thương vong; không dùng số liệu lưu lượng tự chế."
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 14,
+      "timeRange": "0:36–0:50",
+      "title": "Ba việc nên làm trước khi khởi hành",
+      "body": "TRƯỚC KHI KHỞI HÀNH\n1 Xem bản đồ lộ trình\n2 Chọn khung giờ phù hợp\n3 Kiểm tra lại lộ trình",
+      "visualType": "flow-diagram",
+      "sourceLabel": "Khuyến nghị từ kịch bản · VietNamNet",
+      "voiceover": "Trước khi khởi hành, nên xem lại bản đồ lộ trình, chọn khung giờ phù hợp và kiểm tra lại lộ trình một lần nữa.",
+      "subtitle": "TRƯỚC KHI KHỞI HÀNH · 1-2-3",
+      "layout": "Sơ đồ ba bước nối bằng mũi tên tự dựng trên nền #0E1013; số thứ tự đỏ #EF4444; nhãn bước 3 tô vàng #F59E0B để nhấn 'kiểm tra lại'.",
+      "motion": "Bước 1/2/3 hiện stagger 0:37, 0:41, 0:45; mũi tên draw-path lần lượt; bước 3 giữ sáng đến hết cảnh.",
+      "safety": "Đây là khuyến nghị biên tập dựa trên lưu ý của kịch bản, không trình bày thành chỉ đạo của cơ quan nhà nước; không thêm giấy tờ, lệnh phạt hay chi tiết kiểm tra không có trong nguồn."
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 12,
+      "timeRange": "0:50–1:02",
+      "title": "Điều cần theo dõi thêm",
+      "body": "ĐIỀU CHƯA BIẾT\nLộ trình có cập nhật hằng năm? · tàu/xe buýt có thay đổi?\nNguồn chưa nêu rõ",
+      "visualType": "open-question-cards",
+      "sourceLabel": "Câu hỏi mở từ kịch bản · chưa được nguồn trả lời",
+      "voiceover": "Bài đăng chưa nói rõ lộ trình có được cập nhật hằng năm hay không, cũng như ảnh hưởng đến phương án tàu và xe buýt. Mắt Kể sẽ theo dõi thêm.",
+      "subtitle": "ĐIỀU CHƯA BIẾT · CHƯA CÓ CÂU TRẢ LỜI",
+      "layout": "Hai thẻ câu hỏi viền #2A2E37, dấu hỏi vàng #F59E0B; nhãn 'chưa có thông tin' giữ liên tục. Không dùng dấu check hay dấu X.",
+      "motion": "Thẻ 1 fade-in 0:51, thẻ 2 0:55; dấu hỏi nhấp nháy nhẹ 1:00; nhãn 'chưa có thông tin' giữ đến cuối cảnh.",
+      "safety": "Đây là phần 'điều chưa biết', không tự suy đoán thành sự thật; không dùng ngôn ngữ khẳng định; vẫn giữ watermark REVIEW ONLY."
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 10,
+      "timeRange": "1:02–1:12",
+      "title": "Nguồn tin và trạng thái xác minh + CTA",
+      "body": "NGUỒN: VIETNAMNET · 2/12/2026\nMột nguồn · chưa đối chiếu độc lập\nĐăng ký kênh · Bình luận cùng Mắt Kể",
+      "visualType": "verification-end-card",
+      "sourceLabel": "VietNamNet · MẮT KỂ MEDIA",
+      "voiceover": "Nguồn tin: VietNamNet, ngày 2 tháng 12 năm 2026. Hiện mới chỉ có một nguồn, chúng ta chưa có đối chiếu độc lập. Bạn đi Tết bằng đường nào? Đăng ký kênh hoặc bình luận để thảo luận cùng Mắt Kể.",
+      "subtitle": "NGUỒN · VIETNAMNET · CHƯA ĐỐI CHIẾU ĐỘC LẬP",
+      "layout": "End card nền #0E1013; thẻ nguồn #1A1D24 viền #2A2E37; nhãn vàng #F59E0B 'một nguồn · chưa đối chiếu'; logo góc phải từ file gốc; watermark REVIEW ONLY góc trái; CTA chữ trắng #F3F4F6.",
+      "motion": "Thẻ nguồn fade-in 1:03; nhãn vàng bật 1:05; CTA slide-up 1:07 giữ đến hết. Watermark giữ liên tục, không che logo.",
+      "safety": "Không dùng nhãn xanh 'đã kiểm chứng' vì chỉ có một nguồn; nguồn và mốc thời gian hiển thị rõ trên màn hình lẫn voiceover; CTA mời bình luận/đăng ký theo quy tắc dự án."
+    }
+  ]
+}

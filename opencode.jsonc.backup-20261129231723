@@ -1,0 +1,91 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ollama/qwen-news",
+  "small_model": "ollama/qwen-news",
+  "compaction": {
+    "auto": true,
+    "keep": {
+      "tokens": 6000
+    },
+    "buffer": "20%"
+  },
+  "mcp": {
+    "servers": {
+      "rss-vietnam": {
+        "type": "local",
+        "command": [
+          "uv",
+          "run",
+          "--project",
+          "./mcp/rss",
+          "python",
+          "./mcp/rss/server.py"
+        ],
+        "cwd": ".",
+        "protocol": "legacy",
+        "timeout": 60000
+      },
+      "fetch": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "mcp-server-fetch"
+        ],
+        "cwd": ".",
+        "timeout": 30000
+      },
+      "playwright": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@playwright/mcp@latest",
+          "--headless"
+        ],
+        "cwd": ".",
+        "disabled": true,
+        "timeout": 30000
+      },
+      "context7": {
+        "type": "remote",
+        "url": "https://mcp.context7.com/mcp"
+      },
+      "openverse": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@mcp/openverse"
+        ],
+        "enabled": true
+      },
+      "firecrawl": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "firecrawl-mcp@3"
+        ],
+        "enabled": true,
+        "environment": {
+          "FIRECRAWL_API_KEY": "fc-6f22404a0044417fb0119bcb0d88893e"
+        }
+      },
+      "news-images": {
+        "type": "local",
+        "command": [
+          "node",
+          "/Users/duongdev/Desktop/yt/vietnam-news-starter/tools/news-images-mcp/server.mjs"
+        ]
+      },
+      "exa": {
+        "type": "remote",
+        "url": "https://mcp.exa.ai/mcp"
+      },
+      "tinyfish": {
+        "type": "remote",
+        "url": "https://agent.tinyfish.ai/mcp"
+      }
+    }
+  }
+}

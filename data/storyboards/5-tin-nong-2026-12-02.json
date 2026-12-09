@@ -1,0 +1,173 @@
+{
+  "tone": "breaking",
+  "newsroomLabel": "5 TIN NÓNG • 02/12/2026",
+  "kicker": "BẢN TIN TỔNG HỢP • 02/12/2026",
+  "title": "5 Tin Nóng 02/12/2026",
+  "subtitle": "Tổng hợp 5 tin quan trọng nhất hôm nay: giao thông Tết, thời tiết, công nghệ, tài chính, chính trị",
+  "source": "Tổng hợp từ VietNamNet, VietnamNet, Znews.vn, BigGo, US News (02/12/2026)",
+  "verificationStatus": "5 tin độc lập · 3 tin Việt Nam · 2 tin Quốc tế · chưa đối chiếu toàn bộ nguồn",
+  "ticker": {
+    "enabled": false,
+    "reason": "Không có snapshot ticker verified cho ngày 02/12/2026 (data/ticker mới có 2026-11-30 và _demo). Dữ liệu thời tiết/giá vàng/giá xăng chưa được xác minh độc lập, giữ ticker tắt theo skill mục 3b."
+  },
+  "reviewLabel": "REVIEW ONLY",
+  "reviewReason": "Báo cáo safety xếp YELLOW: tin C01 (Hà Nội Tết 2027) có chủ đề dự báo hành chính chưa xác minh độc lập; tin C05 (Thai Lan) là tin chính trị Quốc tế cần context rõ. Chỉ render bản preview có watermark; chưa render bản xuất bản khi chưa duyệt biên tập.",
+  "safetyStatus": "YELLOW — watermark REVIEW ONLY ở góc trái trong bản preview; toàn bộ motion graphic tự dựng, không ảnh hiện trường, không logo/thương hiệu ngoài.",
+  "totalDurationSeconds": 90,
+  "sourceScript": "data/scripts/hanoi-tet-2027.md + data/scripts/thoi-tiet-2-12-2026.md + data/scans/2026-12-02/rss/candidates.json (C03-C05)",
+  "safetyReport": "reports/youtube-safety/2026-12-02/5-tin-nong-2026-12-02.md",
+  "safetyVerdict": "YELLOW",
+  "editorialNote": "Gom 5 tin từ scan RSS 02/12/2026: C01 (giao thông Tết), C02 (thời tiết), C03 (TECHFEST), C04 (tài chính), C05 (chính trị Thai Lan). C01-C02 đã có kịch bản + storyboard; C03-C05 chỉ có headline + nguồn từ scan. Video tổng hợp dùng motion graphic, không footage. C05 đưa context 'vụ án hình sự Quốc tế, không liên quan Việt Nam'.",
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right, không chỉnh sửa file gốc",
+    "reviewWatermark": {
+      "text": "REVIEW ONLY",
+      "placement": "fixed top-left",
+      "color": "#F59E0B",
+      "note": "Chỉ bản preview; không che logo góc phải; không áp dụng bản xuất bản khi chưa duyệt."
+    }
+  },
+  "editingNotes": {
+    "cutRhythm": "Hook 5s → 5 tin theo thứ tự (15s/tin, tổng 75s) → end card CTA 10s = 90s. Nhịp bản tin nhanh, mỗi tin 1 ý chính, chuyển cảnh bằng label chuyên mục + số thứ tự.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 7%; surface #1A1D24 viền #2A2E37; chữ trắng #F3F4F6, nguồn #9CA3AF; đỏ #EF4444 dùng cho số thứ tự 1-5 và nhãn TIN NÓNG; vàng #F59E0B cho từ khóa cần nhấn và watermark; xanh #10B981 không dùng.",
+    "motionRules": "Motion graphic tự dựng: typography lớn + sơ đồ mini mỗi tin; không dùng video/ảnh có bản quyền; logo MẮT KỂ từ file gốc; watermark REVIEW ONLY góc trái xuyên suốt.",
+    "subtitleLayout": "Nửa trên: label TIN NÓNG + số thứ tự + headline ngắn. Nửa dưới: khung phụ đề #1A1D24 chạy 2 dòng; thanh nguồn #9CA3AF ở đáy. Watermark REVIEW ONLY góc trái, không che logo góc phải.",
+    "safety": "Mỗi tin giữ đúng nguồn + mốc 02/12; tin chính trị Quốc tế (C05) thêm context 'vụ án hình sự, không liên quan Việt Nam'; tin dự báo (C01, C02) dùng 'đề xuất/dự báo' không khẳng định chắc; không mô tả chi tiết bạo lực/tội phạm."
+  },
+  "aiDisclosure": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "AI chỉ hỗ trợ outline/scan/subtitle; không có người thật giả lập, không cảnh sự kiện giả làm có thật; toàn bộ motion graphic tự dựng.",
+    "ai_generated_assets": []
+  },
+  "copyrightGuard": {
+    "footage": [],
+    "music": [],
+    "sfx": [],
+    "images": [],
+    "logos": [
+      {
+        "name": "MẮT KỂ MEDIA",
+        "license": "Tự có (file gốc)",
+        "url": "assets/logo/logo.png",
+        "duration": "full video"
+      }
+    ],
+    "fonts": [],
+    "voiceover": []
+  },
+  "originalityGuard": {
+    "storyline": "Bản tin tổng hợp 5 tin độc lập, mỗi tin 1 góc: (1) hướng dẫn giao thông, (2) dự báo thời tiết, (3) hội công nghệ, (4) điểm mấu tài chính, (5) tin chính trị Quốc tế. Không đọc lại bài báo, có hook + CTA riêng, storyboard riêng.",
+    "values": ["Tổng hợp nhanh 5 tin", "Đồ họa minh họa mỗi tin", "Nguồn minh bạch", "CTA thảo luận"]
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 5,
+      "timeRange": "0:00–0:05",
+      "kicker": "TIN NÓNG 1 · GIAO THÔNG • TẾT 2027",
+      "title": "1. Hà Nội hướng dẫn lộ trình tránh ùn tắc dịp Tết 2027",
+      "body": "HÀ NỘI · TẾT 2027\nLộ trình mới được đề xuất\nTheo VietNamNet · 02/12/2026",
+      "visualType": "typography-hook",
+      "sourceLabel": "VietNamNet · 02/12/2026",
+      "voiceover": "Tin đầu tiên: Hà Nội đề xuất lộ trình mới giúp người dân tránh ùn tắc dịp Tết 2027, theo VietNamNet.",
+      "subtitle": "TIN 1 · HÀ NỘI LỘ TRÌNH TẾT 2027 · THEO VIETNAMNET",
+      "layout": "Số 1 tô đỏ #EF4444 góc trên; headline lớn #F3F4F6; label TIN NÓNG vàng #F59E0B; nguồn chữ #9CA3AF dưới cùng; watermark REVIEW ONLY góc trái.",
+      "motion": "Số 1 fade-in 0.3s; headline typewriter 0:01–0:03; nguồn slide-up 0:04. Watermark REVIEW ONLY giữ liên tục.",
+      "onScreen": "Số thứ tự + headline + label + nguồn + watermark",
+      "statusBadge": "chưa đối chiếu nguồn thứ hai"
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 15,
+      "timeRange": "0:05–0:20",
+      "kicker": "TIN NÓNG 2 · THỜI TIẾT • 02/12",
+      "title": "2. Dự báo thời tiết 02/12: Hà Nội mưa nhỏ, TP.HCM nắng khoảng 35°C",
+      "body": "HÀ NỘI · MƯA NHỎ\nTP.HCM · NẮNG KHOẢNG 35°C\nDự báo có thể đổi · theo VietnamNet",
+      "visualType": "two-column-compare",
+      "sourceLabel": "VietnamNet · dự báo 02/12",
+      "voiceover": "Tin thứ hai: thời tiết hôm nay, Hà Nội có mưa rào nhỏ, TP.Hồ Chí Minh nắng nóng khoảng 35 độ C. Đây là dự báo, có thể thay đổi theo thời gian thực.",
+      "subtitle": "TIN 2 · HÀ NỘI MƯA NHỎ · TP.HCM NẮNG 35°C · DỰ BÁO CÓ THỂ ĐỔI",
+      "layout": "Số 2 tô đỏ; hai ô so sánh xếp ngang, ô trái màu #9CA3AF (mưa), ô phải màu #F59E0B (nắng); label 'dự báo' đặt trên cả hai; nguồn #9CA3AF; watermark REVIEW ONLY góc trái.",
+      "motion": "Số 2 + headline fade-in 0:05; hai ô so sánh hiện stagger 0:08 và 0:12; nguồn slide-up 0:18.",
+      "onScreen": "Số thứ tự + hai ô so sánh + label dự báo + nguồn + watermark",
+      "statusBadge": "một nguồn · dự báo"
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 15,
+      "timeRange": "0:20–0:35",
+      "kicker": "TIN NÓNG 3 · CÔNG NGHỆ • TECHFEST",
+      "title": "3. Hai ngày hội công nghệ lớn diễn ra ở Hà Nội và Hưng Yên tháng 12",
+      "body": "TECHFEST VIỆT NAM 2026\nHơn 400 gian hàng quanh hồ Hoàn Kiếm\nHà Nội + Hưng Yên · theo Znews.vn",
+      "visualType": "typography-hook",
+      "sourceLabel": "Znews.vn · 02/12",
+      "voiceover": "Tin thứ ba: tháng 12, Hà Nội và Hưng Yên đồng loạt tổ chức các ngày hội công nghệ lớn, trong đó TECHFEST Việt Nam 2026 với hơn 400 gian hàng quanh hồ Hoàn Kiếm, theo Znews.vn.",
+      "subtitle": "TIN 3 · TECHFEST 400 GIAN HÀNG · HÀ NỘI + HƯNG YÊN",
+      "layout": "Số 3 tô đỏ; headline lớn; icon 400+ tô vàng #F59E0B; label công nghệ; nguồn #9CA3AF; watermark REVIEW ONLY góc trái.",
+      "motion": "Số 3 + headline fade-in 0:20; icon 400+ đếm số 0:24–0:28; nguồn slide-up 0:33.",
+      "onScreen": "Số thứ tự + headline + icon số + nguồn + watermark",
+      "statusBadge": "một nguồn sự kiện"
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 15,
+      "timeRange": "0:35–0:50",
+      "kicker": "TIN NÓNG 4 · TÀI CHÍNH • CUỐI NĂM",
+      "title": "4. Tài chính cuối năm 2026: lãi suất, tỷ giá, điểm mấu cho nhà đầu tư",
+      "body": "LÃI SUẤT · TỶ GIÁ\nĐiểm mấu năm 2026\nTổng hợp BigGo · TradingView · Vietnam.vn",
+      "visualType": "statistics",
+      "sourceLabel": "Tổng hợp · BigGo/TradingView/Vietnam.vn",
+      "voiceover": "Tin thứ tư: điểm mấu tài chính cuối năm 2026, gồm lãi suất, tỷ giá và các yếu tố cần lưu ý cho nhà đầu tư, tổng hợp từ BigGo, TradingView và Vietnam.vn.",
+      "subtitle": "TIN 4 · TÀI CHÍNH CUỐI NĂM · LÃI SUẤT + TỶ GIÁ",
+      "layout": "Số 4 tô đỏ; hai ô thống kê xếp dọc (lãi suất, tỷ giá), nhãn 'điểm mấu' vàng; nguồn tổng hợp #9CA3AF; watermark REVIEW ONLY góc trái.",
+      "motion": "Số 4 + headline fade-in 0:35; hai ô thống kê hiện stagger 0:38 và 0:42; nguồn slide-up 0:48.",
+      "onScreen": "Số thứ tự + hai ô thống kê + nguồn tổng hợp + watermark",
+      "statusBadge": "tổng hợp nhiều nguồn · chưa đối chiếu"
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 15,
+      "timeRange": "0:50–1:05",
+      "kicker": "TIN NÓNG 5 · CHÍNH TRỊ QUỐC TẾ • THÁI LAN",
+      "title": "5. Tòa án Thái Lan giữ nguyên phán quyết trong vụ Thaksin Shinawatra",
+      "body": "VỤ ÁN HÌNH SỰ QUỐC TẾ\nKhông liên quan Việt Nam\nTheo US News · 01/12",
+      "visualType": "open-question-cards",
+      "sourceLabel": "US News · 01/12/2026",
+      "voiceover": "Tin cuối, chính trị Quốc tế: tòa án Thái Lan giữ nguyên phán quyết trong vụ của cựu Thủ tướng Thaksin Shinawatra, theo US News. Đây là vụ án hình sự tại Thái Lan, không liên quan trực tiếp Việt Nam.",
+      "subtitle": "TIN 5 · TÒA ÁN THÁI LAN · VỤ THAXIN · KHÔNG LIÊN QUAN VN",
+      "layout": "Số 5 tô đỏ; thẻ 'vụ án hình sự Quốc tế' + nhãn 'không liên quan Việt Nam' vàng; nguồn US News #9CA3AF; watermark REVIEW ONLY góc trái.",
+      "motion": "Số 5 + headline fade-in 0:50; hai thẻ hiện stagger 0:54 và 0:58; nguồn slide-up 1:02.",
+      "onScreen": "Số thứ tự + hai thẻ context + nguồn + watermark",
+      "statusBadge": "một nguồn Quốc tế · context rõ"
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 10,
+      "timeRange": "1:05–1:15",
+      "kicker": "CỔNG THÔNG TIN • MẮT KỂ",
+      "title": "Nguồn tin + CTA",
+      "body": "5 NGUỒN: VIETNAMNET · VIETNAM.NET · ZNEWS.VN · BIGGO/GOOGLE NEWS · US NEWS\nĐăng ký kênh · Bình luận cùng Mắt Kể",
+      "visualType": "verification-end-card",
+      "sourceLabel": "Tổng hợp · MẮT KỂ MEDIA · 02/12/2026",
+      "voiceover": "Đó là 5 tin nóng hôm nay. Nguồn từ 5 tổ chức báo chí. Bạn quan tâm tin nào nhất? Đăng ký kênh hoặc bình luận để thảo luận cùng Mắt Kể.",
+      "subtitle": "NGUỒN · 5 BÁO CHÍ · ĐĂNG KÝ KÊNH HOẶC BÌNH LUẬN",
+      "layout": "End card nền #0E1013; thẻ nguồn #1A1D24 viền #2A2E37; label '5 nguồn' vàng #F59E0B; logo MẮT KỂ góc phải từ file gốc; watermark REVIEW ONLY góc trái; CTA chữ trắng #F3F4F6.",
+      "motion": "Thẻ nguồn fade-in 1:05; label vàng bật 1:08; CTA slide-up 1:10 giữ đến hết. Watermark giữ liên tục, không che logo.",
+      "onScreen": "Thẻ nguồn + label + logo + watermark + CTA",
+      "statusBadge": "5 nguồn · chưa đối chiếu toàn bộ"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "tone": "explainer",
+  "newsroomLabel": "TIN VIỆT NAM",
+  "kicker": "GIẢI THÍCH DỮ LIỆU • Y TẾ SỐ",
+  "title": "Sổ sức khỏe trên VNeID: tra cứu và đăng ký khám",
+  "subtitle": "Hiểu đúng ba trạng thái và ranh giới dữ liệu tự khai",
+  "source": "Bộ Y tế (qua VnExpress · VietnamPlus · SGGP)",
+  "verificationStatus": "confirmed / approved · 3 nguồn báo trùng khớp · toàn văn QĐ chưa mở",
+  "totalDurationSeconds": 84,
+  "sourceScript": "data/scripts/vneid-suc-khoe-dien-tu.md",
+  "safetyReport": "reports/youtube-safety/2026-11-30/vneid-suc-khoe-dien-tu.md",
+  "safetyVerdict": "GREEN",
+  "reviewWatermark": null,
+  "ticker": {
+    "enabled": false,
+    "reason": "Không có snapshot verified cho đề tài này; skill mục 3b — không đưa vàng/thời tiết/xăng vào subtitle."
+  },
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right, không chỉnh sửa file gốc"
+  },
+  "editingNotes": {
+    "cutRhythm": "Mỗi cảnh một ý: hook 9s → 7 thẻ tra cứu 17s → 4 bước đăng ký 19s → 3 trạng thái 18s (nhịp chậm) → 2 cột dữ liệu 12s → end card 9s. Tổng 84s; phụ đề chạy cố định nửa dưới, thanh nguồn đáy.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 7%. Đỏ #EF4444 cho tiêu đề mục/mũi tên; vàng #F59E0B cho nhãn 'theo báo dẫn' và dữ liệu tự khai; xanh #10B981 chỉ cho dữ liệu đã xác thực. Không dùng xanh cho dữ liệu tự khai.",
+    "motionRules": "Motion graphic/typography tự dựng; stagger khớp lời đọc; không ảnh thật, không video báo chí, không nhạc bản quyền."
+  },
+  "aiDisclosure": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "AI chỉ hỗ trợ outline/subtitle/đồ họa tự dựng; không người thật giả lập, không cảnh sự kiện giả.",
+    "ai_generated_assets": []
+  },
+  "copyright": {
+    "unclearAssets": [],
+    "note": "Logo file gốc; motion graphic tự dựng; TTS own_created; font hệ thống. Không dùng ảnh bệnh viện/báo chí có bản quyền."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 9,
+      "title": "Sổ sức khỏe trong VNeID",
+      "body": "GIẢI THÍCH DỮ LIỆU · VNeID / Sổ sức khỏe điện tử · theo báo dẫn Quyết định 3675/QĐ-BYT / Chưa mở toàn văn văn bản",
+      "visualType": "data-typography",
+      "sourceLabel": "Theo Tuổi Trẻ/VietnamPlus dẫn Bộ Y tế · 30/11",
+      "voiceover": "Giải thích dữ liệu: từ nay, sổ sức khỏe nằm ngay trong VNeID. Theo báo dẫn Quyết định ba sáu bảy năm của Bộ Y tế, bạn tra được đơn thuốc và lịch sử khám mà không cần giấy.",
+      "subtitle": "GIẢI THÍCH DỮ LIỆU · VNeID",
+      "layout": "Typography lớn 'VNeID' nền #0E1013, lưới chấm 7%; icon sổ giấy chuyển thành thẻ số tự dựng. Nhãn vàng 'theo báo dẫn'. Không ảnh thật.",
+      "motion": "Chữ 'VNeID' fade-in 0.4s; thẻ số slide-up 0.6s; nhãn nguồn fade-in 0.5s.",
+      "safety": "Giữ nguyên cụm 'theo báo dẫn Bộ Y tế' và 'chưa mở toàn văn'; ba trạng thái không gộp; dữ liệu tự khai chỉ tham khảo; 3670 có hiệu lực từ 1/12/2026, không nói đã hiệu lực 30/11. Đồ họa tự dựng, không ảnh bệnh viện/báo chí."
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 17,
+      "title": "Tra cứu · Điều 7",
+      "body": "TRA CỨU · ĐIỀU 7 / Lịch sử khám · Kết quả · Tiêm chủng · Đơn thuốc · Giấy tờ điện tử / Dữ liệu đã tích hợp, đủ điều kiện hiển thị",
+      "visualType": "seven-data-cards",
+      "sourceLabel": "VnExpress 09:46 · VietnamPlus 10:34 · Điều 7",
+      "voiceover": "Trên Sổ sức khỏe điện tử, dữ liệu đã tích hợp được hiển thị gồm thông tin cơ bản, lịch sử khám chữa bệnh, kết quả khám và sàng lọc, lịch sử tiêm chủng, đơn thuốc, lịch sử mua thuốc và giấy tờ y tế điện tử. Đây là dữ liệu đã được cơ sở y tế cập nhật.",
+      "subtitle": "TRA CỨU · ĐIỀU 7",
+      "layout": "Bảy thẻ nhỏ xếp lưới 2 hàng, viền #2A2E37, chữ #F3F4F6; mỗi thẻ hiện stagger theo lời. Không icon có bản quyền.",
+      "motion": "Thẻ 1-7 stagger cách nhau 1.1s theo thứ tự lời đọc; dòng 'đã tích hợp' fade-in cuối cảnh.",
+      "safety": "Giữ nguyên cụm 'theo báo dẫn Bộ Y tế' và 'chưa mở toàn văn'; ba trạng thái không gộp; dữ liệu tự khai chỉ tham khảo; 3670 có hiệu lực từ 1/12/2026, không nói đã hiệu lực 30/11. Đồ họa tự dựng, không ảnh bệnh viện/báo chí."
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 19,
+      "title": "Đăng ký · Điều 8",
+      "body": "ĐĂNG KÝ · ĐIỀU 8 / Tự khai nhu cầu → định danh → địa bàn → liên hệ / Ghi nhận thời điểm & trạng thái · có thể chỉnh/hủy",
+      "visualType": "four-step-flow",
+      "sourceLabel": "VietnamPlus 10:34 · Điều 8",
+      "voiceover": "Điểm mới nằm ở khâu đăng ký. Bạn tự khai nhu cầu khám định kỳ hoặc sàng lọc, kiểm tra định danh đã xác thực, chọn địa bàn tiếp nhận rồi điền thông tin liên hệ. Hệ thống ghi nhận thời điểm và trạng thái xử lý để bạn tra cứu; bạn cũng được điều chỉnh hoặc hủy khi tiện ích hỗ trợ.",
+      "subtitle": "ĐĂNG KÝ · ĐIỀU 8",
+      "layout": "Quy trình bốn bước ngang bằng mũi tên đỏ #EF4444, mỗi bước bật theo lời; dòng trạng thái chạy nhẹ dưới cùng. Motion graphic tự dựng.",
+      "motion": "Bước 1 slide-in 0:09, bước 2 +1.5s, bước 3 +3s, bước 4 +4.5s; mũi tên draw-path nối dần; dòng trạng thái bật cuối.",
+      "safety": "Giữ nguyên cụm 'theo báo dẫn Bộ Y tế' và 'chưa mở toàn văn'; ba trạng thái không gộp; dữ liệu tự khai chỉ tham khảo; 3670 có hiệu lực từ 1/12/2026, không nói đã hiệu lực 30/11. Đồ họa tự dựng, không ảnh bệnh viện/báo chí."
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 18,
+      "title": "Ba trạng thái",
+      "body": "BA TRẠNG THÁI KHÁC NHAU / Ghi nhận nhu cầu ≠ bố trí lịch ≠ hoàn thành khám / Đặt lịch không bắt buộc · vẫn khám/cấp cứu bình thường",
+      "visualType": "three-state-bars",
+      "sourceLabel": "VietnamPlus 10:34 · Điều 9/10",
+      "voiceover": "Cần nhớ ba mốc khác nhau: đã ghi nhận nhu cầu đăng ký, đã bố trí lịch khám, và đã hoàn thành khám. Đặt lịch qua VNeID không phải điều kiện bắt buộc để được khám hay cấp cứu. Nếu chưa dùng VNeID, cơ sở y tế vẫn tiếp nhận bằng phương thức hợp pháp khác.",
+      "subtitle": "BA TRẠNG THÁI KHÁC NHAU",
+      "layout": "Ba thanh ngang vàng→đỏ→xanh, ký hiệu '≠' nhấn giữa; nhãn 'không bắt buộc' gạch chéo nhẹ. Không dùng ảnh phòng khám.",
+      "motion": "Thanh 1/2/3 grow-width lần lượt 0:45/0:50/0:55; ký hiệu '≠' bật giữa; nhãn 'không bắt buộc' fade-in cuối. Nhịp chậm để đọc.",
+      "safety": "Giữ nguyên cụm 'theo báo dẫn Bộ Y tế' và 'chưa mở toàn văn'; ba trạng thái không gộp; dữ liệu tự khai chỉ tham khảo; 3670 có hiệu lực từ 1/12/2026, không nói đã hiệu lực 30/11. Đồ họa tự dựng, không ảnh bệnh viện/báo chí."
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 12,
+      "title": "Dữ liệu tự khai",
+      "body": "DỮ LIỆU TỰ KHAI · ĐIỀU 10 / Chỉ tham khảo, đối chiếu, xác minh / Không thay hồ sơ chuyên môn đã xác thực",
+      "visualType": "two-column-boundary",
+      "sourceLabel": "VnExpress 09:46 · ranh giới dữ liệu",
+      "voiceover": "Riêng mũi tiêm chưa hiện, bạn có thể tự bổ sung. Nhưng dữ liệu tự khai chỉ để tham khảo và đối chiếu; nó không thay thế hồ sơ chuyên môn mà cơ quan có thẩm quyền đã xác nhận. Đây là ranh giới quan trọng.",
+      "subtitle": "DỮ LIỆU TỰ KHAI · ĐIỀU 10",
+      "layout": "Hai cột tách biệt: 'tự khai' (vàng, nét đứt) vs 'đã xác thực' (xanh #10B981, nét liền); vạch ngăn giữa. Huy hiệu xanh chỉ cho dữ liệu xác thực.",
+      "motion": "Cột trái fade-in 1:03, cột phải 1:06, vạch ngăn draw-path 1:08; nhãn 'không thay thế' nhấp nháy nhẹ 1:10.",
+      "safety": "Giữ nguyên cụm 'theo báo dẫn Bộ Y tế' và 'chưa mở toàn văn'; ba trạng thái không gộp; dữ liệu tự khai chỉ tham khảo; 3670 có hiệu lực từ 1/12/2026, không nói đã hiệu lực 30/11. Đồ họa tự dựng, không ảnh bệnh viện/báo chí."
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 9,
+      "title": "Mốc 1/12 + CTA",
+      "body": "1/12/2026 · QUYẾT ĐỊNH 3670/QĐ-BYT / Liên thông kết quả khám đầu năm học lên VNeID / Đăng ký · Bình luận",
+      "visualType": "verification-end-card",
+      "sourceLabel": "SGGP 09:39 · 3670/QĐ-BYT",
+      "voiceover": "Từ ngày mốt tháng mười hai, kết quả kiểm tra sức khỏe đầu năm học của học sinh cũng liên thông lên VNeID. Mắt Kể sẽ cập nhật. Đăng ký kênh hoặc bình luận: bạn đã dùng Sổ sức khỏe điện tử chưa?",
+      "subtitle": "1/12/2026 · QUYẾT ĐỊNH 3670/QĐ-BYT",
+      "layout": "End card nền #0E1013; timeline ngắn 30/11 → 1/12/2026 với nhãn 'có hiệu lực từ 1/12'; nguồn chữ #9CA3AF; logo MẮT KỂ góc phải từ file gốc; CTA trắng. Không dùng watermark.",
+      "motion": "Timeline quét 1:15-1:18; nhãn 'có hiệu lực từ 1/12' bật 1:17; nguồn fade-in 1:19; CTA slide-up 1:21 giữ đến hết.",
+      "safety": "Giữ nguyên cụm 'theo báo dẫn Bộ Y tế' và 'chưa mở toàn văn'; ba trạng thái không gộp; dữ liệu tự khai chỉ tham khảo; 3670 có hiệu lực từ 1/12/2026, không nói đã hiệu lực 30/11. Đồ họa tự dựng, không ảnh bệnh viện/báo chí."
+    }
+  ]
+}

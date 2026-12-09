@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-08",
+  "mode": "youtube",
+  "generated_at": "2026-12-08T13:08:54.905800Z",
+  "sources": [
+    {
+      "event_id": "SN20261208-YO-afd-saxony-anhalt",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=Q6uhZSfDDkc",
+        "https://www.youtube.com/watch?v=IDD0uQvwtOM",
+        "https://www.youtube.com/watch?v=6QIEzx0SnT0",
+        "https://www.youtube.com/watch?v=uk5xJ97O_5I"
+      ],
+      "original_source": "DW News (live 12:20Z + 09:38Z) và FRANCE 24 (11:04Z, 10:08Z, 09:56Z) — cùng kết quả bầu cử bang Saxony-Anhalt",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+            "published_at": "2026-12-08T12:47:17Z"
+          },
+          {
+            "publisher": "The Guardian (live)",
+            "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+            "published_at": "2026-12-08T13:03:23Z"
+          },
+          {
+            "publisher": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+            "published_at": "2026-12-08T12:41:13Z"
+          },
+          {
+            "publisher": "Reuters (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+            "published_at": "2026-12-08T12:20:47Z",
+            "note": "link trung gian; wire-derived, không tính là nguồn độc lập"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-hormuz-iran-conditions",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=U8Ce3UIX1zw"
+      ],
+      "original_source": "Al Jazeera English (video 12:16Z 08/12) — phát ngôn của Bộ trưởng Ngoại giao Iran Araghchi",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/defence/irans-araghchi-puts-peace-deal-on-the-table-but-warns-it-remains-ready-for-war/articleshow/136546080.cms",
+            "published_at": "2026-12-08T02:50:00Z",
+            "note": "dẫn phát ngôn Araghchi; chưa có văn bản chính thức"
+          },
+          {
+            "publisher": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/world-news/iran-offers-to-reopen-strait-of-hormuz-in-2-days-if-us-meets-7-demands-101796621226730.html",
+            "published_at": "2026-12-07T06:04:32Z",
+            "note": "ghi 7 điều kiện, mốc 2 ngày"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-nasa-roman-images",
+      "source_urls": [
+        "https://www.youtube.com/shorts/2qY6nqEofrw",
+        "https://www.youtube.com/watch?v=MjAfSJoZKww",
+        "https://www.youtube.com/shorts/DVZ9Lo56oGo",
+        "https://www.youtube.com/watch?v=R6vE_NYMQII"
+      ],
+      "original_source": "Al Jazeera (short 12:45Z), Reuters (short 10:10Z) và FRANCE 24 (11:47Z, 10:25Z) — cùng đợt công bố ảnh của NASA",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "NASA — News Release",
+            "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+            "published_at": "2026-12-07T20:37:09Z"
+          },
+          {
+            "publisher": "NASA Science — Roman's First Images",
+            "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+            "published_at": "2026-12-07T20:30:03Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-china-humanoid-soldier",
+      "source_urls": [
+        "https://www.youtube.com/shorts/jNc4R3x_3cA"
+      ],
+      "original_source": "Reuters (short 12:18Z 08/12); nguồn gốc: cảnh quay CCTV ngày 02–03/12 và Kyodo 04:16Z 08/12",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Kyodo News",
+            "url": "https://english.kyodonews.net/articles/-/93828",
+            "published_at": "2026-12-08T04:16:00Z"
+          },
+          {
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot",
+            "published_at": "2026-12-03T12:28:50Z"
+          },
+          {
+            "publisher": "CCTV Plus",
+            "url": "https://www.cctvplus.com/news/20261203/8511155.shtml",
+            "published_at": "2026-12-03T00:00:00Z",
+            "note": "nguồn truyền thông nhà nước Trung Quốc"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-tesla-spacex-collapse",
+      "source_urls": [
+        "https://www.youtube.com/shorts/2vKTU8ZTAII",
+        "https://www.youtube.com/watch?v=9FfbP0_wx3E",
+        "https://www.youtube.com/watch?v=BJqRxhI-R3w"
+      ],
+      "original_source": "Reuters (short 12:39Z, video 11:55Z và 10:59Z 08/12); nguồn gốc: hồ sơ SEC ngày 07/12 như đã ghi lượt trước",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "U.S. SEC — SpaceX Form 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+            "published_at": "2026-12-07T12:33:04Z"
+          },
+          {
+            "publisher": "AP",
+            "url": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428",
+            "published_at": "2026-12-07T12:18:38Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-syria-rebuild",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=GJPcw-kRKFA",
+        "https://www.youtube.com/watch?v=FcQteXSAibY",
+        "https://www.youtube.com/watch?v=UYQV9nErW9w",
+        "https://www.youtube.com/watch?v=AqLlN31eOwM"
+      ],
+      "original_source": "BBC News (video 10:14Z), Al Jazeera (video 07:00Z) và FRANCE 24 (10:30Z, 09:54Z) — cùng chủ đề Syria hai năm sau",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "Al Jazeera English",
+            "url": "https://www.youtube.com/watch?v=FcQteXSAibY",
+            "published_at": "2026-12-08T07:00:37Z"
+          },
+          {
+            "publisher": "FRANCE 24",
+            "url": "https://www.youtube.com/watch?v=AqLlN31eOwM",
+            "published_at": "2026-12-08T09:54:47Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-uk-under16-ban",
+      "source_urls": [
+        "https://www.youtube.com/shorts/TNbWJy9WAsw",
+        "https://www.youtube.com/shorts/6ma5OBrZCmg"
+      ],
+      "original_source": "BBC News (short 10:14Z 08/12) — phát ngôn của Bộ trưởng Văn hóa Lisa Nandy; cùng sự kiện với ứng viên lượt 07:11",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "BBC (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OeVdRUEMzT1BPamhtMXZCdDFIczV3VENxZHlGN3lfNU55a3JSRl85OG1iR0JpSmcxTEdkQ0VlS3UweC1xR3pRWGV0OFp4bWRvdkxvcjVxYlE?oc=5",
+            "published_at": "2026-12-08T10:00:00Z",
+            "note": "link trung gian; cùng BBC, không phải nguồn độc lập"
+          },
+          {
+            "publisher": "Reuters (Google News index, lượt trước)",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVFQRkt1a2pzSzR4NnducFdtekdaUXg4b0o0TGZfclAySlA4Zjl4Y2NiZy1FOEJSNW1XV21lTS1ocFNHSnRiQTgtQWpjbkdYeEVXUjJKUU1YRkoyVTNoR3RuTzE3Ny1XUmd5WHBTU0p2TEVMdTdtbk9lVTYxbFpHbHNqQnZnbG1BOVdWQl9ocnFlZDdGX3Rpak9yU2xLNmR0Zk9STFI4b3BTaWdmY1FxN0lhVUM1ZVdFanc?oc=5",
+            "published_at": "2026-12-07T23:00:00Z",
+            "note": "mốc 'May 2027' khác BBC"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-un-water-dubai",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=HK6ZryepA8Y",
+        "https://www.youtube.com/watch?v=t22vL6v0zGM"
+      ],
+      "original_source": "Reuters (live 11:51Z) và FRANCE 24 (video 10:22Z) — Hội nghị Liên Hợp Quốc về nước tại Dubai",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Arab News (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDAzbkZoWmxlb2ptMzVibXVaTEFUVl9aN1IxQ2lIeFhxSW9DUFUzcl85ZV81dnl0a1ZQY2l4TzJ6OE94ZVItYTNZRHdTX005YnM3dVllVm5YTkRuZlI2YVJpbEVtNmdDVGZiNU9WSWU1VFVVVUdSS0I0OGk5Q2xYR3JwYTFOLWI1NGsyM1B5bEpLc2xwVUNJQmQzT2VXckhnUFE?oc=5",
+            "published_at": "2026-12-08T10:00:00Z",
+            "note": "link trung gian; cần mở bài gốc trước khi dùng"
+          },
+          {
+            "publisher": "FRANCE 24",
+            "url": "https://www.youtube.com/watch?v=t22vL6v0zGM",
+            "published_at": "2026-12-08T10:22:37Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-wall-street-23h",
+      "source_urls": [
+        "https://www.youtube.com/shorts/_RkKZumC1Ws",
+        "https://www.youtube.com/watch?v=10q2D3xuv3s",
+        "https://www.youtube.com/shorts/D001moH28IE"
+      ],
+      "original_source": "Al Jazeera (short 09:16Z 08/12) và DW News (video 19:30Z 07/12) — cùng chủ đề gia hạn giờ giao dịch",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "DW News",
+            "url": "https://www.youtube.com/watch?v=10q2D3xuv3s",
+            "published_at": "2026-12-07T19:30:26Z"
+          },
+          {
+            "publisher": "Al Jazeera English",
+            "url": "https://www.youtube.com/shorts/D001moH28IE",
+            "published_at": "2026-12-07T23:30:04Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-smart-glasses-privacy",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=oJ1OCwNWoOc",
+        "https://www.youtube.com/shorts/Hn-dbMTXJ5o"
+      ],
+      "original_source": "Reuters (video 11:30Z + short 08:39Z 08/12) — cùng một cơ quan thông tin, chưa có nguồn độc lập",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42MFZOYmdNeUItbGk1TlRoV3ZYXzBPMUZiTWJob2hOelY2ZkZpekVPMGhzQl80Y0V6b1I3cm8wZHEzSnpsamFyRVJBSzlvSmpNQ3JseFI1NTlicXJxaVlxUDhPaHcwczVyOTNmM1FHc0l4cGZQOGs3LU53SVVfZw?oc=5",
+            "published_at": "2026-12-08T09:00:00Z",
+            "note": "link trung gian; cùng Reuters, không phải đối chiếu độc lập"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-zelensky-finland",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=KZHDSTIIsPs",
+        "https://www.youtube.com/watch?v=GNIN31ftooo",
+        "https://www.youtube.com/watch?v=X9Fcu9oBA_0"
+      ],
+      "original_source": "Reuters (live 11:09Z + bản tin 11:34Z 08/12) và BBC (video 20:00Z 07/12) — phát ngôn/điểm báo Ukraine",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "BBC News",
+            "url": "https://www.youtube.com/watch?v=X9Fcu9oBA_0",
+            "published_at": "2026-12-07T20:00:11Z",
+            "note": "phân tích phát ngôn trước đó"
+          },
+          {
+            "publisher": "Reuters",
+            "url": "https://www.youtube.com/watch?v=GNIN31ftooo",
+            "published_at": "2026-12-08T11:34:12Z",
+            "note": "bản tin tổng hợp"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-lebanon-protests",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=0bjAU8AToAw",
+        "https://www.youtube.com/shorts/1_-sYzOKZf4",
+        "https://www.youtube.com/watch?v=LteNp3bt-n0"
+      ],
+      "original_source": "FRANCE 24 (video 11:36Z 08/12); cùng cụm biểu tình với các video Al Jazeera 07/12 đã ghi nhận lượt trước",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "FRANCE 24",
+            "url": "https://www.youtube.com/watch?v=0bjAU8AToAw",
+            "published_at": "2026-12-08T11:36:04Z"
+          },
+          {
+            "publisher": "Al Jazeera English (lượt trước)",
+            "url": "https://www.youtube.com/shorts/1_-sYzOKZf4",
+            "published_at": "2026-12-07T21:58:55Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-google-andhra-datacenter",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=gITHaKIWRjU"
+      ],
+      "original_source": "DW News (video 12:06Z 08/12) — phóng sự về hệ quả tại Visakhapatnam; khoản đầu tư được Google công bố từ 14/10/2025",
+      "corroboration": {
+        "status": "corrected",
+        "official_sources": [
+          {
+            "publisher": "Google Blog — Our first AI Hub in India",
+            "url": "https://blog.google/intl/en-in/company-news/our-first-ai-hub-in-india-powered-by-a-15-billion-investment/",
+            "published_at": "2025-10-14T06:45:00Z",
+            "note": "thông báo gốc, hơn 1 năm trước video DW"
+          },
+          {
+            "publisher": "Reuters",
+            "url": "https://www.reuters.com/world/india/google-invest-10-billion-data-centre-south-india-2025-10-14/",
+            "published_at": "2025-10-14T02:56:42Z",
+            "note": "cùng mốc công bố 2025"
+          },
+          {
+            "publisher": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/google-to-assemble-the-hardware-behind-its-ai-in-visakhapatnam-train-andhra-teachers-on-gemini/article71768012.ece",
+            "published_at": "2026-12-02T06:42:57Z",
+            "note": "diễn biến liên quan gần đây"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-korea-ai-resurrect",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=MIPf-RMmf-k"
+      ],
+      "original_source": "FRANCE 24 (video 10:30Z 08/12) — phóng sự, một nguồn duy nhất ở thời điểm quét",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    },
+    {
+      "event_id": "SN20261208-YO-korea-ski-winter",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=zCOKTO0wbMo"
+      ],
+      "original_source": "Reuters (video 11:43Z 08/12) — phóng sự thời tiết, một nguồn duy nhất ở thời điểm quét",
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      }
+    }
+  ]
+}

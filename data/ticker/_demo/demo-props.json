@@ -1,0 +1,44 @@
+{
+  "edition": "vietnam",
+  "category": "kinh-te",
+  "title": "Test ticker: kinh tế",
+  "tickerMode": "marquee",
+  "tickerSnapshotAt": "2026-11-30T01:00:00Z",
+  "tickerItems": [
+    {
+      "id": "demo-gold",
+      "category": "gold",
+      "label": "GIÁ VÀNG SJC · DEMO",
+      "value": "MUA 000 · BÁN 000",
+      "detail": "DỮ LIỆU MINH HỌA",
+      "unit": "nghìn đồng/lượng",
+      "sourceName": "DEMO",
+      "sourceUrl": "https://www.sjc.com.vn/bieu-do-gia-vang",
+      "observedAt": "2026-11-30T01:00:00Z",
+      "fetchedAt": "2026-11-30T01:00:00Z",
+      "validUntil": "2099-01-01T00:00:00Z",
+      "status": "verified"
+    },
+    {
+      "id": "demo-fuel",
+      "category": "fuel",
+      "label": "RON95 · DEMO",
+      "value": "00000",
+      "detail": "DỮ LIỆU MINH HỌA",
+      "unit": "đồng/lít",
+      "sourceName": "DEMO",
+      "sourceUrl": "https://moit.gov.vn/",
+      "observedAt": "2026-11-30T01:00:00Z",
+      "fetchedAt": "2026-11-30T01:00:00Z",
+      "validUntil": "2099-01-01T00:00:00Z",
+      "status": "verified"
+    }
+  ],
+  "subtitleSegments": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "Đây là phụ đề minh họa — ticker nằm phía trên, không che phụ đề."
+    }
+  ]
+}

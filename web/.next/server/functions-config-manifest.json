@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/auth/logout": {},
+    "/api/approvals": {},
+    "/api/cleanup": {},
+    "/api/file": {},
+    "/api/jobs/[id]/cancel": {},
+    "/api/jobs/[id]": {},
+    "/api/auth/login": {},
+    "/api/jobs/[id]/logs": {},
+    "/api/jobs/recover": {},
+    "/api/library": {},
+    "/api/media": {},
+    "/api/system": {},
+    "/api/jobs": {},
+    "/api/news": {},
+    "/api/session": {},
+    "/api/pipeline": {}
+  }
+}

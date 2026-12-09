@@ -1,0 +1,176 @@
+{
+  "tone": "explainer",
+  "newsroomLabel": "QUỐC TẾ · GIẢI THÍCH CƠ CHẾ",
+  "kicker": "GIẢI THÍCH CƠ CHẾ · THEO ĐIỀU 13(b) LUẬT CƠ BẢN",
+  "title": "Giải thích cơ chế: Eisenkot lập chính phủ mới tại Israel, Netanyahu chờ tín nhiệm",
+  "subtitle": "Lập được chính phủ chưa bằng trị vì được — đọc 5 bước chuyển giao theo Điều 13(b)",
+  "source": "Văn phòng Tổng thống Israel · AP · BBC · Al Jazeera · Jerusalem Post · Haaretz · Times of Israel · JNS · NPR · Washington Post",
+  "verificationStatus": "Sự kiện thông báo: đã kiểm chứng (nguồn chính thức + nhiều báo độc lập) · Số ghế 47/48/46: factual_conflict, giữ nguyên cả ba · Kết quả tín nhiệm: chưa có (Netanyahu vẫn là thủ tướng tạm quyền)",
+  "totalDurationSeconds": 84,
+  "sourceScript": "data/scripts/eisenkot-israel-2026-12-07.md",
+  "safetyReport": "reports/youtube-safety/2026-12-07/eisenkot-israel-2026-12-07.md",
+  "safetyVerdict": "YELLOW",
+  "reviewWatermark": "REVIEW ONLY",
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right, không chỉnh sửa file gốc, không vẽ lại logo"
+  },
+  "editingNotes": {
+    "cutRhythm": "Tổng 84s, khớp đúng mốc 0:00 → 1:24 trong phần VO của kịch bản; timeRange các cảnh liên tục, durationSeconds 9/18/20/12/11/14 (hiệu chỉnh theo timeRange để tránh lệch với bảng duration_seconds ở bản gốc). Cảnh 1 9s: typography 'ISRAEL · 2026' + nhãn 'GIẢI THÍCH CƠ CHẾ', cắt nhanh vào câu hỏi ai lãnh đạo. Cảnh 2 18s: khung phụ đề giữ nguyên, cụm 'chính phủ khẩn cấp' bật vàng kèm giải thích '= thiểu số', nhãn đỏ 'CHƯA nắm quyền' bật cuối. Cảnh 3 20s: sơ đồ 5 bước vẽ lần lượt theo lời đọc, dừng ở bước 'tuyên thệ'. Cảnh 4 12s: ba cột 47/48/46 grow-width lần lượt, không cột nào được đánh dấu đúng. Cảnh 5 11s: thanh cân nghiêng nhẹ, dấu '?' vàng nhấp nháy, câu 'có thể bầu lại' chỉ hiện dạng điều kiện. End card 14s: nguồn + huy hiệu xanh cho thông báo, nhãn vàng cho tín nhiệm, CTA. Mỗi cảnh một ý, tối đa 3 dòng chữ trên màn hình; watermark REVIEW ONLY là overlay sản xuất cố định, không tính vào 3 dòng nội dung.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 7% xuyên suốt. Thẻ/khung phụ đề #1A1D24, viền 1px #2A2E37. Chữ chính #F3F4F6, chữ giải thích/nguồn #9CA3AF. Đỏ #EF4444 cho nhãn chuyên mục, số thứ tự bước 1–5, mũi tên sơ đồ và cụm 'CHƯA nắm quyền'. Vàng #F59E0B cho 'chính phủ khẩn cấp' (luôn đi kèm '= thiểu số'), nhãn 'giữ nguyên', dấu '?', 'bối cảnh · chưa quyết' và 'tín nhiệm: chưa có kết quả'. Xanh #10B981 chỉ dùng đúng một lần ở end card cho huy hiệu 'thông báo: đã kiểm chứng' — không dùng xanh cho số ghế 47/48/46, không dùng xanh cho kết quả tín nhiệm.",
+    "motionRules": "Chỉ motion graphic / typography / sơ đồ / biểu đồ tự dựng bằng code: scale-in spring, stagger, draw-path cho mũi tên, grow-width cho cột, nghiêng thanh cân, fade-in cho nguồn. Không ảnh AI giả hiện trường, không ảnh/video hội nghị, không cờ, không người thật (Eisenkot/Herzog/Netanyahu), không chụp bài báo, không nhạc/SFX có bản quyền, không dùng 3 video YouTube làm footage (chỉ trích URL làm nguồn). Logo MẮT KỂ cố định góc trên phải từ assets/logo/logo.png (runtime remotion/public/brand/mat-ke-logo.png), không vẽ lại. Marker ngữ cảnh báo chí hiện ở mọi cảnh: 'giải thích cơ chế' (cảnh 1), 'theo thông báo' (cảnh 2), 'theo Điều 13(b)' (cảnh 3), 'số liệu giữ nguyên theo nguồn' (cảnh 4), 'bối cảnh' (cảnh 5), 'nguồn' (cảnh 6). Ticker giá vàng/thời tiết/xăng để TẮT (đề tài đối ngoại, không có snapshot verified) — không nhập ticker vào subtitle hay text overlay.",
+    "subtitleLayout": "Nửa trên: nhãn chuyên mục + tiêu đề lớn + đồ họa. Nửa dưới cố định khung phụ đề #1A1D24 viền #2A2E37 chạy theo voiceover; thanh nguồn mỏng #9CA3AF ở đáy. Subtitle trung thực với lời đọc, giữ nguyên cụm 'chờ tín nhiệm', 'tạm quyền', 'chưa có kết quả' và ba số 47/48/46; không rút gọn thành cụm 'đã bị thay' cho Netanyahu, không định nghĩa 'chính phủ khẩn cấp' theo nghĩa thiết quân luật, không viết 'khẩn cấp' đứng riêng.",
+    "safety": "Báo cáo /youtube-safe-check phân loại YELLOW: 9/10 vị trí YELLOW do war_conflict: Israel (cố hữu của tin, giữ ngữ cảnh báo chí), riêng infographic GREEN; footage = none. YELLOW → mọi bản preview phải mang watermark REVIEW ONLY và chờ biên tập duyệt; KHÔNG render bản xuất bản, KHÔNG tự đăng YouTube. Copyright Guard: 0 asset quyền không rõ (logo tự tạo, đồ họa tự dựng, typography tự dựng); ai_disclosure_required false, ai_generated_assets rỗng; Originality OK. Không dùng ký tự/dấu sao lách kiểm duyệt, không đổi từ khóa pháp lý 'Điều 13(b)', không cộng dồn báo cùng hãng/thông cáo thành nguồn độc lập, không chọn số ghế nào làm đúng, không dùng cụm 'đã bị thay' cho Netanyahu (chỉ 'chờ tín nhiệm'/'tạm quyền'), không định nghĩa 'chính phủ khẩn cấp' theo nghĩa thiết quân luật. Quyết định cuối thuộc biên tập viên."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 9,
+      "timeRange": "0:00–0:09",
+      "title": "Ai lãnh đạo sau khi Netanyahu rời ghế?",
+      "body": "GIẢI THÍCH CƠ CHẾ · ISRAEL\nAi lãnh đạo sau khi Netanyahu rời ghế?\nTổng thống Herzog giao mandat cho Eisenkot",
+      "visualType": "context-typography-reveal",
+      "sourceLabel": "Giải thích cơ chế · theo Văn phòng Tổng thống Israel (mandat 08/11/2026)",
+      "voiceover": "Giải thích cơ chế: ai sẽ lãnh đạo Israel sau khi Netanyahu rời ghế? Tổng thống Herzog đã giao quyền cho một cựu chỉ huy quân đội.",
+      "kicker": "GIẢI THÍCH CƠ CHẾ · ISRAEL",
+      "subtitle": "Ai lãnh đạo sau khi Netanyahu rời ghế?",
+      "layout": "Full-frame typography trên nền #0E1013 + lưới chấm 7%. Chữ 'ISRAEL · 2026' khổ lớn giữa khung; cụm 'Eisenkot' nhấn #EF4444. Nhãn 'GIẢI THÍCH CƠ CHẾ' ở trên cùng; dòng nhỏ 'Tổng thống Herzog giao mandat cho Eisenkot' dưới cùng. Khung phụ đề cố định nửa dưới, logo góc trên phải. Overlay watermark REVIEW ONLY cố định trong bản preview (không tính vào 3 dòng nội dung).",
+      "motion": "Lưới chấm fade-in 0,4s; 'ISRAEL · 2026' slide-up 0,6s; cụm 'Eisenkot' scale-in nhịp 0:03; dòng mandat fade-in 0:05. Đồ họa giải thích, không phải hình ảnh hiện trường — không ảnh hội nghị, cờ hay người thật.",
+      "onScreen": [
+        "GIẢI THÍCH CƠ CHẾ · ISRAEL",
+        "Ai lãnh đạo sau khi Netanyahu rời ghế?",
+        "Tổng thống Herzog giao mandat cho Eisenkot"
+      ],
+      "statusBadges": [ { "label": "giải thích cơ chế", "status": "theo Văn phòng Tổng thống Israel", "color": "#EF4444" } ]
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 18,
+      "timeRange": "0:09–0:27",
+      "title": "Báo đã lập chính phủ, nhưng chưa nắm quyền",
+      "body": "TỐI 06/12/2026 · Eisenkot báo đã lập chính phủ\nTự gọi 'chính phủ khẩn cấp' = chính phủ thiểu số\nCHƯA nắm quyền thật sự",
+      "visualType": "highlight-subtitle-card",
+      "sourceLabel": "Theo thông báo tối 06/12/2026 · AP · BBC · Jerusalem Post",
+      "voiceover": "Theo thông báo tối sáu tháng mười hai, Gadi Eisenkot báo với Tổng thống rằng đã lập được chính phủ mới, mà ông gọi là chính phủ khẩn cấp. Nhưng đây chỉ là một bước. Ông chưa nắm quyền thật sự.",
+      "kicker": "THEO THÔNG BÁO TỐI 06/12 · CHƯA NẮM QUYỀN",
+      "subtitle": "Báo đã lập chính phủ — vẫn chờ tín nhiệm",
+      "layout": "Khung phụ đề #1A1D24 viền #2A2E37 chiếm nửa trên. Dòng mốc thời gian 'TỐI 06/12/2026' chữ #9CA3AF; dòng chính trắng #F3F4F6; cụm 'chính phủ khẩn cấp' highlight vàng #F59E0B và LUÔN kèm '= chính phủ thiểu số'; nhãn 'CHƯA nắm quyền thật sự' đỏ #EF4444. Logo góc trên phải; watermark REVIEW ONLY cố định bản preview.",
+      "motion": "Mốc thời gian fade-in 0:09; dòng chính typewriter nhẹ 0:11–0:20; highlight vàng bật đúng lúc đọc 'chính phủ khẩn cấp' rồi giữ nguyên vế giải thích '= thiểu số' (không để đứng riêng, tránh hiểu nhầm thiết quân luật); nhãn đỏ scale-in 0:22 và giữ đến hết cảnh. Không footage, không cờ, không chân dung người thật.",
+      "onScreen": [
+        "TỐI 06/12/2026 · Eisenkot báo đã lập chính phủ",
+        "Tự gọi 'chính phủ khẩn cấp' = chính phủ thiểu số",
+        "CHƯA nắm quyền thật sự"
+      ],
+      "statusBadges": [ { "label": "theo thông báo 06/12", "status": "chưa nắm quyền · chờ tín nhiệm", "color": "#EF4444" } ]
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 20,
+      "timeRange": "0:27–0:47",
+      "title": "Điều 13(b): 7 ngày để xin tín nhiệm",
+      "body": "ĐIỀU 13(b) LUẬT CƠ BẢN · 7 NGÀY TÍN NHIỆM\nSố thuận > Số phản đối → Tuyên thệ\nSơ đồ 5 bước · Netanyahu vẫn tạm quyền, chờ tín nhiệm",
+      "visualType": "flow-diagram",
+      "nodes": [
+        "Herzog trao mandat cho Eisenkot (08/11)",
+        "Eisenkot báo đã lập chính phủ (tối 06/12)",
+        "Knesset bỏ phiếu tín nhiệm trong 7 ngày",
+        "Đa số đơn giản: số thuận > số phản đối",
+        "Tuyên thệ (Netanyahu vẫn tạm quyền đến lúc này)"
+      ],
+      "sourceLabel": "Theo Điều 13(b) Luật Cơ bản · JNS · Văn phòng Tổng thống Israel",
+      "voiceover": "Giải thích cơ chế: theo Điều mười ba của Luật Cơ bản, Eisenkot có bảy ngày để thuyết phục Knesset bỏ phiếu tín nhiệm. Cần số phiếu thuận nhiều hơn số phản đối. Chỉ khi đó chính phủ mới tuyên thệ.",
+      "kicker": "THEO ĐIỀU 13(b) · 7 NGÀY TÍN NHIỆM",
+      "subtitle": "7 ngày, đa số đơn giản, rồi mới tuyên thệ",
+      "layout": "Sơ đồ 5 bước tự dựng giữa khung, nền #0E1013: (1) Herzog trao mandat → (2) Eisenkot báo đã lập → (3) Knesset bỏ phiếu tín nhiệm trong 7 ngày → (4) Đa số đơn giản: số thuận > số phản đối → (5) Tuyên thệ. Khung bước #1A1D24 viền #2A2E37, số thứ tự và mũi tên #EF4444; nhãn 'ĐIỀU 13(b)' đỏ. Dòng dưới cùng nhắc Netanyahu vẫn tạm quyền, chờ tín nhiệm. Logo góc trên phải; watermark REVIEW ONLY cố định bản preview.",
+      "motion": "Năm bước draw-path nối nhau theo nhịp lời đọc 0:28 / 0:32 / 0:36 / 0:41 / 0:44; bước 3 nhấp nháy nhẹ đúng cụm 'bảy ngày'; bước 5 chỉ sáng khi đọc 'tuyên thệ' — không hiển thị phiếu tín nhiệm đã hoàn tất. Mũi tên vẽ bằng code, không icon có bản quyền, không ảnh/chân dung.",
+      "onScreen": [
+        "ĐIỀU 13(b) LUẬT CƠ BẢN · 7 NGÀY TÍN NHIỆM",
+        "Số thuận > Số phản đối → Tuyên thệ",
+        "Sơ đồ 5 bước · Netanyahu vẫn tạm quyền, chờ tín nhiệm"
+      ],
+      "statusBadges": [ { "label": "theo Điều 13(b)", "status": "7 ngày tín nhiệm · chưa hoàn tất", "color": "#EF4444" } ]
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 12,
+      "timeRange": "0:47–0:59",
+      "title": "Số ghế: ba phiên bản, giữ nguyên",
+      "body": "SỐ GHẾ · 3 PHIÊN BẢN (giữ nguyên theo nguồn)\n47 (AP/WaPo/JNS/Haaretz/ToI) · 48 (BBC/Al Jazeera) · 46 (Al Jazeera)\nKhông chọn số nào làm đúng · số liệu giữ nguyên",
+      "visualType": "statistics",
+      "metrics": [
+        { "label": "47 ghế · AP, WaPo, JNS, Haaretz, ToI", "value": 47, "display": "47" },
+        { "label": "48 ghế · BBC, Al Jazeera (bầu cử 27/10)", "value": 48, "display": "48" },
+        { "label": "46 ghế · Al Jazeera (tại th.điểm thông báo)", "value": 46, "display": "46" }
+      ],
+      "sourceLabel": "Số liệu giữ nguyên theo nguồn · AP · Washington Post · JNS · Haaretz · ToI · BBC · Al Jazeera",
+      "voiceover": "Về số ghế, báo đưa ra ba phiên bản: bốn mươi bảy, bốn mươi tám, hoặc bốn mươi sáu. Các nguồn khác nhau, nên chúng tôi giữ nguyên, không tự chọn.",
+      "kicker": "SỐ LIỆU · 47/48/46 GIỮ NGUYÊN THEO NGUỒN",
+      "subtitle": "Ba phiên bản 47/48/46 — không tự chọn số nào",
+      "layout": "Ba cột ngang tự dựng chiều dài gần như nhau để không ngầm xếp hạng: 47 #EF4444, 48 #F59E0B, 46 #9CA3AF; mỗi cột kèm nhãn nguồn chữ #9CA3AF. Nhãn 'giữ nguyên theo nguồn' vàng #F59E0B. Không cột nào có dấu kiểm, không cột nào màu xanh. Logo góc trên phải; watermark REVIEW ONLY cố định bản preview.",
+      "motion": "Ba cột grow-width lần lượt 47 → 48 → 46 khớp lời đọc 'bốn mươi bảy / bốn mươi tám / bốn mươi sáu'; nhãn nguồn fade-in ngay sau mỗi cột; dòng 'không chọn số nào làm đúng' bật vàng cuối cảnh. Giữ nguyên factual_conflict — không làm tròn, không cộng dồn, không chọn số 'đúng'.",
+      "onScreen": [
+        "SỐ GHẾ · 3 PHIÊN BẢN (giữ nguyên theo nguồn)",
+        "47 (AP/WaPo/JNS/Haaretz/ToI) · 48 (BBC/Al Jazeera) · 46 (Al Jazeera)",
+        "Không chọn số nào làm đúng · số liệu giữ nguyên"
+      ],
+      "statusBadges": [ { "label": "số liệu", "status": "giữ nguyên theo nguồn · không tự chọn", "color": "#F59E0B" } ]
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 11,
+      "timeRange": "0:59–1:10",
+      "title": "Chính phủ thiểu số: vướng mắc UTJ",
+      "body": "BỐI CẢNH · CHÍNH PHỦ THIỂU SỐ\nVướng: nghĩa vụ quân sự cho đảng Haredi (UTJ, 7 ghế)\nRủi ro: bầu lại sớm nếu không mở rộng liên minh",
+      "visualType": "balance-scale-diagram",
+      "sourceLabel": "Bối cảnh · theo Reuters · Times of Israel · NPR (chưa quyết)",
+      "voiceover": "Bối cảnh: đây là chính phủ thiểu số. Vướng mắc lớn là nghĩa vụ quân sự cho một số đảng. Nếu không mở rộng liên minh, Israel có thể phải bầu lại sớm.",
+      "kicker": "BỐI CẢNH · CHƯA QUYẾT",
+      "subtitle": "Chính phủ thiểu số; UTJ chưa rõ; có thể bầu lại",
+      "layout": "Thanh cân tự dựng giữa khung: bên trái thẻ 'Liên minh 47–48' (giữ cả hai số, không chọn), bên phải thẻ 'Hành lang UTJ/Ra'am' kèm dấu '?' vàng #F59E0B và nhãn 'chưa rõ'. Nhãn 'BỐI CẢNH' trên cùng; dòng 'Rủi ro: bầu lại sớm' hiện dạng điều kiện. Logo góc trên phải; watermark REVIEW ONLY cố định bản preview.",
+      "motion": "Thanh cân nghiêng nhẹ qua lại trong 1,5s; dấu '?' nhấp nháy vàng đúng cụm 'chưa rõ'; cụm 'có thể bầu lại sớm' fade-in ở cuối cảnh kèm điều kiện 'nếu không mở rộng liên minh' — không trình bày như sự kiện đã xảy ra. Đồ họa giải thích, không ảnh hiện trường, không cờ, không người thật.",
+      "onScreen": [
+        "BỐI CẢNH · CHÍNH PHỦ THIỂU SỐ",
+        "Vướng: nghĩa vụ quân sự cho đảng Haredi (UTJ, 7 ghế)",
+        "Rủi ro: bầu lại sớm nếu không mở rộng liên minh"
+      ],
+      "statusBadges": [ { "label": "bối cảnh", "status": "chưa quyết · có thể bầu lại", "color": "#F59E0B" } ]
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 14,
+      "timeRange": "1:10–1:24",
+      "title": "Nguồn, trạng thái và lời mời thảo luận",
+      "body": "Nguồn: Văn phòng Tổng thống Israel · AP · BBC · Al Jazeera · JPost · Haaretz · ToI\n✓ Thông báo: đã kiểm chứng · Tín nhiệm: chưa có kết quả\nĐăng ký kênh · Bình luận: theo dõi điểm nào?",
+      "visualType": "end-card",
+      "statusBadges": [
+        { "label": "Thông báo: đã kiểm chứng", "status": "nguồn chính thức + 9 báo độc lập", "color": "#10B981" },
+        { "label": "Tín nhiệm: chưa có kết quả", "status": "Netanyahu vẫn tạm quyền", "color": "#F59E0B" }
+      ],
+      "cta": "Đăng ký kênh · Bình luận: theo dõi điểm nào?",
+      "sourceLabel": "Nguồn · Văn phòng Tổng thống Israel · AP · BBC · Al Jazeera · JPost · Haaretz · ToI · JNS · NPR",
+      "voiceover": "Nguồn: Văn phòng Tổng thống Israel, cùng AP, BBC, Al Jazeera, Jerusalem Post, Haaretz, Times of Israel. Sự kiện thông báo: đã kiểm chứng. Kết quả tín nhiệm: chưa có. Đăng ký kênh hoặc bình luận: bạn theo dõi điểm nào?",
+      "kicker": "NGUỒN · TRẠNG THÁI XÁC MINH",
+      "subtitle": "Thông báo: đã kiểm chứng · Tín nhiệm: chưa có kết quả",
+      "layout": "End card nền #0E1013 + lưới chấm 7%. Danh sách nguồn chữ #9CA3AF xếp một dòng. Huy hiệu xanh #10B981 '✓ Thông báo: đã kiểm chứng' chỉ đặt cạnh sự kiện thông báo lập chính phủ. Nhãn vàng #F59E0B 'Tín nhiệm: chưa có kết quả' đặt cạnh mục tín nhiệm. Dòng CTA trắng 'Đăng ký kênh · Bình luận: theo dõi điểm nào?' nằm dưới. Logo MẮT KỂ cố định góc trên phải từ assets/logo/logo.png (runtime remotion/public/brand/mat-ke-logo.png), không vẽ lại. Watermark REVIEW ONLY giữ suốt bản preview.",
+      "motion": "Danh sách nguồn fade-in 1:10; huy hiệu xanh scale-in 1:13 — chỉ đúng một lần cho thông báo; nhãn vàng bật 1:16 để giữ ranh giới xác minh; CTA slide-up 1:19 và giữ đến 1:24. Không dùng xanh cho số ghế hay kết quả tín nhiệm, không thêm watermark mờ đi trong preview, không tự đăng YouTube.",
+      "onScreen": [
+        "Nguồn: Văn phòng Tổng thống Israel · AP · BBC · Al Jazeera · JPost · Haaretz · ToI",
+        "✓ Thông báo: đã kiểm chứng · Tín nhiệm: chưa có kết quả",
+        "Đăng ký kênh · Bình luận: theo dõi điểm nào?"
+      ],
+      "statusBadgeNote": "renderer dùng statusBadges[] (mảng) — xem trên; field đơn statusBadge/secondaryStatusBadge không được StoryboardVideo.tsx đọc, bỏ để tránh nhầm"
+    }
+  ]
+}

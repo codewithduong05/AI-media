@@ -1,0 +1,167 @@
+{
+  "tone": "broadcast",
+  "newsroomLabel": "BẢN TIN NHANH • 5 TIN",
+  "kicker": "5 TIN • 07/12 • 2 ĐÃ KIỂM CHỨNG / 3 CHƯA KIỂM CHỨNG",
+  "title": "Bản tin nhanh 07/12",
+  "subtitle": "5 tin: lịch sử, kinh tế, công nghệ, hạ tầng, môi trường",
+  "verificationStatus": "2/5 đã kiểm chứng · 3/5 chưa kiểm chứng đầy đủ",
+  "totalDurationSeconds": 112,
+  "sourceScript": "data/scripts/ban-tin-5-tin-2026-12-07.md",
+  "safety": {
+    "level": "YELLOW",
+    "watermark": "REVIEW ONLY",
+    "note": "Bản tin 5 tin, 3/5 tin chưa kiểm chứng → preview REVIEW ONLY (mô hình bản tin 04/12). Tin #1 'vườn thú người' nhạy cảm: không ảnh hiện trường, marker ngữ cảnh. Dừng production đến khi biên tập duyệt + kiểm chứng đủ 5 tin."
+  },
+  "tickerMode": "off",
+  "editingNotes": {
+    "cutRhythm": "Mở 6s; mỗi tin 18–19s một cảnh, số thứ tự đỏ #EF4444 + nhãn trạng thái (xanh #10B981 hoặc vàng #F59E0B); kết 14s CTA. Tổng 112s. Ticker bối cảnh TẮT (không snapshot 07/12).",
+    "colorLogic": "Nền #0E1013 + lưới chấm 7%. Số thứ tự + 'TIN NÓNG' đỏ #EF4444. Nhãn 'đã kiểm chứng' xanh #10B981 (tin 1–2), 'chưa kiểm chứng đầy đủ' vàng #F59E0B (tin 3–5). Surface #1A1D24, viền #2A2E37. Logo MẮT KỂ góc phải trên."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 6,
+      "timeRange": "0:00–0:06",
+      "title": "Mở đầu — 5 tin, 2 đã kiểm chứng",
+      "body": "5 TIN • 07/12 • 2 ĐÃ KIỂM CHỨNG / 3 CHƯA KIỂM CHỨNG ĐẦY ĐỦ",
+      "visualType": "countdown",
+      "sourceLabel": "MẮT KỂ MEDIA · Bản tin nhanh",
+      "voiceover": "Chào mừng đến với Bản tin nhanh Mắt Kể. Năm tin hôm nay — hai tin đã kiểm chứng, ba tin còn lại chúng tôi ghi rõ trạng thái ngay trên màn hình.",
+      "kicker": "BẢN TIN NHANH • 07/12/2026",
+      "subtitle": "2 kiểm chứng / 3 chưa kiểm chứng",
+      "layout": "Top: logo + kicker. Middle: 5 ô số. Bottom: dải trạng thái 2/3.",
+      "motion": "5 ô số scale-in stagger.",
+      "onScreen": [
+        "2 ĐÃ KIỂM CHỨNG",
+        "3 CHƯA KIỂM CHỨNG ĐẦY ĐỦ"
+      ],
+      "statusBadge": "bản tin tổng hợp"
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 20,
+      "timeRange": "0:06–0:26",
+      "title": "Tin #1 — Hài cốt 6 người bản địa về quê",
+      "body": "✅ ĐÃ KIỂM CHỨNG · Pháp trả hài cốt 6 người bản địa sau 134 năm (Guardian + AP)",
+      "visualType": "typography",
+      "sourceLabel": "The Guardian · AP · DW (04–06/12)",
+      "voiceover": "Một chương lịch sử vừa được đối diện. Hơn 130 năm trước, 33 người bản địa từ Nam Mỹ bị đưa đến Paris trưng bày — 'vườn thú người'. Sau 134 năm, hài cốt sáu người được trả về French Guiana. Tổng thống Macron gọi đây là 'hành động của sự thật'. Nguồn: The Guardian và AP, khớp về tên và mốc.",
+      "kicker": "TIN #1 • LỊCH SỬ",
+      "subtitle": "6 người · 134 năm · French Guiana",
+      "layout": "Số '1' đỏ + nhãn xanh. Trục 1892→2026, 6 điểm tên, mũi tên về French Guiana.",
+      "motion": "Trục timeline kéo, 6 chấm tên stagger, badge xanh 'đã kiểm chứng'.",
+      "onScreen": [
+        "6 NGƯỜI BẢN ĐỊA · 134 NĂM",
+        "GIẢI THÍCH LỊCH SỬ"
+      ],
+      "statusBadge": "đã kiểm chứng"
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 18,
+      "timeRange": "0:26–0:44",
+      "title": "Tin #2 — OECD: Pháp thiếu mục tiêu ngân sách",
+      "body": "✅ ĐÃ KIỂM CHỨNG · Thâm hụt 5,6% GDP, tăng trưởng 0,2% (OECD)",
+      "visualType": "typography",
+      "sourceLabel": "Bloomberg/OECD · Financial Times · DW (04–06/12)",
+      "voiceover": "Vẫn ở châu Âu, nhưng lần này là kinh tế. OECD dự báo Pháp sẽ thiếu mục tiêu ngân sách năm nay: thâm hụt lên 5,6 phần trăm GDP, tăng trưởng chỉ 0,2 phần trăm. Đây là dự báo của tổ chức quốc tế, không phải lời chính phủ Pháp. Nguồn: Bloomberg dẫn OECD, Financial Times và DW.",
+      "kicker": "TIN #2 • KINH TẾ",
+      "subtitle": "Thâm hụt 5,6% · Tăng trưởng 0,2%",
+      "layout": "Số '2' đỏ + nhãn xanh. Hai con số lớn 5,6% / 0,2% (biểu đồ grow-width).",
+      "motion": "Số count-up, thanh biểu đồ grow, badge xanh.",
+      "onScreen": [
+        "THÂM HỤT 5,6% GDP",
+        "GDP TĂNG CHỈ 0,2%",
+        "DỰ BÁO OECD"
+      ],
+      "metrics": [
+        {
+          "label": "Tăng trưởng",
+          "value": 0.2,
+          "display": "0,2%",
+          "color": "#EF4444"
+        }
+      ],
+      "statusBadge": "đã kiểm chứng"
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 18,
+      "timeRange": "0:44–1:02",
+      "title": "Tin #3 — Kính AI: Anh cấm, EU cảnh báo",
+      "body": "⚠️ CHƯA KIỂM CHỨNG ĐẦY ĐỦ · Cụm diễn biến; Meta theo điều tra WIRED",
+      "visualType": "typography",
+      "sourceLabel": "Guardian · Biometric Update · DW (02–06/12)",
+      "voiceover": "Tin thứ ba, công nghệ, là một cụm diễn biến chứ không phải một sự kiện. Tại Anh, Nghị viện sắp cấm thiết bị có thể ghi hình. Ở châu Âu, một quan chức cảnh báo kính AI có tính năng nhận dạng khuôn mặt có thể vi phạm luật AI. Về Meta: theo một báo cáo, phần mềm nhận dạng đã được tích hợp — nhưng đây là điều tra, chưa phải xác nhận của hãng.",
+      "kicker": "TIN #3 • CÔNG NGHỆ",
+      "subtitle": "Anh cấm · EU cảnh báo · Meta theo điều tra",
+      "layout": "Số '3' đỏ + nhãn vàng. 2 cột ANH/EU, ô Meta viền amber 'chưa xác nhận'.",
+      "motion": "2 cột slide, ô Meta pulse amber, badge vàng.",
+      "onScreen": [
+        "ANH: CẤM THIẾT BỊ GHI HÌNH",
+        "EU: CẢNH BÁO NHẬN DẠNG SINH HỌC",
+        "META: THEO ĐIỀU TRA WIRED"
+      ],
+      "statusBadge": "chưa kiểm chứng đầy đủ"
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 18,
+      "timeRange": "1:02–1:20",
+      "title": "Tin #4 — Lahore thử xe điện không ray",
+      "body": "⚠️ CÁO BUỘC · 'dưới 1 tỷ rupee' theo quan chức, chưa có chứng từ",
+      "visualType": "typography",
+      "sourceLabel": "DW · Dawn · The News (06/12)",
+      "voiceover": "Tin thứ tư, hạ tầng. Lahore thử một xe điện không ray do Trung Quốc sản xuất. Giá 'dưới một tỷ rupee' là lời một quan chức, chưa có chứng từ — chúng tôi giữ đúng cách nói đó, không biến thành con số chính thức. Nguồn: DW, Dawn và The News.",
+      "kicker": "TIN #4 • HẠ TẦNG",
+      "subtitle": "1 xe thí điểm · giá theo quan chức",
+      "layout": "Số '4' đỏ + nhãn vàng. Sơ đồ xe không ray + tuyến, nhãn 'theo quan chức — chưa có chứng từ' (amber).",
+      "motion": "Sơ đồ xe vẽ nét, nhãn amber fade, badge vàng.",
+      "onScreen": [
+        "XE ĐIỆN KHÔNG RAY LAHORE",
+        "GIÁ THEO QUAN CHỨC — CHƯA CHỨNG TỪ"
+      ],
+      "statusBadge": "cáo buộc / chưa kiểm chứng"
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 18,
+      "timeRange": "1:20–1:38",
+      "title": "Tin #5 — Bali ngập rác nhựa",
+      "body": "⚠️ CHƯA KIỂM CHỨNG ĐẦY ĐỦ · Chỉ DW; cộng đồng tự phân loại",
+      "visualType": "typography",
+      "sourceLabel": "DW (06/12) · bối cảnh Straits Times 04/26 & Inside Climate 07/26",
+      "voiceover": "Tin cuối, môi trường. Bali, một điểm đến du lịch lớn, lại thiếu phương tiện phân loại rác; cộng đồng tự tổ chức các điểm phân loại. Nhưng hiện mới chỉ Deutsche Welle xác nhận mốc này — chúng tôi để nhãn chưa kiểm chứng đầy đủ, không nâng lên đã kiểm chứng.",
+      "kicker": "TIN #5 • MÔI TRƯỜNG",
+      "subtitle": "Cộng đồng tự phân loại · chỉ 1 nguồn gốc",
+      "layout": "Số '5' đỏ + nhãn vàng. Sơ đồ rác → phân loại, số '1,6 triệu tấn/năm' kèm nhãn 'bối cảnh 04/26 (Straits Times)'.",
+      "motion": "Sơ đồ rác flow, nhãn nguồn stagger, badge vàng.",
+      "onScreen": [
+        "BALI NHƯ RÁC NHỰA",
+        "CỘNG ĐỒNG TỰ PHÂN LOẠI",
+        "CHỈ 1 NGUỒN GỐC"
+      ],
+      "statusBadge": "chưa kiểm chứng đầy đủ"
+    },
+    {
+      "scene": 7,
+      "durationSeconds": 14,
+      "timeRange": "1:38–1:52",
+      "title": "Kết — CTA + nguồn",
+      "body": "2/5 kiểm chứng · 3/5 chưa kiểm chứng · Nguồn ở mô tả · REVIEW ONLY",
+      "visualType": "end-card",
+      "sourceLabel": "Guardian · AP · Bloomberg/OECD · FT · DW · Dawn · The News · Straits Times · Inside Climate News",
+      "voiceover": "Đó là năm tin hôm nay. Hai tin đã kiểm chứng, ba tin còn lại được ghi rõ trạng thái — bởi với Mắt Kể, nói rõ điều chưa biết cũng quan trọng như điều đã biết. Nguồn đầy đủ ở phần mô tả. Đăng ký kênh và cho chúng tôi biết: bạn muốn đào sâu tin nào?",
+      "kicker": "HẾT BẢN TIN • 07/12",
+      "subtitle": "Đăng ký + bình luận",
+      "layout": "End card: dải nguồn 3 dòng + CTA + logo MẮT KỂ; badge 2 xanh / 3 vàng tổng kết.",
+      "motion": "Nguồn stagger, CTA pulse nhẹ, watermark REVIEW ONLY giữ.",
+      "onScreen": [
+        "2 ĐÃ KIỂM CHỨNG / 3 CHƯA KIỂM CHỨNG",
+        "ĐĂNG KÝ & BÌNH LUẬN",
+        "REVIEW ONLY"
+      ],
+      "statusBadge": "2 đã kiểm chứng / 3 chưa kiểm chứng"
+    }
+  ]
+}

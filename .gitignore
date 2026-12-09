@@ -1,0 +1,22 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+output/*.mp4
+output/*.wav
+.DS_Store
+.env
+*.mp3
+*.wav
+*.mp4
+# local editor config
+.vscode/
+job/*.wav
+*.png
+*.jpg
+.DS_Store
+*.pak
+.remotion/
+*.pack
+*.bak
+*.webp

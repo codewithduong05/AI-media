@@ -1,0 +1,90 @@
+{
+  "pack_id": "tiktok-pack-2026-12-08",
+  "date": "2026-12-08",
+  "channel": "tiktok",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "mode": "local/manual",
+  "auto_publish": false,
+  "api_called": false,
+  "approval_status": "pending",
+  "source_content": {
+    "script": "data/scripts/ban-tin-5-tin-2026-12-08.md",
+    "daily_pack": "data/research/daily-pack-2026-12-08.md",
+    "safety_report": "reports/youtube-safety/2026-12-08/ban-tin-5-tin-2026-12-08.md"
+  },
+  "video": {
+    "safe": {
+      "path": "output/2026-12-08/ban-tin-5-tin-2026-12-08-preview-review-only.mp4",
+      "size": "2.2 MB",
+      "duration_seconds": 116,
+      "watermark": "REVIEW ONLY",
+      "recommended_when": "chưa có duyệt người dùng"
+    },
+    "voiced": {
+      "path": "output/2026-12-08/ban-tin-5-tin-2026-12-08-voiced.mp4",
+      "size": "10 MB",
+      "duration_seconds": 116.309,
+      "watermark": null,
+      "recommended_when": "sau khi người dùng duyệt rõ ràng"
+    }
+  },
+  "assets": {
+    "hook_0_5s": "Năm tin 08/12: Tesla–SpaceX dừng đàm phán, và bốn tin ở Việt Nam. Tin nào đã kiểm chứng, tin nào mới là phát ngôn — có ngay trên màn hình.",
+    "caption": "Bản tin nhanh 08/12 · MẮT KỂ · 5 tin: 3 đã kiểm chứng, 2 là phát ngôn cơ quan (ghi nhãn trong video). Nguồn và trạng thái từng tin xem trong mô tả. Chờ duyệt — không tự đăng.",
+    "hashtags": ["#MắtKể", "#BảnTinNhanh", "#0812", "#TeslaSpaceX", "#LuồngXanh", "#5G", "#AnNinhNguồnNước", "#ThờiTiết", "#TinTứcViệtNam", "#ĐãKiểmChứng"],
+    "cover": ["5 TIN · 08/12", "3 ĐÃ KIỂM CHỨNG · 2 THEO CƠ QUAN", "MẮT KỂ MEDIA"],
+    "description": "Bản tin nhanh 08/12/2026 của MẮT KỂ MEDIA — 5 tin, trong đó 3 tin có nguồn xác đáng và 2 tin là phát ngôn của cơ quan chức năng (đã ghi nhãn ngay trong video).\n\n(1) ✅ Đã kiểm chứng — Tesla và SpaceX dừng đàm phán sáp nhập; hai bên không thống nhất định giá, ủy ban đặc biệt của Tesla bị giải tán, cổ phiếu giảm khoảng 11%. Nguồn: The Guardian (trích hồ sơ gửi SEC), Reuters, 07/12/2026.\n(2) ⚠️ Theo Cục Thuế — 'luồng xanh' hỗ trợ kiều bào về Tết 2027; hồ sơ đầy đủ thì hủy tạm hoãn xuất cảnh 'khoảng 1 ngày'. Nguồn: Thanh Niên, VOV, 07/12/2026. Chưa có công văn hướng dẫn chi tiết.\n(3) ⚠️ Theo Cục Viễn thông — 5G phủ 93,4% dân số; 42 trung tâm dữ liệu, 372 MW công suất thiết kế; mục tiêu 2030 ngang Singapore. Nguồn: VOV, 07/12/2026 (ông Nguyễn Anh Cương, Phó Cục trưởng). Chưa có kiểm chứng độc lập.\n(4) ✅ Quyết định 2388/QĐ-TTg — phê duyệt Đề án an ninh nguồn nước; mục tiêu 2030: 100% dân số đô thị dùng nước sạch quy chuẩn, trên 95% hộ nông thôn có nước sinh hoạt hợp vệ sinh. Nguồn: VOV, 07/12/2026. Đây là mục tiêu, không phải số liệu hiện tại.\n(5) ✅ Dự báo — thời tiết 08/12: cả nước ít mưa; Hà Nội 23–33°C, sáng sớm có sương mù; TP.HCM chiều tối mưa dông vài nơi. Nguồn: HTV dẫn Trung tâm KTTV quốc gia, 07/12/2026. Dự báo, không phải diễn biến đã xảy ra.\n\nNguồn trong video: The Guardian, Reuters, Thanh Niên, VOV, HTV. Trạng thái: 3 tin xanh / 2 tin vàng. Bản tin tóm tắt, không copy nguyên văn bài báo; không ảnh hiện trường, đồ họa tự dựng trên nền #0E1013.\n\nNội dung chờ biên tập duyệt; MẮT KỂ không tự đăng. Đăng ký kênh MẮT KỂ MEDIA và bình luận: tin nào bạn muốn kiểm chứng sâu hơn?"
+  },
+  "safety": {
+    "classification": "YELLOW",
+    "reason": "voiceover: dangerous_misinfo — cụm 'hướng dẫn' trong ngữ cảnh thuế",
+    "shared_filter_only": true,
+    "tiktok_specific_claim": false,
+    "positions": {
+      "video_title": "OK — không giật tít, ghi trạng thái nguồn",
+      "cover_text": "OK — trung tính",
+      "hook_0_5s": "OK — đúng sự kiện",
+      "voiceover": "YELLOW — đã có báo cáo riêng",
+      "subtitle": "OK — bám lời đọc",
+      "text_overlay": "OK — nhãn trạng thái theo Dark Newsroom",
+      "infographic": "OK — tự dựng, có nguồn",
+      "footage": "OK — none, motion graphic",
+      "description": "OK — nguồn + trạng thái rõ",
+      "hashtags_tags": "OK — theo chủ đề, không lách kiểm duyệt"
+    }
+  },
+  "verification": {
+    "confirmed": 3,
+    "attributed_claim": 2,
+    "items": [
+      { "id": 1, "status": "confirmed", "topic": "Tesla–SpaceX dừng đàm phán sáp nhập", "sources": ["The Guardian", "Reuters"] },
+      { "id": 2, "status": "attributed_claim", "topic": "Luồng xanh Cục Thuế cho kiều bào Tết 2027", "sources": ["Thanh Niên", "VOV"] },
+      { "id": 3, "status": "attributed_claim", "topic": "5G phủ 93,4% dân số, 42 trung tâm dữ liệu", "sources": ["VOV"] },
+      { "id": 4, "status": "confirmed", "topic": "Quyết định 2388/QĐ-TTg — an ninh nguồn nước", "sources": ["VOV"] },
+      { "id": 5, "status": "confirmed", "topic": "Dự báo thời tiết 08/12", "sources": ["HTV"] }
+    ]
+  },
+  "copyright": {
+    "assets": [
+      { "type": "logo", "name": "MẮT KỂ logo", "rights": "own_created", "license": "owned", "source": "assets/logo/logo.png" },
+      { "type": "motion-graphic", "name": "Đồ họa/số liệu tự dựng", "rights": "own_created", "license": "original", "source": "remotion project" },
+      { "type": "typography", "name": "Phụ đề + end card", "rights": "own_created", "license": "original", "source": "remotion project" }
+    ],
+    "third_party_unknown_rights": false
+  },
+  "ai_disclosure": {
+    "ai_voice": true,
+    "ai_voice_detail": "TTS Hải Đăng, speed 1.05",
+    "ai_simulated_real_person": false,
+    "ai_fabricated_event_scene": false,
+    "suggestion": "Nếu nền tảng yêu cầu, người đăng thêm nhãn giọng đọc AI khi đăng thủ công."
+  },
+  "checklist": [
+    "Chọn đúng file video (REVIEW ONLY nếu chưa duyệt)",
+    "Người dùng duyệt rõ ràng nếu dùng bản voiced",
+    "Dán hook/caption/hashtag/cover/mô tả từ pack",
+    "Đối chiếu số liệu với kịch bản gốc",
+    "Tự đăng — hệ thống không tự động đăng"
+  ]
+}

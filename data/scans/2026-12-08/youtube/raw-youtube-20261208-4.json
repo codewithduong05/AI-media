@@ -1,0 +1,374 @@
+{
+  "collected_at": "2026-12-08T14:32:17Z",
+  "mode": "youtube",
+  "note": "Lượt quét 21:32 GMT+7 (sau lượt 20:01 cùng ngày). RSS công khai từ 4 kênh đã đối chiếu: DW News, BBC News, Al Jazeera English, Reuters (48 item). FRANCE 24 không truy cập được trong lượt này (ID cũ trả 404, tool không nhận handle). Lọc News Radar, gom trùng theo event_id, đối chiếu rss-vietnam + Exa. Không có kênh YouTube báo Việt Nam truy cập được.",
+  "items": [
+    {
+      "event_id": "SN20261208-YO-afd-saxony-anhalt",
+      "title": "AfD lần đầu giữ chức Thủ hiến bang sau Thế chiến II: Merz lên tiếng, biểu tình làm gián đoạn lễ tuyên thệ",
+      "category": "Chính trị quốc tế / Châu Âu",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=I0ncYQhM9sY",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=I0ncYQhM9sY",
+        "https://www.youtube.com/shorts/vQofOghUfWg",
+        "https://www.youtube.com/shorts/OXbgFw21ZBQ",
+        "https://www.youtube.com/watch?v=Sd-zwE6zBTo",
+        "https://www.youtube.com/shorts/8K6SSBEHN8E"
+      ],
+      "original_source": "DW News (live 13:31Z, short 13:00Z và 14:00Z) và Reuters (video 14:13Z, short 13:23Z) — cùng cụm bầu cử/tuyên thệ Thủ hiến Saxony-Anhalt",
+      "discovered_at": "2026-12-08T14:32:17Z",
+      "published_at": "2026-12-08T14:13:36Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Năm video trong 1 giờ 13 phút từ hai kênh; Guardian live 14:13Z dẫn Merz gọi kết quả là 'profound turning point'; BBC 13:44Z, NYT live 14:11Z và NPR cùng đưa tin trong khung này.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {"publisher": "The Guardian (live Europe)", "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates", "published_at": "2026-12-08T14:13:10Z"},
+          {"publisher": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o", "published_at": "2026-12-08T13:44:12Z"},
+          {"publisher": "The New York Times (live)", "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right", "published_at": "2026-12-08T14:11:42Z"},
+          {"publisher": "NPR", "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party", "published_at": "2026-12-08T13:45:00Z"}
+        ]
+      },
+      "unresolved_questions": [
+        "Chưa có biên bản chính thức của ủy ban bầu cử bang cho tỷ lệ phiếu cụ thể; các video chỉ xác nhận AfD đứng đầu và được giao lập chính phủ.",
+        "Tiêu đề short 'Alarm interrupts swearing-in' cần kiểm tra có phải báo động giả hay sự cố an ninh — không tự diễn giải từ tiêu đề.",
+        "Không đồng nhất AfD với Đảng Quốc xã; dùng 'cực hữu' và mốc 'lần đầu từ sau Thế chiến II' theo đúng cách các hãng tin ghi."
+      ],
+      "relevance_score": 3,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "editorial_angle": "Giải thích vì sao một đảng cực hữu lần đầu nắm quyền lãnh đạo bang Đức sau 1945 gây chấn động châu Âu; phân biệt kết quả bầu cử, lễ tuyên thệ và phát ngôn của Thủ tướng Merz.",
+      "recommended_video_style": "Tin quốc tế / Phân tích chính trị",
+      "priority": 5
+    },
+    {
+      "event_id": "SN20261208-YO-qatar-iran-lng-tanker",
+      "title": "Qatar cáo buộc Iran nhắm vào tàu LNG Umm Slal, cảnh báo rủi ro với nguồn cung năng lượng toàn cầu",
+      "category": "Chính trị quốc tế / Trung Đông – Năng lượng",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=NX5jDLAl16Q",
+      "source_urls": ["https://www.youtube.com/watch?v=NX5jDLAl16Q"],
+      "original_source": "Al Jazeera English (video 13:54Z 08/12) — dẫn phát ngôn của Bộ Ngoại giao Qatar",
+      "discovered_at": "2026-12-08T14:32:17Z",
+      "published_at": "2026-12-08T13:54:06Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Al Jazeera đăng video 13:54Z; The National 10:36Z, The Peninsula Qatar 10:41Z và 10:44Z, Arab News dẫn Reuters 11:01Z cùng đưa tin trong ngày.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "The National (UAE)", "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/", "published_at": "2026-12-08T10:36:35Z", "note": "ghi Qatar cáo buộc Iran; Nakilat xác nhận tàu bị vật thể không xác định bắn trúng"},
+          {"publisher": "The Peninsula Qatar", "url": "https://thepeninsulaqatar.com/article/08/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-gas-carrier-umm-slal", "published_at": "2026-12-08T10:41:49Z", "note": "trích thông cáo Bộ Ngoại giao Qatar"},
+          {"publisher": "The Peninsula Qatar", "url": "https://thepeninsulaqatar.com/article/08/12/2026/nakilat-confirms-attack-on-umm-slal-vessel-in-arabian-gulf", "published_at": "2026-12-08T10:44:45Z", "note": "Nakilat xác nhận tàu hư hại, không thuyền viên thiệt mạng"},
+          {"publisher": "Arab News (Reuters)", "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-qatari-lng-tanker-3015623", "published_at": "2026-12-08T11:01:22Z", "note": "wire-derived, không tính là nguồn độc lập"}
+        ]
+      },
+      "unresolved_questions": [
+        "Tàu Umm Slal bị vật thể không xác định bắn trúng hôm 07/12 đã được Nakilat và UK Maritime Trade Operations xác nhận; cáo buộc Iran là của Bộ Ngoại giao Qatar, Iran chưa thừa nhận — dùng 'Qatar cáo buộc'.",
+        "Không gộp sự kiện này với tàu dầu cháy gần Khasab (IRGC nói do mìn) thành một vụ tấn công duy nhất.",
+        "Giữ nguyên mô tả 'không có thuyền viên thiệt mạng, tàu bị hư hại' từ Nakilat; không tự thêm số liệu thiệt hại."
+      ],
+      "relevance_score": 4,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "editorial_angle": "Giải thích bằng bản đồ vì sao eo Hormuz và các tuyến LNG là nút thắt của nguồn cung năng lượng, và cách đọc một cáo buộc một phía trong chuỗi leo thang trên biển.",
+      "recommended_video_style": "Tin quốc tế / Bản đồ năng lượng",
+      "priority": 5
+    },
+    {
+      "event_id": "SN20261208-YO-hormuz-iran-conditions",
+      "title": "Iran đề xuất mở lại eo Hormuz 'trong 2 ngày' nếu Mỹ đáp ứng 7 yêu cầu",
+      "category": "Chính trị quốc tế / Trung Đông",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=U8Ce3UIX1zw",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=U8Ce3UIX1zw",
+        "https://www.youtube.com/shorts/_h840al6_w4"
+      ],
+      "original_source": "Al Jazeera English (video 12:16Z và short 14:07Z 08/12) — phát ngôn của Bộ trưởng Ngoại giao Iran Araghchi",
+      "discovered_at": "2026-12-08T14:32:17Z",
+      "published_at": "2026-12-08T14:07:54Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Al Jazeera phát lại cụm nội dung Hormuz lúc 12:16Z và 14:07Z; Economic Times 02:50Z và Hindustan Times 07/12 cùng ghi Iran đưa ra 7 điều kiện, trong đó có mốc '2 ngày'.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "The Economic Times", "url": "https://economictimes.indiatimes.com/news/defence/irans-araghchi-puts-peace-deal-on-the-table-but-warns-it-remains-ready-for-war/articleshow/136546080.cms", "published_at": "2026-12-08T02:50:00Z", "note": "dẫn phát ngôn Araghchi; chưa có văn bản chính thức"},
+          {"publisher": "Hindustan Times", "url": "https://www.hindustantimes.com/world-news/iran-offers-to-reopen-strait-of-hormuz-in-2-days-if-us-meets-7-demands-101796621226730.html", "published_at": "2026-12-07T06:04:32Z", "note": "ghi 7 điều kiện và mốc 2 ngày"}
+        ]
+      },
+      "unresolved_questions": [
+        "Đây là điều kiện do phía Iran nêu, chưa phải thỏa thuận hay cam kết được Mỹ xác nhận — dùng 'Iran nói/đề xuất'.",
+        "Mốc '2 ngày' và danh sách 7 điều kiện khác nhau giữa các bài; giữ nguyên từng nguồn, không tự gộp thành một danh sách.",
+        "Phân biệt tuyên bố Iran với các vụ tàu bị tấn công và tàu LNG Qatar vừa ghi nhận lượt này."
+      ],
+      "relevance_score": 4,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "editorial_angle": "Giải thích vì sao eo Hormuz là nút thắt dầu khí toàn cầu và cách đọc một 'đề xuất mở lại kèm điều kiện' trong đối đầu Mỹ–Iran.",
+      "recommended_video_style": "Phân tích sự kiện / Bản đồ eo Hormuz",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-pakistan-afghanistan-mine-strike",
+      "title": "Pakistan nói giết hàng chục tay súng sau vụ mỏ Reko Diq; Afghanistan nói 3 sĩ quan thiệt mạng",
+      "category": "Chính trị quốc tế / Nam Á",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/shorts/Xm_5hC0GDCg",
+      "source_urls": ["https://www.youtube.com/shorts/Xm_5hC0GDCg"],
+      "original_source": "Al Jazeera English (short 08:00Z 08/12)",
+      "discovered_at": "2026-12-08T14:32:17Z",
+      "published_at": "2026-12-08T08:00:44Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Reuters 14:03Z, AP 13:32Z và NYT 11:24Z cùng đưa tin trong ba giờ; AJ short 08:00Z là video sớm nhất trong mẫu.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "Reuters (Google News index)", "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5", "published_at": "2026-12-08T14:03:22Z", "note": "link trung gian, wire-derived"},
+          {"publisher": "AP (Google News index)", "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0c5Wmlwb0JSeUp3ZzZhMDdvTXprTEp1X3NEMENweWJuNUdPZHpRaGgwU3dyd2VQVWFjcHM1UjFOd2R6QnBiSVE0RE1SLUs1UXRLZnRuZF92QmNjVDNEaGxwdV9tR1dzZ0g1R3ZTUnhGNHFQbmZhank0TVV5UWtrY0pTYnhiNnVmRWc5RUx4ODcxTVpOUUk1MDBhWDdpa0hoa295UkdVbVJQd2REUlNmRmI4Y2ZLMXFlS0c0?oc=5", "published_at": "2026-12-08T13:32:37Z", "note": "ghi cả hai phiên bản thương vong"},
+          {"publisher": "The New York Times", "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html", "published_at": "2026-12-08T11:24:11Z"}
+        ]
+      },
+      "unresolved_questions": [
+        "Giữ cả hai phiên bản: Pakistan nói 'hàng chục tay súng', Afghanistan nói 3 sĩ quan thiệt mạng — không chọn một con số.",
+        "Reuters/AP trong RSS là Google News search aggregator (wire-derived) — không tính là hai nguồn độc lập.",
+        "NYT đặt nghi vấn về cam kết bảo vệ mỏ Reko Diq của Pakistan; đây là phân tích, không phải kết luận."
+      ],
+      "relevance_score": 3,
+      "virality_score": 3,
+      "recency_score": 4,
+      "credibility_score": 4,
+      "explainer_score": 4,
+      "visual_score": 4,
+      "editorial_angle": "Giải thích vì sao mỏ Reko Diq là điểm nóng an ninh–kinh tế và cách đọc hai con số thương vong trái ngược từ hai phía.",
+      "recommended_video_style": "Tin quốc tế / Góc nhìn hai chiều",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-eisenkot-chinh-phu-israel",
+      "title": "Israel: Eisenkot được cho là đạt thỏa thuận với đảng Chính thống cực đoan, gây phản ứng trong cánh hữu",
+      "category": "Chính trị quốc tế / Trung Đông",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/shorts/H7pQ2CCb7k0",
+      "source_urls": [
+        "https://www.youtube.com/shorts/H7pQ2CCb7k0",
+        "https://www.youtube.com/watch?v=qDBXBy1qy28"
+      ],
+      "original_source": "Al Jazeera English (short 14:27Z 08/12); BBC News (podcast 21:30Z 07/12)",
+      "discovered_at": "2026-12-08T14:32:17Z",
+      "published_at": "2026-12-08T14:27:58Z",
+      "engagement_metrics": null,
+      "trend_evidence": "AJ short 14:27Z phản ứng cánh hữu; NYT 14:09Z ('said to reach coalition deal') và 14:12Z phân tích nghĩa vụ quân sự — cùng cụm đàm phán chính phủ.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "The New York Times", "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html", "published_at": "2026-12-08T14:09:41Z", "note": "dùng 'said to reach', chưa thông báo chính thức"},
+          {"publisher": "The New York Times", "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html", "published_at": "2026-12-08T14:12:05Z"}
+        ]
+      },
+      "unresolved_questions": [
+        "NYT dùng 'said to reach' — thỏa thuận chưa được công bố chính thức; dùng 'được cho là'.",
+        "Phân biệt phản ứng của cánh hữu Israel với tranh luận về nghĩa vụ quân sự của người Chính thống cực đoan."
+      ],
+      "relevance_score": 3,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "editorial_angle": "Giải thích cấu trúc liên minh của Israel và vì sao vấn đề miễn trừ nghĩa vụ quân sự cho người Chính thống cực đoan lại quyết định khả năng lập chính phủ.",
+      "recommended_video_style": "Phân tích sự kiện",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-uk-under16-ban",
+      "title": "Anh: Bộ trưởng văn hóa khẳng định lệnh cấm mạng xã hội dưới 16 tuổi có hiệu lực từ 26/5",
+      "category": "Chính trị quốc tế / Xã hội – Công nghệ",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=WKxE3ohEk8s",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=WKxE3ohEk8s",
+        "https://www.youtube.com/watch?v=feKovKjxPCQ",
+        "https://www.youtube.com/shorts/6ma5OBrZCmg"
+      ],
+      "original_source": "Reuters (live 13:50Z) và BBC News (video 14:00Z, short 22:45Z 07/12) — cập nhật lệnh cấm mạng xã hội với người dưới 16 tuổi",
+      "discovered_at": "2026-12-08T14:32:17Z",
+      "published_at": "2026-12-08T14:00:18Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Reuters phát live tuyên bố của Bộ trưởng lúc 13:50Z; BBC đăng video hỏi ý kiến vị thành niên lúc 14:00Z; BBC short 22:45Z 07/12 nêu mốc 26/5.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {"publisher": "BBC News (short)", "url": "https://www.youtube.com/shorts/6ma5OBrZCmg", "published_at": "2026-12-07T22:45:24Z", "note": "nguồn gốc video, nêu mốc 26/5; chưa đọc văn bản chính thức trong lượt này"},
+          {"publisher": "BBC News", "url": "https://www.youtube.com/watch?v=feKovKjxPCQ", "published_at": "2026-12-08T14:00:18Z"}
+        ]
+      },
+      "unresolved_questions": [
+        "Mốc 26/5 và cách xác minh độ tuổi cần đối chiếu văn bản chính thức của chính phủ Anh trước khi nêu con số.",
+        "Video BBC live 04/12 là nội dung cũ được RSS trả lại — không trình bày như tin mới phát hiện trong lượt này."
+      ],
+      "relevance_score": 3,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "editorial_angle": "Giải thích cách Anh áp dụng lệnh cấm mạng xã hội với người dưới 16 tuổi và vì sao cách xác minh độ tuổi là điểm gây tranh cãi.",
+      "recommended_video_style": "Tin xã hội / Giải thích chính sách",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-gaza-lu-lut-trai-di-cu",
+      "title": "Gaza: mưa lớn làm hư hơn 100.000 lều trại, khu vực được tuyên bố là thảm họa",
+      "category": "Sự kiện thế giới / Nhân đạo",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/shorts/N3l6CORwdbI",
+      "source_urls": [
+        "https://www.youtube.com/shorts/N3l6CORwdbI",
+        "https://www.youtube.com/watch?v=Ke2Pm1Q28W8"
+      ],
+      "original_source": "Al Jazeera English (short 14:26Z 08/12) và BBC News (video 23:33Z 07/12)",
+      "discovered_at": "2026-12-08T14:32:17Z",
+      "published_at": "2026-12-08T14:26:07Z",
+      "engagement_metrics": null,
+      "trend_evidence": "AJ short 14:26Z; Guardian 07/12 18:07Z ghi hơn 100.000 lều bị hư; BBC video 23:33Z ghi khu vực thảm họa đã được tuyên bố.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {"publisher": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents", "published_at": "2026-12-07T18:07:21Z"},
+          {"publisher": "BBC News", "url": "https://www.youtube.com/watch?v=Ke2Pm1Q28W8", "published_at": "2026-12-07T23:33:30Z"}
+        ]
+      },
+      "unresolved_questions": [
+        "Con số hơn 220.000 người bị ảnh hưởng cần đối chiếu với nguồn cứu trợ chính thức (UNRWA/OCHA) trước khi đưa vào kịch bản.",
+        "Phân biệt tuyên bố 'khu vực thảm họa' của cơ quan chức năng với mô tả của báo chí."
+      ],
+      "relevance_score": 3,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 4,
+      "visual_score": 4,
+      "editorial_angle": "Giải thích vì sao mùa mưa ở Gaza biến các trại lều thành điểm dễ tổn thương và khoảng cách giữa số lều hư và số người cần hỗ trợ.",
+      "recommended_video_style": "Tin quốc tế / Nhân đạo",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-tesla-spacex-collapse",
+      "title": "Tesla và SpaceX chấm dứt đàm phán sáp nhập vì bất đồng định giá",
+      "category": "Kinh tế quốc tế / Công nghệ",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=iC2A3lufws8",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=iC2A3lufws8",
+        "https://www.youtube.com/shorts/2vKTU8ZTAII",
+        "https://www.youtube.com/watch?v=GxpxwHk985w"
+      ],
+      "original_source": "Reuters (video 14:05Z và short 12:39Z) và DW News (video 02:33Z 08/12)",
+      "discovered_at": "2026-12-08T14:32:17Z",
+      "published_at": "2026-12-08T14:05:20Z",
+      "engagement_metrics": null,
+      "trend_evidence": "Reuters đăng lại video lúc 14:05Z sau short 12:39Z; DW phân tích lúc 02:33Z — cùng cụm đàm phán sáp nhập đổ vỡ đã ghi nhận lượt 14:11.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {"publisher": "Reuters", "url": "https://www.youtube.com/watch?v=iC2A3lufws8", "published_at": "2026-12-08T14:05:20Z", "note": "đã đối chiếu ở lượt quét 14:11 cùng ngày"},
+          {"publisher": "DW News", "url": "https://www.youtube.com/watch?v=GxpxwHk985w", "published_at": "2026-12-08T02:33:23Z"}
+        ]
+      },
+      "unresolved_questions": [
+        "Lý do 'bất đồng định giá' là giải thích từ Reuters; không tự gán thêm động cơ của Elon Musk.",
+        "Không suy diễn hệ quả thị trường khi chưa có phản ứng chính thức từ hai công ty."
+      ],
+      "relevance_score": 3,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "editorial_angle": "Giải thích thế nào là bất đồng định giá trong một thương vụ sáp nhập và vì sao cấu trúc doanh nghiệp của Musk khiến thương vụ này được chú ý.",
+      "recommended_video_style": "Tin kinh tế / Giải thích thương vụ",
+      "priority": 4
+    },
+    {
+      "event_id": "SN20261208-YO-syria-rebuild",
+      "title": "Hai năm sau Assad: Syria vẫn chật vật tái thiết, người dân kỷ niệm lật đổ chế độ cũ",
+      "category": "Sự kiện thế giới / Nhân đạo",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/shorts/Es-m8rmxWV4",
+      "source_urls": [
+        "https://www.youtube.com/shorts/Es-m8rmxWV4",
+        "https://www.youtube.com/watch?v=GJPcw-kRKFA",
+        "https://www.youtube.com/watch?v=FcQteXSAibY"
+      ],
+      "original_source": "Al Jazeera English (short 14:06Z), BBC News (video 10:14Z) và Al Jazeera (video 07:00Z)",
+      "discovered_at": "2026-12-08T14:32:17Z",
+      "published_at": "2026-12-08T14:06:32Z",
+      "engagement_metrics": null,
+      "trend_evidence": "AJ short 14:06Z kỷ niệm mốc lật đổ; BBC và AJ cùng đăng phóng sự tái thiết lúc 10:14Z và 07:00Z cùng ngày.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {"publisher": "BBC News", "url": "https://www.youtube.com/watch?v=GJPcw-kRKFA", "published_at": "2026-12-08T10:14:16Z"},
+          {"publisher": "Al Jazeera English", "url": "https://www.youtube.com/watch?v=FcQteXSAibY", "published_at": "2026-12-08T07:00:37Z"}
+        ]
+      },
+      "unresolved_questions": [
+        "Phân biệt mốc 'hai năm sau Assad' của phóng sự với mốc kỷ niệm trong short — không gộp thành một mốc thời gian duy nhất.",
+        "Số liệu tái thiết cần nguồn chính thức trước khi đưa vào đồ họa."
+      ],
+      "relevance_score": 2,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "editorial_angle": "Giải thích khoảng cách giữa việc chấm dứt chiến tranh và tái thiết thực tế, qua các chỉ số hạ tầng và đời sống.",
+      "recommended_video_style": "Phóng sự giải thích",
+      "priority": 3
+    },
+    {
+      "event_id": "SN20261208-YO-google-andhra-datacenter",
+      "title": "DW: Khu trung tâm dữ liệu 15 tỷ USD của Google ở Ấn Độ gây lo ngại cho người dân Visakhapatnam",
+      "category": "Công nghệ quốc tế / Xã hội",
+      "platform": "YouTube",
+      "permalink": "https://www.youtube.com/watch?v=gITHaKIWRjU",
+      "source_urls": ["https://www.youtube.com/watch?v=gITHaKIWRjU"],
+      "original_source": "DW News (video 12:06Z 08/12) — sự kiện gốc là thông báo tháng 10/2025, khởi công tháng 4/2026 và phản ứng địa phương tháng 10–11/2026",
+      "discovered_at": "2026-12-08T14:32:17Z",
+      "published_at": "2026-12-08T12:06:11Z",
+      "engagement_metrics": null,
+      "trend_evidence": "DW RSS trả video lúc 12:06Z 08/12; Exa đối chiếu thấy DW đưa tin thông báo 14/10/2025, khởi công 28/04/2026 và bài tiếng Hindi 11/10/2026 về phản ứng địa phương.",
+      "corroboration": {
+        "status": "corrected",
+        "official_sources": [
+          {"publisher": "DW News", "url": "https://www.dw.com/en/google-to-invest-15-billion-in-india-ai-data-center/a-74345832", "published_at": "2025-10-14T10:30:58Z", "note": "thông báo đầu tư gốc"},
+          {"publisher": "DW News", "url": "https://www.dw.com/en/india-news-google-starts-work-on-largest-ai-hub-outside-us-in-vizag/live-76959597", "published_at": "2026-04-28T08:11:43Z", "note": "khởi công"},
+          {"publisher": "DW Hindi", "url": "https://www.dw.com/hi/google-faces-backlash-against-india-data-centre/a-79632149", "published_at": "2026-10-11T09:26:11Z", "note": "phản ứng địa phương"}
+        ]
+      },
+      "unresolved_questions": [
+        "Video DW 08/12 là phóng sự cũ được đăng lại — credibility bị hạ theo quy ước corrected, không trình bày như tin mới.",
+        "Không dùng ảnh/footage từ video DW khi chưa rõ quyền; ưu tiên motion graphic tự dựng theo số liệu."
+      ],
+      "relevance_score": 3,
+      "virality_score": 2,
+      "recency_score": 2,
+      "credibility_score": 2,
+      "explainer_score": 4,
+      "visual_score": 4,
+      "editorial_angle": "Giải thích cái giá của các khu trung tâm dữ liệu AI: đất, nước và điện, qua trường hợp Visakhapatnam.",
+      "recommended_video_style": "Công nghệ dễ hiểu / Đồ họa",
+      "priority": 3
+    }
+  ]
+}

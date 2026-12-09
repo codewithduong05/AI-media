@@ -1,0 +1,135 @@
+{
+  "tone": "breaking",
+  "newsroomLabel": "TIN THẾ GIỚI",
+  "kicker": "GIẢI THÍCH DỮ LIỆU · CHƯA KIỂM CHỨNG",
+  "title": "Tranh cãi Starlink và Iran: cáo buộc, phủ nhận, điều chưa biết",
+  "subtitle": "Ba phiên bản được giữ nguyên — không tự chọn bên",
+  "source": "TechCrunch · CNA (Reuters) · DW (AFP/AP/Reuters/dpa) · VietnamPlus",
+  "verificationStatus": "disputed / approved · không có nguồn độc lập thứ 2 · tài liệu mật chưa công khai",
+  "reviewLabel": "REVIEW ONLY",
+  "reviewReason": "Safety YELLOW do false-positive lexicon 'Iran' (tên quốc gia, ngữ cảnh báo chí). Giữ nguyên từ; chỉ render preview có watermark.",
+  "totalDurationSeconds": 84,
+  "sourceScript": "data/scripts/starlink-iran-tranh-cai.md",
+  "safetyReport": "reports/youtube-safety/2026-11-30/starlink-iran-tranh-cai-manual-review.md",
+  "safetyVerdict": "YELLOW",
+  "ticker": {
+    "enabled": false,
+    "reason": "Không có snapshot verified cho đề tài này — skill mục 3b."
+  },
+  "palette": {
+    "background": "#0E1013",
+    "surface": "#1A1D24",
+    "border": "#2A2E37",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "accentRed": "#EF4444",
+    "accentAmber": "#F59E0B",
+    "accentGreen": "#10B981",
+    "dotGridOpacity": 0.07
+  },
+  "brand": {
+    "logoPath": "assets/logo/logo.png",
+    "runtimePath": "remotion/public/brand/mat-ke-logo.png",
+    "placement": "fixed top-right",
+    "reviewWatermark": {
+      "text": "REVIEW ONLY",
+      "placement": "fixed top-left",
+      "color": "#F59E0B",
+      "note": "Không che logo góc phải; chỉ bản preview"
+    }
+  },
+  "editingNotes": {
+    "cutRhythm": "Hook 9s → thẻ cáo buộc 18s → thẻ phủ nhận 18s → thẻ Lầu Năm Góc 18s (nhịp chậm) → nối ba thẻ 13s → end card 8s. Tổng 84s.",
+    "colorLogic": "Nền #0E1013 + lưới chấm 7%. Đỏ cho cáo buộc, xanh dương tự dựng cho phủ nhận, xám cho Lầu Năm Góc, vàng cho DISPUTED/chưa biết. Không dùng dấu check/cross chọn bên.",
+    "motionRules": "Motion graphic tự dựng; không ảnh/logo có bản quyền; watermark REVIEW ONLY góc trái."
+  },
+  "aiDisclosure": {
+    "ai_disclosure_required": false,
+    "ai_disclosure_reason": "AI chỉ hỗ trợ outline/subtitle/đồ họa tự dựng; không người thật giả lập, không cảnh sự kiện giả.",
+    "ai_generated_assets": []
+  },
+  "copyright": {
+    "unclearAssets": [],
+    "note": "Logo file gốc, motion graphic tự dựng, TTS own_created, font hệ thống. Không dùng ảnh/logo SpaceX/Starlink/Elon Musk."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "durationSeconds": 9,
+      "title": "Ba phiên bản, chưa chọn bên",
+      "body": "GIẢI THÍCH DỮ LIỆU · TRANH CÃI STARLINK / Ba phiên bản · chưa chọn bên / Cáo buộc ≠ kết luận",
+      "visualType": "three-empty-cards",
+      "sourceLabel": "TechCrunch · 3 phiên bản",
+      "voiceover": "Giải thích dữ liệu: một cáo buộc về Starlink và Iran đang bị bác bỏ. Chúng ta sẽ nghe ba phiên bản, và phân biệt điều đã được xác nhận với điều vẫn còn là tranh cãi.",
+      "subtitle": "GIẢI THÍCH DỮ LIỆU · TRANH CÃI STARLINK",
+      "layout": "Typography lớn 'STARLINK · ĐANG TRANH CÃI' nền #0E1013, lưới chấm 7%; ba ô trống xếp ngang, nhãn vàng 'chưa chọn bên'. Không dùng logo SpaceX/Starlink.",
+      "motion": "Chữ fade-in 0.4s; ba ô hiện stagger 0.5/0.7/0.9s; nhãn 'chưa chọn bên' bật cuối.",
+      "safety": "Giữ ba phiên bản, không chọn bên; cáo buộc ≠ kết luận; không dùng chi tiết thương vong làm bằng chứng; phát ngôn Trump là ý kiến; CNA/DW wire_derived; không ảnh/logo SpaceX/Starlink/Musk; watermark REVIEW ONLY góc trái, không che logo phải."
+    },
+    {
+      "scene": 2,
+      "durationSeconds": 18,
+      "title": "Cáo buộc · Washington Post",
+      "body": "CÁO BUỘC · THEO WASHINGTON POST 28/11 / Iran dùng Starlink điều phối tấn công · báo cáo mật gửi Bộ trưởng / Một nguồn · chưa xác minh",
+      "visualType": "claim-card",
+      "sourceLabel": "TechCrunch · DW trích WaPo",
+      "voiceover": "Theo Washington Post ngày hai mươi tám tháng mười một, Iran dùng Starlink để điều phối ít nhất hai đợt tấn công. Tờ báo dẫn hai người quen biết thảo luận nội bộ và nói có báo cáo mật gửi Bộ trưởng Quốc phòng Mỹ. Đây là cáo buộc của một nguồn, chưa phải kết luận.",
+      "subtitle": "CÁO BUỘC · THEO WASHINGTON POST 28/11",
+      "layout": "Thẻ đầu tiên điền màu đỏ #EF4444; biểu tượng tài liệu khóa tự dựng + dấu hỏi; nhãn 'theo báo' hiện liên tục. Không ảnh hiện trường.",
+      "motion": "Thẻ slide-in 0:09; khóa draw-path 0:12; dấu hỏi blink nhẹ 0:20; nhãn nguồn giữ đến hết.",
+      "safety": "Giữ ba phiên bản, không chọn bên; cáo buộc ≠ kết luận; không dùng chi tiết thương vong làm bằng chứng; phát ngôn Trump là ý kiến; CNA/DW wire_derived; không ảnh/logo SpaceX/Starlink/Musk; watermark REVIEW ONLY góc trái, không che logo phải."
+    },
+    {
+      "scene": 3,
+      "durationSeconds": 18,
+      "title": "Phủ nhận · SpaceX",
+      "body": "PHỦ NHẬN · SPACEX 29/11 / \"Patently false\" · không có bằng chứng nội bộ hay từ Lầu Năm Góc / Yêu cầu rút bài & xin lỗi",
+      "visualType": "denial-card",
+      "sourceLabel": "TechCrunch · CNA(wire) · DW(wire)",
+      "voiceover": "Ngày hôm sau, SpaceX đăng trên mạng xã hội rằng câu chuyện sai hoàn toàn. Công ty nói không có bằng chứng nội bộ, cũng không có bằng chứng từ Lầu Năm Góc, và yêu cầu báo rút bài cùng lời xin lỗi. Đây là phản ứng của bên bị cáo buộc.",
+      "subtitle": "PHỦ NHẬN · SPACEX 29/11",
+      "layout": "Thẻ thứ hai điền màu xanh dương tự dựng (không dùng nhận diện SpaceX); trích dẫn ngắn trong ngoặc kép; nhãn 'phản ứng của bên bị cáo buộc'.",
+      "motion": "Thẻ slide-in 0:27; trích dẫn typewriter nhẹ 0:33; nhãn 'bên bị cáo buộc' fade-in cuối. Nhịp vừa phải.",
+      "safety": "Giữ ba phiên bản, không chọn bên; cáo buộc ≠ kết luận; không dùng chi tiết thương vong làm bằng chứng; phát ngôn Trump là ý kiến; CNA/DW wire_derived; không ảnh/logo SpaceX/Starlink/Musk; watermark REVIEW ONLY góc trái, không che logo phải."
+    },
+    {
+      "scene": 4,
+      "durationSeconds": 18,
+      "title": "Lầu Năm Góc",
+      "body": "LẦU NĂM GÓC / Không có ghi nhận về báo cáo Central Command / Chưa phủ nhận trực tiếp cáo buộc · theo bình luận",
+      "visualType": "two-line-boundary",
+      "sourceLabel": "TechCrunch · DW · CNBC/CBS",
+      "voiceover": "Người phát ngôn Lầu Năm Góc nói không có ghi nhận về báo cáo được cho là gửi Bộ trưởng. Một tuyên bố gửi hãng tin khác cũng nói không biết đến báo cáo này. Tuy nhiên, có bình luận cho rằng phát ngôn đó chỉ phủ nhận sự tồn tại của báo cáo, chưa phủ nhận trực tiếp cáo buộc.",
+      "subtitle": "LẦU NĂM GÓC",
+      "layout": "Thẻ thứ ba điền xám bạc #9CA3AF; hai dòng tách biệt 'không có báo cáo' vs 'chưa phủ nhận cáo buộc'; dấu '≠' nhấn giữa. Không cờ/quân huy hiệu.",
+      "motion": "Dòng 1 fade-in 0:45, dòng 2 0:52, dấu '≠' draw-path 0:56. Nhịp chậm để đọc sắc thái.",
+      "safety": "Giữ ba phiên bản, không chọn bên; cáo buộc ≠ kết luận; không dùng chi tiết thương vong làm bằng chứng; phát ngôn Trump là ý kiến; CNA/DW wire_derived; không ảnh/logo SpaceX/Starlink/Musk; watermark REVIEW ONLY góc trái, không che logo phải."
+    },
+    {
+      "scene": 5,
+      "durationSeconds": 13,
+      "title": "Điều chưa biết",
+      "body": "ĐIỀU CHƯA BIẾT / Báo cáo mật chưa công khai · không tự chọn bên / DISPUTED",
+      "visualType": "disputed-connection",
+      "sourceLabel": "C-14 tổng hợp",
+      "voiceover": "Báo cáo mật chưa được công khai. Vì thế chúng ta không thể tự chọn bên nào đúng. Điều có thể nói là: có cáo buộc, có phủ nhận, và chưa có tài liệu độc lập để phán quyết. Đó là ranh giới cần giữ.",
+      "subtitle": "ĐIỀU CHƯA BIẾT",
+      "layout": "Ba thẻ từ cảnh 2-4 xếp lại nối bằng đường đứt nét vàng #F59E0B; nhãn DISPUTED giữa; KHÔNG dấu check/cross chọn bên.",
+      "motion": "Ba thẻ thu nhỏ stagger; đường đứt nét draw-path 1:05; nhãn DISPUTED bật 1:10. Motion chậm, trung tính.",
+      "safety": "Giữ ba phiên bản, không chọn bên; cáo buộc ≠ kết luận; không dùng chi tiết thương vong làm bằng chứng; phát ngôn Trump là ý kiến; CNA/DW wire_derived; không ảnh/logo SpaceX/Starlink/Musk; watermark REVIEW ONLY góc trái, không che logo phải."
+    },
+    {
+      "scene": 6,
+      "durationSeconds": 8,
+      "title": "Bối cảnh + CTA",
+      "body": "BỐI CẢNH · STARLINK TẠI IRAN / Không được cấp phép · từng được ghi nhận hiện diện / Bối cảnh ≠ bằng chứng · Đăng ký · Bình luận",
+      "visualType": "verification-end-card",
+      "sourceLabel": "CNA · DW · bối cảnh",
+      "voiceover": "Starlink không được cấp phép ở Iran, nhưng từng được ghi nhận hiện diện tại đây. Đây là bối cảnh, không phải bằng chứng cho cáo buộc. Mắt Kể sẽ cập nhật. Đăng ký kênh hoặc bình luận: bạn nghĩ cần thêm nguồn nào?",
+      "subtitle": "BỐI CẢNH · STARLINK TẠI IRAN",
+      "layout": "End card nền #0E1013; bản đồ Iran tự dựng bằng đường nét, không cờ; nhãn vàng 'bối cảnh ≠ bằng chứng'; nguồn chữ #9CA3AF; logo góc phải từ file gốc; watermark REVIEW ONLY góc trái; CTA trắng.",
+      "motion": "Bản đồ draw-line 1:16; nhãn vàng bật 1:18; nguồn fade-in 1:20; CTA slide-up 1:21 giữ đến hết. Watermark giữ liên tục.",
+      "safety": "Giữ ba phiên bản, không chọn bên; cáo buộc ≠ kết luận; không dùng chi tiết thương vong làm bằng chứng; phát ngôn Trump là ý kiến; CNA/DW wire_derived; không ảnh/logo SpaceX/Starlink/Musk; watermark REVIEW ONLY góc trái, không che logo phải."
+    }
+  ]
+}

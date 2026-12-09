@@ -1,0 +1,196 @@
+{
+  "candidate_id": "C-04",
+  "event_title": "Gadi Eisenkot thông báo với Tổng thống Isaac Herzog rằng đã lập 'chính phủ khẩn cấp' (chính phủ thiểu số) tại Israel tối 06/12/2026; chính phủ vẫn chờ Knesset bỏ phiếu tín nhiệm, Netanyahu hiện vẫn là thủ tướng tạm quyền",
+  "category": "international_politics",
+  "priority_score": 5,
+  "original_sources": [
+    {
+      "publisher": "DW News (YouTube)",
+      "country": "DE",
+      "title": "Eisenkot says he has formed coalition to oust Netanyahu | DW News",
+      "url": "https://www.youtube.com/watch?v=yYUcEFJM96Y",
+      "published_at": "2026-12-06T20:43:48Z",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "youtube video relay (not independent)",
+      "republished_from": "Eisenkot 2026-12-06 statement to President Herzog (single origin)",
+      "note": "Nguồn phát hiện từ /scan-news; cùng đưa một tuyên bố với 2 video kia, KHÔNG tính là nguồn độc lập riêng."
+    },
+    {
+      "publisher": "BBC News (YouTube)",
+      "country": "GB",
+      "title": "Eisenkot tells Israel's president he is ready to form a government. #BBCNews",
+      "url": "https://www.youtube.com/shorts/GHSgfDEHuAc",
+      "published_at": "2026-12-06",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "youtube short relay (not independent)",
+      "republished_from": "Eisenkot 2026-12-06 statement to President Herzog (single origin)",
+      "note": "Không lấy được timestamp chính xác; scan ghi khung 19:54:20Z-23:05:38Z cho cả cụm 6 URL."
+    },
+    {
+      "publisher": "Al Jazeera English (YouTube)",
+      "country": "QA",
+      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+      "url": "https://www.youtube.com/watch?v=PhFtpO0ek7A",
+      "published_at": "2026-12-06T23:05:38Z",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "youtube video relay (not independent)",
+      "republished_from": "Eisenkot 2026-12-06 statement to President Herzog (single origin)"
+    }
+  ],
+  "corroborating_sources": [
+    {
+      "publisher": "Associated Press",
+      "country": "US",
+      "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
+      "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+      "published_at": "2026-12-06",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "wire news article (AP Jerusalem correspondents)",
+      "note": "Trích trực tiếp: 'We have no choice but to form a new government first - an emergency government'. 47 ghế, giảm từ 48 sau đào ngũ."
+    },
+    {
+      "publisher": "BBC News",
+      "country": "GB",
+      "title": "Israel election: Eisenkot says he is ready to form government",
+      "url": "https://www.bbc.com/news/articles/c6z9d0gqe2pno",
+      "published_at": "2026-12-06T21:21:52Z",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "newspaper/web article"
+    },
+    {
+      "publisher": "Al Jazeera",
+      "country": "QA",
+      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
+      "published_at": "2026-12-06",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "newspaper/web article"
+    },
+    {
+      "publisher": "The Jerusalem Post",
+      "country": "IL",
+      "title": "Gadi Eisenkot tells Isaac Herzog he has formed gov't, will submit to Knesset for approval",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
+      "published_at": "2026-12-06",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "newspaper/web article",
+      "note": "Trích: 'I have decided to bring the 38th government of the State of Israel before the Knesset for approval'."
+    },
+    {
+      "publisher": "The Times of Israel",
+      "country": "IL",
+      "title": "Eisenkot tells Herzog he has formed a government, paving way for Netanyahu's ouster",
+      "url": "https://timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster",
+      "published_at": "2026-12-06",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "newspaper/web article"
+    },
+    {
+      "publisher": "JNS",
+      "country": "US/IL",
+      "title": "Eisenkot tells President Herzog he has formed government, hours before midnight deadline",
+      "url": "https://jns.org/news/israel-news/eisenkot-tells-president-herzog-he-has-formed-government-hours-before-midnight-deadline",
+      "published_at": "2026-12-06",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "newspaper/web article",
+      "note": "Xac nhan tu Phu Tong thong: thong bao theo Dieu 13(b) Basic Law: The Government; 47 ghe, 19 ghe A Rap hau thuan tu ben ngoai."
+    },
+    {
+      "publisher": "Haaretz",
+      "country": "IL",
+      "title": "Eisenkot Informs Israel's President Herzog He Has Succeeded in Forming a Government",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/eisenkot-tells-president-herzog-he-succeeded-in-forming-a-government/000001a2-3b62-d445-a3ab-fffb48a30000",
+      "published_at": "2026-12-06T19:13:00Z",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "newspaper/web article"
+    },
+    {
+      "publisher": "NPR",
+      "country": "US",
+      "title": "Israel's Eisenkot announces formation of government",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+      "published_at": "2026-12-06T22:49:07Z",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "newspaper/web article"
+    },
+    {
+      "publisher": "The Washington Post",
+      "country": "US",
+      "title": "Israel's Eisenkot says he has votes to oust Netanyahu and form government",
+      "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
+      "published_at": "2026-12-06T23:32:14Z",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "newspaper/web article"
+    },
+    {
+      "publisher": "Reuters (syndicated via investing.com)",
+      "country": "US/GB",
+      "title": "Israel's Eisenkot announces formation of government, set to unseat Netanyahu",
+      "url": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+      "published_at": "2026-12-06",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": false,
+      "source_type": "republished wire copy",
+      "republished_from": "Reuters newsroom",
+      "note": "Bai dang lai cua Reuters; chi tinh 1 nguon wire, khong cong them nguon doc lap."
+    }
+  ],
+  "official_sources": [
+    {
+      "publisher": "Van phong Tong thong Israel (President's Residence, Jerusalem)",
+      "country": "IL",
+      "title": "President Herzog Tasks Gadi Eisenkot with Forming a Government",
+      "url": "https://president.gov.il/en/president-herzog-tasks-gadi-eisenkot-with-forming-a-government",
+      "published_at": "2026-11-08T18:54:00Z",
+      "accessed_at": "2026-12-07T12:59:56+07:00",
+      "is_official": true,
+      "source_type": "official government statement",
+      "note": "Xac nhan co che: Tong thong Herzog trao mandat cho Eisenkot ngay 08/11/2026 theo Dieu 7 luat Co ban ve Chinh phu; 67 MK de cu Eisenkot, 46 de cu Netanyahu, 7 khong de cu."
+    }
+  ],
+  "unresolved_questions": [
+    "Tinh den 07/12/2026 ~13:00 GMT+7, Knesset CHUA bo phieu tin niem va CHUA tuyen thie chinh phu; Netanyahu van la thu tuong tam quyen. Can cap nhat sau phieu tin niem truoc khi noi 'da thay the'.",
+    "Lieu United Torah Judaism (7 ghe) co ky thoa thuan tham gia truoc le tuyen thie hay khong; vuong mac la khung nghia vu quan su cho nguoi Haredi.",
+    "Eisenkot can phieu tin niem da so don gian (so tin niem hon so phan doi); chua ro chi can Ra'am (8 ghe) hay ca Joint List (11 ghe) ung ho/bo phieu trang.",
+    "'Chinh phu khan cap' la cach goi cua chinh Eisenkot cho chinh phu thieu so trong bo canh khuyen khoan, KHONG phai che do thiet quan luat hay chinh phu khan cap theo nghia hien phap dac biet - can giai thich ro de tranh hieu sai.",
+    "Mot so trang bao co timestamp som hon thoi diem thong bao toi 06/12 (co the la ban dau duoc cap nhat sau do); da dung muc do chinh xac ngay thay gio cho cac nguon co timestamp mau thu.",
+    "Khong lay duoc gio dang chinh xac cua YouTube short BBC; chi co ngay 06/12 va khung thoi gian tu scan."
+  ],
+  "factual_conflicts": [
+    {
+      "versions": [
+        "47 ghe - AP, The Washington Post, JNS, Haaretz, Times of Israel: lien minh hien tai cua Eisenkot (AP ghi 'giam tu 48 sau khi mot dong minh dao ngu')",
+        "48 ghe - BBC, Al Jazeera, BBC YouTube short: so ghe khoi doi lap gan duoc trong cuoc bau cu 27/10/2026 (Al Jazeera: Yashar 21 ghe)",
+        "46 ghe - Al Jazeera: so nghis vi xac nhan ung ho tai thoi diem thong bao, voi 7 ghe UTJ con bo ngo"
+      ]
+    },
+    {
+      "versions": [
+        "Da 'ousting Netanyahu' / 'clearing the way for the end of Netanyahu's tenure' - tieu de Al Jazeera va mot so ban tin",
+        "Chi la 'mot buoc tin toi viec phe truất' / 'Netanyahu van la thu tuong tam quyen, cho tin niem trong 7 ngay' - AP, BBC, NPR, JNS"
+      ]
+    },
+    {
+      "versions": [
+        "'Emergency government' (chinh phu khan cap) - chinh loi Eisenkot trong tuyen bo video, duoc AP/BBC/Al Jazeera/JPost trich nguyen van",
+        "Cac bao mo ta ban chat la 'minority government' (chinh phu thieu so), chua nhac chuc va co the som to chuc bau cu lai neu khong mo rong duoc lien minh - Reuters, Times of Israel, NPR"
+      ]
+    }
+  ],
+  "verification_status": "confirmed",
+  "editorial_angle": "Su kien loi da duoc xac nhan boi nguon chinh thuc (Van phong Tong thong Israel, 08/11/2026: Herzog trao mandat cho Gadi Eisenkot) va nhieu bao doc lap. Kich ban phai giai thich co che: Tong thong trao mandat -> lanh dao duoc giao bao cao 'da lap chinh phu' theo Dieu 13(b) -> Chu tich Knesset thong bao -> bo phieu tin niem trong 7 ngay -> tuyen thie. Dinh chinh 2 diem so voi tieu de scan: (1) nguoi dung dau la Gadi Eisenkot, cuu Tong tham muu truong IDF, lanh dao dang Yashar; (2) chua the noi 'Netanyahu da bi thay' - ong van la thu tuong tam quyen cho den sau phieu tin niem. Dung cum 'dang tren duong bi thay / cho tin niem'. Giai thich 'emergency government' la cach goi cua Eisenkot cho chinh phu thieu so, khong phai tinh trang khan cap hien phap. Giu ca hai phien ban so ghe 47/48/46. Khong dung 3 video YouTube lam 2 nguon doc lap; dung motion graphic, ban do va typography, khong anh hien truong.",
+  "recommended_style": "explainer",
+  "publication_status": "researching"
+}

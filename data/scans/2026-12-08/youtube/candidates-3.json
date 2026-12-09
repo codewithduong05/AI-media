@@ -1,0 +1,785 @@
+{
+  "schema_version": "1.0",
+  "mode": "youtube",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T13:08:54.905022Z",
+  "note": "Discovery only. Chưa kiểm chứng, chưa viết kịch bản, chưa đăng.",
+  "candidates": [
+    {
+      "event_id": "SN20261208-YO-afd-saxony-anhalt",
+      "title": "AfD lần đầu lãnh đạo một bang Đức sau Thế chiến II, giành quyền ở Saxony-Anhalt",
+      "category": "Chính trị quốc tế / Châu Âu",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=Q6uhZSfDDkc",
+        "https://www.youtube.com/watch?v=IDD0uQvwtOM",
+        "https://www.youtube.com/watch?v=6QIEzx0SnT0",
+        "https://www.youtube.com/watch?v=uk5xJ97O_5I"
+      ],
+      "original_source": "DW News (live 12:20Z + 09:38Z) và FRANCE 24 (11:04Z, 10:08Z, 09:56Z) — cùng kết quả bầu cử bang Saxony-Anhalt",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T12:20:25Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "DW News phát hai bản tin live lúc 09:38Z và 12:20Z; FRANCE 24 đăng ba video trong cùng khung. BBC (12:47Z), Guardian (13:03Z), NYT (13:03Z), Reuters và AP (12:20–12:29Z) cùng đưa tin trong vài giờ."
+      ],
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+            "published_at": "2026-12-08T12:47:17Z"
+          },
+          {
+            "publisher": "The Guardian (live)",
+            "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+            "published_at": "2026-12-08T13:03:23Z"
+          },
+          {
+            "publisher": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+            "published_at": "2026-12-08T12:41:13Z"
+          },
+          {
+            "publisher": "Reuters (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+            "published_at": "2026-12-08T12:20:47Z",
+            "note": "link trung gian; wire-derived, không tính là nguồn độc lập"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Kết quả chính thức của ủy ban bầu cử bang cần được đối chiếu trước khi nêu tỷ lệ phiếu cụ thể; các video live mới chỉ xác nhận AfD đứng đầu và được giao lập chính phủ.",
+        "Phân biệt 'đứng đầu kết quả bầu cử' với 'đã thành lập chính phủ/tuyển Thủ hiến' — quá trình lập cabinet có thể chưa hoàn tất.",
+        "Không đồng nhất AfD với Đảng Quốc xã; dùng 'cực hữu' và mốc 'lần đầu từ sau Thế chiến II' theo đúng cách các hãng tin ghi."
+      ],
+      "relevance_score": 3,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "verification_status": "confirmed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích hệ quả của một đảng cực hữu lần đầu lãnh đạo chính quyền bang Đức: cơ chế bầu cử bang, quyền hạn Thủ hiến và vì sao châu Âu theo dõi sát.",
+      "recommended_video_style": "Tin quốc tế / Phân tích chính trị",
+      "priority": 5,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-hormuz-iran-conditions",
+      "title": "Iran đưa ra điều kiện mở lại eo Hormuz giữa lúc đối đầu với Mỹ",
+      "category": "Chính trị quốc tế / Trung Đông",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=U8Ce3UIX1zw"
+      ],
+      "original_source": "Al Jazeera English (video 12:16Z 08/12) — phát ngôn của Bộ trưởng Ngoại giao Iran Araghchi",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T12:16:42Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Al Jazeera đăng video lúc 12:16Z 08/12. Economic Times (02:50Z 08/12) và Hindustan Times (07/12) cùng ghi Iran đưa ra 7 điều kiện, trong đó có mốc 'mở lại trong 2 ngày'."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/defence/irans-araghchi-puts-peace-deal-on-the-table-but-warns-it-remains-ready-for-war/articleshow/136546080.cms",
+            "published_at": "2026-12-08T02:50:00Z",
+            "note": "dẫn phát ngôn Araghchi; chưa có văn bản chính thức"
+          },
+          {
+            "publisher": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/world-news/iran-offers-to-reopen-strait-of-hormuz-in-2-days-if-us-meets-7-demands-101796621226730.html",
+            "published_at": "2026-12-07T06:04:32Z",
+            "note": "ghi 7 điều kiện, mốc 2 ngày"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Đây là điều kiện do phía Iran nêu, chưa phải thỏa thuận hay cam kết được Mỹ xác nhận — dùng 'Iran nói/đề xuất'.",
+        "Mốc '2 ngày' và danh sách 7 điều kiện khác nhau giữa các bài; giữ nguyên từng nguồn, không tự gộp thành một danh sách.",
+        "Liên kết với sự kiện F-16 rơi gần Hormuz đã ghi nhận lượt trước: phân biệt tuyên bố Iran với kết luận sơ bộ của CENTCOM."
+      ],
+      "relevance_score": 4,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích vì sao eo Hormuz là nút thắt dầu khí toàn cầu và cách đọc một 'đề xuất mở lại kèm điều kiện' trong đối đầu Mỹ–Iran.",
+      "recommended_video_style": "Phân tích sự kiện / Bản đồ eo Hormuz",
+      "priority": 5,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-nasa-roman-images",
+      "title": "NASA công bố ảnh đầu tiên từ kính viễn vọng Roman, ảnh dải Ngân Hà có 300 triệu sao",
+      "category": "Khoa học / Công nghệ quốc tế",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/shorts/2qY6nqEofrw",
+        "https://www.youtube.com/watch?v=MjAfSJoZKww",
+        "https://www.youtube.com/shorts/DVZ9Lo56oGo",
+        "https://www.youtube.com/watch?v=R6vE_NYMQII"
+      ],
+      "original_source": "Al Jazeera (short 12:45Z), Reuters (short 10:10Z) và FRANCE 24 (11:47Z, 10:25Z) — cùng đợt công bố ảnh của NASA",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T12:45:15Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Bốn video từ ba kênh trong 2 giờ 35 phút; NASA công bố chính thức lúc 20:37Z ngày 07/12 tại cuộc họp AGU ở San Francisco."
+      ],
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "NASA — News Release",
+            "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+            "published_at": "2026-12-07T20:37:09Z"
+          },
+          {
+            "publisher": "NASA Science — Roman's First Images",
+            "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+            "published_at": "2026-12-07T20:30:03Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Ảnh do NASA/STScI/Caltech-IPAC cung cấp; dùng lại cần kiểm tra điều kiện sử dụng riêng — ưu tiên motion graphic tự dựng theo số liệu thay vì tải ảnh.",
+        "Phân biệt 'ảnh đầu tiên' (7 ảnh công bố 07/12) với các short đăng lại 08/12 — không trình bày như tin vừa xảy ra trong ngày.",
+        "Con số 300 triệu sao và 10 gigapixel là mô tả của NASA cho ảnh mosaic vùng lõi Dải Ngân Hà; giữ đúng ngữ cảnh."
+      ],
+      "relevance_score": 3,
+      "virality_score": 4,
+      "recency_score": 4,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "verification_status": "confirmed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích bằng đồ họa vì sao Roman chụp được vùng rộng với độ sắc nét cao và điều này giúp tìm hành tinh, vật chất tối thế nào.",
+      "recommended_video_style": "Công nghệ dễ hiểu / Đồ họa vũ trụ",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-china-humanoid-soldier",
+      "title": "Trung Quốc ra mắt robot hình người hỗ trợ chiến đấu tại triển lãm hàng không Zhuhai",
+      "category": "Công nghệ quốc tế / Quốc phòng",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/shorts/jNc4R3x_3cA"
+      ],
+      "original_source": "Reuters (short 12:18Z 08/12); nguồn gốc: cảnh quay CCTV ngày 02–03/12 và Kyodo 04:16Z 08/12",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T12:18:54Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Reuters đăng short lúc 12:18Z 08/12; Kyodo (04:16Z 08/12), SCMP (03/12) và CCTV Plus (03/12) đã đưa tin về màn ra mắt trước đó."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Kyodo News",
+            "url": "https://english.kyodonews.net/articles/-/93828",
+            "published_at": "2026-12-08T04:16:00Z"
+          },
+          {
+            "publisher": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot",
+            "published_at": "2026-12-03T12:28:50Z"
+          },
+          {
+            "publisher": "CCTV Plus",
+            "url": "https://www.cctvplus.com/news/20261203/8511155.shtml",
+            "published_at": "2026-12-03T00:00:00Z",
+            "note": "nguồn truyền thông nhà nước Trung Quốc"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Robot được giới thiệu từ 02–03/12; short Reuters 08/12 là đăng lại — không trình bày như tin vừa ra mắt hôm nay.",
+        "CCTV là nguồn nhà nước; phân biệt cảnh quay công bố với khả năng đã được kiểm chứng độc lập trên chiến trường.",
+        "Dùng 'robot hỗ trợ chiến đấu' theo SCMP/Kyodo; không gọi là 'robot lính tự hành được triển khai' khi chưa có bằng chứng."
+      ],
+      "relevance_score": 4,
+      "virality_score": 4,
+      "recency_score": 3,
+      "credibility_score": 3,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích sự khác nhau giữa robot hỗ trợ và vũ khí tự hành, và vì sao khu vực châu Á – Thái Bình Dương theo dõi sát.",
+      "recommended_video_style": "Công nghệ dễ hiểu / Đồ họa",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-tesla-spacex-collapse",
+      "title": "Reuters tiếp tục đưa tin Tesla và SpaceX chấm dứt đàm phán sáp nhập vì định giá",
+      "category": "Kinh tế / Công nghệ quốc tế",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/shorts/2vKTU8ZTAII",
+        "https://www.youtube.com/watch?v=9FfbP0_wx3E",
+        "https://www.youtube.com/watch?v=BJqRxhI-R3w"
+      ],
+      "original_source": "Reuters (short 12:39Z, video 11:55Z và 10:59Z 08/12); nguồn gốc: hồ sơ SEC ngày 07/12 như đã ghi lượt trước",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T12:39:03Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Reuters đăng ba video/short cùng sự kiện trong 1 giờ 40 phút; DW News có video phân tích từ 02:33Z 08/12. Hồ sơ SEC và AP/BBC/AFP đã xác nhận từ 07/12."
+      ],
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "U.S. SEC — SpaceX Form 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+            "published_at": "2026-12-07T12:33:04Z"
+          },
+          {
+            "publisher": "AP",
+            "url": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428",
+            "published_at": "2026-12-07T12:18:38Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Gom chung với ứng viên SN20261208-YO-tesla-spacex-collapse của lượt 07:11; không tạo hồ sơ sự kiện mới.",
+        "Không viết 'Musk phủ quyết thỏa thuận' — hồ sơ SEC nói hai ủy ban không đồng thuận về định giá.",
+        "Phân biệt chấm dứt đàm phán hiện tại với loại trừ khả năng tái khởi động."
+      ],
+      "relevance_score": 3,
+      "virality_score": 4,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "verification_status": "confirmed",
+      "recency_error": false,
+      "editorial_angle": "Cập nhật diễn biến mới nhất nhưng giữ nguyên phân tích hồ sơ SEC đã chuẩn bị từ lượt trước.",
+      "recommended_video_style": "Giải thích kinh tế / Công nghệ dễ hiểu",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-syria-rebuild",
+      "title": "Hai năm sau Assad: Syria vẫn chật vật tái thiết dù chiến tranh đã kết thúc",
+      "category": "Sự kiện thế giới / Nhân đạo",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=GJPcw-kRKFA",
+        "https://www.youtube.com/watch?v=FcQteXSAibY",
+        "https://www.youtube.com/watch?v=UYQV9nErW9w",
+        "https://www.youtube.com/watch?v=AqLlN31eOwM"
+      ],
+      "original_source": "BBC News (video 10:14Z), Al Jazeera (video 07:00Z) và FRANCE 24 (10:30Z, 09:54Z) — cùng chủ đề Syria hai năm sau",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T10:14:16Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Bốn video từ ba kênh công khai trong 3 giờ 14 phút; các bản tin cùng nhấn mạnh đổ vỡ hạ tầng và khó khăn thống nhất đất nước."
+      ],
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "Al Jazeera English",
+            "url": "https://www.youtube.com/watch?v=FcQteXSAibY",
+            "published_at": "2026-12-08T07:00:37Z"
+          },
+          {
+            "publisher": "FRANCE 24",
+            "url": "https://www.youtube.com/watch?v=AqLlN31eOwM",
+            "published_at": "2026-12-08T09:54:47Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Không dùng 'Syria đã ổn định'; các video nhấn mạnh người dân vẫn chịu thiếu hụt dù giai đoạn chiến tranh lớn đã kết thúc.",
+        "Số liệu về tỷ lệ hạ tầng bị phá hủy cần nguồn LHQ/UNDP trước khi đưa vào kịch bản; hiện chưa có số liệu đối chiếu trong lượt quét.",
+        "Phân biệt chính quyền chuyển tiếp với các vùng kiểm soát khác nhau trong nước."
+      ],
+      "relevance_score": 3,
+      "virality_score": 3,
+      "recency_score": 4,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "verification_status": "confirmed",
+      "recency_error": false,
+      "editorial_angle": "Phóng sự giải thích: vì sao kết thúc chiến tranh không đồng nghĩa với phục hồi, và Việt Nam có thể học gì về tái thiết sau xung đột.",
+      "recommended_video_style": "Phóng sự giải thích / Bản đồ",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-uk-under16-ban",
+      "title": "Anh: Bộ trưởng Nandy nói không 'trừng phạt' gia đình và trẻ em vì lệnh cấm mạng xã hội dưới 16 tuổi",
+      "category": "Chính trị quốc tế / Chính sách xã hội",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/shorts/TNbWJy9WAsw",
+        "https://www.youtube.com/shorts/6ma5OBrZCmg"
+      ],
+      "original_source": "BBC News (short 10:14Z 08/12) — phát ngôn của Bộ trưởng Văn hóa Lisa Nandy; cùng sự kiện với ứng viên lượt 07:11",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T10:14:40Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "BBC đăng short lúc 10:14Z 08/12, sau short 22:45Z 07/12; BBC đăng thêm bài 'What we know about UK's under-16s social media ban' (Google News index, 14 giờ trước). Reuters ghi mốc 'May 2027' khác BBC '26 May' ở lượt trước."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "BBC (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OeVdRUEMzT1BPamhtMXZCdDFIczV3VENxZHlGN3lfNU55a3JSRl85OG1iR0JpSmcxTEdkQ0VlS3UweC1xR3pRWGV0OFp4bWRvdkxvcjVxYlE?oc=5",
+            "published_at": "2026-12-08T10:00:00Z",
+            "note": "link trung gian; cùng BBC, không phải nguồn độc lập"
+          },
+          {
+            "publisher": "Reuters (Google News index, lượt trước)",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVFQRkt1a2pzSzR4NnducFdtekdaUXg4b0o0TGZfclAySlA4Zjl4Y2NiZy1FOEJSNW1XV21lTS1ocFNHSnRiQTgtQWpjbkdYeEVXUjJKUU1YRkoyVTNoR3RuTzE3Ny1XUmd5WHBTU0p2TEVMdTdtbk9lVTYxbFpHbHNqQnZnbG1BOVdWQl9ocnFlZDdGX3Rpak9yU2xLNmR0Zk9STFI4b3BTaWdmY1FxN0lhVUM1ZVdFanc?oc=5",
+            "published_at": "2026-12-07T23:00:00Z",
+            "note": "mốc 'May 2027' khác BBC"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Giữ cả hai mốc BBC '26 May' và Reuters 'May 2027' cho đến khi có văn bản chính thức của Bộ Văn hóa Anh.",
+        "Đây là phát ngôn trấn an của Bộ trưởng, không phải quy định mới — không viết như một sửa đổi luật.",
+        "Gom chung với ứng viên SN20261208-YO-uk-under16-ban của lượt 07:11; không tạo hồ sơ sự kiện mới."
+      ],
+      "relevance_score": 4,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 3,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "So sánh lộ trình cấm mạng xã hội dưới 16 tuổi của Anh và Úc, chỉ rõ phát ngôn mới chỉ là trấn an chưa phải văn bản.",
+      "recommended_video_style": "Tin xã hội / Phân tích chính sách",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-un-water-dubai",
+      "title": "Hội nghị Liên Hợp Quốc về nước tại Dubai: AI và áp lực mới lên nguồn nước toàn cầu",
+      "category": "Sự kiện thế giới / Môi trường",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=HK6ZryepA8Y",
+        "https://www.youtube.com/watch?v=t22vL6v0zGM"
+      ],
+      "original_source": "Reuters (live 11:51Z) và FRANCE 24 (video 10:22Z) — Hội nghị Liên Hợp Quốc về nước tại Dubai",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T11:51:06Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Reuters phát sóng sự kiện đặc biệt 'Water and Peace' lúc 11:51Z; FRANCE 24 đưa tin 10:22Z; Arab News dẫn Tổng Thư ký LHQ nói AI đang tăng áp lực lên nguồn nước (3 giờ trước)."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Arab News (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDAzbkZoWmxlb2ptMzVibXVaTEFUVl9aN1IxQ2lIeFhxSW9DUFUzcl85ZV81dnl0a1ZQY2l4TzJ6OE94ZVItYTNZRHdTX005YnM3dVllVm5YTkRuZlI2YVJpbEVtNmdDVGZiNU9WSWU1VFVVVUdSS0I0OGk5Q2xYR3JwYTFOLWI1NGsyM1B5bEpLc2xwVUNJQmQzT2VXckhnUFE?oc=5",
+            "published_at": "2026-12-08T10:00:00Z",
+            "note": "link trung gian; cần mở bài gốc trước khi dùng"
+          },
+          {
+            "publisher": "FRANCE 24",
+            "url": "https://www.youtube.com/watch?v=t22vL6v0zGM",
+            "published_at": "2026-12-08T10:22:37Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Chưa có văn bản kết quả/khai bàn chính thức của hội nghị trong lượt quét — không tự gán cam kết hay con số tài trợ.",
+        "Phát ngôn về AI và nước là lời Tổng Thư ký LHQ theo Arab News; dùng tiền tố nguyên danh.",
+        "Việt Nam có mặt hay không và mức liên quan trực tiếp chưa rõ — chỉ nói 'đối chiếu được với bối cảnh Đồng bằng sông Cửu Long' khi có nguồn."
+      ],
+      "relevance_score": 4,
+      "virality_score": 2,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích mối liên hệ giữa trung tâm dữ liệu AI và nguồn nước, rồi nối về bài toán nước ở Đồng bằng sông Cửu Long.",
+      "recommended_video_style": "Tin xã hội / Giải thích chính sách",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-wall-street-23h",
+      "title": "Phố Wall chuyển sang giao dịch 23 giờ/ngày, đặt ra câu hỏi ai được lợi",
+      "category": "Kinh tế quốc tế",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/shorts/_RkKZumC1Ws",
+        "https://www.youtube.com/watch?v=10q2D3xuv3s",
+        "https://www.youtube.com/shorts/D001moH28IE"
+      ],
+      "original_source": "Al Jazeera (short 09:16Z 08/12) và DW News (video 19:30Z 07/12) — cùng chủ đề gia hạn giờ giao dịch",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T09:16:52Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Al Jazeera đăng short 09:16Z 08/12; DW và Al Jazeera đã có video phân tích từ tối 07/12. Reuters RSS ghi nhận thị trường chứng khoán Mỹ biến động trước các quyết định lãi suất."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "DW News",
+            "url": "https://www.youtube.com/watch?v=10q2D3xuv3s",
+            "published_at": "2026-12-07T19:30:26Z"
+          },
+          {
+            "publisher": "Al Jazeera English",
+            "url": "https://www.youtube.com/shorts/D001moH28IE",
+            "published_at": "2026-12-07T23:30:04Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Chưa có văn bản quy định chính thức của SEC/sàn giao dịch trong lượt quét — không tự nêu tên sàn hay mốc hiệu lực.",
+        "Phân biệt 'kéo dài giờ giao dịch' với 'giao dịch 24/7' — tiêu đề nói 23 giờ.",
+        "Câu hỏi 'ai được lợi' cần dẫn phân tích của chuyên gia; hiện mới có nhận định từ video, chưa có nghiên cứu độc lập."
+      ],
+      "relevance_score": 3,
+      "virality_score": 3,
+      "recency_score": 4,
+      "credibility_score": 3,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích cơ chế kéo dài giờ giao dịch và hệ quả với nhà đầu tư nhỏ lẻ, kể cả nhà đầu tư Việt Nam.",
+      "recommended_video_style": "Bản tin kinh tế / Đồ họa",
+      "priority": 3,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-smart-glasses-privacy",
+      "title": "Kính thông minh ngày càng phổ biến, nhóm quyền riêng tư kêu gọi cấm",
+      "category": "Công nghệ quốc tế / Xã hội",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=oJ1OCwNWoOc",
+        "https://www.youtube.com/shorts/Hn-dbMTXJ5o"
+      ],
+      "original_source": "Reuters (video 11:30Z + short 08:39Z 08/12) — cùng một cơ quan thông tin, chưa có nguồn độc lập",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T11:30:19Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Reuters đăng video và short cùng nội dung trong 3 giờ; bài viết Reuters cùng tiêu đề xuất hiện trên Google News index 4 giờ trước (cùng tổ chức, không tính nguồn độc lập)."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (Google News index)",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42MFZOYmdNeUItbGk1TlRoV3ZYXzBPMUZiTWJob2hOelY2ZkZpekVPMGhzQl80Y0V6b1I3cm8wZHEzSnpsamFyRVJBSzlvSmpNQ3JseFI1NTlicXJxaVlxUDhPaHcwczVyOTNmM1FHc0l4cGZQOGs3LU53SVVfZw?oc=5",
+            "published_at": "2026-12-08T09:00:00Z",
+            "note": "link trung gian; cùng Reuters, không phải đối chiếu độc lập"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Chưa rõ nhóm quyền riêng tư nào và quốc gia nào đưa ra lời kêu gọi — không tự gán tên tổ chức.",
+        "Phân biệt kêu gọi của nhóm vận động với quy định chính thức của cơ quan quản lý.",
+        "Cần thêm nguồn độc lập (báo chí hoặc văn bản tổ chức) trước khi đưa vào kịch bản."
+      ],
+      "relevance_score": 4,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 3,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích vì sao kính có camera gây tranh cãi khác với điện thoại, và đặt câu hỏi về quyền riêng tư nơi công cộng.",
+      "recommended_video_style": "Tin công nghệ / Phân tích ngắn",
+      "priority": 3,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-zelensky-finland",
+      "title": "Zelensky phát biểu tại Phần Lan giữa lúc Mỹ cân nhắc tương lai viện trợ Ukraine",
+      "category": "Chính trị quốc tế / Châu Âu",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=KZHDSTIIsPs",
+        "https://www.youtube.com/watch?v=GNIN31ftooo",
+        "https://www.youtube.com/watch?v=X9Fcu9oBA_0"
+      ],
+      "original_source": "Reuters (live 11:09Z + bản tin 11:34Z 08/12) và BBC (video 20:00Z 07/12) — phát ngôn/điểm báo Ukraine",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T11:09:04Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Reuters phát sóng trực tiếp bài nói của Zelensky lúc 11:09Z và đưa tin Pentagon cân nhắc cắt viện trợ lúc 11:34Z; BBC có video phân tích 'cảnh báo nghiêm trọng' gửi Anh từ tối 07/12."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "BBC News",
+            "url": "https://www.youtube.com/watch?v=X9Fcu9oBA_0",
+            "published_at": "2026-12-07T20:00:11Z",
+            "note": "phân tích phát ngôn trước đó"
+          },
+          {
+            "publisher": "Reuters",
+            "url": "https://www.youtube.com/watch?v=GNIN31ftooo",
+            "published_at": "2026-12-08T11:34:12Z",
+            "note": "bản tin tổng hợp"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Chưa có văn bản chính thức của Lầu Năm Góc về việc 'cắt viện trợ' — đây mới là thông tin Reuters cho là đang được cân nhắc.",
+        "Reuters gộp nhiều chủ đề (viện trợ Ukraine, kế hoạch TikTok) trong một bản tin; không gộp thành một quyết định.",
+        "Trích nguyên phát ngôn của Zelensky từ bài live; không tự tóm tắt thành 'kêu gọi' khi chưa có transcript."
+      ],
+      "relevance_score": 3,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích mối liên hệ giữa viện trợ Mỹ, an ninh châu Âu và vì sao một bài phát biểu tại Phần Lan lại đáng chú ý.",
+      "recommended_video_style": "Phân tích sự kiện",
+      "priority": 3,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-lebanon-protests",
+      "title": "Liban: một tuần biểu tình ủng hộ Hezbollah làm dấy lo ngại leo thang",
+      "category": "Chính trị quốc tế / Trung Đông",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=0bjAU8AToAw",
+        "https://www.youtube.com/shorts/1_-sYzOKZf4",
+        "https://www.youtube.com/watch?v=LteNp3bt-n0"
+      ],
+      "original_source": "FRANCE 24 (video 11:36Z 08/12); cùng cụm biểu tình với các video Al Jazeera 07/12 đã ghi nhận lượt trước",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T11:36:04Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "FRANCE 24 đưa tin '7 ngày huy động' lúc 11:36Z 08/12; Al Jazeera đăng short và video cùng cụm lúc 21:45–21:58Z 07/12."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "FRANCE 24",
+            "url": "https://www.youtube.com/watch?v=0bjAU8AToAw",
+            "published_at": "2026-12-08T11:36:04Z"
+          },
+          {
+            "publisher": "Al Jazeera English (lượt trước)",
+            "url": "https://www.youtube.com/shorts/1_-sYzOKZf4",
+            "published_at": "2026-12-07T21:58:55Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Diễn biến tiếp theo của sự kiện đã bắt đầu 5–7 ngày trước — không trình bày như tin mới phát sinh hôm nay.",
+        "Chưa có số liệu độc lập về quy mô biểu tình và thương vong; AP từng ghi một lính thiệt mạng cần đối chiếu danh tính.",
+        "Gom chung với ứng viên SN20261208-YO-lebanon-protests của lượt 07:11."
+      ],
+      "relevance_score": 2,
+      "virality_score": 3,
+      "recency_score": 4,
+      "credibility_score": 3,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích bối cảnh vụ vũ khí và cách một cuộc biểu tình kéo dài có thể làm thay đổi cán cân chính trị Liban.",
+      "recommended_video_style": "Phân tích sự kiện",
+      "priority": 3,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-google-andhra-datacenter",
+      "title": "DW: Khu trung tâm dữ liệu 15 tỷ USD của Google ở Ấn Độ gây lo ngại cho thành phố ven biển",
+      "category": "Công nghệ quốc tế / Kinh tế",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=gITHaKIWRjU"
+      ],
+      "original_source": "DW News (video 12:06Z 08/12) — phóng sự về hệ quả tại Visakhapatnam; khoản đầu tư được Google công bố từ 14/10/2025",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T12:06:11Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "DW đăng video 12:06Z 08/12. Đối chiếu cho thấy Google công bố 'AI Hub' 15 tỷ USD tại Visakhapatnam từ 14/10/2025 (blog Google, Reuters); The Hindu đăng bài liên quan 02/12/2026."
+      ],
+      "corroboration": {
+        "status": "corrected",
+        "official_sources": [
+          {
+            "publisher": "Google Blog — Our first AI Hub in India",
+            "url": "https://blog.google/intl/en-in/company-news/our-first-ai-hub-in-india-powered-by-a-15-billion-investment/",
+            "published_at": "2025-10-14T06:45:00Z",
+            "note": "thông báo gốc, hơn 1 năm trước video DW"
+          },
+          {
+            "publisher": "Reuters",
+            "url": "https://www.reuters.com/world/india/google-invest-10-billion-data-centre-south-india-2025-10-14/",
+            "published_at": "2025-10-14T02:56:42Z",
+            "note": "cùng mốc công bố 2025"
+          },
+          {
+            "publisher": "The Hindu",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/google-to-assemble-the-hardware-behind-its-ai-in-visakhapatnam-train-andhra-teachers-on-gemini/article71768012.ece",
+            "published_at": "2026-12-02T06:42:57Z",
+            "note": "diễn biến liên quan gần đây"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Khoản 15 tỷ USD là thông báo từ 10/2025, không phải tin mới 08/12 — video DW là phóng sự hệ quả tại địa phương.",
+        "Không trình bày như thương vụ vừa được công bố; nếu dùng, đặt trong bối cảnh 'gần một năm sau thông báo'.",
+        "Lo ngại của người dân cần trích đúng lời trong video; chưa có khảo sát độc lập về mức độ ảnh hưởng."
+      ],
+      "relevance_score": 4,
+      "virality_score": 2,
+      "recency_score": 2,
+      "credibility_score": 2,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "verification_status": "corrected",
+      "recency_error": true,
+      "editorial_angle": "Giải thích bài toán đất, điện và nước của các trung tâm dữ liệu AI — đặt cạnh bối cảnh Việt Nam đang thu hút đầu tư hạ tầng tương tự.",
+      "recommended_video_style": "Giải thích kinh tế (chờ đối chiếu hệ quả)",
+      "priority": 3,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-korea-ai-resurrect",
+      "title": "Hàn Quốc: doanh nghiệp dùng AI 'hồi sinh' người đã mất, đặt ra câu hỏi đạo đức",
+      "category": "Công nghệ quốc tế / Xã hội",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=MIPf-RMmf-k"
+      ],
+      "original_source": "FRANCE 24 (video 10:30Z 08/12) — phóng sự, một nguồn duy nhất ở thời điểm quét",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T10:30:31Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Một video FRANCE 24 lúc 10:30Z 08/12; chưa tìm thấy nguồn độc lập đối chiếu trong lượt quét này."
+      ],
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      },
+      "unresolved_questions": [
+        "Cần đối chiếu với báo Hàn Quốc hoặc hồ sơ công ty trước khi nêu tên doanh nghiệp hay sản phẩm.",
+        "Chưa rõ phạm vi sử dụng và có hay không sự đồng ý của gia đình — không suy diễn.",
+        "Chỉ giữ làm ứng viên chờ xác minh; không đưa vào kịch bản khi chưa có nguồn thứ hai."
+      ],
+      "relevance_score": 3,
+      "virality_score": 3,
+      "recency_score": 5,
+      "credibility_score": 2,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "verification_status": "unverified",
+      "recency_error": false,
+      "editorial_angle": "Nếu xác minh: giải thích ranh giới giữa tưởng niệm và mô phỏng người thật bằng AI.",
+      "recommended_video_style": "Tin công nghệ (chờ xác minh)",
+      "priority": 2,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261208-YO-korea-ski-winter",
+      "title": "Hàn Quốc: mùa đông ấm bất thường khiến các khu trượt tuyết vắng khách",
+      "category": "Sự kiện thế giới / Khí hậu",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=zCOKTO0wbMo"
+      ],
+      "original_source": "Reuters (video 11:43Z 08/12) — phóng sự thời tiết, một nguồn duy nhất ở thời điểm quét",
+      "discovered_at": "2026-12-08T13:01:49Z",
+      "published_at": "2026-12-08T11:43:09Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Một video Reuters lúc 11:43Z 08/12; chưa tìm thấy bài độc lập đối chiếu trong lượt quét này."
+      ],
+      "corroboration": {
+        "status": "unverified",
+        "official_sources": []
+      },
+      "unresolved_questions": [
+        "Cần số liệu nhiệt độ/lượng tuyết từ cơ quan khí tượng Hàn Quốc (KMA) trước khi khẳng định 'ấm bất thường'.",
+        "Chưa rõ mức độ ảnh hưởng kinh doanh của các khu trượt tuyết; giữ ngôn ngữ mô tả của Reuters.",
+        "Không suy diễn liên kết trực tiếp với biến đổi khí hậu khi chưa có nghiên cứu được trích dẫn."
+      ],
+      "relevance_score": 3,
+      "virality_score": 2,
+      "recency_score": 5,
+      "credibility_score": 2,
+      "explainer_score": 4,
+      "visual_score": 4,
+      "verification_status": "unverified",
+      "recency_error": false,
+      "editorial_angle": "Chỉ giữ làm ứng viên chờ đối chiếu số liệu khí hậu; nếu xác minh thì giải thích bằng biểu đồ nhiệt độ.",
+      "recommended_video_style": "Tin thế giới (chờ xác minh)",
+      "priority": 2,
+      "already_in_research": null
+    }
+  ]
+}
