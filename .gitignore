@@ -44,3 +44,4 @@ job/*.wav
 *.jpg
 .DS_Store
 *.pak
+.remotion
