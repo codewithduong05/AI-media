@@ -1,0 +1,606 @@
+{
+  "episodeId": "yoruba-spirit-world-01",
+  "title": "Yoruba Spirit World – The Kingdom of the Ancestors",
+  "beats": {
+    "b001": {
+      "mode": "B",
+      "heading": "A guest nobody can see",
+      "label": "What If Your Ancestors Never Really Left?",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b002": {
+      "mode": "A",
+      "heading": "The central question",
+      "label": "What If Your Ancestors Never Really Left?",
+      "expression": "surprised",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b003": {
+      "mode": "A",
+      "heading": "A West African people",
+      "label": "What If Your Ancestors Never Really Left?",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b004": {
+      "mode": "A",
+      "heading": "Evidence, not fantasy",
+      "label": "What If Your Ancestors Never Really Left?",
+      "expression": "thinking",
+      "gesture": "none",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b005": {
+      "mode": "A",
+      "heading": "A storyteller’s phrase",
+      "label": "What If Your Ancestors Never Really Left?",
+      "expression": "sarcastic",
+      "gesture": "shrug",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b006": {
+      "mode": "A",
+      "heading": "Egúngún: the public entry",
+      "label": "What If Your Ancestors Never Really Left?",
+      "expression": "surprised",
+      "gesture": "handsRaised",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b007": {
+      "mode": "D",
+      "heading": "Ọ̀run and Ayé",
+      "label": "Two Worlds That Interact",
+      "expression": "thinking",
+      "gesture": "pointUp",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b008": {
+      "mode": "A",
+      "heading": "Not heaven and earth",
+      "label": "Two Worlds That Interact",
+      "expression": "neutral",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b009": {
+      "mode": "C",
+      "heading": "The world is a market",
+      "label": "Two Worlds That Interact",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b010": {
+      "mode": "A",
+      "heading": "Àṣẹ: the connective power",
+      "label": "Two Worlds That Interact",
+      "expression": "thinking",
+      "gesture": "wave",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b011": {
+      "mode": "A",
+      "heading": "A permeable threshold",
+      "label": "Two Worlds That Interact",
+      "expression": "neutral",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b012": {
+      "mode": "A",
+      "heading": "Rituals manage the crossing",
+      "label": "Two Worlds That Interact",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b013": {
+      "mode": "A",
+      "heading": "More than a dead relative",
+      "label": "Who Are the Ancestors?",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b014": {
+      "mode": "A",
+      "heading": "Buried beneath the house",
+      "label": "Who Are the Ancestors?",
+      "expression": "curious",
+      "gesture": "pointDown",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b015": {
+      "mode": "B",
+      "heading": "Four hundred years",
+      "label": "Who Are the Ancestors?",
+      "expression": "amazed",
+      "gesture": "wave",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b016": {
+      "mode": "A",
+      "heading": "Ancestral figures at Ifẹ̀",
+      "label": "Who Are the Ancestors?",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b017": {
+      "mode": "A",
+      "heading": "Not automatic",
+      "label": "Who Are the Ancestors?",
+      "expression": "neutral",
+      "gesture": "armsCrossed",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b018": {
+      "mode": "A",
+      "heading": "A relational status",
+      "label": "Who Are the Ancestors?",
+      "expression": "thinking",
+      "gesture": "shrug",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b019": {
+      "mode": "A",
+      "heading": "Gone home",
+      "label": "Life, Death and Continuity",
+      "expression": "sad",
+      "gesture": "none",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b020": {
+      "mode": "A",
+      "heading": "The structure of a funeral",
+      "label": "Life, Death and Continuity",
+      "expression": "thinking",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b021": {
+      "mode": "B",
+      "heading": "Remembrance",
+      "label": "Life, Death and Continuity",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b022": {
+      "mode": "A",
+      "heading": "A child returns",
+      "label": "Life, Death and Continuity",
+      "expression": "curious",
+      "gesture": "handsRaised",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b023": {
+      "mode": "A",
+      "heading": "Babátúndé, Yétúndé",
+      "label": "Life, Death and Continuity",
+      "expression": "surprised",
+      "gesture": "pointRight",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b024": {
+      "mode": "D",
+      "heading": "Documented and varied",
+      "label": "Life, Death and Continuity",
+      "expression": "thinking",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b025": {
+      "mode": "B",
+      "heading": "Honouring the ancestors",
+      "label": "The Egúngún",
+      "expression": "amazed",
+      "gesture": "handsRaised",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b026": {
+      "mode": "A",
+      "heading": "Bodily return",
+      "label": "The Egúngún",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b027": {
+      "mode": "A",
+      "heading": "Layer upon layer",
+      "label": "The Egúngún",
+      "expression": "amazed",
+      "gesture": "wave",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b028": {
+      "mode": "B",
+      "heading": "Cloth that makes visible",
+      "label": "The Egúngún",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b029": {
+      "mode": "A",
+      "heading": "Who is inside?",
+      "label": "The Egúngún",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b030": {
+      "mode": "A",
+      "heading": "Three different things",
+      "label": "The Egúngún",
+      "expression": "determined",
+      "gesture": "armsCrossed",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b031": {
+      "mode": "B",
+      "heading": "Festivals in public",
+      "label": "The Ancestors Return to the Community",
+      "expression": "excited",
+      "gesture": "wave",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b032": {
+      "mode": "A",
+      "heading": "The drums",
+      "label": "The Ancestors Return to the Community",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b033": {
+      "mode": "A",
+      "heading": "Movement is meaning",
+      "label": "The Ancestors Return to the Community",
+      "expression": "happy",
+      "gesture": "handsRaised",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b034": {
+      "mode": "A",
+      "heading": "Igosun, Kwara State",
+      "label": "The Ancestors Return to the Community",
+      "expression": "surprised",
+      "gesture": "pointRight",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b035": {
+      "mode": "B",
+      "heading": "Mowuru and Jeńjù",
+      "label": "The Ancestors Return to the Community",
+      "expression": "curious",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b036": {
+      "mode": "A",
+      "heading": "Public documentation only",
+      "label": "The Ancestors Return to the Community",
+      "expression": "neutral",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b037": {
+      "mode": "C",
+      "heading": "Two categories",
+      "label": "Ancestors Are Not the Same as Òrìṣà",
+      "expression": "confused",
+      "gesture": "armsCrossed",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b038": {
+      "mode": "A",
+      "heading": "Òrìṣà and àṣẹ",
+      "label": "Ancestors Are Not the Same as Òrìṣà",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b039": {
+      "mode": "A",
+      "heading": "The family dead",
+      "label": "Ancestors Are Not the Same as Òrìṣà",
+      "expression": "neutral",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b040": {
+      "mode": "A",
+      "heading": "Apotheosis",
+      "label": "Ancestors Are Not the Same as Òrìṣà",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b041": {
+      "mode": "A",
+      "heading": "Not a universal rule",
+      "label": "Ancestors Are Not the Same as Òrìṣà",
+      "expression": "determined",
+      "gesture": "shrug",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b042": {
+      "mode": "A",
+      "heading": "Gẹ̀lẹ̀dé is different",
+      "label": "Ancestors Are Not the Same as Òrìṣà",
+      "expression": "curious",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b043": {
+      "mode": "A",
+      "heading": "A kept relationship",
+      "label": "How the Living Honour the Dead",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b044": {
+      "mode": "A",
+      "heading": "Names and places",
+      "label": "How the Living Honour the Dead",
+      "expression": "curious",
+      "gesture": "pointDown",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b045": {
+      "mode": "B",
+      "heading": "Same soil, new generation",
+      "label": "How the Living Honour the Dead",
+      "expression": "amazed",
+      "gesture": "wave",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b046": {
+      "mode": "A",
+      "heading": "Ancestral busts",
+      "label": "How the Living Honour the Dead",
+      "expression": "thinking",
+      "gesture": "pointRight",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b047": {
+      "mode": "A",
+      "heading": "Offerings and festivals",
+      "label": "How the Living Honour the Dead",
+      "expression": "curious",
+      "gesture": "handsRaised",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b048": {
+      "mode": "A",
+      "heading": "Local variation",
+      "label": "How the Living Honour the Dead",
+      "expression": "neutral",
+      "gesture": "shrug",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b049": {
+      "mode": "A",
+      "heading": "A living tradition",
+      "label": "A Tradition That Continues",
+      "expression": "happy",
+      "gesture": "wave",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b050": {
+      "mode": "A",
+      "heading": "Festivals today",
+      "label": "A Tradition That Continues",
+      "expression": "excited",
+      "gesture": "pointRight",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b051": {
+      "mode": "A",
+      "heading": "Change and influence",
+      "label": "A Tradition That Continues",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b052": {
+      "mode": "B",
+      "heading": "Across the diaspora",
+      "label": "A Tradition That Continues",
+      "expression": "curious",
+      "gesture": "none",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b053": {
+      "mode": "A",
+      "heading": "Whose practice?",
+      "label": "A Tradition That Continues",
+      "expression": "confused",
+      "gesture": "shrug",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b054": {
+      "mode": "A",
+      "heading": "A recurring idea",
+      "label": "A Tradition That Continues",
+      "expression": "happy",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b055": {
+      "mode": "A",
+      "heading": "A metaphor, not a map",
+      "label": "The Real Kingdom of Ancestors",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b056": {
+      "mode": "A",
+      "heading": "Relationship, not territory",
+      "label": "The Real Kingdom of Ancestors",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b057": {
+      "mode": "A",
+      "heading": "Remembered by name",
+      "label": "The Real Kingdom of Ancestors",
+      "expression": "happy",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b058": {
+      "mode": "A",
+      "heading": "Cloth and movement",
+      "label": "The Real Kingdom of Ancestors",
+      "expression": "amazed",
+      "gesture": "handsRaised",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b059": {
+      "mode": "D",
+      "heading": "Honest disagreement",
+      "label": "The Real Kingdom of Ancestors",
+      "expression": "thinking",
+      "gesture": "shrug",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b060": {
+      "mode": "A",
+      "heading": "The question of family",
+      "label": "The Real Kingdom of Ancestors",
+      "expression": "happy",
+      "gesture": "none",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false
+    }
+  }
+}

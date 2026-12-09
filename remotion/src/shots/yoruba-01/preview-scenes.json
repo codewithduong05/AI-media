@@ -1,0 +1,1573 @@
+{
+  "beats": [
+    {
+      "id": "b001",
+      "chapter": "ch1",
+      "start": 0.6,
+      "end": 11.592,
+      "narration": "Imagine walking into a family gathering where the guest of honour is nobody you can see. In many Yoruba traditions, that is not a strange idea. It is the point.",
+      "words": [
+        {
+          "w": "Imagine",
+          "start": 0.695,
+          "end": 1.157
+        },
+        {
+          "w": "walking",
+          "start": 1.157,
+          "end": 1.633
+        },
+        {
+          "w": "into",
+          "start": 1.633,
+          "end": 1.823
+        },
+        {
+          "w": "a",
+          "start": 1.823,
+          "end": 1.864
+        },
+        {
+          "w": "family",
+          "start": 1.864,
+          "end": 2.38
+        },
+        {
+          "w": "gathering",
+          "start": 2.38,
+          "end": 2.964
+        },
+        {
+          "w": "where",
+          "start": 3.195,
+          "end": 3.317
+        },
+        {
+          "w": "the",
+          "start": 3.317,
+          "end": 3.413
+        },
+        {
+          "w": "guest",
+          "start": 3.413,
+          "end": 3.739
+        },
+        {
+          "w": "of",
+          "start": 3.739,
+          "end": 3.834
+        },
+        {
+          "w": "honour",
+          "start": 3.847,
+          "end": 4.268
+        },
+        {
+          "w": "is",
+          "start": 4.676,
+          "end": 4.785
+        },
+        {
+          "w": "nobody",
+          "start": 4.798,
+          "end": 5.41
+        },
+        {
+          "w": "you",
+          "start": 5.41,
+          "end": 5.532
+        },
+        {
+          "w": "can",
+          "start": 5.546,
+          "end": 5.668
+        },
+        {
+          "w": "see.",
+          "start": 5.682,
+          "end": 6.13
+        },
+        {
+          "w": "In",
+          "start": 6.551,
+          "end": 6.714
+        },
+        {
+          "w": "many",
+          "start": 6.809,
+          "end": 7.122
+        },
+        {
+          "w": "Yoruba",
+          "start": 7.122,
+          "end": 7.502
+        },
+        {
+          "w": "traditions,",
+          "start": 7.516,
+          "end": 8.277
+        },
+        {
+          "w": "that",
+          "start": 8.521,
+          "end": 8.63
+        },
+        {
+          "w": "is",
+          "start": 8.63,
+          "end": 8.725
+        },
+        {
+          "w": "not",
+          "start": 8.739,
+          "end": 8.97
+        },
+        {
+          "w": "a",
+          "start": 8.983,
+          "end": 9.024
+        },
+        {
+          "w": "strange",
+          "start": 9.024,
+          "end": 9.459
+        },
+        {
+          "w": "idea.",
+          "start": 9.472,
+          "end": 10.029
+        },
+        {
+          "w": "It",
+          "start": 10.478,
+          "end": 10.559
+        },
+        {
+          "w": "is",
+          "start": 10.559,
+          "end": 10.668
+        },
+        {
+          "w": "the",
+          "start": 10.668,
+          "end": 10.749
+        },
+        {
+          "w": "point.",
+          "start": 10.749,
+          "end": 11.211
+        }
+      ],
+      "assetPath": "projects/yoruba-spirit-world-01/images/b001-masorantan-masquerade-festival-in-igosun-kwara.jpg",
+      "mode": "B",
+      "heading": "A guest nobody can see",
+      "label": "What If Your Ancestors Never Really Left?",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": true,
+      "keywords": [
+        "Egúngún"
+      ],
+      "sourceTitle": "Masorantan Masquerade Festival in Igosun Kwara State, Nigeria 02.jpg",
+      "sourceCredit": "Royalesignature",
+      "action": "still",
+      "assets": [
+        "projects/yoruba-spirit-world-01/images/b001-masorantan-masquerade-festival-in-igosun-kwara.jpg"
+      ]
+    },
+    {
+      "id": "b009",
+      "chapter": "ch2",
+      "start": 11.942,
+      "end": 24.662,
+      "narration": "A Yoruba proverb puts it beautifully: ayé l'ọjà, ọ̀run nilé — the world is a marketplace, ọ̀run is home. You go to the market to do business. You go home to belong.",
+      "words": [
+        {
+          "w": "A",
+          "start": 12.037,
+          "end": 12.078
+        },
+        {
+          "w": "Yoruba",
+          "start": 12.091,
+          "end": 12.594
+        },
+        {
+          "w": "proverb",
+          "start": 12.594,
+          "end": 13.097
+        },
+        {
+          "w": "puts",
+          "start": 13.11,
+          "end": 13.382
+        },
+        {
+          "w": "it",
+          "start": 13.396,
+          "end": 13.613
+        },
+        {
+          "w": "beautifully:",
+          "start": 13.613,
+          "end": 14.456
+        },
+        {
+          "w": "ayé",
+          "start": 14.972,
+          "end": 15.108
+        },
+        {
+          "w": "l'ọjà,",
+          "start": 15.121,
+          "end": 15.923
+        },
+        {
+          "w": "ọ̀run",
+          "start": 16.222,
+          "end": 16.629
+        },
+        {
+          "w": "nilé",
+          "start": 16.629,
+          "end": 17.037
+        },
+        {
+          "w": "the",
+          "start": 17.513,
+          "end": 17.621
+        },
+        {
+          "w": "world",
+          "start": 17.621,
+          "end": 18.029
+        },
+        {
+          "w": "is",
+          "start": 18.043,
+          "end": 18.151
+        },
+        {
+          "w": "a",
+          "start": 18.151,
+          "end": 18.178
+        },
+        {
+          "w": "marketplace",
+          "start": 18.178,
+          "end": 19.265
+        },
+        {
+          "w": "ọ̀run",
+          "start": 19.768,
+          "end": 20.04
+        },
+        {
+          "w": "is",
+          "start": 20.053,
+          "end": 20.162
+        },
+        {
+          "w": "home",
+          "start": 20.162,
+          "end": 20.529
+        },
+        {
+          "w": "You",
+          "start": 20.964,
+          "end": 21.032
+        },
+        {
+          "w": "go",
+          "start": 21.032,
+          "end": 21.14
+        },
+        {
+          "w": "to",
+          "start": 21.14,
+          "end": 21.195
+        },
+        {
+          "w": "the",
+          "start": 21.195,
+          "end": 21.263
+        },
+        {
+          "w": "market",
+          "start": 21.263,
+          "end": 21.725
+        },
+        {
+          "w": "to",
+          "start": 21.738,
+          "end": 21.847
+        },
+        {
+          "w": "do",
+          "start": 21.86,
+          "end": 22.051
+        },
+        {
+          "w": "business",
+          "start": 22.064,
+          "end": 22.771
+        },
+        {
+          "w": "You",
+          "start": 23.206,
+          "end": 23.273
+        },
+        {
+          "w": "go",
+          "start": 23.287,
+          "end": 23.45
+        },
+        {
+          "w": "home",
+          "start": 23.45,
+          "end": 23.735
+        },
+        {
+          "w": "to",
+          "start": 23.735,
+          "end": 23.803
+        },
+        {
+          "w": "belong",
+          "start": 23.803,
+          "end": 24.265
+        }
+      ],
+      "assetPath": "projects/yoruba-spirit-world-01/images/b009-masorantan-masquerade-festival-in-igosun-kwara.jpg",
+      "mode": "C",
+      "heading": "The world is a market",
+      "label": "Two Worlds That Interact",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false,
+      "keywords": [
+        "Ọ̀run",
+        "Ayé"
+      ],
+      "sourceTitle": "Masorantan Masquerade Festival in Igosun, Kwara State 01.jpg",
+      "sourceCredit": "Royalesignature",
+      "action": "still",
+      "diagram": {
+        "title": "Ọ̀run and Ayé — one interacting cosmos",
+        "kind": "cosmology",
+        "nodes": [
+          {
+            "x": 90,
+            "y": 190,
+            "w": 380,
+            "h": 130,
+            "t": "Ọ̀run\nunseen realm of spirits,\nòrìṣà and ancestors"
+          },
+          {
+            "x": 640,
+            "y": 190,
+            "w": 380,
+            "h": 130,
+            "t": "Ayé\nvisible world of\nthe living"
+          },
+          {
+            "x": 380,
+            "y": 430,
+            "w": 350,
+            "h": 100,
+            "t": "àṣẹ — power that connects"
+          }
+        ],
+        "links": [
+          {
+            "from": 2,
+            "to": 0,
+            "label": ""
+          },
+          {
+            "from": 2,
+            "to": 1,
+            "label": ""
+          }
+        ],
+        "notes": [
+          "Not Christian heaven and earth",
+          "A permeable threshold"
+        ]
+      }
+    },
+    {
+      "id": "b013",
+      "chapter": "ch3",
+      "start": 25.012,
+      "end": 38.764,
+      "narration": "An ancestor, here, is not just \"a dead relative\". It is a deceased family member who continues in a relationship with descendants — remembered, invoked, and in some cases venerated.",
+      "words": [
+        {
+          "w": "An",
+          "start": 25.107,
+          "end": 25.202
+        },
+        {
+          "w": "ancestor,",
+          "start": 25.202,
+          "end": 26.004
+        },
+        {
+          "w": "here,",
+          "start": 26.384,
+          "end": 26.751
+        },
+        {
+          "w": "is",
+          "start": 27.227,
+          "end": 27.322
+        },
+        {
+          "w": "not",
+          "start": 27.322,
+          "end": 27.621
+        },
+        {
+          "w": "just",
+          "start": 27.621,
+          "end": 27.947
+        },
+        {
+          "w": "\"a",
+          "start": 27.974,
+          "end": 28.137
+        },
+        {
+          "w": "dead",
+          "start": 28.246,
+          "end": 28.517
+        },
+        {
+          "w": "relative\".",
+          "start": 28.517,
+          "end": 29.129
+        },
+        {
+          "w": "It",
+          "start": 29.577,
+          "end": 29.645
+        },
+        {
+          "w": "is",
+          "start": 29.659,
+          "end": 29.754
+        },
+        {
+          "w": "a",
+          "start": 29.767,
+          "end": 29.822
+        },
+        {
+          "w": "deceased",
+          "start": 29.822,
+          "end": 30.433
+        },
+        {
+          "w": "family",
+          "start": 30.447,
+          "end": 30.882
+        },
+        {
+          "w": "member",
+          "start": 30.882,
+          "end": 31.208
+        },
+        {
+          "w": "who",
+          "start": 31.208,
+          "end": 31.344
+        },
+        {
+          "w": "continues",
+          "start": 31.344,
+          "end": 32.172
+        },
+        {
+          "w": "in",
+          "start": 32.186,
+          "end": 32.322
+        },
+        {
+          "w": "a",
+          "start": 32.322,
+          "end": 32.363
+        },
+        {
+          "w": "relationship",
+          "start": 32.363,
+          "end": 33.218
+        },
+        {
+          "w": "with",
+          "start": 33.232,
+          "end": 33.368
+        },
+        {
+          "w": "descendants",
+          "start": 33.368,
+          "end": 34.156
+        },
+        {
+          "w": "remembered",
+          "start": 34.55,
+          "end": 35.121
+        },
+        {
+          "w": "invoked",
+          "start": 35.392,
+          "end": 36.113
+        },
+        {
+          "w": "and",
+          "start": 36.588,
+          "end": 36.683
+        },
+        {
+          "w": "in",
+          "start": 36.697,
+          "end": 36.833
+        },
+        {
+          "w": "some",
+          "start": 36.833,
+          "end": 37.254
+        },
+        {
+          "w": "cases",
+          "start": 37.254,
+          "end": 37.716
+        },
+        {
+          "w": "venerated",
+          "start": 37.716,
+          "end": 38.368
+        }
+      ],
+      "assetPath": "projects/yoruba-spirit-world-01/images/b013-arte-yoruba-nigeria-testa-da-ife-12-15mo-secol.jpg",
+      "mode": "A",
+      "heading": "More than a dead relative",
+      "label": "Who Are the Ancestors?",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false,
+      "keywords": [
+        "Ifẹ̀"
+      ],
+      "sourceTitle": "Arte yoruba, nigeria, testa da ife, 12-15mo secolo.JPG",
+      "sourceCredit": "sailko",
+      "action": "push-in"
+    },
+    {
+      "id": "b025",
+      "chapter": "ch5",
+      "start": 39.114,
+      "end": 49.122,
+      "narration": "Now the most visual part of the story. Egúngún is a masquerade tradition that honours one category of spiritual being: the ancestors.",
+      "words": [
+        {
+          "w": "Now",
+          "start": 39.209,
+          "end": 39.359
+        },
+        {
+          "w": "the",
+          "start": 39.359,
+          "end": 39.454
+        },
+        {
+          "w": "most",
+          "start": 39.467,
+          "end": 39.834
+        },
+        {
+          "w": "visual",
+          "start": 39.848,
+          "end": 40.364
+        },
+        {
+          "w": "part",
+          "start": 40.378,
+          "end": 40.609
+        },
+        {
+          "w": "of",
+          "start": 40.609,
+          "end": 40.663
+        },
+        {
+          "w": "the",
+          "start": 40.663,
+          "end": 40.731
+        },
+        {
+          "w": "story.",
+          "start": 40.731,
+          "end": 41.261
+        },
+        {
+          "w": "Egúngún",
+          "start": 41.682,
+          "end": 42.375
+        },
+        {
+          "w": "is",
+          "start": 42.388,
+          "end": 42.497
+        },
+        {
+          "w": "a",
+          "start": 42.497,
+          "end": 42.538
+        },
+        {
+          "w": "masquerade",
+          "start": 42.551,
+          "end": 43.353
+        },
+        {
+          "w": "tradition",
+          "start": 43.353,
+          "end": 43.965
+        },
+        {
+          "w": "that",
+          "start": 44.1,
+          "end": 44.304
+        },
+        {
+          "w": "honours",
+          "start": 44.318,
+          "end": 44.753
+        },
+        {
+          "w": "one",
+          "start": 44.753,
+          "end": 45.119
+        },
+        {
+          "w": "category",
+          "start": 45.119,
+          "end": 45.907
+        },
+        {
+          "w": "of",
+          "start": 45.907,
+          "end": 45.989
+        },
+        {
+          "w": "spiritual",
+          "start": 45.989,
+          "end": 46.696
+        },
+        {
+          "w": "being:",
+          "start": 46.696,
+          "end": 47.157
+        },
+        {
+          "w": "the",
+          "start": 47.633,
+          "end": 47.728
+        },
+        {
+          "w": "ancestors.",
+          "start": 47.742,
+          "end": 48.72
+        }
+      ],
+      "assetPath": "projects/yoruba-spirit-world-01/images/b025-mask-costume-egungun-yoruba-population-mus-e-d.jpg",
+      "mode": "B",
+      "heading": "Honouring the ancestors",
+      "label": "The Egúngún",
+      "expression": "amazed",
+      "gesture": "handsRaised",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": true,
+      "keywords": [
+        "Egúngún"
+      ],
+      "sourceTitle": "Mask-costume, egungun. Yoruba population. Musée des Confluences.jpg",
+      "sourceCredit": "Ismoon ( talk ) 17:02, 16 August 2019 (UTC)",
+      "action": "still",
+      "assets": [
+        "projects/yoruba-spirit-world-01/images/b025-mask-costume-egungun-yoruba-population-mus-e-d.jpg"
+      ]
+    },
+    {
+      "id": "b026",
+      "chapter": "ch5",
+      "start": 49.472,
+      "end": 60.536,
+      "narration": "Among Òyó-Yorùbá people, the masquerade is understood as the ancestors returning in bodily form — visiting the community they once knew.",
+      "words": [
+        {
+          "w": "Among",
+          "start": 49.567,
+          "end": 50.002
+        },
+        {
+          "w": "Òyó-Yorùbá",
+          "start": 50.015,
+          "end": 50.776
+        },
+        {
+          "w": "people,",
+          "start": 50.776,
+          "end": 51.374
+        },
+        {
+          "w": "the",
+          "start": 51.66,
+          "end": 51.727
+        },
+        {
+          "w": "masquerade",
+          "start": 51.727,
+          "end": 52.597
+        },
+        {
+          "w": "is",
+          "start": 52.896,
+          "end": 53.127
+        },
+        {
+          "w": "understood",
+          "start": 53.14,
+          "end": 53.956
+        },
+        {
+          "w": "as",
+          "start": 54.16,
+          "end": 54.309
+        },
+        {
+          "w": "the",
+          "start": 54.323,
+          "end": 54.431
+        },
+        {
+          "w": "ancestors",
+          "start": 54.526,
+          "end": 55.301
+        },
+        {
+          "w": "returning",
+          "start": 55.314,
+          "end": 55.926
+        },
+        {
+          "w": "in",
+          "start": 55.926,
+          "end": 56.048
+        },
+        {
+          "w": "bodily",
+          "start": 56.048,
+          "end": 56.632
+        },
+        {
+          "w": "form",
+          "start": 56.632,
+          "end": 57.081
+        },
+        {
+          "w": "visiting",
+          "start": 57.692,
+          "end": 58.127
+        },
+        {
+          "w": "the",
+          "start": 58.127,
+          "end": 58.222
+        },
+        {
+          "w": "community",
+          "start": 58.236,
+          "end": 58.983
+        },
+        {
+          "w": "they",
+          "start": 59.187,
+          "end": 59.336
+        },
+        {
+          "w": "once",
+          "start": 59.336,
+          "end": 59.73
+        },
+        {
+          "w": "knew",
+          "start": 59.73,
+          "end": 60.138
+        }
+      ],
+      "assetPath": "projects/yoruba-spirit-world-01/images/b026-brooklyn-museum-1998-125-egungun-dance-costume.jpg",
+      "mode": "A",
+      "heading": "Bodily return",
+      "label": "The Egúngún",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "none",
+      "effect": "none",
+      "hideNarrator": false,
+      "keywords": [
+        "cloth"
+      ],
+      "sourceTitle": "Brooklyn Museum 1998.125 Egungun Dance Costume (2).jpg",
+      "sourceCredit": "Unknown author Unknown author",
+      "action": "push-in"
+    }
+  ],
+  "lines": [
+    {
+      "beatId": "b001",
+      "text": "Imagine walking into a family gathering where the guest of honour is nobody you can see. In many Yoruba traditions, that is not a strange idea. It is the point.",
+      "start": 0.6,
+      "end": 11.592,
+      "words": [
+        {
+          "w": "Imagine",
+          "start": 0.695,
+          "end": 1.157
+        },
+        {
+          "w": "walking",
+          "start": 1.157,
+          "end": 1.633
+        },
+        {
+          "w": "into",
+          "start": 1.633,
+          "end": 1.823
+        },
+        {
+          "w": "a",
+          "start": 1.823,
+          "end": 1.864
+        },
+        {
+          "w": "family",
+          "start": 1.864,
+          "end": 2.38
+        },
+        {
+          "w": "gathering",
+          "start": 2.38,
+          "end": 2.964
+        },
+        {
+          "w": "where",
+          "start": 3.195,
+          "end": 3.317
+        },
+        {
+          "w": "the",
+          "start": 3.317,
+          "end": 3.413
+        },
+        {
+          "w": "guest",
+          "start": 3.413,
+          "end": 3.739
+        },
+        {
+          "w": "of",
+          "start": 3.739,
+          "end": 3.834
+        },
+        {
+          "w": "honour",
+          "start": 3.847,
+          "end": 4.268
+        },
+        {
+          "w": "is",
+          "start": 4.676,
+          "end": 4.785
+        },
+        {
+          "w": "nobody",
+          "start": 4.798,
+          "end": 5.41
+        },
+        {
+          "w": "you",
+          "start": 5.41,
+          "end": 5.532
+        },
+        {
+          "w": "can",
+          "start": 5.546,
+          "end": 5.668
+        },
+        {
+          "w": "see.",
+          "start": 5.682,
+          "end": 6.13
+        },
+        {
+          "w": "In",
+          "start": 6.551,
+          "end": 6.714
+        },
+        {
+          "w": "many",
+          "start": 6.809,
+          "end": 7.122
+        },
+        {
+          "w": "Yoruba",
+          "start": 7.122,
+          "end": 7.502
+        },
+        {
+          "w": "traditions,",
+          "start": 7.516,
+          "end": 8.277
+        },
+        {
+          "w": "that",
+          "start": 8.521,
+          "end": 8.63
+        },
+        {
+          "w": "is",
+          "start": 8.63,
+          "end": 8.725
+        },
+        {
+          "w": "not",
+          "start": 8.739,
+          "end": 8.97
+        },
+        {
+          "w": "a",
+          "start": 8.983,
+          "end": 9.024
+        },
+        {
+          "w": "strange",
+          "start": 9.024,
+          "end": 9.459
+        },
+        {
+          "w": "idea.",
+          "start": 9.472,
+          "end": 10.029
+        },
+        {
+          "w": "It",
+          "start": 10.478,
+          "end": 10.559
+        },
+        {
+          "w": "is",
+          "start": 10.559,
+          "end": 10.668
+        },
+        {
+          "w": "the",
+          "start": 10.668,
+          "end": 10.749
+        },
+        {
+          "w": "point.",
+          "start": 10.749,
+          "end": 11.211
+        }
+      ]
+    },
+    {
+      "beatId": "b009",
+      "text": "A Yoruba proverb puts it beautifully: ayé l'ọjà, ọ̀run nilé — the world is a marketplace, ọ̀run is home. You go to the market to do business. You go home to belong.",
+      "start": 11.942,
+      "end": 24.662,
+      "words": [
+        {
+          "w": "A",
+          "start": 12.037,
+          "end": 12.078
+        },
+        {
+          "w": "Yoruba",
+          "start": 12.091,
+          "end": 12.594
+        },
+        {
+          "w": "proverb",
+          "start": 12.594,
+          "end": 13.097
+        },
+        {
+          "w": "puts",
+          "start": 13.11,
+          "end": 13.382
+        },
+        {
+          "w": "it",
+          "start": 13.396,
+          "end": 13.613
+        },
+        {
+          "w": "beautifully:",
+          "start": 13.613,
+          "end": 14.456
+        },
+        {
+          "w": "ayé",
+          "start": 14.972,
+          "end": 15.108
+        },
+        {
+          "w": "l'ọjà,",
+          "start": 15.121,
+          "end": 15.923
+        },
+        {
+          "w": "ọ̀run",
+          "start": 16.222,
+          "end": 16.629
+        },
+        {
+          "w": "nilé",
+          "start": 16.629,
+          "end": 17.037
+        },
+        {
+          "w": "the",
+          "start": 17.513,
+          "end": 17.621
+        },
+        {
+          "w": "world",
+          "start": 17.621,
+          "end": 18.029
+        },
+        {
+          "w": "is",
+          "start": 18.043,
+          "end": 18.151
+        },
+        {
+          "w": "a",
+          "start": 18.151,
+          "end": 18.178
+        },
+        {
+          "w": "marketplace",
+          "start": 18.178,
+          "end": 19.265
+        },
+        {
+          "w": "ọ̀run",
+          "start": 19.768,
+          "end": 20.04
+        },
+        {
+          "w": "is",
+          "start": 20.053,
+          "end": 20.162
+        },
+        {
+          "w": "home",
+          "start": 20.162,
+          "end": 20.529
+        },
+        {
+          "w": "You",
+          "start": 20.964,
+          "end": 21.032
+        },
+        {
+          "w": "go",
+          "start": 21.032,
+          "end": 21.14
+        },
+        {
+          "w": "to",
+          "start": 21.14,
+          "end": 21.195
+        },
+        {
+          "w": "the",
+          "start": 21.195,
+          "end": 21.263
+        },
+        {
+          "w": "market",
+          "start": 21.263,
+          "end": 21.725
+        },
+        {
+          "w": "to",
+          "start": 21.738,
+          "end": 21.847
+        },
+        {
+          "w": "do",
+          "start": 21.86,
+          "end": 22.051
+        },
+        {
+          "w": "business",
+          "start": 22.064,
+          "end": 22.771
+        },
+        {
+          "w": "You",
+          "start": 23.206,
+          "end": 23.273
+        },
+        {
+          "w": "go",
+          "start": 23.287,
+          "end": 23.45
+        },
+        {
+          "w": "home",
+          "start": 23.45,
+          "end": 23.735
+        },
+        {
+          "w": "to",
+          "start": 23.735,
+          "end": 23.803
+        },
+        {
+          "w": "belong",
+          "start": 23.803,
+          "end": 24.265
+        }
+      ]
+    },
+    {
+      "beatId": "b013",
+      "text": "An ancestor, here, is not just \"a dead relative\". It is a deceased family member who continues in a relationship with descendants — remembered, invoked, and in some cases venerated.",
+      "start": 25.012,
+      "end": 38.764,
+      "words": [
+        {
+          "w": "An",
+          "start": 25.107,
+          "end": 25.202
+        },
+        {
+          "w": "ancestor,",
+          "start": 25.202,
+          "end": 26.004
+        },
+        {
+          "w": "here,",
+          "start": 26.384,
+          "end": 26.751
+        },
+        {
+          "w": "is",
+          "start": 27.227,
+          "end": 27.322
+        },
+        {
+          "w": "not",
+          "start": 27.322,
+          "end": 27.621
+        },
+        {
+          "w": "just",
+          "start": 27.621,
+          "end": 27.947
+        },
+        {
+          "w": "\"a",
+          "start": 27.974,
+          "end": 28.137
+        },
+        {
+          "w": "dead",
+          "start": 28.246,
+          "end": 28.517
+        },
+        {
+          "w": "relative\".",
+          "start": 28.517,
+          "end": 29.129
+        },
+        {
+          "w": "It",
+          "start": 29.577,
+          "end": 29.645
+        },
+        {
+          "w": "is",
+          "start": 29.659,
+          "end": 29.754
+        },
+        {
+          "w": "a",
+          "start": 29.767,
+          "end": 29.822
+        },
+        {
+          "w": "deceased",
+          "start": 29.822,
+          "end": 30.433
+        },
+        {
+          "w": "family",
+          "start": 30.447,
+          "end": 30.882
+        },
+        {
+          "w": "member",
+          "start": 30.882,
+          "end": 31.208
+        },
+        {
+          "w": "who",
+          "start": 31.208,
+          "end": 31.344
+        },
+        {
+          "w": "continues",
+          "start": 31.344,
+          "end": 32.172
+        },
+        {
+          "w": "in",
+          "start": 32.186,
+          "end": 32.322
+        },
+        {
+          "w": "a",
+          "start": 32.322,
+          "end": 32.363
+        },
+        {
+          "w": "relationship",
+          "start": 32.363,
+          "end": 33.218
+        },
+        {
+          "w": "with",
+          "start": 33.232,
+          "end": 33.368
+        },
+        {
+          "w": "descendants",
+          "start": 33.368,
+          "end": 34.156
+        },
+        {
+          "w": "remembered",
+          "start": 34.55,
+          "end": 35.121
+        },
+        {
+          "w": "invoked",
+          "start": 35.392,
+          "end": 36.113
+        },
+        {
+          "w": "and",
+          "start": 36.588,
+          "end": 36.683
+        },
+        {
+          "w": "in",
+          "start": 36.697,
+          "end": 36.833
+        },
+        {
+          "w": "some",
+          "start": 36.833,
+          "end": 37.254
+        },
+        {
+          "w": "cases",
+          "start": 37.254,
+          "end": 37.716
+        },
+        {
+          "w": "venerated",
+          "start": 37.716,
+          "end": 38.368
+        }
+      ]
+    },
+    {
+      "beatId": "b025",
+      "text": "Now the most visual part of the story. Egúngún is a masquerade tradition that honours one category of spiritual being: the ancestors.",
+      "start": 39.114,
+      "end": 49.122,
+      "words": [
+        {
+          "w": "Now",
+          "start": 39.209,
+          "end": 39.359
+        },
+        {
+          "w": "the",
+          "start": 39.359,
+          "end": 39.454
+        },
+        {
+          "w": "most",
+          "start": 39.467,
+          "end": 39.834
+        },
+        {
+          "w": "visual",
+          "start": 39.848,
+          "end": 40.364
+        },
+        {
+          "w": "part",
+          "start": 40.378,
+          "end": 40.609
+        },
+        {
+          "w": "of",
+          "start": 40.609,
+          "end": 40.663
+        },
+        {
+          "w": "the",
+          "start": 40.663,
+          "end": 40.731
+        },
+        {
+          "w": "story.",
+          "start": 40.731,
+          "end": 41.261
+        },
+        {
+          "w": "Egúngún",
+          "start": 41.682,
+          "end": 42.375
+        },
+        {
+          "w": "is",
+          "start": 42.388,
+          "end": 42.497
+        },
+        {
+          "w": "a",
+          "start": 42.497,
+          "end": 42.538
+        },
+        {
+          "w": "masquerade",
+          "start": 42.551,
+          "end": 43.353
+        },
+        {
+          "w": "tradition",
+          "start": 43.353,
+          "end": 43.965
+        },
+        {
+          "w": "that",
+          "start": 44.1,
+          "end": 44.304
+        },
+        {
+          "w": "honours",
+          "start": 44.318,
+          "end": 44.753
+        },
+        {
+          "w": "one",
+          "start": 44.753,
+          "end": 45.119
+        },
+        {
+          "w": "category",
+          "start": 45.119,
+          "end": 45.907
+        },
+        {
+          "w": "of",
+          "start": 45.907,
+          "end": 45.989
+        },
+        {
+          "w": "spiritual",
+          "start": 45.989,
+          "end": 46.696
+        },
+        {
+          "w": "being:",
+          "start": 46.696,
+          "end": 47.157
+        },
+        {
+          "w": "the",
+          "start": 47.633,
+          "end": 47.728
+        },
+        {
+          "w": "ancestors.",
+          "start": 47.742,
+          "end": 48.72
+        }
+      ]
+    },
+    {
+      "beatId": "b026",
+      "text": "Among Òyó-Yorùbá people, the masquerade is understood as the ancestors returning in bodily form — visiting the community they once knew.",
+      "start": 49.472,
+      "end": 60.536,
+      "words": [
+        {
+          "w": "Among",
+          "start": 49.567,
+          "end": 50.002
+        },
+        {
+          "w": "Òyó-Yorùbá",
+          "start": 50.015,
+          "end": 50.776
+        },
+        {
+          "w": "people,",
+          "start": 50.776,
+          "end": 51.374
+        },
+        {
+          "w": "the",
+          "start": 51.66,
+          "end": 51.727
+        },
+        {
+          "w": "masquerade",
+          "start": 51.727,
+          "end": 52.597
+        },
+        {
+          "w": "is",
+          "start": 52.896,
+          "end": 53.127
+        },
+        {
+          "w": "understood",
+          "start": 53.14,
+          "end": 53.956
+        },
+        {
+          "w": "as",
+          "start": 54.16,
+          "end": 54.309
+        },
+        {
+          "w": "the",
+          "start": 54.323,
+          "end": 54.431
+        },
+        {
+          "w": "ancestors",
+          "start": 54.526,
+          "end": 55.301
+        },
+        {
+          "w": "returning",
+          "start": 55.314,
+          "end": 55.926
+        },
+        {
+          "w": "in",
+          "start": 55.926,
+          "end": 56.048
+        },
+        {
+          "w": "bodily",
+          "start": 56.048,
+          "end": 56.632
+        },
+        {
+          "w": "form",
+          "start": 56.632,
+          "end": 57.081
+        },
+        {
+          "w": "visiting",
+          "start": 57.692,
+          "end": 58.127
+        },
+        {
+          "w": "the",
+          "start": 58.127,
+          "end": 58.222
+        },
+        {
+          "w": "community",
+          "start": 58.236,
+          "end": 58.983
+        },
+        {
+          "w": "they",
+          "start": 59.187,
+          "end": 59.336
+        },
+        {
+          "w": "once",
+          "start": 59.336,
+          "end": 59.73
+        },
+        {
+          "w": "knew",
+          "start": 59.73,
+          "end": 60.138
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "ch1",
+      "start": 0.6,
+      "end": 11.592
+    },
+    {
+      "id": "ch2",
+      "number": 2,
+      "title": "ch2",
+      "start": 11.942,
+      "end": 24.662
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "ch3",
+      "start": 25.012,
+      "end": 38.764
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "ch5",
+      "start": 39.114,
+      "end": 49.122
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "ch5",
+      "start": 49.472,
+      "end": 60.536
+    }
+  ]
+}

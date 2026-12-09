@@ -1,0 +1,993 @@
+{
+  "episodeId": "zoroastrian-creation-01",
+  "title": "The ENTIRE Zoroastrian Creation Story Walkthrough in 12 Minutes",
+  "beats": {
+    "b001": {
+      "mode": "D",
+      "heading": "Before the first sunrise",
+      "label": "modern reconstruction",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "look",
+      "head": "lookUp",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b002": {
+      "mode": "A",
+      "heading": "Two realities",
+      "label": "endless light and endless darkness",
+      "action": "pan",
+      "expression": "surprised",
+      "gesture": "handsRaised",
+      "head": "quickReaction",
+      "effect": "surpriseMarks",
+      "hideNarrator": false
+    },
+    "b003": {
+      "mode": "C",
+      "heading": "The question",
+      "label": "What created the universe, and why?",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "tiltLeft",
+      "effect": "questionMarks",
+      "hideNarrator": true
+    },
+    "b004": {
+      "mode": "A",
+      "heading": "The oldest scriptures",
+      "label": "the Avesta — no full creation account",
+      "action": "crop",
+      "expression": "thinking",
+      "gesture": "look",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b005": {
+      "mode": "A",
+      "heading": "The later source",
+      "label": "Bundahišn — Pahlavi compilation",
+      "action": "highlight",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "lookRight",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b006": {
+      "mode": "C",
+      "heading": "Our approach",
+      "label": "the later tradition, with honest caveats",
+      "action": "still",
+      "expression": "neutral",
+      "gesture": "nod",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b007": {
+      "mode": "A",
+      "heading": "Ohrmazd",
+      "label": "the Wise Lord in endless light",
+      "action": "magnify",
+      "expression": "happy",
+      "gesture": "pointRight",
+      "head": "lookUp",
+      "effect": "floatingStars",
+      "hideNarrator": false
+    },
+    "b008": {
+      "mode": "A",
+      "heading": "Ahriman",
+      "label": "the destructive spirit in darkness",
+      "action": "pan",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b009": {
+      "mode": "C",
+      "heading": "The void",
+      "label": "two realms, nothing between",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "handsRaised",
+      "head": "tiltLeft",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b010": {
+      "mode": "A",
+      "heading": "A prepared defense",
+      "label": "Ohrmazd knows what is coming",
+      "action": "crop",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "lookLeft",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b011": {
+      "mode": "C",
+      "heading": "Not two equal gods",
+      "label": "evil as an intruder",
+      "action": "still",
+      "expression": "annoyed",
+      "gesture": "armsCrossed",
+      "head": "shake",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b012": {
+      "mode": "C",
+      "heading": "The treaty",
+      "label": "a limited arena: the world",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "nod",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b013": {
+      "mode": "C",
+      "heading": "Mēnōg",
+      "label": "the invisible pattern",
+      "action": "still",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "lookUp",
+      "effect": "thoughtBubble",
+      "hideNarrator": true
+    },
+    "b014": {
+      "mode": "C",
+      "heading": "Root and fruit",
+      "label": "gētīg is the fruit of mēnōg",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "wave",
+      "head": "nod",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b015": {
+      "mode": "A",
+      "heading": "Bright white fire",
+      "label": "the prototypes rest 3,000 years",
+      "action": "highlight",
+      "expression": "amazed",
+      "gesture": "handsRaised",
+      "head": "lookUp",
+      "effect": "floatingStars",
+      "hideNarrator": false
+    },
+    "b016": {
+      "mode": "D",
+      "heading": "The dark counterpart",
+      "label": "Ahriman makes creatures from darkness",
+      "action": "still",
+      "expression": "scared",
+      "gesture": "armsCrossed",
+      "head": "lookDown",
+      "effect": "angerMarks",
+      "hideNarrator": true
+    },
+    "b017": {
+      "mode": "C",
+      "heading": "Peace refused",
+      "label": "the treaty starts the clock",
+      "action": "still",
+      "expression": "angry",
+      "gesture": "shake",
+      "head": "shake",
+      "effect": "angerMarks",
+      "hideNarrator": true
+    },
+    "b018": {
+      "mode": "C",
+      "heading": "A disputed number",
+      "label": "9,000 or 12,000 years",
+      "action": "still",
+      "expression": "confused",
+      "gesture": "shrug",
+      "head": "tiltRight",
+      "effect": "questionMarks",
+      "hideNarrator": true
+    },
+    "b019": {
+      "mode": "B",
+      "heading": "Seven creations",
+      "label": "the sevenfold sequence",
+      "action": "reveal",
+      "expression": "excited",
+      "gesture": "wave",
+      "head": "lookRight",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b020": {
+      "mode": "D",
+      "heading": "First: the sky",
+      "label": "a dome like an eggshell",
+      "action": "still",
+      "expression": "amazed",
+      "gesture": "pointUp",
+      "head": "lookUp",
+      "effect": "floatingStars",
+      "hideNarrator": true
+    },
+    "b021": {
+      "mode": "A",
+      "heading": "Second: water",
+      "label": "the lower half of the egg",
+      "action": "pan",
+      "expression": "curious",
+      "gesture": "pointDown",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b022": {
+      "mode": "A",
+      "heading": "Third and fourth",
+      "label": "earth and the single plant",
+      "action": "crop",
+      "expression": "happy",
+      "gesture": "pointRight",
+      "head": "lookRight",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b023": {
+      "mode": "D",
+      "heading": "Fifth: the bull",
+      "label": "the uniquely created animal",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b024": {
+      "mode": "A",
+      "heading": "Sixth and seventh",
+      "label": "Gayōmard and permeating fire",
+      "action": "highlight",
+      "expression": "happy",
+      "gesture": "handsRaised",
+      "head": "lookUp",
+      "effect": "smallHearts",
+      "hideNarrator": false
+    },
+    "b025": {
+      "mode": "D",
+      "heading": "The world stands still",
+      "label": "3,000 years, then the attack",
+      "action": "still",
+      "expression": "shocked",
+      "gesture": "handsRaised",
+      "head": "quickReaction",
+      "effect": "surpriseMarks",
+      "hideNarrator": true
+    },
+    "b026": {
+      "mode": "A",
+      "heading": "The sky is pierced",
+      "label": "breach from outside",
+      "action": "magnify",
+      "expression": "scared",
+      "gesture": "pointUp",
+      "head": "lookUp",
+      "effect": "motionLines",
+      "hideNarrator": false
+    },
+    "b027": {
+      "mode": "D",
+      "heading": "The world goes dark",
+      "label": "plant, bull, Gayōmard, fire",
+      "action": "still",
+      "expression": "sad",
+      "gesture": "armsCrossed",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b028": {
+      "mode": "C",
+      "heading": "The prototypes survive",
+      "label": "stars, moon, sun",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "pointUp",
+      "head": "lookUp",
+      "effect": "floatingStars",
+      "hideNarrator": true
+    },
+    "b029": {
+      "mode": "C",
+      "heading": "Gumēzišn",
+      "label": "good and evil are mixed",
+      "action": "still",
+      "expression": "worried",
+      "gesture": "shrug",
+      "head": "tiltLeft",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b030": {
+      "mode": "A",
+      "heading": "Not a distant country",
+      "label": "evil is mixed into our world",
+      "action": "crop",
+      "expression": "determined",
+      "gesture": "pointRight",
+      "head": "nod",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b031": {
+      "mode": "D",
+      "heading": "A strange reversal",
+      "label": "the logic of the story",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "tiltRight",
+      "effect": "questionMarks",
+      "hideNarrator": true
+    },
+    "b032": {
+      "mode": "A",
+      "heading": "The first plant returns",
+      "label": "pounded, mixed with water",
+      "action": "pan",
+      "expression": "amazed",
+      "gesture": "wave",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b033": {
+      "mode": "A",
+      "heading": "From the bull",
+      "label": "plants and animal life",
+      "action": "highlight",
+      "expression": "happy",
+      "gesture": "pointRight",
+      "head": "lookDown",
+      "effect": "smallHearts",
+      "hideNarrator": false
+    },
+    "b034": {
+      "mode": "C",
+      "heading": "Death becomes abundance",
+      "label": "the engine of creation",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "handsRaised",
+      "head": "nod",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b035": {
+      "mode": "A",
+      "heading": "Not a graphic scene",
+      "label": "a myth of fertility",
+      "action": "crop",
+      "expression": "curious",
+      "gesture": "look",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b036": {
+      "mode": "C",
+      "heading": "The great reversal",
+      "label": "ruin turned into generosity",
+      "action": "still",
+      "expression": "happy",
+      "gesture": "nod",
+      "head": "nod",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b037": {
+      "mode": "D",
+      "heading": "Gayōmard",
+      "label": "bright as the sun at the Dāitī",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "lookDown",
+      "effect": "floatingStars",
+      "hideNarrator": true
+    },
+    "b038": {
+      "mode": "A",
+      "heading": "Three thousand years",
+      "label": "and thirty after the onslaught",
+      "action": "crop",
+      "expression": "sad",
+      "gesture": "look",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b039": {
+      "mode": "A",
+      "heading": "Metals from his body",
+      "label": "seed protected by Nēryōsang",
+      "action": "highlight",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "tiltLeft",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b040": {
+      "mode": "D",
+      "heading": "Rhubarb-like plants",
+      "label": "forty years later, in one account",
+      "action": "still",
+      "expression": "surprised",
+      "gesture": "handsRaised",
+      "head": "quickReaction",
+      "effect": "questionMarks",
+      "hideNarrator": true
+    },
+    "b041": {
+      "mode": "A",
+      "heading": "Mashya and Mashyāne",
+      "label": "the first human couple",
+      "action": "crop",
+      "expression": "happy",
+      "gesture": "wave",
+      "head": "nod",
+      "effect": "smallHearts",
+      "hideNarrator": false
+    },
+    "b042": {
+      "mode": "A",
+      "heading": "Human life from earth",
+      "label": "a symbolic, respected story",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "look",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b043": {
+      "mode": "C",
+      "heading": "Where do we fit?",
+      "label": "ordinary people in a cosmic war",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "tiltLeft",
+      "effect": "questionMarks",
+      "hideNarrator": true
+    },
+    "b044": {
+      "mode": "A",
+      "heading": "Three duties",
+      "label": "good thoughts, words, deeds",
+      "action": "crop",
+      "expression": "determined",
+      "gesture": "pointRight",
+      "head": "nod",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b045": {
+      "mode": "C",
+      "heading": "Asha and Druj",
+      "label": "truth and order against falsehood",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "armsCrossed",
+      "head": "shake",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b046": {
+      "mode": "A",
+      "heading": "The awkward part",
+      "label": "knowing and doing are different",
+      "action": "crop",
+      "expression": "sarcastic",
+      "gesture": "shrug",
+      "head": "tiltRight",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b047": {
+      "mode": "A",
+      "heading": "Real choices",
+      "label": "your decisions matter cosmically",
+      "action": "highlight",
+      "expression": "determined",
+      "gesture": "pointRight",
+      "head": "nod",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b048": {
+      "mode": "A",
+      "heading": "You are in the story",
+      "label": "not a spectator",
+      "action": "still",
+      "expression": "happy",
+      "gesture": "pointRight",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b049": {
+      "mode": "C",
+      "heading": "The clock returns",
+      "label": "the shape of the whole drama",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "lookUp",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b050": {
+      "mode": "C",
+      "heading": "Twelve thousand years",
+      "label": "one later Pahlavi scheme",
+      "action": "still",
+      "expression": "thinking",
+      "gesture": "wave",
+      "head": "nod",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b051": {
+      "mode": "C",
+      "heading": "Spiritual, material, mixture",
+      "label": "three equal stretches",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "pointRight",
+      "head": "lookRight",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b052": {
+      "mode": "C",
+      "heading": "Separation",
+      "label": "wizārišn — evil cut off",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "handsRaised",
+      "head": "lookUp",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b053": {
+      "mode": "C",
+      "heading": "Sources differ",
+      "label": "9,000, 12,000, and others",
+      "action": "still",
+      "expression": "confused",
+      "gesture": "shrug",
+      "head": "tiltLeft",
+      "effect": "questionMarks",
+      "hideNarrator": true
+    },
+    "b054": {
+      "mode": "C",
+      "heading": "Not a stopwatch",
+      "label": "creation, mixture, restoration",
+      "action": "still",
+      "expression": "determined",
+      "gesture": "nod",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b055": {
+      "mode": "D",
+      "heading": "Frashokereti",
+      "label": "making the world wonderful again",
+      "action": "still",
+      "expression": "amazed",
+      "gesture": "handsRaised",
+      "head": "lookUp",
+      "effect": "floatingStars",
+      "hideNarrator": true
+    },
+    "b056": {
+      "mode": "D",
+      "heading": "Resurrection",
+      "label": "the Saoshyant raises the dead",
+      "action": "still",
+      "expression": "surprised",
+      "gesture": "handsRaised",
+      "head": "lookUp",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b057": {
+      "mode": "A",
+      "heading": "Molten metal",
+      "label": "a river every human crosses",
+      "action": "highlight",
+      "expression": "curious",
+      "gesture": "pointDown",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b058": {
+      "mode": "D",
+      "heading": "Purification",
+      "label": "warm milk for the righteous",
+      "action": "still",
+      "expression": "happy",
+      "gesture": "handsRaised",
+      "head": "nod",
+      "effect": "smallHearts",
+      "hideNarrator": true
+    },
+    "b059": {
+      "mode": "D",
+      "heading": "Evil made powerless",
+      "label": "it cannot return",
+      "action": "still",
+      "expression": "determined",
+      "gesture": "handsRaised",
+      "head": "shake",
+      "effect": "none",
+      "hideNarrator": true
+    },
+    "b060": {
+      "mode": "A",
+      "heading": "The world renovated",
+      "label": "not destruction, but perfection",
+      "action": "crop",
+      "expression": "amazed",
+      "gesture": "handsRaised",
+      "head": "lookUp",
+      "effect": "floatingStars",
+      "hideNarrator": false
+    },
+    "b061": {
+      "mode": "A",
+      "heading": "Why tell this story?",
+      "label": "an ancient argument about order",
+      "action": "crop",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "tiltLeft",
+      "effect": "thoughtBubble",
+      "hideNarrator": false
+    },
+    "b062": {
+      "mode": "A",
+      "heading": "Not random",
+      "label": "goodness is not a preference",
+      "action": "pan",
+      "expression": "curious",
+      "gesture": "look",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b063": {
+      "mode": "A",
+      "heading": "Worth defending",
+      "label": "one long argument for creation",
+      "action": "highlight",
+      "expression": "determined",
+      "gesture": "pointRight",
+      "head": "nod",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b064": {
+      "mode": "A",
+      "heading": "A living tradition",
+      "label": "sacred fire still burns",
+      "action": "crop",
+      "expression": "happy",
+      "gesture": "wave",
+      "head": "nod",
+      "effect": "smallHearts",
+      "hideNarrator": false
+    },
+    "b065": {
+      "mode": "A",
+      "heading": "Why it matters",
+      "label": "choices, and the final victory",
+      "action": "still",
+      "expression": "happy",
+      "gesture": "pointRight",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": false
+    },
+    "b066": {
+      "mode": "A",
+      "heading": "The whole story",
+      "label": "twelve minutes of Zoroastrian cosmology",
+      "action": "still",
+      "expression": "neutral",
+      "gesture": "nod",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false
+    }
+  },
+  "diagrams": {
+    "twoRealms": {
+      "title": "Two realms and the void",
+      "kind": "cosmology",
+      "nodes": [
+        {
+          "x": 80,
+          "y": 140,
+          "w": 280,
+          "h": 110,
+          "t": "Endless light\nOhrmazd"
+        },
+        {
+          "x": 740,
+          "y": 140,
+          "w": 280,
+          "h": 110,
+          "t": "Darkness\nAhriman"
+        },
+        {
+          "x": 430,
+          "y": 170,
+          "w": 240,
+          "h": 60,
+          "t": "THE VOID"
+        }
+      ],
+      "links": [],
+      "notes": [
+        "Separate realities",
+        "No crossing"
+      ]
+    },
+    "menogGetig": {
+      "title": "Mēnōg before gētīg",
+      "kind": "creation",
+      "nodes": [
+        {
+          "x": 120,
+          "y": 180,
+          "w": 320,
+          "h": 120,
+          "t": "MĒNŌG\ninvisible pattern"
+        },
+        {
+          "x": 660,
+          "y": 180,
+          "w": 320,
+          "h": 120,
+          "t": "GĒTĪG\nvisible world"
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "fruit"
+        }
+      ],
+      "notes": [
+        "Root, then fruit"
+      ]
+    },
+    "seven": {
+      "title": "The seven creations",
+      "kind": "sequence",
+      "nodes": [
+        {
+          "x": 70,
+          "y": 150,
+          "w": 200,
+          "h": 90,
+          "t": "1 Sky"
+        },
+        {
+          "x": 310,
+          "y": 150,
+          "w": 200,
+          "h": 90,
+          "t": "2 Water"
+        },
+        {
+          "x": 550,
+          "y": 150,
+          "w": 200,
+          "h": 90,
+          "t": "3 Earth"
+        },
+        {
+          "x": 790,
+          "y": 150,
+          "w": 200,
+          "h": 90,
+          "t": "4 Plant"
+        },
+        {
+          "x": 190,
+          "y": 350,
+          "w": 230,
+          "h": 90,
+          "t": "5 Bull"
+        },
+        {
+          "x": 470,
+          "y": 350,
+          "w": 230,
+          "h": 90,
+          "t": "6 Gayōmard"
+        },
+        {
+          "x": 750,
+          "y": 350,
+          "w": 230,
+          "h": 90,
+          "t": "7 Fire"
+        }
+      ],
+      "links": [],
+      "notes": [
+        "Air: supplementary role"
+      ]
+    },
+    "mixture": {
+      "title": "Gumēzišn — the mixture",
+      "kind": "state",
+      "nodes": [
+        {
+          "x": 120,
+          "y": 160,
+          "w": 320,
+          "h": 120,
+          "t": "Good creation\nOhrmazd"
+        },
+        {
+          "x": 660,
+          "y": 160,
+          "w": 320,
+          "h": 120,
+          "t": "Evil intrusion\nAhriman"
+        },
+        {
+          "x": 370,
+          "y": 380,
+          "w": 360,
+          "h": 100,
+          "t": "Mixed world\ncurrent stage"
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 2,
+          "label": ""
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": ""
+        }
+      ],
+      "notes": [
+        "Good and evil tangled"
+      ]
+    },
+    "ashaDruj": {
+      "title": "Asha and Druj",
+      "kind": "ethics",
+      "nodes": [
+        {
+          "x": 120,
+          "y": 170,
+          "w": 330,
+          "h": 130,
+          "t": "ASHA\ntruth and order"
+        },
+        {
+          "x": 650,
+          "y": 170,
+          "w": 330,
+          "h": 130,
+          "t": "DRUJ\nfalsehood and disorder"
+        },
+        {
+          "x": 390,
+          "y": 390,
+          "w": 320,
+          "h": 90,
+          "t": "Human choice"
+        }
+      ],
+      "links": [
+        {
+          "from": 2,
+          "to": 0,
+          "label": ""
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "label": ""
+        }
+      ],
+      "notes": [
+        "Thoughts · Words · Deeds"
+      ]
+    },
+    "timeline": {
+      "title": "One later Pahlavi scheme",
+      "kind": "timeline",
+      "nodes": [
+        {
+          "x": 70,
+          "y": 190,
+          "w": 280,
+          "h": 110,
+          "t": "0–3000\nMēnōg"
+        },
+        {
+          "x": 390,
+          "y": 190,
+          "w": 280,
+          "h": 110,
+          "t": "3000–6000\nGētīg"
+        },
+        {
+          "x": 710,
+          "y": 190,
+          "w": 280,
+          "h": 110,
+          "t": "6000–9000\nMixture"
+        },
+        {
+          "x": 390,
+          "y": 390,
+          "w": 320,
+          "h": 100,
+          "t": "Separation\nwizārišn"
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": ""
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": ""
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": ""
+        }
+      ],
+      "notes": [
+        "9,000 / 12,000-year variants"
+      ]
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Animated story scene contract",
+  "type": "object",
+  "required": ["id", "format", "scenes"],
+  "properties": {
+    "id": { "type": "string" },
+    "format": {
+      "type": "object",
+      "required": ["width", "height", "fps", "durationSec"],
+      "properties": {
+        "width": { "type": "integer" },
+        "height": { "type": "integer" },
+        "fps": { "type": "integer" },
+        "durationSec": { "type": "number" }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/scene" }
+    }
+  },
+  "definitions": {
+    "scene": {
+      "type": "object",
+      "required": ["id", "purpose", "location", "startFrame", "durationFrames", "camera", "characters", "props"],
+      "properties": {
+        "id": { "type": "string" },
+        "purpose": { "type": "string" },
+        "location": { "enum": ["lab", "room", "kitchen", "forest", "office", "darkroom"] },
+        "startFrame": { "type": "integer", "minimum": 0 },
+        "durationFrames": { "type": "integer", "minimum": 1 },
+        "characterStartingPositions": { "type": "string" },
+        "environmentAnimation": { "type": "string" },
+        "transition": {
+          "type": "object",
+          "properties": {
+            "type": { "enum": ["cut", "fade", "wipe"] },
+            "at": { "type": "integer" },
+            "duration": { "type": "integer" }
+          }
+        },
+        "camera": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["frame", "x", "y", "zoom"],
+            "properties": {
+              "frame": { "type": "integer" },
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "zoom": { "type": "number" },
+              "cut": { "type": "boolean" }
+            }
+          }
+        },
+        "doorOpen": { "type": "number", "minimum": 0, "maximum": 1 },
+        "table": {
+          "type": "object",
+          "properties": {
+            "x": { "type": "number" },
+            "y": { "type": "number" },
+            "w": { "type": "number" },
+            "h": { "type": "number" }
+          }
+        },
+        "characters": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/character" }
+        },
+        "props": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/prop" }
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["type", "x", "y", "at", "duration"],
+            "properties": {
+              "type": { "enum": ["impact", "dust"] },
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "at": { "type": "integer" },
+              "duration": { "type": "integer" },
+              "color": { "type": "string" }
+            }
+          }
+        },
+        "sfx": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "atFrame": { "type": "integer" },
+              "cue": { "type": "string" },
+              "reason": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "character": {
+      "type": "object",
+      "required": ["id", "kind", "x", "y"],
+      "properties": {
+        "id": { "type": "string" },
+        "kind": { "enum": ["khoai", "xi", "but", "villager", "scientist", "barber", "child", "guard", "dog"] },
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "xTo": { "type": "number" },
+          "yTo": { "type": "number" },
+          "facing": { "enum": [1, -1] },
+        "expression": { "enum": ["neutral", "curious", "surprised", "scared", "angry", "laugh", "sad", "skeptical", "smug"] },
+        "actions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["action", "from", "to"],
+            "properties": {
+              "action": {
+                "enum": ["idle", "walk", "run", "jump", "fall", "sit", "stand", "point", "look", "turn", "talk", "laugh", "cry", "surprise", "scared", "angry", "hold", "pick", "throw", "interact"]
+              },
+              "from": { "type": "integer" },
+              "to": { "type": "integer" },
+              "target": {
+                "type": "object",
+                "properties": { "x": { "type": "number" }, "y": { "type": "number" } }
+              },
+              "lookX": { "type": "number" },
+              "lookY": { "type": "number" },
+              "expression": { "type": "string" },
+              "speed": { "type": "number" },
+              "seed": { "type": "number" },
+              "words": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["start", "end"],
+                  "properties": {
+                    "w": { "type": "string" },
+                    "start": { "type": "number" },
+                    "end": { "type": "number" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "prop": {
+      "type": "object",
+      "required": ["id", "type", "x", "y"],
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "enum": ["petri", "box", "notebook", "redX", "cylinder", "burr"] },
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "scale": { "type": "number" },
+        "openFrom": { "type": "integer" },
+        "openTo": { "type": "integer" },
+        "openStatic": { "type": "number", "minimum": 0, "maximum": 1 },
+        "rot": { "type": "number" }
+      }
+    }
+  }
+}

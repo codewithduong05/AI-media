@@ -1,0 +1,31 @@
+{
+  "project": "animation-proof",
+  "source": "animated-studio/scenes.json + animated-studio/proof/beats.json (real word times)",
+  "catalog": "media/projects/animation-proof/sfx/catalog.json and media/library/sfx/catalog.json",
+  "policy": "Every cue is anchored to a physical event in scenes.json. No generic whoosh on cuts. Voice is never ducked below intelligibility.",
+  "events": [
+    { "at": 0.0, "clip": "sfx/door-open.wav", "gainDb": -12, "reason": "S1 Khoai pushes the lab door; frame 0" },
+    { "at": 0.2, "clip": "sfx/footstep.wav", "gainDb": -16, "reason": "S1 walk cycle step 1" },
+    { "at": 0.47, "clip": "sfx/footstep.wav", "gainDb": -16, "reason": "S1 walk cycle step 2" },
+    { "at": 0.73, "clip": "sfx/footstep.wav", "gainDb": -16, "reason": "S1 walk cycle step 3" },
+    { "at": 1.0, "clip": "sfx/footstep.wav", "gainDb": -16, "reason": "S1 walk cycle step 4" },
+    { "at": 1.27, "clip": "sfx/footstep.wav", "gainDb": -16, "reason": "S1 walk cycle step 5" },
+    { "at": 1.53, "clip": "sfx/footstep.wav", "gainDb": -16, "reason": "S1 walk cycle step 6" },
+    { "at": 2.8, "clip": "sfx/footstep.wav", "gainDb": -18, "reason": "S1 final step before stop" },
+    { "at": 4.13, "clip": "sfx/cloth-rustle.wav", "gainDb": -19, "reason": "S1 sleeve moves on point gesture at frame 124" },
+    { "at": 5.67, "clip": "sfx/latch-click.wav", "gainDb": -10, "reason": "S2 lid unlatches at frame 170" },
+    { "at": 6.33, "clip": "sfx/box-pop.wav", "gainDb": -6, "reason": "S2 lid springs open at frame 190" },
+    { "at": 6.33, "clip": "sfx/gas-hiss-soft.wav", "gainDb": -17, "reason": "air escapes the opened box" },
+    { "at": 6.33, "clip": "library:impact-deep-soft", "gainDb": -14, "reason": "reveal accent on the spring impact, layered with box-pop" },
+    { "at": 8.0, "clip": "sfx/door-open.wav", "gainDb": -13, "reason": "S3 Cô Bút enters" },
+    { "at": 8.4, "clip": "sfx/footstep.wav", "gainDb": -16, "reason": "S3 Cô Bút step 1" },
+    { "at": 8.93, "clip": "sfx/footstep.wav", "gainDb": -16, "reason": "S3 Cô Bút step 2" },
+    { "at": 9.46, "clip": "sfx/footstep.wav", "gainDb": -16, "reason": "S3 Cô Bút step 3" },
+    { "at": 9.93, "clip": "sfx/footstep-stop.wav", "gainDb": -13, "reason": "S3 she plants both feet at frame 298" },
+    { "at": 11.5, "clip": "sfx/paper-tap.wav", "gainDb": -12, "reason": "S3 clipboard tap on the punchline" }
+  ],
+  "notes": [
+    "No music bed in the proof. Silence is used from 11.7s to the end for the reaction hold.",
+    "Voice: animated-studio/proof/voice/voice.wav (VieNeu local, -16 LUFS). All cue gains are relative to that bed."
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": "animation-proof",
+  "title": "Animation proof — Khoai và cái hộp lạ",
+  "channel": "Original Vietnamese Cartoon Storytelling",
+  "composition": "AnimationProof",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "durationSec": 14
+  },
+  "language": "vi",
+  "voiceStatus": "local:vieneu:Hải Đăng@1.05+whisper-vi-align",
+  "voicePlan": "VieNeu-TTS preset 'Hải Đăng' @1.05 (tools/gen_voice_vieneu.py) + faster-whisper word alignment language=vi.",
+  "vo": [
+    {
+      "beat": "enter",
+      "text": "Một hôm, Khoai bước vào phòng thí nghiệm và thấy một cái hộp lạ.",
+      "tts": "một hôm, khoai bước vào phòng thí nghiệm và thấy một cái hộp lạ.",
+      "start": 0.7,
+      "end": 3.6,
+      "words": [
+        {
+          "w": "Một",
+          "start": 0.7,
+          "end": 0.92
+        },
+        {
+          "w": "hôm,",
+          "start": 1.1,
+          "end": 1.28
+        },
+        {
+          "w": "Khoai",
+          "start": 1.28,
+          "end": 1.46
+        },
+        {
+          "w": "bước",
+          "start": 1.46,
+          "end": 1.68
+        },
+        {
+          "w": "vào",
+          "start": 1.76,
+          "end": 1.84
+        },
+        {
+          "w": "phòng",
+          "start": 1.84,
+          "end": 2.04
+        },
+        {
+          "w": "thí",
+          "start": 2.167,
+          "end": 2.293
+        },
+        {
+          "w": "nghiệm",
+          "start": 2.293,
+          "end": 2.42
+        },
+        {
+          "w": "và",
+          "start": 2.42,
+          "end": 2.64
+        },
+        {
+          "w": "thấy",
+          "start": 2.64,
+          "end": 2.8
+        },
+        {
+          "w": "một",
+          "start": 2.8,
+          "end": 2.94
+        },
+        {
+          "w": "cái",
+          "start": 2.94,
+          "end": 3.04
+        },
+        {
+          "w": "hộp",
+          "start": 3.04,
+          "end": 3.22
+        },
+        {
+          "w": "lạ.",
+          "start": 3.22,
+          "end": 3.38
+        }
+      ]
+    },
+    {
+      "beat": "warn",
+      "text": "Cô Bút nói: Đừng mở cái đó.",
+      "tts": "cô bút nói: đừng mở cái đó.",
+      "start": 6.0,
+      "end": 7.75,
+      "words": [
+        {
+          "w": "Cô",
+          "start": 6.0,
+          "end": 6.18
+        },
+        {
+          "w": "Bút",
+          "start": 6.26,
+          "end": 6.34
+        },
+        {
+          "w": "nói:",
+          "start": 6.34,
+          "end": 6.56
+        },
+        {
+          "w": "Đừng",
+          "start": 6.56,
+          "end": 7.0
+        },
+        {
+          "w": "mở",
+          "start": 7.0,
+          "end": 7.2
+        },
+        {
+          "w": "cái",
+          "start": 7.2,
+          "end": 7.34
+        },
+        {
+          "w": "đó.",
+          "start": 7.34,
+          "end": 7.5
+        }
+      ]
+    },
+    {
+      "beat": "reply",
+      "text": "Khoai hỏi: Tại sao? Cô Bút đáp: Vì nó tự mở rồi.",
+      "tts": "khoai hỏi: tại sao? cô bút đáp: vì nó tự mở rồi.",
+      "start": 9.0,
+      "end": 11.45,
+      "words": [
+        {
+          "w": "Khoai",
+          "start": 9.0,
+          "end": 9.22
+        },
+        {
+          "w": "hỏi:",
+          "start": 9.22,
+          "end": 9.4
+        },
+        {
+          "w": "Tại",
+          "start": 9.4,
+          "end": 9.54
+        },
+        {
+          "w": "sao?",
+          "start": 9.54,
+          "end": 9.82
+        },
+        {
+          "w": "Cô",
+          "start": 9.92,
+          "end": 10.02
+        },
+        {
+          "w": "Bút",
+          "start": 10.02,
+          "end": 10.14
+        },
+        {
+          "w": "đáp:",
+          "start": 10.14,
+          "end": 10.34
+        },
+        {
+          "w": "Vì",
+          "start": 10.44,
+          "end": 10.54
+        },
+        {
+          "w": "nó",
+          "start": 10.54,
+          "end": 10.64
+        },
+        {
+          "w": "tự",
+          "start": 10.64,
+          "end": 10.76
+        },
+        {
+          "w": "mở",
+          "start": 10.76,
+          "end": 10.98
+        },
+        {
+          "w": "rồi.",
+          "start": 10.98,
+          "end": 11.18
+        }
+      ]
+    }
+  ]
+}

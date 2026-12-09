@@ -1,0 +1,1535 @@
+{
+  "beats": [
+    {
+      "id": "b001",
+      "chapter": "ch1",
+      "start": 0.6,
+      "end": 8.57,
+      "narration": "Imagine a god whose appetite was so enormous that even the storm god himself feared being swallowed alive.",
+      "words": [
+        {
+          "w": "Imagine",
+          "start": 0.6,
+          "end": 1.054
+        },
+        {
+          "w": "a",
+          "start": 1.054,
+          "end": 1.327
+        },
+        {
+          "w": "god",
+          "start": 1.327,
+          "end": 1.577
+        },
+        {
+          "w": "whose",
+          "start": 1.577,
+          "end": 1.918
+        },
+        {
+          "w": "appetite",
+          "start": 1.918,
+          "end": 2.577
+        },
+        {
+          "w": "was",
+          "start": 2.577,
+          "end": 2.963
+        },
+        {
+          "w": "so",
+          "start": 2.963,
+          "end": 3.281
+        },
+        {
+          "w": "enormous",
+          "start": 3.281,
+          "end": 3.713
+        },
+        {
+          "w": "that",
+          "start": 3.713,
+          "end": 4.122
+        },
+        {
+          "w": "even",
+          "start": 4.122,
+          "end": 4.441
+        },
+        {
+          "w": "the",
+          "start": 4.441,
+          "end": 4.713
+        },
+        {
+          "w": "storm",
+          "start": 4.713,
+          "end": 5.122
+        },
+        {
+          "w": "god",
+          "start": 5.122,
+          "end": 5.441
+        },
+        {
+          "w": "himself",
+          "start": 5.441,
+          "end": 5.827
+        },
+        {
+          "w": "feared",
+          "start": 5.827,
+          "end": 6.691
+        },
+        {
+          "w": "being",
+          "start": 6.691,
+          "end": 7.122
+        },
+        {
+          "w": "swallowed",
+          "start": 7.122,
+          "end": 7.6
+        },
+        {
+          "w": "alive.",
+          "start": 7.6,
+          "end": 8.191
+        }
+      ],
+      "assetPath": null,
+      "assetPaths": null,
+      "mode": "D",
+      "heading": "A god with an enormous appetite",
+      "label": "mythological reconstruction",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "tiltLeft",
+      "effect": "questionMarks",
+      "hideNarrator": true,
+      "keywords": [
+        "required"
+      ],
+      "recon": "mot"
+    },
+    {
+      "id": "b015",
+      "chapter": "ch2",
+      "start": 8.92,
+      "end": 15.531,
+      "narration": "And the texts preserved on these damaged clay fragments are our window into their clash.",
+      "words": [
+        {
+          "w": "And",
+          "start": 8.92,
+          "end": 9.101
+        },
+        {
+          "w": "the",
+          "start": 9.101,
+          "end": 9.26
+        },
+        {
+          "w": "texts",
+          "start": 9.26,
+          "end": 9.715
+        },
+        {
+          "w": "preserved",
+          "start": 9.715,
+          "end": 10.442
+        },
+        {
+          "w": "on",
+          "start": 10.442,
+          "end": 10.806
+        },
+        {
+          "w": "these",
+          "start": 10.806,
+          "end": 11.056
+        },
+        {
+          "w": "damaged",
+          "start": 11.056,
+          "end": 11.715
+        },
+        {
+          "w": "clay",
+          "start": 11.715,
+          "end": 12.124
+        },
+        {
+          "w": "fragments",
+          "start": 12.124,
+          "end": 12.897
+        },
+        {
+          "w": "are",
+          "start": 12.897,
+          "end": 13.283
+        },
+        {
+          "w": "our",
+          "start": 13.283,
+          "end": 13.51
+        },
+        {
+          "w": "window",
+          "start": 13.51,
+          "end": 13.942
+        },
+        {
+          "w": "into",
+          "start": 13.942,
+          "end": 14.306
+        },
+        {
+          "w": "their",
+          "start": 14.306,
+          "end": 14.647
+        },
+        {
+          "w": "clash.",
+          "start": 14.647,
+          "end": 15.01
+        }
+      ],
+      "assetPath": "projects/canaanite-underworld-01/images/vue-d-avion-du-chantier-de-ras-shamra-ugarit-sur-le-tell-apres-la-sept.jpg",
+      "assetPaths": null,
+      "mode": "A",
+      "heading": "The City That Preserved the Story",
+      "label": "Ras Shamra / Ugarit",
+      "action": "highlight",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "tiltLeft",
+      "effect": "none",
+      "hideNarrator": false,
+      "keywords": [
+        "required"
+      ]
+    },
+    {
+      "id": "b020",
+      "chapter": "ch3",
+      "start": 15.881,
+      "end": 22.307,
+      "narration": "Instead, the Baal Cycle describes him through poetry of relentless consumption.",
+      "words": [
+        {
+          "w": "Instead,",
+          "start": 15.881,
+          "end": 16.494
+        },
+        {
+          "w": "the",
+          "start": 16.926,
+          "end": 17.063
+        },
+        {
+          "w": "Baal",
+          "start": 17.063,
+          "end": 17.517
+        },
+        {
+          "w": "Cycle",
+          "start": 17.517,
+          "end": 18.063
+        },
+        {
+          "w": "describes",
+          "start": 18.063,
+          "end": 18.744
+        },
+        {
+          "w": "him",
+          "start": 18.744,
+          "end": 19.222
+        },
+        {
+          "w": "through",
+          "start": 19.222,
+          "end": 19.494
+        },
+        {
+          "w": "poetry",
+          "start": 19.494,
+          "end": 20.085
+        },
+        {
+          "w": "of",
+          "start": 20.085,
+          "end": 20.449
+        },
+        {
+          "w": "relentless",
+          "start": 20.449,
+          "end": 20.949
+        },
+        {
+          "w": "consumption.",
+          "start": 20.949,
+          "end": 21.563
+        }
+      ],
+      "assetPath": "projects/canaanite-underworld-01/images/danel-epic-ao17323-img-0160.jpg",
+      "assetPaths": null,
+      "mode": "A",
+      "heading": "Who Was Mot?",
+      "label": "Ugaritic tablet",
+      "action": "magnify",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "tiltRight",
+      "effect": "questionMarks",
+      "hideNarrator": false,
+      "keywords": [
+        "required"
+      ]
+    },
+    {
+      "id": "b037",
+      "chapter": "ch5",
+      "start": 22.657,
+      "end": 28.08,
+      "narration": "But Mot, sitting in his muddy pit, didn't want bread and wine.",
+      "words": [
+        {
+          "w": "But",
+          "start": 22.657,
+          "end": 22.884
+        },
+        {
+          "w": "Mot,",
+          "start": 22.884,
+          "end": 23.248
+        },
+        {
+          "w": "sitting",
+          "start": 23.748,
+          "end": 24.18
+        },
+        {
+          "w": "in",
+          "start": 24.18,
+          "end": 24.452
+        },
+        {
+          "w": "his",
+          "start": 24.452,
+          "end": 24.68
+        },
+        {
+          "w": "muddy",
+          "start": 24.68,
+          "end": 24.998
+        },
+        {
+          "w": "pit,",
+          "start": 24.998,
+          "end": 25.543
+        },
+        {
+          "w": "didn't",
+          "start": 25.861,
+          "end": 26.407
+        },
+        {
+          "w": "want",
+          "start": 26.407,
+          "end": 26.657
+        },
+        {
+          "w": "bread",
+          "start": 26.657,
+          "end": 27.043
+        },
+        {
+          "w": "and",
+          "start": 27.043,
+          "end": 27.293
+        },
+        {
+          "w": "wine.",
+          "start": 27.293,
+          "end": 27.68
+        }
+      ],
+      "assetPath": "projects/canaanite-underworld-01/images/baal-thunderbolt-louvre-ao15775.jpg",
+      "assetPaths": null,
+      "mode": "A",
+      "heading": "The Storm God Challenges Death",
+      "label": "Baal stela · AO 15775",
+      "action": "crop",
+      "expression": "excited",
+      "gesture": "pointUp",
+      "head": "lookUp",
+      "effect": "none",
+      "hideNarrator": false,
+      "keywords": [
+        "required"
+      ]
+    },
+    {
+      "id": "b024",
+      "chapter": "ch4",
+      "start": 28.43,
+      "end": 37.414,
+      "narration": "When we look at what the texts say about Mot’s realm, we have to clear away centuries of later religious baggage.",
+      "words": [
+        {
+          "w": "When",
+          "start": 28.43,
+          "end": 28.611
+        },
+        {
+          "w": "we",
+          "start": 28.611,
+          "end": 28.839
+        },
+        {
+          "w": "look",
+          "start": 28.839,
+          "end": 29.089
+        },
+        {
+          "w": "at",
+          "start": 29.089,
+          "end": 29.361
+        },
+        {
+          "w": "what",
+          "start": 29.361,
+          "end": 29.611
+        },
+        {
+          "w": "the",
+          "start": 29.611,
+          "end": 29.839
+        },
+        {
+          "w": "texts",
+          "start": 29.839,
+          "end": 30.339
+        },
+        {
+          "w": "say",
+          "start": 30.339,
+          "end": 30.839
+        },
+        {
+          "w": "about",
+          "start": 30.839,
+          "end": 31.18
+        },
+        {
+          "w": "Mot’s",
+          "start": 31.18,
+          "end": 31.725
+        },
+        {
+          "w": "realm,",
+          "start": 31.725,
+          "end": 32.27
+        },
+        {
+          "w": "we",
+          "start": 32.702,
+          "end": 32.884
+        },
+        {
+          "w": "have",
+          "start": 32.884,
+          "end": 33.134
+        },
+        {
+          "w": "to",
+          "start": 33.134,
+          "end": 33.339
+        },
+        {
+          "w": "clear",
+          "start": 33.339,
+          "end": 33.748
+        },
+        {
+          "w": "away",
+          "start": 33.748,
+          "end": 34.089
+        },
+        {
+          "w": "centuries",
+          "start": 34.089,
+          "end": 34.748
+        },
+        {
+          "w": "of",
+          "start": 34.748,
+          "end": 35.384
+        },
+        {
+          "w": "later",
+          "start": 35.384,
+          "end": 35.748
+        },
+        {
+          "w": "religious",
+          "start": 35.748,
+          "end": 36.248
+        },
+        {
+          "w": "baggage.",
+          "start": 36.248,
+          "end": 36.861
+        }
+      ],
+      "assetPath": null,
+      "assetPaths": null,
+      "mode": "C",
+      "heading": "What Was His Underworld?",
+      "label": "Conceptual reconstruction based on Ugaritic texts",
+      "action": "still",
+      "expression": "curious",
+      "gesture": "pointDown",
+      "head": "lookDown",
+      "effect": "none",
+      "hideNarrator": true,
+      "keywords": [
+        "required"
+      ],
+      "diagram": {
+        "title": "The underworld in Ugaritic texts",
+        "kind": "concept",
+        "nodes": [
+          {
+            "x": 390,
+            "y": 90,
+            "w": 220,
+            "h": 60,
+            "t": "World of the living"
+          },
+          {
+            "x": 390,
+            "y": 310,
+            "w": 220,
+            "h": 60,
+            "t": "The earth"
+          },
+          {
+            "x": 390,
+            "y": 530,
+            "w": 220,
+            "h": 60,
+            "t": "Realm associated with Mot"
+          }
+        ],
+        "links": [
+          {
+            "from": 0,
+            "to": 1,
+            "label": "beneath"
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "label": "descent"
+          }
+        ],
+        "notes": [
+          "Conceptual reconstruction based on Ugaritic texts",
+          "No detailed map survives"
+        ]
+      }
+    },
+    {
+      "id": "b007",
+      "chapter": "ch1",
+      "start": 37.764,
+      "end": 43.491,
+      "narration": "But in the ancient Canaanite worldview, you couldn't simply ignore him either.",
+      "words": [
+        {
+          "w": "But",
+          "start": 37.764,
+          "end": 37.946
+        },
+        {
+          "w": "in",
+          "start": 37.946,
+          "end": 38.174
+        },
+        {
+          "w": "the",
+          "start": 38.174,
+          "end": 38.333
+        },
+        {
+          "w": "ancient",
+          "start": 38.333,
+          "end": 38.764
+        },
+        {
+          "w": "Canaanite",
+          "start": 38.764,
+          "end": 39.651
+        },
+        {
+          "w": "world",
+          "start": 39.651,
+          "end": 39.992
+        },
+        {
+          "w": "view,",
+          "start": 39.992,
+          "end": 40.469
+        },
+        {
+          "w": "you",
+          "start": 40.924,
+          "end": 41.105
+        },
+        {
+          "w": "couldn't",
+          "start": 41.105,
+          "end": 41.628
+        },
+        {
+          "w": "simply",
+          "start": 41.628,
+          "end": 42.037
+        },
+        {
+          "w": "ignore",
+          "start": 42.037,
+          "end": 42.583
+        },
+        {
+          "w": "him",
+          "start": 42.583,
+          "end": 42.878
+        },
+        {
+          "w": "either.",
+          "start": 42.878,
+          "end": 43.219
+        }
+      ],
+      "assetPath": "projects/canaanite-underworld-01/images/ugarit-tomba-gar-3-01.jpg",
+      "assetPaths": null,
+      "mode": "A",
+      "heading": "A God Who Could Swallow Death",
+      "label": "Ugarit burial chamber",
+      "action": "crop",
+      "expression": "curious",
+      "gesture": "handOnChin",
+      "head": "tiltLeft",
+      "effect": "questionMarks",
+      "hideNarrator": false,
+      "keywords": [
+        "required"
+      ]
+    },
+    {
+      "id": "b057",
+      "chapter": "ch8",
+      "start": 43.841,
+      "end": 50.069,
+      "narration": "Yet, in the ancient Near East, death cannot be permanently eradicated.",
+      "words": [
+        {
+          "w": "Yet,",
+          "start": 43.841,
+          "end": 44.205
+        },
+        {
+          "w": "in",
+          "start": 44.682,
+          "end": 44.864
+        },
+        {
+          "w": "the",
+          "start": 44.864,
+          "end": 45.023
+        },
+        {
+          "w": "ancient",
+          "start": 45.023,
+          "end": 45.455
+        },
+        {
+          "w": "Near",
+          "start": 45.455,
+          "end": 45.841
+        },
+        {
+          "w": "East,",
+          "start": 45.841,
+          "end": 46.387
+        },
+        {
+          "w": "death",
+          "start": 46.751,
+          "end": 47.114
+        },
+        {
+          "w": "cannot",
+          "start": 47.114,
+          "end": 47.523
+        },
+        {
+          "w": "be",
+          "start": 47.523,
+          "end": 47.887
+        },
+        {
+          "w": "permanently",
+          "start": 47.887,
+          "end": 48.614
+        },
+        {
+          "w": "eradicated.",
+          "start": 48.614,
+          "end": 49.796
+        }
+      ],
+      "assetPath": null,
+      "assetPaths": null,
+      "mode": "D",
+      "heading": "Death returns, life restored",
+      "label": "mythological reconstruction",
+      "action": "still",
+      "expression": "surprised",
+      "gesture": "handsRaised",
+      "head": "quickReaction",
+      "effect": "surpriseMarks",
+      "hideNarrator": true,
+      "keywords": [
+        "required"
+      ],
+      "recon": "return"
+    },
+    {
+      "id": "b016",
+      "chapter": "ch3",
+      "start": 50.419,
+      "end": 52.355,
+      "narration": "So, who was Mot?",
+      "words": [
+        {
+          "w": "So,",
+          "start": 50.419,
+          "end": 50.85
+        },
+        {
+          "w": "who",
+          "start": 51.35,
+          "end": 51.555
+        },
+        {
+          "w": "was",
+          "start": 51.555,
+          "end": 51.828
+        },
+        {
+          "w": "Mot?",
+          "start": 51.828,
+          "end": 52.26
+        }
+      ],
+      "assetPath": "projects/canaanite-underworld-01/images/list-of-ugarit-gods-ao29393-mp3h8908.jpg",
+      "assetPaths": null,
+      "mode": "A",
+      "heading": "Who Was Mot?",
+      "label": "Ugaritic tablet",
+      "action": "still",
+      "expression": "thinking",
+      "gesture": "handOnChin",
+      "head": "tiltRight",
+      "effect": "questionMarks",
+      "hideNarrator": false,
+      "keywords": [
+        "required"
+      ]
+    },
+    {
+      "id": "b023",
+      "chapter": "ch3",
+      "start": 52.705,
+      "end": 58.063,
+      "narration": "Ancient Ugaritic diplomacy was clearly having a difficult afternoon.",
+      "words": [
+        {
+          "w": "Ancient",
+          "start": 52.705,
+          "end": 53.114
+        },
+        {
+          "w": "Ugaritic",
+          "start": 53.114,
+          "end": 53.932
+        },
+        {
+          "w": "diplomacy",
+          "start": 53.932,
+          "end": 54.705
+        },
+        {
+          "w": "was",
+          "start": 54.705,
+          "end": 55.114
+        },
+        {
+          "w": "clearly",
+          "start": 55.114,
+          "end": 55.568
+        },
+        {
+          "w": "having",
+          "start": 55.568,
+          "end": 56.046
+        },
+        {
+          "w": "a",
+          "start": 56.046,
+          "end": 56.318
+        },
+        {
+          "w": "difficult",
+          "start": 56.318,
+          "end": 56.818
+        },
+        {
+          "w": "afternoon.",
+          "start": 56.818,
+          "end": 57.364
+        }
+      ],
+      "assetPath": "projects/canaanite-underworld-01/images/hierarchic-list-of-gods-of-ugarit-ao-29393-img-1171-black.jpg",
+      "assetPaths": null,
+      "mode": "A",
+      "heading": "Who Was Mot?",
+      "label": "Ugaritic tablet",
+      "action": "highlight",
+      "expression": "curious",
+      "gesture": "idleBreathing",
+      "head": "naturalIdle",
+      "effect": "none",
+      "hideNarrator": false,
+      "keywords": [
+        "required"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "beatId": "b001",
+      "text": "Imagine a god whose appetite was so enormous that even the storm god himself feared being swallowed alive.",
+      "start": 0.6,
+      "end": 8.57,
+      "words": [
+        {
+          "w": "Imagine",
+          "start": 0.6,
+          "end": 1.054
+        },
+        {
+          "w": "a",
+          "start": 1.054,
+          "end": 1.327
+        },
+        {
+          "w": "god",
+          "start": 1.327,
+          "end": 1.577
+        },
+        {
+          "w": "whose",
+          "start": 1.577,
+          "end": 1.918
+        },
+        {
+          "w": "appetite",
+          "start": 1.918,
+          "end": 2.577
+        },
+        {
+          "w": "was",
+          "start": 2.577,
+          "end": 2.963
+        },
+        {
+          "w": "so",
+          "start": 2.963,
+          "end": 3.281
+        },
+        {
+          "w": "enormous",
+          "start": 3.281,
+          "end": 3.713
+        },
+        {
+          "w": "that",
+          "start": 3.713,
+          "end": 4.122
+        },
+        {
+          "w": "even",
+          "start": 4.122,
+          "end": 4.441
+        },
+        {
+          "w": "the",
+          "start": 4.441,
+          "end": 4.713
+        },
+        {
+          "w": "storm",
+          "start": 4.713,
+          "end": 5.122
+        },
+        {
+          "w": "god",
+          "start": 5.122,
+          "end": 5.441
+        },
+        {
+          "w": "himself",
+          "start": 5.441,
+          "end": 5.827
+        },
+        {
+          "w": "feared",
+          "start": 5.827,
+          "end": 6.691
+        },
+        {
+          "w": "being",
+          "start": 6.691,
+          "end": 7.122
+        },
+        {
+          "w": "swallowed",
+          "start": 7.122,
+          "end": 7.6
+        },
+        {
+          "w": "alive.",
+          "start": 7.6,
+          "end": 8.191
+        }
+      ]
+    },
+    {
+      "beatId": "b015",
+      "text": "And the texts preserved on these damaged clay fragments are our window into their clash.",
+      "start": 8.92,
+      "end": 15.531,
+      "words": [
+        {
+          "w": "And",
+          "start": 8.92,
+          "end": 9.101
+        },
+        {
+          "w": "the",
+          "start": 9.101,
+          "end": 9.26
+        },
+        {
+          "w": "texts",
+          "start": 9.26,
+          "end": 9.715
+        },
+        {
+          "w": "preserved",
+          "start": 9.715,
+          "end": 10.442
+        },
+        {
+          "w": "on",
+          "start": 10.442,
+          "end": 10.806
+        },
+        {
+          "w": "these",
+          "start": 10.806,
+          "end": 11.056
+        },
+        {
+          "w": "damaged",
+          "start": 11.056,
+          "end": 11.715
+        },
+        {
+          "w": "clay",
+          "start": 11.715,
+          "end": 12.124
+        },
+        {
+          "w": "fragments",
+          "start": 12.124,
+          "end": 12.897
+        },
+        {
+          "w": "are",
+          "start": 12.897,
+          "end": 13.283
+        },
+        {
+          "w": "our",
+          "start": 13.283,
+          "end": 13.51
+        },
+        {
+          "w": "window",
+          "start": 13.51,
+          "end": 13.942
+        },
+        {
+          "w": "into",
+          "start": 13.942,
+          "end": 14.306
+        },
+        {
+          "w": "their",
+          "start": 14.306,
+          "end": 14.647
+        },
+        {
+          "w": "clash.",
+          "start": 14.647,
+          "end": 15.01
+        }
+      ]
+    },
+    {
+      "beatId": "b020",
+      "text": "Instead, the Baal Cycle describes him through poetry of relentless consumption.",
+      "start": 15.881,
+      "end": 22.307,
+      "words": [
+        {
+          "w": "Instead,",
+          "start": 15.881,
+          "end": 16.494
+        },
+        {
+          "w": "the",
+          "start": 16.926,
+          "end": 17.063
+        },
+        {
+          "w": "Baal",
+          "start": 17.063,
+          "end": 17.517
+        },
+        {
+          "w": "Cycle",
+          "start": 17.517,
+          "end": 18.063
+        },
+        {
+          "w": "describes",
+          "start": 18.063,
+          "end": 18.744
+        },
+        {
+          "w": "him",
+          "start": 18.744,
+          "end": 19.222
+        },
+        {
+          "w": "through",
+          "start": 19.222,
+          "end": 19.494
+        },
+        {
+          "w": "poetry",
+          "start": 19.494,
+          "end": 20.085
+        },
+        {
+          "w": "of",
+          "start": 20.085,
+          "end": 20.449
+        },
+        {
+          "w": "relentless",
+          "start": 20.449,
+          "end": 20.949
+        },
+        {
+          "w": "consumption.",
+          "start": 20.949,
+          "end": 21.563
+        }
+      ]
+    },
+    {
+      "beatId": "b037",
+      "text": "But Mot, sitting in his muddy pit, didn't want bread and wine.",
+      "start": 22.657,
+      "end": 28.08,
+      "words": [
+        {
+          "w": "But",
+          "start": 22.657,
+          "end": 22.884
+        },
+        {
+          "w": "Mot,",
+          "start": 22.884,
+          "end": 23.248
+        },
+        {
+          "w": "sitting",
+          "start": 23.748,
+          "end": 24.18
+        },
+        {
+          "w": "in",
+          "start": 24.18,
+          "end": 24.452
+        },
+        {
+          "w": "his",
+          "start": 24.452,
+          "end": 24.68
+        },
+        {
+          "w": "muddy",
+          "start": 24.68,
+          "end": 24.998
+        },
+        {
+          "w": "pit,",
+          "start": 24.998,
+          "end": 25.543
+        },
+        {
+          "w": "didn't",
+          "start": 25.861,
+          "end": 26.407
+        },
+        {
+          "w": "want",
+          "start": 26.407,
+          "end": 26.657
+        },
+        {
+          "w": "bread",
+          "start": 26.657,
+          "end": 27.043
+        },
+        {
+          "w": "and",
+          "start": 27.043,
+          "end": 27.293
+        },
+        {
+          "w": "wine.",
+          "start": 27.293,
+          "end": 27.68
+        }
+      ]
+    },
+    {
+      "beatId": "b024",
+      "text": "When we look at what the texts say about Mot’s realm, we have to clear away centuries of later religious baggage.",
+      "start": 28.43,
+      "end": 37.414,
+      "words": [
+        {
+          "w": "When",
+          "start": 28.43,
+          "end": 28.611
+        },
+        {
+          "w": "we",
+          "start": 28.611,
+          "end": 28.839
+        },
+        {
+          "w": "look",
+          "start": 28.839,
+          "end": 29.089
+        },
+        {
+          "w": "at",
+          "start": 29.089,
+          "end": 29.361
+        },
+        {
+          "w": "what",
+          "start": 29.361,
+          "end": 29.611
+        },
+        {
+          "w": "the",
+          "start": 29.611,
+          "end": 29.839
+        },
+        {
+          "w": "texts",
+          "start": 29.839,
+          "end": 30.339
+        },
+        {
+          "w": "say",
+          "start": 30.339,
+          "end": 30.839
+        },
+        {
+          "w": "about",
+          "start": 30.839,
+          "end": 31.18
+        },
+        {
+          "w": "Mot’s",
+          "start": 31.18,
+          "end": 31.725
+        },
+        {
+          "w": "realm,",
+          "start": 31.725,
+          "end": 32.27
+        },
+        {
+          "w": "we",
+          "start": 32.702,
+          "end": 32.884
+        },
+        {
+          "w": "have",
+          "start": 32.884,
+          "end": 33.134
+        },
+        {
+          "w": "to",
+          "start": 33.134,
+          "end": 33.339
+        },
+        {
+          "w": "clear",
+          "start": 33.339,
+          "end": 33.748
+        },
+        {
+          "w": "away",
+          "start": 33.748,
+          "end": 34.089
+        },
+        {
+          "w": "centuries",
+          "start": 34.089,
+          "end": 34.748
+        },
+        {
+          "w": "of",
+          "start": 34.748,
+          "end": 35.384
+        },
+        {
+          "w": "later",
+          "start": 35.384,
+          "end": 35.748
+        },
+        {
+          "w": "religious",
+          "start": 35.748,
+          "end": 36.248
+        },
+        {
+          "w": "baggage.",
+          "start": 36.248,
+          "end": 36.861
+        }
+      ]
+    },
+    {
+      "beatId": "b007",
+      "text": "But in the ancient Canaanite worldview, you couldn't simply ignore him either.",
+      "start": 37.764,
+      "end": 43.491,
+      "words": [
+        {
+          "w": "But",
+          "start": 37.764,
+          "end": 37.946
+        },
+        {
+          "w": "in",
+          "start": 37.946,
+          "end": 38.174
+        },
+        {
+          "w": "the",
+          "start": 38.174,
+          "end": 38.333
+        },
+        {
+          "w": "ancient",
+          "start": 38.333,
+          "end": 38.764
+        },
+        {
+          "w": "Canaanite",
+          "start": 38.764,
+          "end": 39.651
+        },
+        {
+          "w": "world",
+          "start": 39.651,
+          "end": 39.992
+        },
+        {
+          "w": "view,",
+          "start": 39.992,
+          "end": 40.469
+        },
+        {
+          "w": "you",
+          "start": 40.924,
+          "end": 41.105
+        },
+        {
+          "w": "couldn't",
+          "start": 41.105,
+          "end": 41.628
+        },
+        {
+          "w": "simply",
+          "start": 41.628,
+          "end": 42.037
+        },
+        {
+          "w": "ignore",
+          "start": 42.037,
+          "end": 42.583
+        },
+        {
+          "w": "him",
+          "start": 42.583,
+          "end": 42.878
+        },
+        {
+          "w": "either.",
+          "start": 42.878,
+          "end": 43.219
+        }
+      ]
+    },
+    {
+      "beatId": "b057",
+      "text": "Yet, in the ancient Near East, death cannot be permanently eradicated.",
+      "start": 43.841,
+      "end": 50.069,
+      "words": [
+        {
+          "w": "Yet,",
+          "start": 43.841,
+          "end": 44.205
+        },
+        {
+          "w": "in",
+          "start": 44.682,
+          "end": 44.864
+        },
+        {
+          "w": "the",
+          "start": 44.864,
+          "end": 45.023
+        },
+        {
+          "w": "ancient",
+          "start": 45.023,
+          "end": 45.455
+        },
+        {
+          "w": "Near",
+          "start": 45.455,
+          "end": 45.841
+        },
+        {
+          "w": "East,",
+          "start": 45.841,
+          "end": 46.387
+        },
+        {
+          "w": "death",
+          "start": 46.751,
+          "end": 47.114
+        },
+        {
+          "w": "cannot",
+          "start": 47.114,
+          "end": 47.523
+        },
+        {
+          "w": "be",
+          "start": 47.523,
+          "end": 47.887
+        },
+        {
+          "w": "permanently",
+          "start": 47.887,
+          "end": 48.614
+        },
+        {
+          "w": "eradicated.",
+          "start": 48.614,
+          "end": 49.796
+        }
+      ]
+    },
+    {
+      "beatId": "b016",
+      "text": "So, who was Mot?",
+      "start": 50.419,
+      "end": 52.355,
+      "words": [
+        {
+          "w": "So,",
+          "start": 50.419,
+          "end": 50.85
+        },
+        {
+          "w": "who",
+          "start": 51.35,
+          "end": 51.555
+        },
+        {
+          "w": "was",
+          "start": 51.555,
+          "end": 51.828
+        },
+        {
+          "w": "Mot?",
+          "start": 51.828,
+          "end": 52.26
+        }
+      ]
+    },
+    {
+      "beatId": "b023",
+      "text": "Ancient Ugaritic diplomacy was clearly having a difficult afternoon.",
+      "start": 52.705,
+      "end": 58.063,
+      "words": [
+        {
+          "w": "Ancient",
+          "start": 52.705,
+          "end": 53.114
+        },
+        {
+          "w": "Ugaritic",
+          "start": 53.114,
+          "end": 53.932
+        },
+        {
+          "w": "diplomacy",
+          "start": 53.932,
+          "end": 54.705
+        },
+        {
+          "w": "was",
+          "start": 54.705,
+          "end": 55.114
+        },
+        {
+          "w": "clearly",
+          "start": 55.114,
+          "end": 55.568
+        },
+        {
+          "w": "having",
+          "start": 55.568,
+          "end": 56.046
+        },
+        {
+          "w": "a",
+          "start": 56.046,
+          "end": 56.318
+        },
+        {
+          "w": "difficult",
+          "start": 56.318,
+          "end": 56.818
+        },
+        {
+          "w": "afternoon.",
+          "start": 56.818,
+          "end": 57.364
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "A God Who Could Swallow Death",
+      "start": 0.6,
+      "end": 8.57
+    },
+    {
+      "id": "ch2",
+      "number": 2,
+      "title": "The City That Preserved the Story",
+      "start": 8.92,
+      "end": 15.531
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "Who Was Mot?",
+      "start": 15.881,
+      "end": 22.307
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "The Storm God Challenges Death",
+      "start": 22.657,
+      "end": 28.08
+    },
+    {
+      "id": "ch4",
+      "number": 4,
+      "title": "What Was His Underworld?",
+      "start": 28.43,
+      "end": 37.414
+    },
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "A God Who Could Swallow Death",
+      "start": 37.764,
+      "end": 43.491
+    },
+    {
+      "id": "ch8",
+      "number": 8,
+      "title": "When Death Returns",
+      "start": 43.841,
+      "end": 50.069
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "Who Was Mot?",
+      "start": 50.419,
+      "end": 52.355
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "Who Was Mot?",
+      "start": 52.705,
+      "end": 58.063
+    }
+  ]
+}

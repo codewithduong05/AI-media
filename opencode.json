@@ -1,0 +1,14 @@
+{
+  "mcp": {
+    "servers": {
+      "deepwiki": {
+        "type": "remote",
+        "url": "https://mcp.deepwiki.com/mcp"
+      },
+      "wikipedia": {
+        "type": "remote",
+        "url": "https://wikipedia.caseyjhand.com/mcp"
+      }
+    }
+  }
+}

@@ -1,0 +1,537 @@
+[
+  {
+    "name": "dashboard mounted",
+    "ok": true,
+    "detail": "25 expression buttons"
+  },
+  {
+    "name": "character SVG present",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "expression neutral",
+    "ok": true,
+    "detail": "sigChanged=false"
+  },
+  {
+    "name": "expression happy",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression laughing",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression bigSmile",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression sad",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression crying",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression angry",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression annoyed",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression surprised",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression shocked",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression scared",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression confused",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression thinking",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression suspicious",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression curious",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression disgusted",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression embarrassed",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression excited",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression tired",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression sleepy",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression worried",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression sarcastic",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression determined",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression evilGrin",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "expression amazed",
+    "ok": true,
+    "detail": "sigChanged=true"
+  },
+  {
+    "name": "gesture none",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture idleBreathing",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture standing",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture walk",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture run",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture jump",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture wave",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture pointLeft",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture pointRight",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture pointUp",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture pointDown",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture handOnChin",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture armsCrossed",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture shrug",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture facepalm",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture clap",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture thumbsUp",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture handsRaised",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture handsOnHips",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture leanForward",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture leanBackward",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture laughBody",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "gesture nervous",
+    "ok": true,
+    "detail": "playing=true"
+  },
+  {
+    "name": "head none",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head nod",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head shake",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head tiltLeft",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head tiltRight",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head lookUp",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head lookDown",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head lookLeft",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head lookRight",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head quickReaction",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head slowReaction",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head headTurn",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "head naturalIdle",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mouth auto",
+    "ok": true,
+    "detail": "Auto"
+  },
+  {
+    "name": "mouth talking",
+    "ok": true,
+    "detail": "Talking"
+  },
+  {
+    "name": "mouth closed",
+    "ok": true,
+    "detail": "Closed"
+  },
+  {
+    "name": "mouth slight",
+    "ok": true,
+    "detail": "Slightly open"
+  },
+  {
+    "name": "mouth open",
+    "ok": true,
+    "detail": "Open"
+  },
+  {
+    "name": "mouth wide",
+    "ok": true,
+    "detail": "Wide open"
+  },
+  {
+    "name": "mouth smile",
+    "ok": true,
+    "detail": "Smile"
+  },
+  {
+    "name": "mouth frown",
+    "ok": true,
+    "detail": "Frown"
+  },
+  {
+    "name": "mouth talkA",
+    "ok": true,
+    "detail": "Talking A"
+  },
+  {
+    "name": "mouth talkE",
+    "ok": true,
+    "detail": "Talking E"
+  },
+  {
+    "name": "mouth talkO",
+    "ok": true,
+    "detail": "Talking O"
+  },
+  {
+    "name": "mouth talkM",
+    "ok": true,
+    "detail": "Talking M"
+  },
+  {
+    "name": "mouth talkFV",
+    "ok": true,
+    "detail": "Talking F/V"
+  },
+  {
+    "name": "mouth talkL",
+    "ok": true,
+    "detail": "Talking L"
+  },
+  {
+    "name": "mouth rest",
+    "ok": true,
+    "detail": "Talking rest"
+  },
+  {
+    "name": "effect auto",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect none",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect motionLines",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect questionMarks",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect exclamationMarks",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect sweatDrops",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect tears",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect surpriseMarks",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect angerMarks",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect floatingStars",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect smallHearts",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect thoughtBubble",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "effect speechBubble",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "background white",
+    "ok": true,
+    "detail": "rgb(255, 255, 255)"
+  },
+  {
+    "name": "background warm",
+    "ok": true,
+    "detail": "rgb(255, 248, 236)"
+  },
+  {
+    "name": "background grey",
+    "ok": true,
+    "detail": "rgb(237, 237, 234)"
+  },
+  {
+    "name": "background checker",
+    "ok": true,
+    "detail": "image"
+  },
+  {
+    "name": "loop toggle OFF",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "loop toggle ON",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "play advances frame",
+    "ok": true,
+    "detail": "Frame 17"
+  },
+  {
+    "name": "pause freezes frame",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "reset returns to frame 0",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "sequence A",
+    "ok": true,
+    "detail": "Frame 14"
+  },
+  {
+    "name": "sequence B",
+    "ok": true,
+    "detail": "Frame 15"
+  },
+  {
+    "name": "sequence C",
+    "ok": true,
+    "detail": "Frame 15"
+  },
+  {
+    "name": "sequence D",
+    "ok": true,
+    "detail": "Frame 15"
+  },
+  {
+    "name": "sequence E",
+    "ok": true,
+    "detail": "Frame 15"
+  },
+  {
+    "name": "sequence F",
+    "ok": true,
+    "detail": "Frame 15"
+  },
+  {
+    "name": "animation FPS >= 20",
+    "ok": true,
+    "detail": "60 fps"
+  }
+]

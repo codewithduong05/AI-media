@@ -1,0 +1,42 @@
+{
+  "language": "vi",
+  "voice": "local:vieneu:Hải Đăng@1.05+whisper-vi-align",
+  "note": "One local TTS voice is used for narration and for quoted character lines. Character lines are labelled[dramatized]; they are never presented as historical quotations.",
+  "lines": [
+    {
+      "id": "L1",
+      "speaker": "narrator (Khoai on screen)",
+      "type": "narration",
+      "dramatized": false,
+      "start": 0.7,
+      "end": 3.6,
+      "text": "Một hôm, Khoai bước vào phòng thí nghiệm và thấy một cái hộp lạ.",
+      "visual": "Khoai walks in, turns his head toward the box and points.",
+      "sourceRef": "original scene — proof only, no historical claim"
+    },
+    {
+      "id": "L2",
+      "speaker": "Cô Bút (off-screen, enters on the next cut)",
+      "type": "dialogue",
+      "dramatized": true,
+      "start": 6.0,
+      "end": 7.75,
+      "text": "Cô Bút nói: Đừng mở cái đó.",
+      "visual": "Cut to the insert; the box lid springs open as the warning lands.",
+      "sourceRef": "no source — staged dramatized line"
+    },
+    {
+      "id": "L3",
+      "speaker": "Khoai then Cô Bút",
+      "type": "dialogue",
+      "dramatized": true,
+      "start": 9.0,
+      "end": 11.45,
+      "text": "Khoai hỏi: Tại sao? Cô Bút đáp: Vì nó tự mở rồi.",
+      "visual": "Cô Bút enters, both talk with aligned mouth shapes, she reaches into the box.",
+      "sourceRef": "no source — staged dramatized line"
+    }
+  ],
+  "wordTimings": "animated-studio/proof/beats.json -> vo[] (real whisper-vi word times); generated module remotion/src/shots/animation-proof/vo.gen.ts",
+  "lipSyncRule": "Mouth shapes are cycled only within aligned word windows. No phoneme timestamps are invented."
+}

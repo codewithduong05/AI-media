@@ -1,0 +1,2 @@
+/Users/duongdev/Desktop/yt/claude-faceless-shorts-creator-main use this skill and create a 60 sec How Much Information Can Your Brain Store?-> Hook:Your brain is more incredible than you think. ( tiếng anh)
+/Users/duongdev/Desktop/yt/claude-faceless-shorts-creator-vietnam dùng skill này và tạo video 30 giây và phân tích kĩ lại audio khớp với remotion và thêm dùng MCP •tinyfish để tra cứu và sản suất về chủ đề: Điều Gì Xảy Ra Bên Trong Pin Điện Thoại? ( tiếng việt)

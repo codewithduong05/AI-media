@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "topic": "Bảy phát minh sinh ra từ một pha lỡ tay",
+  "retrieved": "2026-11-27",
+  "method": {
+    "exa": "discovery of authoritative pages",
+    "tinyfish_fetch_content": "direct cross-check of full primary-page text",
+    "youtube_mcp": "format/topic validation only, not factual sourcing",
+    "context7": "Remotion/React API documentation only, not factual sourcing"
+  },
+  "rules": [
+    "A claim may enter script.md only with a source id whose status is 'verified'.",
+    "Conflicting dates are marked in the claim and are spoken vaguely on screen.",
+    "Character dialogue is never a historical quotation; every invented line is tagged dramatized in dialogue.json.",
+    "No unsourced number appears in narration or on-screen text."
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sir Alexander Fleming – Questions and answers",
+      "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/questions-and-answers/",
+      "publisher": "NobelPrize.org / Nobel Foundation",
+      "type": "primary-institution",
+      "status": "verified",
+      "crossCheckedWithTinyFish": true,
+      "claims": [
+        "1928: bacteria on a culture plate killed near accidentally growing mould",
+        "Fleming isolated the mould and named the substance penicillin after Penicillium",
+        "1929 paper in British Journal of Experimental Pathology 10, 226-236",
+        "the popular wealthy-man story is explicitly false",
+        "1945 Nobel Prize jointly to Fleming, Chain and Florey"
+      ]
+    },
+    {
+      "id": "S1b",
+      "title": "Sir Alexander Fleming – Banquet speech, 10 December 1945",
+      "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/speech/",
+      "publisher": "NobelPrize.org",
+      "type": "primary-quotation",
+      "status": "verified",
+      "crossCheckedWithTinyFish": false,
+      "claims": [
+        "Fleming calls it 'an accidental contamination of a culture plate by a mould' in 1928",
+        "Florey and Chain later assembled the team that concentrated and stabilised penicillin"
+      ],
+      "quotationSafe": true
+    },
+    {
+      "id": "S2",
+      "title": "Wilhelm Conrad Röntgen – Biographical",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/biographical/",
+      "publisher": "NobelPrize.org",
+      "type": "primary-institution",
+      "status": "verified",
+      "crossCheckedWithTinyFish": false,
+      "claims": [
+        "evening of 8 November 1895: barium platinocyanide screen fluoresced up to two metres from sealed tube",
+        "image of wife's hand with bones and ring: first 'röntgenogram'",
+        "name X-rays chosen because the nature was unknown",
+        "first Nobel Prize in Physics awarded 1901"
+      ]
+    },
+    {
+      "id": "S2b",
+      "title": "Speed read: An illuminating accident",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/speedread/",
+      "publisher": "NobelPrize.org",
+      "type": "institutional-explainer",
+      "status": "verified",
+      "claims": [
+        "rays passed through cardboard, wood and aluminium but not lead and bone",
+        "Röntgen refused to patent the findings"
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Percy Spencer",
+      "url": "https://ahf.nuclearmuseum.org/ahf/profile/percy-spencer/",
+      "publisher": "National Museum of Nuclear Science & History",
+      "type": "museum-biography",
+      "status": "verified",
+      "claims": [
+        "candy bar in pocket melted near a magnetron",
+        "patent for RadarRange filed 1945"
+      ],
+      "caveat": "widely reported anecdote; National WWII Museum phrases it as 'the common story told claims'"
+    },
+    {
+      "id": "S3b",
+      "title": "Devil in the Details: Researching an Inventor's Biography",
+      "url": "https://invention.si.edu/invention-stories/devil-details-researching-inventors-biography",
+      "publisher": "Smithsonian Lemelson Center",
+      "type": "museum-research-note",
+      "status": "verified",
+      "claims": [
+        "1945: popcorn kernels popped near magnetron; egg in a pot splattered a colleague",
+        "US Patent 2,495,429 filed 8 Oct 1945, granted 24 Jan 1950",
+        "first commercial Radaranges marketed from 1947, nearly 6 ft tall, close to 750 lb, up to $3,000"
+      ]
+    },
+    {
+      "id": "S3c",
+      "title": "Ride the (electromagnetic) Wave with Percy Spencer!",
+      "url": "https://blogs.loc.gov/inside_adams/2021/01/microwaves/",
+      "publisher": "Library of Congress",
+      "type": "national-library",
+      "status": "verified",
+      "claims": [
+        "patent US2495429 granted 24 January 1950 after filing 8 October 1945",
+        "early ovens nearly 6 feet tall, around 750 pounds, marketed mainly to restaurants from 1947"
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "Harry Coover",
+      "url": "https://lemelson.mit.edu/resources/harry-coover",
+      "publisher": "MIT Lemelson Program",
+      "type": "university-invention-history",
+      "status": "verified",
+      "claims": [
+        "1942: cyanoacrylates investigated for clear plastic gunsights, rejected as too sticky",
+        "1951: Coover recognised unique no-heat/no-pressure bonding at Kodak Kingsport",
+        "marketed as Eastman 910 in 1958",
+        "patent number 2,768,109"
+      ]
+    },
+    {
+      "id": "S4b",
+      "title": "Military inventions that we use every day",
+      "url": "https://www.nato.int/en/about-us/nato-history/history-by-theme/symbols-of-nato/military-inventions",
+      "publisher": "NATO History",
+      "type": "institutional-history",
+      "status": "verified",
+      "claims": [
+        "Fred Joyner accidentally glued together a refractometer's two lenses in 1951",
+        "Coover quote: 'Serendipity gave me a second chance.'",
+        "TV demonstration on I've Got a Secret in January 1959"
+      ],
+      "caveat": "NATO states patent year 1956; conflict with other sources → omit patent year"
+    },
+    {
+      "id": "S5",
+      "title": "The History of Teflon™ Fluoropolymers",
+      "url": "https://www.teflon.com/en/news-events/history",
+      "publisher": "Chemours / Teflon™ brand",
+      "type": "primary-corporate-history",
+      "status": "verified",
+      "crossCheckedWithTinyFish": true,
+      "claims": [
+        "6 April 1938: frozen compressed tetrafluoroethylene spontaneously polymerised into white waxy PTFE",
+        "trademark registered 1945; first products sold 1946",
+        "scientists described it as serendipity / a lucky accident"
+      ],
+      "caveat": "a DuPont news release gives 1944 for trademark registration → speak vaguely"
+    },
+    {
+      "id": "S5b",
+      "title": "Discovery of Teflon",
+      "url": "https://www.aps.org/apsnews/2021/04/physics-history-teflon",
+      "publisher": "American Physical Society",
+      "type": "scientific-society-history",
+      "status": "verified",
+      "claims": [
+        "valve would not release gas although cylinder weight unchanged; white powder fell out when tipped",
+        "first application on Manhattan Project valves/seals for uranium hexafluoride"
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "History of Post-it® Notes",
+      "url": "https://www.post-it.com/3M/en_US/post-it/contact-us/about-us/",
+      "publisher": "3M / Post-it® Brand",
+      "type": "primary-corporate-history",
+      "status": "verified",
+      "crossCheckedWithTinyFish": true,
+      "claims": [
+        "Spencer Silver discovered lightly-sticking microsphere adhesive while seeking a stronger adhesive",
+        "Art Fry's hymnal bookmarks kept falling out",
+        "launched as Press 'n Peel in four cities; nationwide US in 1980",
+        "canary yellow came from scrap yellow paper in the neighbouring lab",
+        "Boise Blitz: 90% of triers said they would buy"
+      ]
+    },
+    {
+      "id": "S6b",
+      "title": "How Did Art Fry Co-Invent Post-it Notes?",
+      "url": "https://www.invent.org/blog/inventors/art-fry-post-it-notes",
+      "publisher": "National Inventors Hall of Fame",
+      "type": "hall-of-fame-history",
+      "status": "verified",
+      "claims": [
+        "Silver's adhesive dated 1968",
+        "Fry's hymnal problem dated 1974",
+        "removable notes released in four cities in 1977 as Press 'n Peel"
+      ],
+      "caveat": "another NIHF page says 1970 for Silver's adhesive → use 1968 (3M + NIHF induction page)"
+    },
+    {
+      "id": "S7",
+      "title": "Our Story – VELCRO® Brand",
+      "url": "https://www.velcro.com/original-thinking/our-story/",
+      "publisher": "Velcro Companies",
+      "type": "primary-corporate-history",
+      "status": "verified",
+      "claims": [
+        "1941: de Mestral returned from a hunt with burrs on wool trousers and dog's fur",
+        "microscope revealed tiny hooks",
+        "nylon solved hook production",
+        "Swiss patent filed 1951 granted 1954; US patent 1955",
+        "name from French velours + crochet"
+      ]
+    },
+    {
+      "id": "S7b",
+      "title": "From a Mountain Walk to 2,100 Patents: The Velcro IP Story",
+      "url": "https://www.wipo.int/en/web/ip-advantage/w/stories/the-velcro-ip-story",
+      "publisher": "WIPO",
+      "type": "international-organization",
+      "status": "verified",
+      "claims": [
+        "1941 mountain walk; burrs on trousers and dog's fur; hooks under microscope",
+        "nearly eight years of development with a French weaver"
+      ]
+    },
+    {
+      "id": "S7c",
+      "title": "George de Mestral: Velcro® Inventor",
+      "url": "https://invention.si.edu/invention-stories/george-de-mestral-velcror-inventor",
+      "publisher": "Smithsonian Lemelson Center",
+      "type": "museum-history",
+      "status": "verified",
+      "claims": ["burrs on clothes and dog fur; hooks like a monster's fangs"],
+      "caveat": "dates the walk to 1948, conflicting with Velcro/WIPO (1941) → say 'đầu thập niên 1940'"
+    },
+    {
+      "id": "S8",
+      "title": "Who came up with the idea for Velcro?",
+      "url": "https://www.loc.gov/everyday-mysteries/technology/item/who-came-up-with-the-idea-for-velcro/",
+      "publisher": "Library of Congress",
+      "type": "national-library",
+      "status": "verified",
+      "claims": ["biomimicry framing: hooks attaching to loops of thread"]
+    },
+    {
+      "id": "R1",
+      "title": "Remotion docs — interpolate/spring/Sequence/Audio",
+      "url": "https://github.com/remotion-dev/remotion/tree/main/packages/docs/docs",
+      "publisher": "Remotion",
+      "type": "technical-documentation",
+      "status": "verified",
+      "claims": [
+        "spring({frame, fps, config}) returns a 0-1 driver; interpolate() maps it to pixels",
+        "Audio supports trimBefore / durationInFrames / volume; timing cascades in Sequence"
+      ]
+    }
+  ],
+  "claimLedger": [
+    {
+      "claimId": "C1",
+      "claim": "Năm 1928, một đốm nấm mốc rơi vào đĩa vi khuẩn của Fleming; khuẩn chết quanh đốm đó.",
+      "sources": ["S1", "S1b"],
+      "verdict": "supported",
+      "onScreenTag": "documented"
+    },
+    {
+      "claimId": "C2",
+      "claim": "Lần đầu tiên trong lịch sử, một tấm phim chụp được bàn tay với xương và chiếc nhẫn.",
+      "sources": ["S2"],
+      "verdict": "supported (Nobel calls it the first röntgenogram)",
+      "onScreenTag": "documented"
+    },
+    {
+      "claimId": "C3",
+      "claim": "Thanh kẹo trong túi Spencer chảy ra khi ông đứng gần magnetron.",
+      "sources": ["S3", "S3b", "S3c"],
+      "verdict": "widely reported anecdote, one museum hedges it",
+      "onScreenTag": "reported"
+    },
+    {
+      "claimId": "C4",
+      "claim": "Keo dán cyanoacrylate bị loại vì dính quá chặt, rồi 9 năm sau mới được nhận ra là keo siêu dính.",
+      "sources": ["S4", "S4b"],
+      "verdict": "supported",
+      "onScreenTag": "documented"
+    },
+    {
+      "claimId": "C5",
+      "claim": "Bình khí TFE không ra khí dù cân nặng không đổi; khi lật nghiêng có bột trắng rơi ra.",
+      "sources": ["S5", "S5b"],
+      "verdict": "supported",
+      "onScreenTag": "documented"
+    },
+    {
+      "claimId": "C6",
+      "claim": "Keo dán nhẹ của Silver không dùng được, cho đến khi Fry cần cái bookmark không rơi khỏi sách hát.",
+      "sources": ["S6", "S6b"],
+      "verdict": "supported",
+      "onScreenTag": "documented"
+    },
+    {
+      "claimId": "C7",
+      "claim": "Gai bám vào quần và lông chó, soi kính hiển vi thấy móc li ti; phải mất gần tám năm mới làm được.",
+      "sources": ["S7", "S7b", "S7c", "S8"],
+      "verdict": "supported; walk year disputed (1941 vs 1948)",
+      "onScreenTag": "documented-no-exact-year"
+    },
+    {
+      "claimId": "C8",
+      "claim": "Chuyện ông giàu cứu con trai Fleming nên được may mắn là chuyện bịa.",
+      "sources": ["S1"],
+      "verdict": "source explicitly says false",
+      "onScreenTag": "debunked-myth"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "note": "Frame budgets at 30 fps. Every action runs anticipation -> action -> follow-through -> settle. Angles are degrees in the SVG rig local space.",
+  "pivots": {
+    "torso": "hip (0, -leg)",
+    "head": "neck (0, -torso)",
+    "upperArm": "shoulder (+/-shoulderX, -torso*0.88)",
+    "foreArm": "elbow (0, upperArmLength)",
+    "hand": "wrist (0, foreArmLength)",
+    "upperLeg": "hip (+/-tw*0.42, 0)",
+    "lowerLeg": "knee (0, upperLegLength)",
+    "foot": "ankle (0, lowerLegLength)"
+  },
+  "presets": [
+    { "action": "idle", "frames": 104, "description": "breathing sine 42 frames, blink 4 frames, seeded per character", "easing": "sin" },
+    { "action": "walk", "frames": 16, "description": "opposed arm/leg swing, bob, foot roll", "easing": "sin" },
+    { "action": "run", "frames": 10, "description": "airborne phase, forward lean, bent arms", "easing": "sin" },
+    { "action": "jump", "frames": 24, "description": "crouch 4 / launch 4 / arc 12 / land 4 with squash", "easing": "inOut + out" },
+    { "action": "fall", "frames": 18, "description": "accelerating drop + limb flail", "easing": "quadratic" },
+    { "action": "sit", "frames": 1, "description": "hip -84, knee +92, body drop 16", "easing": "hold" },
+    { "action": "stand", "frames": 14, "description": "sit pose blended to idle", "easing": "inOut" },
+    { "action": "point", "frames": 18, "description": "windup 4 / extend 7 / settle 7", "easing": "snap" },
+    { "action": "look", "frames": 14, "description": "head and pupils move together", "easing": "inOut" },
+    { "action": "turn", "frames": 18, "description": "head leads, torso and hips follow", "easing": "inOut" },
+    { "action": "talk", "frames": "per word", "description": "mouth shapes from aligned word windows; small head and hand gestures", "easing": "sin" },
+    { "action": "laugh", "frames": "loop", "description": "head back, squint, bouncing torso", "easing": "sin" },
+    { "action": "cry", "frames": "loop", "description": "slump, half-lidded eyes, tears, sob shake", "easing": "sin" },
+    { "action": "surprise", "frames": 18, "description": "crouch 3 / pop back 5 / settle 10", "easing": "snap" },
+    { "action": "scared", "frames": "loop", "description": "lean away, raised arms, shake", "easing": "sin" },
+    { "action": "angry", "frames": "loop", "description": "forward torso, fists, stomp", "easing": "sin" },
+    { "action": "hold", "frames": 12, "description": "two-bone IK to a local target, both hands grip", "easing": "soft" },
+    { "action": "pick", "frames": 22, "description": "reach 9 / grip 3 / lift 10", "easing": "inOut + soft" },
+    { "action": "throw", "frames": 20, "description": "windup 7 / release 5 / follow-through 8", "easing": "snap" },
+    { "action": "interact", "frames": "24-36", "description": "reach toward another character, nod, shared attention", "easing": "inOut" }
+  ],
+  "mouthShapes": ["closed", "slight", "open", "wide", "smile", "frown"],
+  "expressions": ["neutral", "curious", "surprised", "scared", "angry", "laugh", "sad", "skeptical", "smug"],
+  "camera": {
+    "modes": ["static", "track", "pan", "push-in", "hard cut"],
+    "depthPlanes": [0.4, 1.0, 1.45],
+    "rule": "A camera move must follow an action; zoom alone never counts as animation."
+  }
+}

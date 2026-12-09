@@ -1,0 +1,175 @@
+{
+  "id": "animation-proof",
+  "format": { "width": 1920, "height": 1080, "fps": 30, "durationSec": 14 },
+  "styleBible": "../style-bible.md",
+  "sourceLedger": "../source-ledger.json",
+  "scenes": [
+    {
+      "id": "S1-enter",
+      "purpose": "Khoai walks into the lab, notices the strange box, turns his head and points at it.",
+      "location": "lab",
+      "startFrame": 0,
+      "durationFrames": 150,
+      "characterStartingPositions": "Khoai at x180 feet on y900, facing right; box on table at x1150.",
+      "environmentAnimation": "curtain sway and a slow camera track; door swings open behind Khoai",
+      "doorOpen": 0.72,
+      "table": { "x": 1010, "y": 800, "w": 390, "h": 44 },
+      "camera": [
+        { "frame": 0, "x": 900, "y": 560, "zoom": 1.0 },
+        { "frame": 150, "x": 1030, "y": 585, "zoom": 1.06 }
+      ],
+      "characters": [
+        {
+          "id": "khoai",
+          "kind": "khoai",
+          "x": 180,
+          "y": 900,
+          "xTo": 720,
+          "facing": 1,
+          "expression": "curious",
+          "actions": [
+            { "action": "walk", "from": 0, "to": 96, "seed": 2 },
+            { "action": "turn", "from": 96, "to": 124, "lookX": 1 },
+            { "action": "point", "from": 124, "to": 150, "lookX": 0.95, "expression": "curious" }
+          ]
+        }
+      ],
+      "props": [
+        { "id": "box", "type": "box", "x": 1150, "y": 700, "scale": 1.0 }
+      ],
+      "effects": [
+        { "type": "dust", "x": 250, "y": 920, "at": 6, "duration": 24 },
+        { "type": "dust", "x": 700, "y": 920, "at": 88, "duration": 18 }
+      ],
+      "sfx": [
+        { "atFrame": 0, "cue": "door-open", "reason": "Khoai pushes the lab door" },
+        { "atFrame": 6, "cue": "footstep", "reason": "first step on wooden floor" },
+        { "atFrame": 88, "cue": "footstep", "reason": "last step before stopping" },
+        { "atFrame": 124, "cue": "cloth-rustle", "reason": "sleeve movement on point gesture" }
+      ],
+      "transition": { "type": "cut", "at": 150 }
+    },
+    {
+      "id": "S2-object-reveal",
+      "purpose": "Cut to an insert. The box lid springs open, Khoai recoils with a visible facial reaction.",
+      "location": "lab",
+      "startFrame": 150,
+      "durationFrames": 90,
+      "characterStartingPositions": "Khoai medium close-up at x640; box on table at x1150.",
+      "environmentAnimation": "near-plane cupboard silhouette drifts with the camera push-in",
+      "camera": [
+        { "frame": 0, "x": 970, "y": 700, "zoom": 1.48, "cut": true },
+        { "frame": 90, "x": 1000, "y": 700, "zoom": 1.54 }
+      ],
+      "characters": [
+        {
+          "id": "khoai",
+          "kind": "khoai",
+          "x": 640,
+          "y": 900,
+          "facing": 1,
+          "expression": "neutral",
+          "actions": [
+            { "action": "idle", "from": 0, "to": 34, "lookX": 0.9 },
+            { "action": "surprise", "from": 34, "to": 66, "duration": 32 },
+            { "action": "idle", "from": 66, "to": 90, "expression": "skeptical", "lookX": 0.9 }
+          ]
+        }
+      ],
+      "props": [
+        { "id": "box", "type": "box", "x": 1150, "y": 700, "scale": 1.0, "openFrom": 20, "openTo": 40 }
+      ],
+      "effects": [
+        { "type": "impact", "x": 1150, "y": 660, "at": 40, "duration": 16, "color": "#F2B544" }
+      ],
+      "sfx": [
+        { "atFrame": 20, "cue": "latch-click", "reason": "lid unlatches" },
+        { "atFrame": 40, "cue": "box-pop", "reason": "lid springs open" },
+        { "atFrame": 40, "cue": "gas-hiss-soft", "reason": "air escapes the box" }
+      ],
+      "transition": { "type": "cut", "at": 90 }
+    },
+    {
+      "id": "S3-dialogue",
+      "purpose": "Cô Bút enters from the right, warns Khoai, and they exchange two short lines. Camera pans with her.",
+      "location": "lab",
+      "startFrame": 240,
+      "durationFrames": 180,
+      "characterStartingPositions": "Khoai at x720; Cô Bút enters from x1700 to x1120.",
+      "environmentAnimation": "curtain keeps swaying; dust settles where Cô Bút stops",
+      "doorOpen": 0.72,
+      "table": { "x": 1010, "y": 800, "w": 390, "h": 44 },
+      "camera": [
+        { "frame": 0, "x": 960, "y": 560, "zoom": 1.0 },
+        { "frame": 100, "x": 1080, "y": 570, "zoom": 1.05 },
+        { "frame": 180, "x": 1020, "y": 555, "zoom": 1.0 }
+      ],
+      "characters": [
+        {
+          "id": "khoai",
+          "kind": "khoai",
+          "x": 720,
+          "y": 900,
+          "facing": 1,
+          "expression": "curious",
+          "actions": [
+            { "action": "idle", "from": 0, "to": 30, "lookX": -0.8 },
+            {
+              "action": "talk", "from": 30, "to": 55, "lookX": -0.7,
+              "words": [
+                { "w": "Khoai", "start": 9.0, "end": 9.22 },
+                { "w": "hỏi:", "start": 9.22, "end": 9.4 },
+                { "w": "Tại", "start": 9.4, "end": 9.54 },
+                { "w": "sao?", "start": 9.54, "end": 9.82 }
+              ]
+            },
+            { "action": "look", "from": 55, "to": 100, "lookX": -0.9, "expression": "skeptical" },
+            { "action": "idle", "from": 100, "to": 180, "lookX": -0.6, "expression": "surprised" }
+          ]
+        },
+        {
+          "id": "co-but",
+          "kind": "but",
+          "x": 1700,
+          "y": 900,
+          "xTo": 1120,
+          "facing": -1,
+          "expression": "smug",
+          "actions": [
+            { "action": "walk", "from": 0, "to": 60, "seed": 5 },
+            {
+              "action": "talk", "from": 58, "to": 105, "lookX": -1,
+              "words": [
+                { "w": "Cô", "start": 9.92, "end": 10.02 },
+                { "w": "Bút", "start": 10.02, "end": 10.14 },
+                { "w": "đáp:", "start": 10.14, "end": 10.34 },
+                { "w": "Vì", "start": 10.44, "end": 10.54 },
+                { "w": "nó", "start": 10.54, "end": 10.64 },
+                { "w": "tự", "start": 10.64, "end": 10.76 },
+                { "w": "mở", "start": 10.76, "end": 10.98 },
+                { "w": "rồi.", "start": 10.98, "end": 11.18 }
+              ]
+            },
+            { "action": "interact", "from": 105, "to": 140, "lookX": -1, "expression": "smug" },
+            {
+              "action": "hold", "from": 140, "to": 180, "lookX": 0.9,
+              "target": { "x": 30, "y": -200 }, "expression": "smug"
+            }
+          ]
+        }
+      ],
+      "props": [
+        { "id": "box", "type": "box", "x": 1150, "y": 700, "scale": 1.0, "openStatic": 1 }
+      ],
+      "effects": [
+        { "type": "dust", "x": 1130, "y": 920, "at": 58, "duration": 24 }
+      ],
+      "sfx": [
+        { "atFrame": 0, "cue": "door-open", "reason": "Cô Bút pushes the same door" },
+        { "atFrame": 12, "cue": "footstep", "reason": "Cô Bút's first step" },
+        { "atFrame": 58, "cue": "footstep-stop", "reason": "she plants both feet" },
+        { "atFrame": 105, "cue": "paper-tap", "reason": "clipboard tap on the punchline" }
+      ]
+    }
+  ]
+}

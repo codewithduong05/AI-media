@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" width="420" height="520">
+  <rect width="420" height="520" fill="#FFF6E4"/>
+  <text x="20" y="34" font-family="sans-serif" font-size="22" fill="#24232B">KHOAI — narrator / host</text>
+  <g transform="translate(210 470)">
+    <ellipse cx="0" cy="4" rx="84" ry="14" fill="#24232B" opacity="0.13"/>
+    <path d="M-32 -176 L-32 0 M32 -176 L32 0" stroke="#24232B" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-72 -320 Q-80 -215 -62 -176 L62 -176 Q80 -215 72 -320 Z" fill="#FDFDF7" stroke="#24232B" stroke-width="5"/>
+    <path d="M-50 -300 Q0 -270 50 -300 L58 -190 Q0 -182 -58 -190 Z" fill="#F06A5C" stroke="#24232B" stroke-width="4"/>
+    <g transform="translate(-72 -300) rotate(14)">
+      <path d="M0 0 L0 94" stroke="#FDFDF7" stroke-width="24" stroke-linecap="round"/>
+      <circle cx="0" cy="104" r="18" fill="#F2C6A0" stroke="#24232B" stroke-width="4"/>
+    </g>
+    <g transform="translate(72 -300) rotate(-14)">
+      <path d="M0 0 L0 94" stroke="#FDFDF7" stroke-width="24" stroke-linecap="round"/>
+      <circle cx="0" cy="104" r="18" fill="#F2C6A0" stroke="#24232B" stroke-width="4"/>
+    </g>
+    <rect x="-20" y="-346" width="40" height="30" fill="#F2C6A0" stroke="#24232B" stroke-width="3"/>
+    <g transform="translate(0 -438)">
+      <rect x="-74" y="-82" width="148" height="164" rx="28" fill="#F2C6A0" stroke="#24232B" stroke-width="5"/>
+      <path d="M-62 -74 Q-40 -96 -8 -78 Q22 -98 62 -72" fill="none" stroke="#24232B" stroke-width="14" stroke-linecap="round"/>
+      <path d="M6 -78 q22 -34 50 -6" fill="none" stroke="#24232B" stroke-width="12" stroke-linecap="round"/>
+      <ellipse cx="-32" cy="-6" rx="17" ry="18" fill="#FDFDF7" stroke="#24232B" stroke-width="3"/>
+      <ellipse cx="32" cy="-6" rx="17" ry="18" fill="#FDFDF7" stroke="#24232B" stroke-width="3"/>
+      <circle cx="-30" cy="-4" r="7" fill="#24232B"/>
+      <circle cx="34" cy="-4" r="7" fill="#24232B"/>
+      <g fill="none" stroke="#24232B" stroke-width="3">
+        <circle cx="-32" cy="-6" r="23"/><circle cx="32" cy="-6" r="23"/>
+        <path d="M-9 -6 Q0 4 9 -6"/>
+      </g>
+      <path d="M-56 -40 q24 -14 46 -2 M10 -44 q24 -10 46 2" fill="none" stroke="#24232B" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-4 8 q8 10 0 18" fill="none" stroke="#24232B" stroke-width="3"/>
+      <path d="M-28 48 Q0 58 28 48" fill="none" stroke="#24232B" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="20" y="500" font-family="sans-serif" font-size="14" fill="#6B6B7B">tall · rectangular head · coral apron · round glasses</text>
+</svg>
