@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-10",
+  "mode": "youtube",
+  "generated_at": "2026-12-09T19:48:18.250961Z",
+  "sources": [
+    {
+      "event_id": "SN20261210-YO-eisenkot-ke hoach",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=TLrS8-B2HGITLrS8-B2HGIU",
+        "https://www.youtube.com/watch?v=5ZyDCeIyiXE5ZyDCeIyiXE",
+        "https://www.youtube.com/shorts/KFzctckBqxw"
+      ],
+      "original_source": "Al Jazeera English (video 17:10Z + short 18:48Z), BBC News (The Global Story 09:39Z) — hai kênh, cùng một diễn biến; Reuters/Guardian/Times of Israel là nguồn đối chiếu.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Al Jazeera English (YouTube)",
+            "url": "https://www.youtube.com/watch?v=TLrS8-B2HGITLrS8-B2HGIU",
+            "published_at": "2026-12-09T17:10:42Z"
+          },
+          {
+            "publisher": "BBC News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=5ZyDCeIyiXE5ZyDCeIyiXE",
+            "published_at": "2026-12-09T09:39:04Z"
+          },
+          {
+            "publisher": "Reuters (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
+            "published_at": "2026-12-09T15:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261210-YO-houthi-riyadh",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=D8FhTbwAXH4D8FhTbwAXH4",
+        "https://www.youtube.com/watch?v=ClE5Dyv7sTAClE5Dyv7sTA",
+        "https://www.youtube.com/watch?v=6Lly0-fc3H46Lly0-fc3H4"
+      ],
+      "original_source": "BBC News (video 10:55Z) và Reuters (14:13Z + 14:29Z) — hai kênh độc lập cùng sự kiện.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "BBC News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=D8FhTbwAXH4D8FhTbwAXH4",
+            "published_at": "2026-12-09T10:55:55Z"
+          },
+          {
+            "publisher": "Reuters (YouTube)",
+            "url": "https://www.youtube.com/watch?v=ClE5Dyv7sTAClE5Dyv7sTA",
+            "published_at": "2026-12-09T14:29:33Z"
+          },
+          {
+            "publisher": "Reuters (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+            "published_at": "2026-12-09T15:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261210-YO-vn-tajikistan",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=9KAyA64UJ8Q9",
+        "https://en.vietnamplus.vn/vietnam-tajikistan-issue-joint-statement-on-continued-development-of-friendly-relations-cooperation-post356909.vnp",
+        "https://english.vov.vn/en/politics/diplomacy/vietnam-tajikistan-sign-joint-statement-to-advance-bilateral-relations-post1357076.vov"
+      ],
+      "original_source": "VTV24 (bản tin Thời sự toàn cảnh 13:36Z); văn bản tuyên bố chung do VNA đăng trên VietnamPlus, đối chiếu VOV/Vietnam News.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "VTV24 (YouTube)",
+            "url": "https://www.youtube.com/watch?v=9KAyA64UJ8Q9",
+            "published_at": "2026-12-09T13:36:08Z"
+          },
+          {
+            "publisher": "VietnamPlus/VNA (văn bản tuyên bố chung)",
+            "url": "https://en.vietnamplus.vn/vietnam-tajikistan-issue-joint-statement-on-continued-development-of-friendly-relations-cooperation-post356909.vnp",
+            "published_at": "2026-12-09T13:49:17Z"
+          },
+          {
+            "publisher": "VOV",
+            "url": "https://english.vov.vn/en/politics/diplomacy/vietnam-tajikistan-sign-joint-statement-to-advance-bilateral-relations-post1357076.vov",
+            "published_at": "2026-12-09T10:40:11Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261210-YO-pak-afghan-mine",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=54kmmnRkmXY",
+        "https://www.youtube.com/watch?v=VHB1RMGkOFwV",
+        "https://www.youtube.com/watch?v=aKIWp_BgAxEa"
+      ],
+      "original_source": "DW News (19:00Z + 17:00Z) và Reuters (17:40Z) — hai kênh, ba video; Reuters/Mining.com/Bloomberg/Al Jazeera đối chiếu.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (YouTube)",
+            "url": "https://www.youtube.com/watch?v=aKIWp_BgAxEa",
+            "published_at": "2026-12-09T17:40:00Z"
+          },
+          {
+            "publisher": "DW News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=54kmmnRkmXY",
+            "published_at": "2026-12-09T19:00:09Z"
+          },
+          {
+            "publisher": "Reuters (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+            "published_at": "2026-12-09T16:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261210-YO-eu-giam-phu-thuoc-trung-quoc",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=r_OJHCjQ8a0",
+        "https://www.youtube.com/watch?v=Qf3upUrafQU"
+      ],
+      "original_source": "DW News (17:00Z) và Reuters (16:22Z) — hai kênh cùng một đề xuất của Ủy ban Châu Âu.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (YouTube)",
+            "url": "https://www.youtube.com/watch?v=Qf3upUrafQU",
+            "published_at": "2026-12-09T16:22:32Z"
+          },
+          {
+            "publisher": "DW News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=r_OJHCjQ8a0",
+            "published_at": "2026-12-09T17:00:25Z"
+          },
+          {
+            "publisher": "Politico (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDY4RTg3R3d1R1pnZ3NhTk1BMFF3R29acTlaS3ZXMlp0eVBETlJ4eWt5N2d4VWYxenZYdDNJU2FxaXNEUDdQR1gzU254bDZtNDhQRWE4am4tUlotMFBnNHZ0a2hzNEktcHA1NnphX3c3NG80OWZKUlYwdTBUb0E3Sm5DZGtHVWx2UDBV?oc=5",
+            "published_at": "2026-12-09T14:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261210-YO-iran-nghi-mot-ngay",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=Q294dnZMrT4Q"
+      ],
+      "original_source": "BBC Newscast (18:30Z); đối chiếu CBS, CNBC, Al Jazeera, Washington Post, RFE/RL cùng ngày.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "BBC News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=Q294dnZMrT4Q",
+            "published_at": "2026-12-09T18:30:07Z"
+          },
+          {
+            "publisher": "CBS News (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw?oc=5",
+            "published_at": "2026-12-09T12:00:00Z"
+          },
+          {
+            "publisher": "Radio Free Europe/Radio Liberty (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQamVPTjFfeEM3Z1V4N2tJTWRfLUlGM1RYYjlwNFZDVm1ReUQ0dGlMY1NEcDdqbnNVRUthbEMwVUtYVjhFVTNIMkpiZFdndWI3U09HM2haNXJuM0pMeTNJdThWcnZlY3BjVEJycDRIbXF4TGtpNWk2VGtBd21EeHd4eXRIb1XSAYcBQVVfeYFMTTZpRGMySTNtUk1jeTM1SlFyY1VYRWgyTnJvOVdrLUNiU2NTMXVHRzU0b2ZUQnd6Mzlid000Vk5LM04tVDRHR3BmRWh0b2R4dk5rdXkxV0tVYjBYdUIwV2k0bERRRDlmOTNzMk5hQ202T1lXUnlROFF2djM0dFN4azlldVpXMFFV?oc=5",
+            "published_at": "2026-12-09T14:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261210-YO-uk-cyber-plan",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=6BlugVgqUOM"
+      ],
+      "original_source": "BBC News (19:27Z); có thông cáo chính thức GOV.UK và bài IT Pro cùng ngày.",
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "BBC News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=6BlugVgqUOM",
+            "published_at": "2026-12-09T19:27:37Z"
+          },
+          {
+            "publisher": "GOV.UK (thông cáo chính thức, qua Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcHZMOHEzaElFR1VzUDlNd00zbzh2V2hBTy16aWNsNzBxa1dIU0NHRWdUZzd4OU93b2wwSHNKZkhvWUxXYXBXUnptbEZaRGFySGt0dlgxbUFid2t4a0N1RHliUVVCbGFIcFBTbUdVUlY3X0NhY0V0QlpvRDVUVExFZFJGNVV4YlBIOVdMRlRqYXU3UTFrcU9PY1JBQlA5b1lXa0lrVGZQd2NqSlVKTkg2Z0xNV1ZwX3RQYkdlYmRXeWZPb0MzUTdmRURiQ1RTa3MtM09lUWh1eHBGODhJWEtRbWJIc2RMbEdPT0I5b0FZU2w3YjBQcF9NWmxFLTlRRDAzRVMxQkhjTQ?oc=5",
+            "published_at": "2026-12-09T07:00:00Z"
+          },
+          {
+            "publisher": "IT Pro (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdHlGQldvb19XSU9xLXljT2dRQkcxRUloMEg0VHZCdE51WGZ2NE1HWU5LMDNNd2xRVWVlR2E3OXZPdlAtbXJvRmtXZWtfOVFkU3o5eTJoTE8wUlliLUltWjA1M1J5alpxdTQ4QzRJMHpvcU9Xa2VIcWE2SV81dWlQc0UyeDQ2UkVFV2l1cU4wS1ZsNHRERmVlaFV2b2FCcllxOVJTUXctczZxTzVHTXFWT05GS1QtTDlUejc4?oc=5",
+            "published_at": "2026-12-09T11:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261210-YO-rubio-ukraine-venezuela",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=Z7iOONr2nM8Z",
+        "https://www.youtube.com/watch?v=KNklqwzOsvY",
+        "https://www.youtube.com/shorts/Ed7q_43fMfU"
+      ],
+      "original_source": "Al Jazeera (18:43Z + short 19:32Z) và Reuters (LIVE 17:38Z) — cùng một cuộc họp báo cuối năm của Ngoại trưởng Rubio.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (YouTube, LIVE)",
+            "url": "https://www.youtube.com/watch?v=KNklqwzOsvY",
+            "published_at": "2026-12-09T17:38:39Z"
+          },
+          {
+            "publisher": "Al Jazeera English (YouTube)",
+            "url": "https://www.youtube.com/watch?v=Z7iOONr2nM8Z",
+            "published_at": "2026-12-09T18:43:05Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261210-YO-cyclone-kaani-sri-lanka",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=13M8bLFca-o"
+      ],
+      "original_source": "Reuters (17:29Z); đối chiếu Anadolu Ajansı và các bản tin địa phương cùng ngày.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (YouTube)",
+            "url": "https://www.youtube.com/watch?v=13M8bLFca-o",
+            "published_at": "2026-12-09T17:29:23Z"
+          },
+          {
+            "publisher": "Anadolu Ajansı (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2xwWFVSeDFaMkNWeXFCY0ZoMEtQMjNLcjdLcXg5VGN2ZGZGdC1URzMtY2RxVGlPakQ3T01vbFBDZjFMSl8xZ1pDaFhadlVmODl2S1lGYm03LURGUnVlaU1KcExVQ055a19ET1BWMDdodjB2bExzYUJ2aFUtU3NWOGFSN0J4dTF5d2pkVjhKazY5clZIb0E?oc=5",
+            "published_at": "2026-12-09T13:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "SN20261210-YO-vn-trien-lam-quoc-phong",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=y2_iJODDBYMy2_iJODDBYM",
+        "https://www.youtube.com/watch?v=hEDnUhP7OdEhEDnUhP7OdE"
+      ],
+      "original_source": "VTV24 (14:30Z và 05:30Z) — dẫn thông tin ban tổ chức; chưa có nguồn báo chí độc lập khác trong lượt quét.",
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "VTV24 (YouTube)",
+            "url": "https://www.youtube.com/watch?v=y2_iJODDBYMy2_iJODDBYM",
+            "published_at": "2026-12-09T14:30:03Z"
+          },
+          {
+            "publisher": "VTV24 (YouTube, video trải nghiệm)",
+            "url": "https://www.youtube.com/watch?v=hEDnUhP7OdEhEDnUhP7OdE",
+            "published_at": "2026-12-09T05:30:00Z"
+          }
+        ]
+      }
+    }
+  ]
+}

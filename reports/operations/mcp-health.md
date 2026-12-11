@@ -12,7 +12,7 @@
 | `news-images` | local (node script) | ✅ **CONNECTED** | Working | Used for free news images; image extraction |
 | `rss-vietnam` | local (uv project) | ✅ **CONNECTED** | Working | RSS monitor for Vietnam + international news; primary news source |
 | `exa` | remote (`https://mcp.exa.ai/mcp`) | ❌ **FAILED/TIMEOUT** | Not accessible | Catalog lookup failed; alternative: duckduckgo web search |
-| `firecrawl` | local (`npx firecrawl-mcp@3`) | ⚠️ **ENABLED but TIMEOUT** | Unstable | Has API key `fc-6f22404a0044417fb0119bcb0d88893e`; usable for crawling |
+| `firecrawl` | local (`npx firecrawl-mcp@3`) | ⚠️ **ENABLED but TIMEOUT** | Unstable | Has API key `[REDACTED]`; usable for crawling |
 | `free-search` | — | ❌ **FAILED** | Not accessible | Version negotiation probe failed |
 | `tinyfish` | remote (`https://agent.tinyfish.ai/mcp`) | ❌ **FAILED** | Not accessible | Version negotiation probe failed |
 | `youtube` | local (`npx youtube-mcp-server`) | ⚠️ **DISABLED** | User-disabled | YouTube MCP disabled; not critical for Vietnam news workflow. See opencode.jsonc config. |

@@ -20,3 +20,17 @@ job/*.wav
 *.pack
 *.bak
 *.webp
+package-lock.json
+yarn.lock
+
+# --- B-28 / T-02: state & credential nhạy cảm (không commit) ---
+web/data/web/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+key.md
+web/.env.local
+opencode.jsonc.backup-*
+backups/
+# B-28: Firecrawl key cho OpenCode v2 (nạp qua {file:} vì OpenCode không đọc .env)
+.env.firecrawl

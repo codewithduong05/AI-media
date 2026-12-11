@@ -48,6 +48,29 @@ class YouTubeAnalyticsAuditTests(unittest.TestCase):
         self.assertEqual(mod.fmt_duration("0:01:02"), "1 phút 02 giây")
         self.assertEqual(mod.fmt_duration(None), "Chưa có dữ liệu")
 
+    def test_thousands_separator_is_not_a_decimal_separator(self):
+        # B-16: English YouTube CSV exports use "," for thousands.
+        self.assertEqual(mod.parse_decimal("1,234"), mod.Decimal("1234"))
+        self.assertEqual(mod.parse_decimal("1,234,567"), mod.Decimal("1234567"))
+        self.assertEqual(mod.parse_decimal("12,5"), mod.Decimal("12.5"))
+        self.assertEqual(mod.parse_decimal("1.234,5"), mod.Decimal("1234.5"))
+        self.assertEqual(mod.parse_decimal("1,234.5"), mod.Decimal("1234.5"))
+        self.assertEqual(mod.parse_decimal("5734"), mod.Decimal("5734"))
+
+    def test_thousands_grouping_does_not_inflate_rpm_by_1000x(self):
+        csv_text = (
+            "Traffic source,Views,Estimated revenue\n"
+            "Total,\"1,234\",\"1,234\"\n"
+            "Shorts feed,\"1,200\",\n"
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "thousands.csv"
+            path.write_text(csv_text, encoding="utf-8")
+            result = mod.audit_traffic(path, "test")
+        self.assertEqual(result.total_views, "1234")
+        # revenue 1234 / views 1234 * 1000 = RPM 1000, not 1,000,000 or 1.
+        self.assertEqual(float(result.rpm_value), 1000.0)
+
 
 if __name__ == "__main__":
     unittest.main()

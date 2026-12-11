@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { requireUser } from "@/lib/auth";
-import { CATEGORIES, listNews, listResearchFiles } from "@/lib/news";
+import { CATEGORIES, listNews, listResearchFiles, NewsDataError } from "@/lib/news";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -39,7 +39,16 @@ export async function GET(request: Request) {
       researchFiles: listResearchFiles().slice(0, 10),
       note: "Dữ liệu đọc từ file nghiên cứu/scan thực tế. Không tạo dữ liệu mẫu. Bộ lọc thời gian áp dụng khi nguồn có timestamp UTC.",
     });
-  } catch {
-    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  } catch (err) {
+    if (err instanceof Error && err.message === "UNAUTHORIZED") {
+      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
+    if (err instanceof NewsDataError) {
+      return NextResponse.json({ error: "Dữ liệu nghiên cứu không đọc được", detail: err.message }, { status: 500 });
+    }
+    return NextResponse.json(
+      { error: "Lỗi khi đọc tin", detail: err instanceof Error ? err.message : String(err) },
+      { status: 500 },
+    );
   }
 }

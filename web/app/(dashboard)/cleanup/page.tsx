@@ -160,14 +160,13 @@ export default function CleanupPage() {
           <div className="row" style={{ marginTop: 10 }}>
             <input
               type="password"
-              inputMode="numeric"
               value={deletePassword}
               onChange={(e) => setDeletePassword(e.target.value)}
-              placeholder="Mật khẩu xác nhận"
+              placeholder="Mật khẩu admin"
               style={{ minWidth: 220 }}
               autoComplete="current-password"
             />
-            <button className="btn danger" disabled={busy || !plan.targets.length || deletePassword !== "123"} onClick={() => void execute()}>
+            <button className="btn danger" disabled={busy || !plan.targets.length || !deletePassword} onClick={() => void execute()}>
               Xoá có backup
             </button>
           </div>

@@ -59,7 +59,7 @@ export default function ResearchDeskPage() {
     const res = await fetch("/api/jobs", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ workflow: `${action}-candidate`, args, channel: "youtube", csrf, candidateIds: [candidateId] }),
+      body: JSON.stringify({ workflow: `${action}-candidate`, args, channel: "youtube", workDate: date || undefined, csrf, candidateIds: [candidateId] }),
     });
     const data = await res.json().catch(() => ({}));
     if (!res.ok) setError(data.error ?? "Lỗi");
@@ -70,7 +70,7 @@ export default function ResearchDeskPage() {
     const ok=window.confirm(`Xác nhận gửi ${targets.length} lệnh /approve-candidate cho hồ sơ ngày ${date}? Mỗi ứng viên sẽ được ghi riêng vào status_history. Không tạo kịch bản hay render.`);
     if(!ok)return;
     setBusy(true);setError("");
-    try { const active=JSON.parse(localStorage.getItem("mk-workspace-session-context")||"null") as {id?:string;channel?:"youtube"|"tiktok"}|null;const res=await fetch("/api/approvals",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({kind:"candidate",targets,note:note||"Human approved via batch selection",channel:active?.channel??"youtube",sessionId:active?.id,csrf,confirmAll:true})});const data=await res.json();if(!res.ok)throw Error(data.error??"Batch không chạy được");setError(`Đã gửi tuần tự ${data.accepted} lệnh approve. Theo dõi trạng thái ở Overview.`);setSelected([]); }
+    try { const active=JSON.parse(localStorage.getItem("mk-workspace-session-context")||"null") as {id?:string;channel?:"youtube"|"tiktok"}|null;const res=await fetch("/api/approvals",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({kind:"candidate",targets,date,note:note||"Human approved via batch selection",channel:active?.channel??"youtube",sessionId:active?.id,csrf,confirmAll:true})});const data=await res.json();if(!res.ok)throw Error(data.error??"Batch không chạy được");setError(`Đã xếp hàng ${data.accepted} lệnh approve cho ngày ${data.date??date}. Theo dõi trạng thái ở Overview.`);setSelected([]); }
     catch(e){setError(e instanceof Error?e.message:"Lỗi batch approve")}finally{setBusy(false)}
   }
   const candidates=record?.candidates??[];

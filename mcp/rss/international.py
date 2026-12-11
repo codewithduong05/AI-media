@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -128,26 +129,45 @@ def fetch_feed(source: dict[str, Any], timeout: int = 15) -> tuple[list[dict[str
 
 
 def within_hours(item: dict[str, Any], hours: int) -> bool:
-    if hours <= 0 or not item.get("published_utc"):
+    # B-03: item không có ngày không được coi là "mới" khi đang lọc theo cửa sổ thời gian.
+    if hours <= 0:
         return True
+    published = item.get("published_utc")
+    if not published:
+        return False
     try:
-        dt = datetime.fromisoformat(item["published_utc"].replace("Z", "+00:00"))
-        return dt >= datetime.now(timezone.utc) - timedelta(hours=hours)
-    except ValueError:
-        return True
+        dt = datetime.fromisoformat(published.replace("Z", "+00:00"))
+    except (TypeError, ValueError):
+        return False
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt >= datetime.now(timezone.utc) - timedelta(hours=hours)
 
 
 ALL_HOUR_OPTIONS = {"6": 6, "24": 24, "48": 48, "168": 168}
+# B-04: các cách gõ phổ biến cho 7 ngày.
+_HOUR_ALIASES = {
+    "7 ngày": 168, "7 ngay": 168, "7d": 168, "7 ngày qua": 168,
+    "1 tuần": 168, "1 tuan": 168, "1w": 168, "tuan": 168, "tuần": 168,
+    "latest_7d": 168, "6h": 6, "24h": 24, "48h": 48, "168h": 168,
+}
 
 
 def hours_to_int(hours_back: Any, default: int = 24) -> int:
-    """Accept 6/24/48/168 or 'latest_6h' style strings."""
+    """Accept 6/24/48/168, 'latest_6h' style strings and '7 ngày' aliases."""
     if hours_back is None:
         return default
     text = str(hours_back).strip().lower()
+    if text in _HOUR_ALIASES:
+        return _HOUR_ALIASES[text]
     m = re.search(r"(\d+)", text)
-    if m and int(m.group(1)) in ALL_HOUR_OPTIONS.values():
-        return int(m.group(1))
+    if m:
+        value = int(m.group(1))
+        # "7 ngày"/"1 tuần" đã nằm trong aliases; số 7 tự thân cũng hiểu là 7 ngày.
+        if value in ALL_HOUR_OPTIONS.values():
+            return value
+        if value == 7 and re.search(r"ngày|ngay|tuần|tuan|d\b|w\b", text):
+            return 168
     try:
         value = int(text)
     except ValueError:
@@ -211,7 +231,10 @@ def freshness_score(item: dict[str, Any]) -> int:
 
 
 def _title_key(title: str) -> str:
-    key = re.sub(r"[^a-z0-9 ]", "", title.lower().strip())
+    # B-06: bỏ dấu tiếng Việt thay vì xoá hẳn ký tự (dùng NFD như social_scan.py).
+    s = unicodedata.normalize("NFD", title.strip().lower())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    key = re.sub(r"[^a-z0-9 ]", "", s)
     return re.sub(r"\s+", " ", key)[:120]
 
 

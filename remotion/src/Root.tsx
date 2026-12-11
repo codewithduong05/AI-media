@@ -4,6 +4,10 @@ import { NewsVideo, NewsVideoProps } from './NewsVideo';
 import { StoryboardVideo, StoryboardVideoProps } from './StoryboardVideo';
 import { LandscapeStoryboardVideo } from './LandscapeStoryboardVideo';
 import { TickerDemo, TickerDemoProps } from './TickerDemo';
+import {
+  TickerSnapshotFile,
+  indexTickerSnapshotKeys,
+} from './ticker/tickerSnapshots';
 import tickerDemoProps from '../../data/ticker/_demo/demo-props.json';
 import explainerStoryboard from '../../data/storyboards/rua-tien-373-ty-explainer.json';
 import breakingStoryboard from '../../data/storyboards/ban-tin-nhanh-2911.json';
@@ -24,35 +28,60 @@ const breakingVoiced = loadVoiced('breaking-voiced');
 
 /**
  * Ticker snapshots are produced BEFORE render (see scripts/ticker_builder.py).
- * Each composition opts into a frozen snapshot by story id; the loader is lazy
- * so projects with no ticker data still compile/render exactly as before.
  * Remotion frames never call a network or MCP tool.
  *
- * Ticker directories are checked in reverse date order so newer snapshots
- * (e.g. 2026-12-03) are found first, with fallback to older days.
+ * B-20: the snapshot list is discovered from the bundle (`require.context`), so
+ * a snapshot written for today is picked up without touching this file. Newest
+ * day wins when one story has snapshots on several days.
  */
-const TICKER_DAYS = ['2026-12-03', '2026-11-30'];
-const loadTickerSnapshot = (storyId: string): Partial<StoryboardVideoProps> => {
-  for (const day of TICKER_DAYS) {
-    try {
-      // eslint-disable-next-line @typescript-eslint/no-var-requires
-      const snap = require(`../../data/ticker/${day}/${storyId}.json`) as {
-        items: unknown;
-        tickerMode?: StoryboardVideoProps['tickerMode'];
-        generatedAt: string;
-        edition?: StoryboardVideoProps['edition'];
-      };
-      return {
-        tickerItems: (snap.items ?? []) as StoryboardVideoProps['tickerItems'],
-        tickerMode: snap.tickerMode,
-        tickerSnapshotAt: snap.generatedAt,
-        edition: snap.edition,
-      };
-    } catch {
-      // try next day
-    }
+type TickerEntry = { day: string; storyId: string; load: () => TickerSnapshotFile };
+
+const discoverTickerSnapshots = (): TickerEntry[] => {
+  // Webpack only rewrites `require.context(...)` in this exact direct call form;
+  // aliasing it first produces a runtime call to a non-existent module.
+  let context: ((key: string) => unknown) & { keys: () => string[] };
+  try {
+    // eslint-disable-next-line @typescript-eslint/no-var-requires
+    context = require.context('../../data/ticker', true, /\.json$/);
+  } catch {
+    return [];
   }
-  return {};
+  if (typeof context !== 'function') return [];
+  const load = (key: string) => context(key) as TickerSnapshotFile;
+  return indexTickerSnapshotKeys(context.keys()).map(({ day, storyId }) => ({
+    day,
+    storyId,
+    load: () => load(`./${day}/${storyId}.json`),
+  }));
+};
+
+const TICKER_SNAPSHOTS = discoverTickerSnapshots();
+
+const loadTickerSnapshot = (storyId: string): Partial<StoryboardVideoProps> => {
+  const entry = TICKER_SNAPSHOTS.find((item) => item.storyId === storyId);
+  if (!entry) return {};
+  let snap: TickerSnapshotFile;
+  try {
+    snap = entry.load();
+  } catch {
+    return {};
+  }
+  // Copy only defined fields: spreading `undefined` over the storyboard would
+  // wipe a valid `edition`/`tickerMode` (B-20).
+  const snapshot: Partial<StoryboardVideoProps> = {};
+  if (Array.isArray(snap.items)) {
+    snapshot.tickerItems = snap.items as StoryboardVideoProps['tickerItems'];
+  }
+  if (snap.tickerMode !== undefined) {
+    snapshot.tickerMode = snap.tickerMode as StoryboardVideoProps['tickerMode'];
+  }
+  if (typeof snap.generatedAt === 'string' && snap.generatedAt.length > 0) {
+    snapshot.tickerSnapshotAt = snap.generatedAt;
+  }
+  if (snap.edition !== undefined) {
+    snapshot.edition = snap.edition as StoryboardVideoProps['edition'];
+  }
+  return snapshot;
 };
 
 const withTicker = (

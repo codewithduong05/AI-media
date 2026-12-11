@@ -149,7 +149,7 @@ const FONT = '"Helvetica Neue", "Arial", "Noto Sans Vietnamese", sans-serif';
 export const templateFor = (visualType: string): string => {
   const v = visualType.toLowerCase();
   // Custom explainer visuals must NOT fall into legacy hardcoded templates
-  // (map = Myanmar/Thái Lan/Campuchia, split-layer = rửa tiền labels).
+  // (map/split-layer từng chứa nhãn cứng của một tin cũ).
   // Render them with the generic typography template driven by scene.body.
   if (v.includes('number-boxes')) return 'number-boxes';
   if (
@@ -164,7 +164,9 @@ export const templateFor = (visualType: string): string => {
   if (v.includes('map')) return 'map';
   if (v.includes('three-columns')) return 'three-columns';
   if (v.includes('timeline')) return 'timeline';
-  if (v.includes('stat') || v.includes('big-number') || v.includes('cost')) return 'statistics';
+  // big-number phải kiểm trước statistics, nếu không nhánh big-number là dead code (B-21/T-16b).
+  if (v.includes('big-number')) return 'big-number';
+  if (v.includes('stat') || v.includes('cost')) return 'statistics';
   if (v.includes('image')) return 'image-explainer';
   if (v.includes('split')) return 'split-layer';
   if (v.includes('two-box')) return 'two-box';
@@ -317,6 +319,8 @@ export const StoryboardVideo: React.FC<StoryboardVideoProps> = ({
           localDuration={localDuration}
           fps={fps}
           enter={enter}
+          sceneIndex={activeIndex}
+          sceneCount={ranges.length}
         />
       </AbsoluteFill>
 
@@ -371,7 +375,10 @@ export const SceneCanvas: React.FC<{
    * the top-right (100px + 76px margin), so the headline must stop before it.
    */
   headMaxWidth?: number;
-}> = ({ scene, template, theme, tone, localFrame, localDuration, fps, enter, headMaxWidth = 800 }) => {
+  /** Vị trí tương đối trong storyboard (để number-boxes không phụ thuộc số scene cứng). */
+  sceneIndex?: number;
+  sceneCount?: number;
+}> = ({ scene, template, theme, tone, localFrame, localDuration, fps, enter, headMaxWidth = 800, sceneIndex, sceneCount }) => {
   const slide = interpolate(enter, [0, 1], [60, 0]);
   const head = (
     <div style={{ transform: `translateY(${slide}px)`, opacity: enter }}>
@@ -428,26 +435,77 @@ export const SceneCanvas: React.FC<{
     return out.slice(0, 6);
   };
 
+  /** Dòng onScreen tường minh của scene (không fallback sang body như splitBody). */
+  const explicitLines = (): string[] => {
+    const out: string[] = [];
+    for (const item of scene.onScreen ?? []) {
+      for (const piece of String(item).split(/\s+\/\s+/)) {
+        const trimmed = piece.replace(/\s*\*\s*/g, ' ').trim();
+        if (trimmed && trimmed.length > 1 && trimmed !== scene.title) out.push(trimmed);
+      }
+    }
+    return out.slice(0, 6);
+  };
+
+  type LabelCol = { label: string; items: string[] };
+  const layerCols: LabelCol[] = (scene.layers ?? [])
+    .filter((l) => l.label?.trim())
+    .map((l) => ({ label: l.label, items: l.items ?? [] }));
+  const nodeCols: LabelCol[] = (scene.nodes ?? []).filter(Boolean).map((n) => ({ label: n, items: [] }));
+  const metricCols: LabelCol[] = (scene.metrics ?? []).map((m) => ({ label: `${m.label}: ${m.display}`, items: [] }));
+  const explicitCols: LabelCol[] = explicitLines().map((label) => ({ label, items: [] }));
+  /** Cột/nhãn do chính scene cung cấp, theo thứ tự: layers → nodes → onScreen → metrics. */
+  const sceneCols = (requireExplicit = false): LabelCol[] => {
+    if (layerCols.length) return layerCols;
+    if (nodeCols.length) return nodeCols;
+    if (explicitCols.length) return explicitCols;
+    return requireExplicit ? [] : metricCols;
+  };
+
+  /** Fallback typography chung khi scene không cung cấp dữ liệu cho template đặc thù. */
+  const typographyFallback = () => {
+    const lines = splitBody();
+    return (
+      <div style={{ transform: `translateY(${slide}px)`, opacity: enter }}>
+        {head}
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 26, marginTop: 46 }}>
+          {lines.map((l, i) => caption(l, i * 8, 32))}
+        </div>
+      </div>
+    );
+  };
+
   // --- Specialized templates -------------------------------------------------
   if (template === 'number-boxes') {
     // Number-boxes template for 5-news composition:
     // Scene 1: shows all 5 boxes with stickers
     // Scenes 2-6: shows one box (current news item) with sticker + content
     // Scene 7: end card (NO CTA, just source + end)
-    const isIntro = scene.scene === 1;
-    const isEndCard = scene.scene === 7;
-    
+    // Vị trí tương đối (intro = cảnh đầu, end = cảnh cuối) hoặc layout/visualType
+    // tường minh; chỉ fallback số scene cũ (1/7) khi caller không truyền index (T-16b).
+    const layoutish = `${scene.layout ?? ''} ${scene.visualType ?? ''}`.toLowerCase();
+    const hasRelativeIndex = typeof sceneIndex === 'number' && typeof sceneCount === 'number' && sceneCount > 0;
+    const isIntro = layoutish.includes('intro') || (hasRelativeIndex ? sceneIndex === 0 : scene.scene === 1);
+    const isEndCard =
+      layoutish.includes('end-card') ||
+      layoutish.includes('endcard') ||
+      (hasRelativeIndex ? sceneCount > 1 && sceneIndex === sceneCount - 1 : scene.scene === 7);
+
     if (isIntro) {
-      // Intro: show all 5 number boxes in a row.
-      // Default labels are the legacy 5-ticker groups; a storyboard may opt in to
-      // custom intro labels (e.g. Vietnam news) via scene.introLabels.
+      // Intro: show all number boxes in a row. Nhãn lấy từ introLabels/onScreen
+      // của scene; chỉ dùng nhãn ticker cũ khi scene không cung cấp dữ liệu.
       const stickers = ['⛽', '🛢️', '🌦️', '🥇', '📰'];
-      const labels = (scene as any).introLabels ?? ['GIÁ XĂNG', 'GIÁ DẦU', 'THỜI TIẾT', 'GIÁ VÀNG', '5 TIN NÓNG'];
+      const labels = scene.introLabels?.length
+        ? scene.introLabels
+        : explicitLines().length
+          ? explicitLines()
+          : ['GIÁ XĂNG', 'GIÁ DẦU', 'THỜI TIẾT', 'GIÁ VÀNG', '5 TIN NÓNG'];
       return (
         <div style={{ transform: `translateY(${slide}px)`, opacity: enter }}>
           {head}
           <div style={{ display: 'flex', gap: 20, marginTop: 60 }}>
-            {stickers.map((st, i) => {
+            {labels.map((_label, i) => {
+              const st = stickers[i % stickers.length];
               const p = spring({ frame: Math.max(0, localFrame - i * 10), fps, config: { damping: 18, stiffness: 100 } });
               return (
                 <div
@@ -469,7 +527,7 @@ export const SceneCanvas: React.FC<{
                 >
                   <div style={{ fontSize: 72, fontWeight: 900, color: theme.accent }}>{i + 1}</div>
                   <div style={{ fontSize: 56 }}>{st}</div>
-                  <div style={{ fontSize: 22, color: theme.muted, fontWeight: 700 }}>{labels[i]}</div>
+                  <div style={{ fontSize: 22, color: theme.muted, fontWeight: 700 }}>{labels[i] ?? ''}</div>
                 </div>
               );
             })}
@@ -477,15 +535,16 @@ export const SceneCanvas: React.FC<{
         </div>
       );
     } else if (isEndCard) {
-      // End card: source + brand + optional status badge. Date/label are opt-in
-      // via scene.endCardDate / scene.endCardBadge; legacy default kept for old
-      // storyboards that set neither.
+      // End card: source + brand + optional status badge. Tiêu đề lấy từ
+      // scene.endCardDate, rồi tới sourceLabel/title của chính scene — không
+      // còn ngày hardcode của bản tin cũ (T-16b).
       const lines = splitBody();
       const badge = scene.endCardBadge;
+      const endHeading = scene.endCardDate ?? (scene.sourceLabel?.trim() ? scene.sourceLabel : scene.title);
       return (
         <div style={{ transform: `translateY(${slide}px)`, opacity: enter, textAlign: 'center' }}>
           <div style={{ fontSize: 56, fontWeight: 900, color: theme.accent, marginBottom: 30 }}>
-            {scene.endCardDate ?? '5 TIN NÓNG • 02/12/2026'}
+            {endHeading}
           </div>
           {badge && (
             <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 24 }}>
@@ -498,16 +557,17 @@ export const SceneCanvas: React.FC<{
             {lines.map((l, i) => caption(l, i * 8, 32))}
           </div>
           <div style={{ marginTop: 40, fontSize: 28, color: theme.muted, fontWeight: 700 }}>
-            MẮT KẺ MEDIA • TỔNG HỢP 5 TIN
+            MẮT KỂ MEDIA • TỔNG HỢP
           </div>
         </div>
       );
     } else {
-      // Individual news item (scenes 2-6): show single large box with sticker + title only
-      const num = scene.scene - 1; // 1-5
-      // Per-scene sticker mapped to the four requested ticker groups
+      // Individual news item: số thứ tự theo vị trí item thực trong storyboard
+      // (index 1 -> tin 1), không suy từ số scene cứng; fallback scene-1 khi
+      // caller không truyền index (T-16b).
+      const num = hasRelativeIndex ? Math.max(1, sceneIndex) : Math.max(1, scene.scene - 1);
       const sceneStickers = ['⛽', '🌦️', '📰', '🛢️', '🥇'];
-      const sticker = sceneStickers[num - 1] ?? '📰';
+      const sticker = sceneStickers[(num - 1) % sceneStickers.length] ?? '📰';
       
       const lines = splitBody();
       
@@ -581,14 +641,12 @@ export const SceneCanvas: React.FC<{
 
   if (template === 'big-number') {
     const raw = String(scene.body ?? '');
-    // Prefer the headline figure from the storyboard; keep the date intact.
-    const match = raw.match(/(373\.115\.468\.666|26 bị can|103 tài khoản|14 người|24 tạm giam|373[.,]1 tỉ)/i);
-    const big = match ? match[0] : (raw.split(/\s+\/\s+/)[0] ?? '');
-    const rest = raw
-      .replace(big, '')
-      .split(/\s+\/\s+/)
-      .map((s) => s.replace(/^[\s·–-]+|[\s·–-]+$/g, '').trim())
-      .filter(Boolean);
+    // Số lớn = phần tử đầu tiên trước dấu `/` của chính scene (không còn
+    // danh sách số liệu hardcode của tin cũ — T-16b); metrics.display thắng
+    // khi scene cung cấp metrics tường minh.
+    const parts = raw.split('/').map((s) => s.replace(/^[\s·–-]+|[\s·–-]+$/g, '').trim()).filter(Boolean);
+    const big = parts[0] || scene.metrics?.[0]?.display || '';
+    const rest = parts.length > 1 ? parts.slice(1) : splitBody().filter((l) => l !== big);
     return (
       <div style={{ transform: `translateY(${slide}px)`, opacity: enter }}>
         {head}
@@ -603,18 +661,42 @@ export const SceneCanvas: React.FC<{
   }
 
   if (template === 'two-box') {
-    const lines = splitBody();
+    // Nhãn hai ô lấy từ dữ liệu scene (layers/nodes/onScreen/metrics); thiếu
+    // dữ liệu thì fallback typography thay vì hiện nhãn của tin cũ (T-16a).
+    const boxes = sceneCols().slice(0, 2);
+    if (boxes.length < 2) return typographyFallback();
+    const lines = splitBody().filter((l) => !boxes.some((b) => b.label === l));
+    const boxStyle = (dashed: boolean): React.CSSProperties => ({
+      flex: 1,
+      border: dashed ? `4px dashed ${theme.accent}` : `4px solid ${theme.accent}`,
+      borderRadius: 20,
+      padding: 34,
+      minHeight: 220,
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
+      justifyContent: 'center',
+      gap: 12,
+      textAlign: 'center',
+      fontSize: 32,
+      fontWeight: 800,
+      background: dashed ? undefined : `${theme.accent}12`,
+    });
     return (
       <div style={{ transform: `translateY(${slide}px)`, opacity: enter }}>
         {head}
         <div style={{ display: 'flex', alignItems: 'center', gap: 24, marginTop: 70 }}>
-          <div style={{ flex: 1, border: `4px dashed ${theme.accent}`, borderRadius: 20, padding: 34, minHeight: 220, display: 'grid', placeItems: 'center', textAlign: 'center', fontSize: 32, fontWeight: 800 }}>
-            TIỀN ĐÁNH BẠC
-          </div>
-          <div style={{ fontSize: 58, color: theme.accent, fontWeight: 900 }}>→</div>
-          <div style={{ flex: 1, border: `4px solid ${theme.accent}`, borderRadius: 20, padding: 34, minHeight: 220, display: 'grid', placeItems: 'center', textAlign: 'center', fontSize: 32, fontWeight: 800, background: `${theme.accent}12` }}>
-            TÀI KHOẢN NGÂN HÀNG
-          </div>
+          {[0, 1].map((idx) => (
+            <React.Fragment key={boxes[idx].label}>
+              {idx === 1 && <div style={{ fontSize: 58, color: theme.accent, fontWeight: 900 }}>→</div>}
+              <div style={boxStyle(idx === 0)}>
+                <div>{boxes[idx].label}</div>
+                {boxes[idx].items.map((it) => (
+                  <div key={it} style={{ fontSize: 24, fontWeight: 600, color: theme.muted }}>{it}</div>
+                ))}
+              </div>
+            </React.Fragment>
+          ))}
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 18, marginTop: 40 }}>
           {lines.map((l, i) => caption(l, i * 9, 30))}
@@ -666,7 +748,12 @@ export const SceneCanvas: React.FC<{
   }
 
   if (template === 'map') {
-    const labels = ['Myanmar', 'Thái Lan', 'Campuchia'];
+    // Ghim bản đồ là nhãn do scene cung cấp (layers/nodes/onScreen/metrics);
+    // không có dữ liệu thì fallback typography (T-16a) — không hiện tên
+    // quốc gia của tin cũ trên storyboard không liên quan.
+    const labels = [...new Set(sceneCols().map((c) => c.label).filter(Boolean))].slice(0, 6);
+    if (!labels.length) return typographyFallback();
+    const pinPositions: Array<[number, number]> = [[120, 150], [560, 170], [330, 400], [180, 330], [620, 360], [430, 110]];
     return (
       <div style={{ transform: `translateY(${slide}px)`, opacity: enter }}>
         {head}
@@ -680,13 +767,14 @@ export const SceneCanvas: React.FC<{
           </svg>
           {labels.map((l, i) => {
             const p = spring({ frame: Math.max(0, localFrame - 12 - i * 9), fps, config: { damping: 18, stiffness: 100 } });
+            const [left, top] = pinPositions[i % pinPositions.length];
             return (
               <div
                 key={l}
                 style={{
                   position: 'absolute',
-                  left: [120, 560, 330][i],
-                  top: [150, 170, 400][i],
+                  left,
+                  top,
                   opacity: p,
                   transform: `scale(${interpolate(p, [0, 1], [0.8, 1])})`,
                   background: `${theme.fg}12`,
@@ -709,7 +797,10 @@ export const SceneCanvas: React.FC<{
   }
 
   if (template === 'three-columns') {
-    const cols = ['LOẠI TRỪ', 'TẠM HOÃN', 'MIỄN'];
+    // Cột lấy từ scene.layers[].label (+ items) / nodes / onScreen / metrics;
+    // thiếu dữ liệu thì fallback typography (T-16a).
+    const cols = sceneCols().slice(0, 4);
+    if (!cols.length) return typographyFallback();
     return (
       <div style={{ transform: `translateY(${slide}px)`, opacity: enter }}>
         {head}
@@ -718,7 +809,7 @@ export const SceneCanvas: React.FC<{
             const p = spring({ frame: Math.max(0, localFrame - i * 8), fps, config: { damping: 18, stiffness: 110 } });
             return (
               <div
-                key={c}
+                key={c.label}
                 style={{
                   flex: 1,
                   opacity: p,
@@ -734,13 +825,15 @@ export const SceneCanvas: React.FC<{
                   background: `${theme.accent}0F`,
                 }}
               >
-                <div style={{ fontSize: 32, fontWeight: 900, lineHeight: 1.15 }}>{c}</div>
+                <div style={{ fontSize: 32, fontWeight: 900, lineHeight: 1.15 }}>{c.label}</div>
                 <div style={{ height: 8, background: theme.accent, marginTop: 26, borderRadius: 4 }} />
+                {c.items.map((it) => (
+                  <div key={it} style={{ fontSize: 24, fontWeight: 600, color: theme.muted, marginTop: 14, lineHeight: 1.3 }}>{it}</div>
+                ))}
               </div>
             );
           })}
         </div>
-        <div style={{ fontSize: 30, color: theme.accent, fontWeight: 900, marginTop: 30, textAlign: 'center' }}>≠</div>
         <div style={{ color: theme.muted, fontSize: 25, lineHeight: 1.3, marginTop: 18 }}>{scene.body}</div>
       </div>
     );
@@ -834,17 +927,26 @@ export const SceneCanvas: React.FC<{
   }
 
   if (template === 'split-layer') {
+    // Hai lớp lấy từ dữ liệu scene (layers/nodes/onScreen/metrics); thiếu dữ
+    // liệu thì fallback typography (T-16a).
+    const cols = sceneCols().slice(0, 2);
+    if (!cols.length) return typographyFallback();
     return (
       <div style={{ transform: `translateY(${slide}px)`, opacity: enter }}>
         {head}
         <div style={{ display: 'flex', gap: 24, marginTop: 50 }}>
-          {['NGƯỜI ĐỨNG TÊN', 'NGƯỜI THAO TÁC'].map((c, i) => (
-            <div key={c} style={{ flex: 1, border: `3px solid ${theme.accent}`, borderRadius: 16, padding: 32, textAlign: 'center', fontSize: 30, fontWeight: 800, minHeight: 220 }}>
-              {c}
+          {cols.map((c) => (
+            <div key={c.label} style={{ flex: 1, border: `3px solid ${theme.accent}`, borderRadius: 16, padding: 32, textAlign: 'center', fontSize: 30, fontWeight: 800, minHeight: 220, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 12 }}>
+              <div>{c.label}</div>
+              {c.items.map((it) => (
+                <div key={it} style={{ fontSize: 24, fontWeight: 600, color: theme.muted }}>{it}</div>
+              ))}
             </div>
           ))}
         </div>
-        <div style={{ fontSize: 30, color: theme.accent, textAlign: 'center', marginTop: 28, fontWeight: 900 }}>bị tách</div>
+        {scene.body && !cols.some((c) => c.label === scene.body) && (
+          <div style={{ color: theme.muted, fontSize: 25, lineHeight: 1.3, marginTop: 28, textAlign: 'center' }}>{scene.body}</div>
+        )}
       </div>
     );
   }

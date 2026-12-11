@@ -1,0 +1,551 @@
+{
+  "schema_version": "1.0",
+  "mode": "youtube",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-09T19:48:18.250166Z",
+  "note": "Discovery only. Chưa kiểm chứng, chưa viết kịch bản, chưa đăng.",
+  "candidates": [
+    {
+      "event_id": "SN20261210-YO-eisenkot-ke hoach",
+      "title": "Eisenkot chốt thỏa thuận liên minh, Knesset sẽ bỏ phiếu tín nhiệm chính phủ mới",
+      "category": "Chính trị quốc tế / Israel",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=TLrS8-B2HGITLrS8-B2HGIU",
+        "https://www.youtube.com/watch?v=5ZyDCeIyiXE5ZyDCeIyiXE",
+        "https://www.youtube.com/shorts/KFzctckBqxw"
+      ],
+      "original_source": "Al Jazeera English (video 17:10Z + short 18:48Z), BBC News (The Global Story 09:39Z) — hai kênh, cùng một diễn biến; Reuters/Guardian/Times of Israel là nguồn đối chiếu.",
+      "discovered_at": "2026-12-09T19:46:19Z",
+      "published_at": "2026-12-09T17:10:42Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "3 video trong 2 kênh RSS ngày 09/12: AJ 17:10Z ('Eisenkot strikes coalition deal as Israel rolls back judicial overhaul'), AJ short 18:48Z ('prepares for Knesset vote'), BBC 09:39Z. Google News 09/12: Reuters 'set to oust Netanyahu after sealing deal with religious party', Guardian 'Knesset to vote Thursday', Times of Israel 'Yashar inks coalition deal with UTJ'."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Al Jazeera English (YouTube)",
+            "url": "https://www.youtube.com/watch?v=TLrS8-B2HGITLrS8-B2HGIU",
+            "published_at": "2026-12-09T17:10:42Z"
+          },
+          {
+            "publisher": "BBC News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=5ZyDCeIyiXE5ZyDCeIyiXE",
+            "published_at": "2026-12-09T09:39:04Z"
+          },
+          {
+            "publisher": "Reuters (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
+            "published_at": "2026-12-09T15:00:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Knesset chưa bỏ phiếu; không viết 'Netanyahu đã bị thay' khi chưa có phiếu tín nhiệm.",
+        "Số ghế ủng hộ và khả năng đạt 61 ghế vẫn là ước tính của các bên; giữ nguyên ngôn ngữ 'dự kiến'.",
+        "Sự kiện gốc đã có research C-04 (07/12) — đây là diễn biến mới, không tạo hồ sơ trùng."
+      ],
+      "relevance_score": 2,
+      "virality_score": null,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích cơ chế lập chính phủ và phiếu tín nhiệm Knesset: thỏa thuận UTJ đã ký, nhưng quyền lực chỉ thay đổi sau phiếu tín nhiệm.",
+      "recommended_video_style": "Phân tích sự kiện",
+      "priority": 5,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261210-YO-houthi-riyadh",
+      "title": "Houthi bắn trúng tháp Kingdom Tower ở Riyadh, giới chức Saudi nói 13 người bị thương",
+      "category": "Thiên tai / xung đột / Trung Đông",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=D8FhTbwAXH4D8FhTbwAXH4",
+        "https://www.youtube.com/watch?v=ClE5Dyv7sTAClE5Dyv7sTA",
+        "https://www.youtube.com/watch?v=6Lly0-fc3H46Lly0-fc3H4"
+      ],
+      "original_source": "BBC News (video 10:55Z) và Reuters (14:13Z + 14:29Z) — hai kênh độc lập cùng sự kiện.",
+      "discovered_at": "2026-12-09T19:46:19Z",
+      "published_at": "2026-12-09T10:55:55Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "3 video trong 2 kênh RSS; Google News có thêm NYT, Al Jazeera, The National, Al-Monitor cùng mốc 09/12. Reuters dẫn giới chức Saudi: 'at least 13 injured'."
+      ],
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "BBC News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=D8FhTbwAXH4D8FhTbwAXH4",
+            "published_at": "2026-12-09T10:55:55Z"
+          },
+          {
+            "publisher": "Reuters (YouTube)",
+            "url": "https://www.youtube.com/watch?v=ClE5Dyv7sTAClE5Dyv7sTA",
+            "published_at": "2026-12-09T14:29:33Z"
+          },
+          {
+            "publisher": "Reuters (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+            "published_at": "2026-12-09T15:00:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Không rõ tòa nhà bị trúng trực tiếp hay trúng mảnh vỡ từ tên lửa bị đánh chặn — BBC nêu rõ điều này.",
+        "Con số 13 người bị thương là từ giới chức Saudi, chưa có kiểm chứng độc lập tại hiện trường.",
+        "Không dùng hình ảnh hiện trường chưa rõ bản quyền; dựng sơ đồ Riyadh + mốc 'vụ thứ ba trong một tuần'."
+      ],
+      "relevance_score": 2,
+      "virality_score": null,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "verification_status": "confirmed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích vì sao một tòa nhà biểu tượng ở Riyadh trở thành mục tiêu và phân biệt thông báo của Saudi với kiểm chứng độc lập.",
+      "recommended_video_style": "Tin quốc tế",
+      "priority": 5,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261210-YO-vn-tajikistan",
+      "title": "Việt Nam và Tajikistan ký tuyên bố chung, nâng cấp hợp tác toàn diện",
+      "category": "Việt Nam / Đối ngoại",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=9KAyA64UJ8Q9",
+        "https://en.vietnamplus.vn/vietnam-tajikistan-issue-joint-statement-on-continued-development-of-friendly-relations-cooperation-post356909.vnp",
+        "https://english.vov.vn/en/politics/diplomacy/vietnam-tajikistan-sign-joint-statement-to-advance-bilateral-relations-post1357076.vov"
+      ],
+      "original_source": "VTV24 (bản tin Thời sự toàn cảnh 13:36Z); văn bản tuyên bố chung do VNA đăng trên VietnamPlus, đối chiếu VOV/Vietnam News.",
+      "discovered_at": "2026-12-09T19:46:19Z",
+      "published_at": "2026-12-09T13:36:08Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "VTV24 RSS 09/12 13:36Z đưa tin trong bản tin toàn cảnh; exa tìm được 4 bài chính thống cùng ngày: VietnamPlus 12:16Z/13:49Z, VOV 10:40Z, Vietnam News 15:08 giờ VN."
+      ],
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "VTV24 (YouTube)",
+            "url": "https://www.youtube.com/watch?v=9KAyA64UJ8Q9",
+            "published_at": "2026-12-09T13:36:08Z"
+          },
+          {
+            "publisher": "VietnamPlus/VNA (văn bản tuyên bố chung)",
+            "url": "https://en.vietnamplus.vn/vietnam-tajikistan-issue-joint-statement-on-continued-development-of-friendly-relations-cooperation-post356909.vnp",
+            "published_at": "2026-12-09T13:49:17Z"
+          },
+          {
+            "publisher": "VOV",
+            "url": "https://english.vov.vn/en/politics/diplomacy/vietnam-tajikistan-sign-joint-statement-to-advance-bilateral-relations-post1357076.vov",
+            "published_at": "2026-12-09T10:40:11Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Chưa đọc toàn văn tuyên bố chung tiếng Việt để trích dẫn cụ thể từng cam kết; chỉ dùng các nội dung đã thấy trong tiêu đề/bài chính thống.",
+        "Không gọi đây là 'nâng cấp quan hệ lên đối tác chiến lược' khi chưa có văn bản xác nhận cấp bậc mới."
+      ],
+      "relevance_score": 5,
+      "virality_score": null,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 4,
+      "visual_score": 4,
+      "verification_status": "confirmed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích bằng bản đồ và 4 trụ hợp tác (thương mại, đầu tư, kết nối vận tải, nông nghiệp) thay vì đọc lại thông cáo.",
+      "recommended_video_style": "Bản tin tổng hợp",
+      "priority": 5,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261210-YO-pak-afghan-mine",
+      "title": "Pakistan và Afghanistan bắn qua lại sau vụ tấn công mỏ vàng đồng Reko Diq",
+      "category": "Chính trị quốc tế / Nam Á",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=54kmmnRkmXY",
+        "https://www.youtube.com/watch?v=VHB1RMGkOFwV",
+        "https://www.youtube.com/watch?v=aKIWp_BgAxEa"
+      ],
+      "original_source": "DW News (19:00Z + 17:00Z) và Reuters (17:40Z) — hai kênh, ba video; Reuters/Mining.com/Bloomberg/Al Jazeera đối chiếu.",
+      "discovered_at": "2026-12-09T19:46:19Z",
+      "published_at": "2026-12-09T17:40:00Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "DW gọi Afghanistan cáo buộc Taliban Afghanistan hỗ trợ vụ mỏ; Reuters ghi cả hai bên tự nhận đã tấn công; Google News 09/12 có Bloomberg, Mining.com, Al Jazeera, Fox News."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (YouTube)",
+            "url": "https://www.youtube.com/watch?v=aKIWp_BgAxEa",
+            "published_at": "2026-12-09T17:40:00Z"
+          },
+          {
+            "publisher": "DW News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=54kmmnRkmXY",
+            "published_at": "2026-12-09T19:00:09Z"
+          },
+          {
+            "publisher": "Reuters (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+            "published_at": "2026-12-09T16:00:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Số thương vong hai bên đang bị tranh cãi; không chọn một con số.",
+        "Cáo buộc 'Taliban Afghanistan hỗ trợ' là lời của Islamabad, chưa có kiểm chứng độc lập.",
+        "Không gọi đây là 'chiến tranh' khi chưa có định danh chính thức."
+      ],
+      "relevance_score": 2,
+      "virality_score": null,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Vẽ sơ đồ: mỏ Reko Diq ở Balochistan → cáo buộc tuyệt đường → không kích qua biên giới; phân biệt tuyên bố hai bên.",
+      "recommended_video_style": "Phân tích sự kiện",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261210-YO-eu-giam-phu-thuoc-trung-quoc",
+      "title": "EU đề xuất giảm phụ thuộc Trung Quốc trong chuỗi cung ứng nguyên liệu và chip",
+      "category": "Kinh tế quốc tế / EU",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=r_OJHCjQ8a0",
+        "https://www.youtube.com/watch?v=Qf3upUrafQU"
+      ],
+      "original_source": "DW News (17:00Z) và Reuters (16:22Z) — hai kênh cùng một đề xuất của Ủy ban Châu Âu.",
+      "discovered_at": "2026-12-09T19:46:19Z",
+      "published_at": "2026-12-09T16:22:32Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Google News 09/12: Reuters 'What are EU plans to cut high-risk reliance...', Politico 'EU moves to loosen China's grip', EU Today '19 strategic mineral projects'."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (YouTube)",
+            "url": "https://www.youtube.com/watch?v=Qf3upUrafQU",
+            "published_at": "2026-12-09T16:22:32Z"
+          },
+          {
+            "publisher": "DW News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=r_OJHCjQ8a0",
+            "published_at": "2026-12-09T17:00:25Z"
+          },
+          {
+            "publisher": "Politico (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDY4RTg3R3d1R1pnZ3NhTk1BMFF3R29acTlaS3ZXMlp0eVBETlJ4eWt5N2d4VWYxenZYdDNJU2FxaXNEUDdQR1gzU254bDZtNDhQRWE4am4tUlotMFBnNHZ0a2hzNEktcHA1NnphX3c3NG80OWZKUlYwdTBUb0E3Sm5DZGtHVWx2UDBV?oc=5",
+            "published_at": "2026-12-09T14:00:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Đây là đề xuất, chưa phải luật có hiệu lực; không viết 'EU đã cấm'.",
+        "Danh sách dự án khoáng sản chiến lược cần đối chiếu văn bản EC trước khi nêu con số 19."
+      ],
+      "relevance_score": 3,
+      "virality_score": null,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 5,
+      "visual_score": 5,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích khái niệm 'giảm rủi ro' (de-risking) bằng sơ đồ chuỗi cung ứng: nguyên liệu → chế biến → linh kiện, chỉ ra điểm EU muốn thay đổi.",
+      "recommended_video_style": "Giải thích chính sách",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261210-YO-iran-nghi-mot-ngay",
+      "title": "Iran cho nghỉ một ngày trên toàn quốc để tiết kiệm nhiên liệu và kìm cúm",
+      "category": "Xã hội quốc tế / Iran",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=Q294dnZMrT4Q"
+      ],
+      "original_source": "BBC Newscast (18:30Z); đối chiếu CBS, CNBC, Al Jazeera, Washington Post, RFE/RL cùng ngày.",
+      "discovered_at": "2026-12-09T19:46:19Z",
+      "published_at": "2026-12-09T18:30:07Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Google News 09/12 có 6+ bài cùng sự kiện, trong đó Washington Post đăng 43 phút trước lượt quét; BBC nêu lý do do giới chức Iranian đưa ra."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "BBC News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=Q294dnZMrT4Q",
+            "published_at": "2026-12-09T18:30:07Z"
+          },
+          {
+            "publisher": "CBS News (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw?oc=5",
+            "published_at": "2026-12-09T12:00:00Z"
+          },
+          {
+            "publisher": "Radio Free Europe/Radio Liberty (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQamVPTjFfeEM3Z1V4N2tJTWRfLUlGM1RYYjlwNFZDVm1ReUQ0dGlMY1NEcDdqbnNVRUthbEMwVUtYVjhFVTNIMkpiZFdndWI3U09HM2haNXJuM0pMeTNJdThWcnZlY3BjVEJycDRIbXF4TGtpNWk2VGtBd21EeHd4eXRIb1XSAYcBQVVfeYFMTTZpRGMySTNtUk1jeTM1SlFyY1VYRWgyTnJvOVdrLUNiU2NTMXVHRzU0b2ZUQnd6Mzlid000Vk5LM04tVDRHR3BmRWh0b2R4dk5rdXkxV0tVYjBYdUIwV2k0bERRRDlmOTNzMk5hQ202T1lXUnlROFF2djM0dFN4azlldVpXMFFV?oc=5",
+            "published_at": "2026-12-09T14:00:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Lý do 'thiếu nhiên liệu' và 'dịch cúm' là giải thích của giới chức; chưa có số liệu độc lập về mức độ thiếu hụt.",
+        "Không suy rộng thành 'khủng hoảng năng lượng toàn Iran' hay gắn với tuyên bố Hormuz đã có hồ sơ C-03 (08/12)."
+      ],
+      "relevance_score": 1,
+      "virality_score": null,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 4,
+      "visual_score": 4,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích cơ chế 'ngày nghỉ tiết kiệm năng lượng': cơ quan nhà trường đóng cửa, điện/nhiên liệu được ưu tiên — kể bằng dữ kiện đã đăng.",
+      "recommended_video_style": "Tin quốc tế",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261210-YO-uk-cyber-plan",
+      "title": "Anh công bố Kế hoạch hành động an ninh mạng quốc gia, siết với tin tặc",
+      "category": "Công nghệ quốc tế / An ninh mạng",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=6BlugVgqUOM"
+      ],
+      "original_source": "BBC News (19:27Z); có thông cáo chính thức GOV.UK và bài IT Pro cùng ngày.",
+      "discovered_at": "2026-12-09T19:46:19Z",
+      "published_at": "2026-12-09T19:27:37Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Video BBC mới nhất trong feed (19:27Z); GOV.UK đăng thông cáo 'national reckoning' 09/12, IT Pro giải thích kế hoạch."
+      ],
+      "corroboration": {
+        "status": "confirmed",
+        "official_sources": [
+          {
+            "publisher": "BBC News (YouTube)",
+            "url": "https://www.youtube.com/watch?v=6BlugVgqUOM",
+            "published_at": "2026-12-09T19:27:37Z"
+          },
+          {
+            "publisher": "GOV.UK (thông cáo chính thức, qua Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcHZMOHEzaElFR1VzUDlNd00zbzh2V2hBTy16aWNsNzBxa1dIU0NHRWdUZzd4OU93b2wwSHNKZkhvWUxXYXBXUnptbEZaRGFySGt0dlgxbUFid2t4a0N1RHliUVVCbGFIcFBTbUdVUlY3X0NhY0V0QlpvRDVUVExFZFJGNVV4YlBIOVdMRlRqYXU3UTFrcU9PY1JBQlA5b1lXa0lrVGZQd2NqSlVKTkg2Z0xNV1ZwX3RQYkdlYmRXeWZPb0MzUTdmRURiQ1RTa3MtM09lUWh1eHBGODhJWEtRbWJIc2RMbEdPT0I5b0FZU2w3YjBQcF9NWmxFLTlRRDAzRVMxQkhjTQ?oc=5",
+            "published_at": "2026-12-09T07:00:00Z"
+          },
+          {
+            "publisher": "IT Pro (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdHlGQldvb19XSU9xLXljT2dRQkcxRUloMEg0VHZCdE51WGZ2NE1HWU5LMDNNd2xRVWVlR2E3OXZPdlAtbXJvRmtXZWtfOVFkU3o5eTJoTE8wUlliLUltWjA1M1J5alpxdTQ4QzRJMHpvcU9Xa2VIcWE2SV81dWlQc0UyeDQ2UkVFV2l1cU4wS1ZsNHRERmVlaFV2b2FCcllxOVJTUXctczZxTzVHTXFWT05GS1QtTDlUejc4?oc=5",
+            "published_at": "2026-12-09T11:00:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Chưa mở thông cáo GOV.UK để trích đúng tên biện pháp; không tự nói 'cấm ransomware' hay 'phạt doanh nghiệp' khi chưa đọc văn bản.",
+        "Video BBC có đoạn về Woolworths (Úc) bị tấn công — không gộp thành sự kiện Anh."
+      ],
+      "relevance_score": 2,
+      "virality_score": null,
+      "recency_score": 5,
+      "credibility_score": 5,
+      "explainer_score": 5,
+      "visual_score": 4,
+      "verification_status": "confirmed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích ba lớp: doanh nghiệp tự phòng, cảnh sát có thêm quyền, và vì sao AI làm tấn công tăng — dùng card thay vì footage.",
+      "recommended_video_style": "Công nghệ dễ hiểu",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261210-YO-rubio-ukraine-venezuela",
+      "title": "Rubio cảnh báo chiến tranh Ukraine còn kéo dài, nói Mỹ thúc đẩy đàm phán",
+      "category": "Chính trị quốc tế / Mỹ",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=Z7iOONr2nM8Z",
+        "https://www.youtube.com/watch?v=KNklqwzOsvY",
+        "https://www.youtube.com/shorts/Ed7q_43fMfU"
+      ],
+      "original_source": "Al Jazeera (18:43Z + short 19:32Z) và Reuters (LIVE 17:38Z) — cùng một cuộc họp báo cuối năm của Ngoại trưởng Rubio.",
+      "discovered_at": "2026-12-09T19:46:19Z",
+      "published_at": "2026-12-09T17:38:39Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "3 video / 2 kênh trong vòng 2 giờ; Reuters phát LIVE toàn phần, AJ trích đoạn Ukraine và đoạn 'gratitude' với Zelensky."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (YouTube, LIVE)",
+            "url": "https://www.youtube.com/watch?v=KNklqwzOsvY",
+            "published_at": "2026-12-09T17:38:39Z"
+          },
+          {
+            "publisher": "Al Jazeera English (YouTube)",
+            "url": "https://www.youtube.com/watch?v=Z7iOONr2nM8Z",
+            "published_at": "2026-12-09T18:43:05Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Chỉ là phát ngôn của Ngoại trưởng Mỹ trong cuộc họp báo; không viết như quyết định chính sách mới.",
+        "Nhận xét về Venezuela nằm trong cùng phát ngôn — tách riêng nếu đưa vào kịch bản.",
+        "Không gộp với video 'Rubio urges Zelensky gratitude' thành hai nguồn độc lập (cùng sự kiện)."
+      ],
+      "relevance_score": 2,
+      "virality_score": null,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 4,
+      "visual_score": 3,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Phân biệt ba thông điệp trong một cuộc họp báo: Ukraine, NATO, Venezuela; chỉ kể phát ngôn có video gốc.",
+      "recommended_video_style": "Bản tin tổng hợp",
+      "priority": 4,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261210-YO-cyclone-kaani-sri-lanka",
+      "title": "Bão Kaani và mưa lớn ảnh hưởng hơn 23.000 người ở Sri Lanka",
+      "category": "Thiên tai quốc tế",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=13M8bLFca-o"
+      ],
+      "original_source": "Reuters (17:29Z); đối chiếu Anadolu Ajansı và các bản tin địa phương cùng ngày.",
+      "discovered_at": "2026-12-09T19:46:19Z",
+      "published_at": "2026-12-09T17:29:23Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Google News: Reuters 1 giờ trước quét, Anadolu 6 giờ trước, cùng nêu 'more than 23,000 affected'."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "Reuters (YouTube)",
+            "url": "https://www.youtube.com/watch?v=13M8bLFca-o",
+            "published_at": "2026-12-09T17:29:23Z"
+          },
+          {
+            "publisher": "Anadolu Ajansı (Google News aggregator)",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2xwWFVSeDFaMkNWeXFCY0ZoMEtQMjNLcjdLcXg5VGN2ZGZGdC1URzMtY2RxVGlPakQ3T01vbFBDZjFMSl8xZ1pDaFhadlVmODl2S1lGYm03LURGUnVlaU1KcExVQ055a19ET1BWMDdodjB2bExzYUJ2aFUtU3NWOGFSN0J4dTF5d2pkVjhKazY5clZIb0E?oc=5",
+            "published_at": "2026-12-09T13:00:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Số 23.000 là theo giới chức Sri Lanka; không tự nâng lên số nạn nhân hay số người chết.",
+        "Bão vẫn ở ngoài khơi theo một số nguồn — cần phân biệt mưa lớn trên đất liền và đường đi của bão."
+      ],
+      "relevance_score": 1,
+      "virality_score": null,
+      "recency_score": 5,
+      "credibility_score": 4,
+      "explainer_score": 4,
+      "visual_score": 4,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Dùng bản đồ tự dựng để chỉ khác biệt giữa 'bão ở ngoài khơi' và 'mưa gây ngập trên đất liền'.",
+      "recommended_video_style": "Tin quốc tế",
+      "priority": 3,
+      "already_in_research": null
+    },
+    {
+      "event_id": "SN20261210-YO-vn-trien-lam-quoc-phong",
+      "title": "Triển lãm Quốc phòng Việt Nam 2026 khai mạc 10/12, giới thiệu 48 chủng loại khí tài tự chủ",
+      "category": "Việt Nam / Quốc phòng",
+      "platforms": [
+        "YouTube"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=y2_iJODDBYMy2_iJODDBYM",
+        "https://www.youtube.com/watch?v=hEDnUhP7OdEhEDnUhP7OdE"
+      ],
+      "original_source": "VTV24 (14:30Z và 05:30Z) — dẫn thông tin ban tổ chức; chưa có nguồn báo chí độc lập khác trong lượt quét.",
+      "discovered_at": "2026-12-09T19:46:19Z",
+      "published_at": "2026-12-09T14:30:03Z",
+      "engagement_metrics": null,
+      "trend_evidence": [
+        "Hai video VTV24RSS 09/12 cùng sự kiện; nội dung nêu quy mô gần 124.000 m², 80 đoàn khách từ 44 quốc gia, 48 chủng loại khí tài — tất cả từ ban tổ chức."
+      ],
+      "corroboration": {
+        "status": "attributed",
+        "official_sources": [
+          {
+            "publisher": "VTV24 (YouTube)",
+            "url": "https://www.youtube.com/watch?v=y2_iJODDBYMy2_iJODDBYM",
+            "published_at": "2026-12-09T14:30:03Z"
+          },
+          {
+            "publisher": "VTV24 (YouTube, video trải nghiệm)",
+            "url": "https://www.youtube.com/watch?v=hEDnUhP7OdEhEDnUhP7OdE",
+            "published_at": "2026-12-09T05:30:00Z"
+          }
+        ]
+      },
+      "unresolved_questions": [
+        "Mọi con số (124.000 m², 80 đoàn, 44 quốc gia, 48 chủng loại) đều từ ban tổ chức qua VTV24 — cần VNA/Bộ Quốc phòng xác nhận trước khi đưa vào kịch bản.",
+        "Không dùng hình ảnh khí tài từ video VTV24 khi chưa rõ quyền; dựng infographic từ số liệu đã xác minh.",
+        "Sự kiện diễn ra ngày 10/12 (hôm nay) — cập nhật sau khi khai mạc nếu có số liệu mới."
+      ],
+      "relevance_score": 5,
+      "virality_score": null,
+      "recency_score": 5,
+      "credibility_score": 3,
+      "explainer_score": 4,
+      "visual_score": 5,
+      "verification_status": "attributed",
+      "recency_error": false,
+      "editorial_angle": "Giải thích 'tự chủ nghiên cứu và phát triển' khác với 'sao chép': bảng phân loại khí tài và mốc triển lãm, không quảng cáo vũ khí.",
+      "recommended_video_style": "Tin xã hội",
+      "priority": 3,
+      "already_in_research": null
+    }
+  ]
+}

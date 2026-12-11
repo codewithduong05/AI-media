@@ -4,6 +4,9 @@
   "private": true,
   "scripts": {
     "studio": "remotion studio src/index.ts",
+    "check:subtitle": "node --experimental-strip-types scripts/check-subtitle-timing.mts",
+    "check:ticker": "node --experimental-strip-types scripts/check-ticker-discovery.mts",
+    "typecheck": "tsc --noEmit",
     "render:demo": "remotion render src/index.ts VietnamNews ../output/demo-explainer.mp4 --props=../data/demo-explainer.json --concurrency=1"
   },
   "dependencies": {

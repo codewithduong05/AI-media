@@ -2,6 +2,9 @@ from __future__ import annotations
 
 import json
 import logging
+import os
+import tempfile
+import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -187,7 +190,14 @@ def _collect_international(categories: list[str], hours_back: Any, limit: int) -
                 })
     items = enrich([i for i in found if within_hours(i, hours)])
     items = deduplicate(items)
-    return items[:max(1, min(limit, 40))], health
+    # Không cắt ở đây: caller sẽ sắp xếp theo chuyên mục rồi mới cắt limit (B-02).
+    # Giữ một trần an toàn để tránh trả quá nhiều item vào context của model.
+    return items[:200], health
+
+
+def _limit(items: list[dict[str, Any]], limit: int, cap: int = 40) -> list[dict[str, Any]]:
+    """Cắt sau khi caller đã sắp xếp theo ưu tiên chuyên mục."""
+    return items[:max(1, min(limit, cap))]
 
 
 def _result(scope: str, categories: list[str], hours_back: Any, limit: int, items: list[dict[str, Any]], health: list[dict[str, Any]]) -> str:
@@ -207,7 +217,7 @@ def _result(scope: str, categories: list[str], hours_back: Any, limit: int, item
 def get_world_news(hours_back: Any = 24, limit: int = 12) -> str:
     """World breaking news from registered international RSS feeds (BBC/Guardian/DW/France24/NPR/NYT/CNA + Reuters/AP via Google News). Timezone: UTC with Asia/Ho_Chi_Minh display."""
     items, health = _collect_international(["world", "wire"], hours_back, limit)
-    return _result("world_breaking", ["world", "wire"], hours_back, limit, items, health)
+    return _result("world_breaking", ["world", "wire"], hours_back, limit, _limit(items, limit), health)
 
 
 @mcp.tool()
@@ -216,7 +226,7 @@ def get_international_politics(hours_back: Any = 24, limit: int = 12) -> str:
     items, health = _collect_international(["politics", "world", "wire"], hours_back, limit)
     politics = [i for i in items if i.get("topic") == "international_politics"]
     rest = [i for i in items if i.get("topic") != "international_politics"]
-    return _result("international_politics", ["politics", "world", "wire"], hours_back, limit, politics + rest, health)
+    return _result("international_politics", ["politics", "world", "wire"], hours_back, limit, _limit(politics + rest, limit), health)
 
 
 @mcp.tool()
@@ -231,7 +241,7 @@ def get_international_technology(hours_back: Any = 24, limit: int = 12) -> str:
         has_core = has_any_keyword(hay, core)
         return (1 if has_core else 0, i.get("freshness_score", 0))
     tech.sort(key=tech_rank, reverse=True)
-    return _result("international_technology", ["technology", "science", "wire"], hours_back, limit, tech + rest, health)
+    return _result("international_technology", ["technology", "science", "wire"], hours_back, limit, _limit(tech + rest, limit), health)
 
 
 @mcp.tool()
@@ -245,7 +255,7 @@ def get_international_society(hours_back: Any = 24, limit: int = 12) -> str:
         hay = (i.get("headline_original", "") + " " + i.get("summary", "")).lower()
         return (1 if has_any_keyword(hay, core) else 0, i.get("freshness_score", 0))
     society.sort(key=society_rank, reverse=True)
-    return _result("international_society", ["world", "science", "health", "wire"], hours_back, limit, society + rest, health)
+    return _result("international_society", ["world", "science", "health", "wire"], hours_back, limit, _limit(society + rest, limit), health)
 
 
 @mcp.tool()
@@ -336,6 +346,92 @@ def get_source_metadata(source_id: str = "") -> str:
     }, ensure_ascii=False, indent=2)
 
 
+def _write_registry_atomic(registry: dict[str, Any]) -> None:
+    """Ghi registry qua file tạm cùng thư mục rồi os.replace — tránh file hỏng khi crash giữa chừng."""
+    payload = json.dumps(registry, ensure_ascii=False, indent=2) + "\n"
+    REGISTRY_PATH.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(prefix=".registry-", suffix=".tmp", dir=str(REGISTRY_PATH.parent))
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            fh.write(payload)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(tmp_name, REGISTRY_PATH)
+    except BaseException:
+        try:
+            os.unlink(tmp_name)
+        except OSError:
+            pass
+        raise
+
+
+def _check_one_feed(source: dict[str, Any], now_iso: str, timeout: int) -> dict[str, Any]:
+    """Kiểm tra một feed. Phân biệt lỗi mạng tạm thời với lỗi HTTP thực sự.
+
+    Chỉ lỗi HTTP 4xx/5xx lặp lại hoặc feed rỗng dai ngày mới đủ điều kiện tắt nguồn;
+    lỗi mạng/timeout không bao giờ tự động ghi `enabled=false`.
+    """
+    try:
+        _, h = fetch_feed(source, timeout=timeout)
+    except urllib.error.HTTPError as exc:
+        return {
+            "source_id": source["source_id"],
+            "feed_status": "unhealthy_error",
+            "error_class": "http",
+            "http_status": exc.code,
+            "disable_candidate": 400 <= exc.code < 600,
+            "error": f"HTTP {exc.code}"[:160],
+            "last_checked": now_iso,
+        }
+    except (urllib.error.URLError, TimeoutError, OSError) as exc:
+        return {
+            "source_id": source["source_id"],
+            "feed_status": "unhealthy_network",
+            "error_class": "network",
+            "disable_candidate": False,
+            "error": str(exc)[:160],
+            "last_checked": now_iso,
+        }
+    except Exception as exc:
+        return {
+            "source_id": source["source_id"],
+            "feed_status": "unhealthy_error",
+            "error_class": "parse",
+            "disable_candidate": False,
+            "error": str(exc)[:160],
+            "last_checked": now_iso,
+        }
+
+    newest = h.get("newest_utc", "")
+    age_h = None
+    if newest:
+        try:
+            dt = datetime.fromisoformat(newest.replace("Z", "+00:00"))
+            age_h = round((datetime.now(timezone.utc) - dt).total_seconds() / 3600, 1)
+        except (TypeError, ValueError):
+            age_h = None
+    if h["entry_count"] == 0:
+        status = "unhealthy_empty"
+    elif not h["has_dates"]:
+        status = "healthy_no_dates"
+    elif age_h is not None and age_h > 168:
+        status = "unhealthy_stale"
+    elif age_h is not None and age_h > 72:
+        status = "healthy_stale"
+    else:
+        status = "healthy"
+    # Feed rỗng đây là tín hiệu tắt nguồn, nhưng chỉ khi đã từng có dữ liệu (không phải feed mới).
+    disable_candidate = status == "unhealthy_empty" and bool(source.get("last_checked"))
+    h.update({
+        "feed_status": status,
+        "age_hours": age_h,
+        "last_checked": now_iso,
+        "error_class": "ok",
+        "disable_candidate": disable_candidate,
+    })
+    return h
+
+
 @mcp.tool()
 def validate_feed_health(source_id: str = "") -> str:
     """Check each registered RSS feed over HTTP and with a real RSS parser. Marks unhealthy/empty/stale feeds and writes feed_status + last_checked back to the registry. HTTP 200 alone is NOT proof of fresh data."""
@@ -345,44 +441,56 @@ def validate_feed_health(source_id: str = "") -> str:
         return json.dumps({"error": f"unknown source_id: {source_id}"}, ensure_ascii=False)
     now_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
     results: list[dict[str, Any]] = []
+
+    # 21 feed / 4 luồng / 8s mỗi feed => tối đa ~6 lượt * 8s = 48s, an toàn dưới timeout 60s của MCP.
+    # fetch_feed nhận timeout tuỳ ý; dùng 8s thay vì mặc định 15s.
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        futures = {pool.submit(_check_one_feed, s, now_iso, 8): s for s in targets}
+        for future in as_completed(futures):
+            source = futures[future]
+            try:
+                results.append(future.result())
+            except Exception as exc:  # chính _check_one_feed đã bắt; đây là lớp an toàn cuối
+                results.append({
+                    "source_id": source["source_id"],
+                    "feed_status": "unhealthy_error",
+                    "error_class": "unexpected",
+                    "disable_candidate": False,
+                    "error": str(exc)[:160],
+                    "last_checked": now_iso,
+                })
+
+    results.sort(key=lambda r: r.get("source_id", ""))
+    any_success = any(r.get("error_class") == "ok" for r in results)
+
     by_id = {s["source_id"]: s for s in registry["sources"]}
-    for source in targets:
-        try:
-            _, h = fetch_feed(source)
-            newest = h.get("newest_utc", "")
-            age_h = None
-            if newest:
-                dt = datetime.fromisoformat(newest.replace("Z", "+00:00"))
-                age_h = round((datetime.now(timezone.utc) - dt).total_seconds() / 3600, 1)
-            if h["entry_count"] == 0:
-                status = "unhealthy_empty"
-            elif not h["has_dates"]:
-                status = "healthy_no_dates"
-            elif age_h is not None and age_h > 168:
-                status = "unhealthy_stale"
-            elif age_h is not None and age_h > 72:
-                status = "healthy_stale"
-            else:
-                status = "healthy"
-            h.update({"feed_status": status, "age_hours": age_h, "last_checked": now_iso})
-            results.append(h)
-        except Exception as exc:
-            results.append({
-                "source_id": source["source_id"],
-                "feed_status": "unhealthy_error",
-                "error": str(exc)[:160],
-                "last_checked": now_iso,
-            })
-        entry = by_id.get(source["source_id"])
-        if entry:
-            match = next((r for r in results if r["source_id"] == source["source_id"]), None)
-            if match:
-                entry["feed_status"] = match["feed_status"]
-                entry["last_checked"] = now_iso
-                if match["feed_status"].startswith("unhealthy"):
-                    entry["enabled"] = False
-    REGISTRY_PATH.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    return json.dumps({"checked_at": now_iso, "count": len(results), "results": results, "registry_updated": str(REGISTRY_PATH)}, ensure_ascii=False, indent=2)
+    for result in results:
+        entry = by_id.get(result.get("source_id", ""))
+        if not entry:
+            continue
+        entry["feed_status"] = result["feed_status"]
+        entry["last_checked"] = now_iso
+        # Không tự tắt nguồn vì lỗi mạng/timeout; chỉ tắt khi có bằng chứng HTTP lặp lại hoặc feed rỗng dai ngày.
+        if result.get("disable_candidate") and entry.get("consecutive_failures", 0) >= 2:
+            entry["enabled"] = False
+        if result.get("error_class") == "http":
+            entry["consecutive_failures"] = entry.get("consecutive_failures", 0) + 1
+        elif result.get("error_class") == "ok":
+            entry["consecutive_failures"] = 0
+
+    registry_updated = False
+    if any_success or not targets:
+        _write_registry_atomic(registry)
+        registry_updated = True
+
+    return json.dumps({
+        "checked_at": now_iso,
+        "count": len(results),
+        "results": results,
+        "registry_updated": registry_updated,
+        "registry_skipped_reason": None if registry_updated else "no_successful_check",
+        "registry_path": str(REGISTRY_PATH),
+    }, ensure_ascii=False, indent=2)
 
 
 if __name__ == "__main__":

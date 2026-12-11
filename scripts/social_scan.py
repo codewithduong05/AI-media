@@ -138,6 +138,61 @@ def render_report(mode: str, date: str, cands: list[dict[str, Any]], raw_count: 
     return "\n".join(lines) + "\n"
 
 
+_VERIFICATION_STATUSES = {"confirmed", "attributed_claim", "disputed", "unverified", "corrected"}
+# Các khóa danh sách nguồn trong `corroboration` được gộp (union) khi gom nhóm.
+_CORROBORATION_LIST_FIELDS = ("official_sources", "corroborating_sources", "sources")
+
+
+def _item_status(it: dict[str, Any]) -> str:
+    """Trạng thái xác minh của một item thô; chấp nhận cả dạng lồng trong corroboration."""
+    corr = it.get("corroboration") if isinstance(it.get("corroboration"), dict) else {}
+    raw = str(it.get("verification_status") or corr.get("status") or "unverified").strip().lower()
+    return raw if raw in _VERIFICATION_STATUSES else "unverified"
+
+
+def _merge_corroboration(group_items: list[dict[str, Any]]) -> dict[str, Any]:
+    """Gộp corroboration của cả nhóm thay vì giữ của item đầu tiên (B-13/T-12).
+
+    - Mọi trường danh sách nguồn được union, giữ thứ tự xuất hiện đầu.
+    - Trạng thái: `corrected`/`disputed` thắng (thận trọng) nếu có bất kỳ item nào.
+      `confirmed` chỉ khi có ≥2 item độc lập cùng khai confirmed, hoặc 1 item
+      confirmed kèm ≥2 nguồn chính thức phân biệt — không tự nâng confirmed
+      chỉ vì một item tự khai. Còn lại: một khai confirmed chưa đủ bằng chứng
+      độc lập hạ xuống `attributed_claim`; `attributed_claim` thắng `unverified`.
+    """
+    merged: dict[str, Any] = {"status": "unverified", "official_sources": []}
+    for f in _CORROBORATION_LIST_FIELDS:
+        merged[f] = []
+    confirmed_items = 0
+    confirmed_official: list[str] = []
+    statuses: list[str] = []
+    for it in group_items:
+        corr = it.get("corroboration") if isinstance(it.get("corroboration"), dict) else {}
+        status = _item_status(it)
+        statuses.append(status)
+        for f in _CORROBORATION_LIST_FIELDS:
+            vals = corr.get(f)
+            if not isinstance(vals, list):
+                vals = [vals] if vals else []
+            for v in vals:
+                if v and str(v) not in [str(x) for x in merged[f]]:
+                    merged[f].append(v)
+        if status == "confirmed":
+            confirmed_items += 1
+            for v in (corr.get("official_sources") or []):
+                if v and str(v) not in [str(x) for x in confirmed_official]:
+                    confirmed_official.append(v)
+    if "corrected" in statuses:
+        merged["status"] = "corrected"
+    elif "disputed" in statuses:
+        merged["status"] = "disputed"
+    elif confirmed_items >= 2 or (confirmed_items == 1 and len(confirmed_official) >= 2):
+        merged["status"] = "confirmed"
+    elif confirmed_items == 1 or "attributed_claim" in statuses:
+        merged["status"] = "attributed_claim"
+    return merged
+
+
 def dedupe(items: list[dict[str, Any]], date: str, mode: str) -> list[dict[str, Any]]:
     """Gom theo event_id; giữ mọi nguồn & thời điểm phát hiện."""
     grouped: dict[str, dict[str, Any]] = {}
@@ -169,6 +224,9 @@ def dedupe(items: list[dict[str, Any]], date: str, mode: str) -> list[dict[str, 
         ev = it.get("trend_evidence")
         if ev:
             g["trend_evidence"].append(ev)
+        for q in (it.get("unresolved_questions") or []):
+            if q and q not in g["unresolved_questions"]:
+                g["unresolved_questions"].append(q)
         g["_scores"].append(it)
     out = []
     for g in grouped.values():
@@ -179,7 +237,10 @@ def dedupe(items: list[dict[str, Any]], date: str, mode: str) -> list[dict[str, 
             vals = [v for v in vals if v is not None]
             merged[f] = (min(vals) if f == "credibility_score" else max(vals)) if vals else None
         merged["credibility_score"] = merged["credibility_score"] or 1
-        merged["verification_status"] = g["corroboration"].get("status", "unverified")
+        # Gộp corroboration/verification từ MỌI item trong nhóm, không giữ
+        # trạng thái của item đầu tiên (B-13/T-12).
+        merged["corroboration"] = _merge_corroboration(g["_scores"])
+        merged["verification_status"] = merged["corroboration"]["status"]
         # Quy ước hoàn thiện: item bị hiệu chỉnh mốc thời gian / tin cũ trả lại
         # không được giữ điểm credibility cao (dễ đọc nhầm là tin mới đáng tin).
         if merged["verification_status"] == "corrected":

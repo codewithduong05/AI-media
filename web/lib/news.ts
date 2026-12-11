@@ -4,6 +4,15 @@ import fs from "node:fs";
 import path from "node:path";
 import { REPO_ROOT } from "./allowlist";
 
+/** Lỗi dữ liệu (file thiếu/hỏng) — khác với lỗi xác thực, để route trả 500 thay vì 401 giả. */
+export class NewsDataError extends Error {
+  readonly code = "NEWS_DATA_ERROR";
+  constructor(message: string) {
+    super(message);
+    this.name = "NewsDataError";
+  }
+}
+
 export interface NewsItem {
   id: string;
   headline: string;
@@ -158,17 +167,25 @@ export function listResearchFiles(): Array<{ date: string; path: string; count: 
     .map((e) => {
       const file = path.join(dir, e.name, "candidates.json");
       let count = 0;
-      try {
-        const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
-        count = Array.isArray(parsed?.candidates) ? parsed.candidates.length : 0;
-      } catch {
-        count = 0;
+      let updated: string | null = null;
+      if (fs.existsSync(file)) {
+        try {
+          const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
+          count = Array.isArray(parsed?.candidates) ? parsed.candidates.length : 0;
+        } catch {
+          count = 0;
+        }
+        try {
+          updated = fs.statSync(file).mtime.toISOString();
+        } catch {
+          updated = null;
+        }
       }
       return {
         date: e.name,
         path: path.relative(REPO_ROOT, file),
         count,
-        updated: fs.statSync(file).mtime.toISOString(),
+        updated: updated ?? new Date(0).toISOString(),
       };
     })
     .sort((a, b) => b.date.localeCompare(a.date));
@@ -178,7 +195,17 @@ export function readResearch(date: string): Record<string, unknown> | null {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
   const file = path.join(REPO_ROOT, "data", "research", date, "candidates.json");
   if (!fs.existsSync(file)) return null;
-  return JSON.parse(fs.readFileSync(file, "utf8")) as Record<string, unknown>;
+  let raw: string;
+  try {
+    raw = fs.readFileSync(file, "utf8");
+  } catch (err) {
+    throw new NewsDataError(`Không đọc được hồ sơ nghiên cứu ${date}: ${(err as Error).message}`);
+  }
+  try {
+    return JSON.parse(raw) as Record<string, unknown>;
+  } catch (err) {
+    throw new NewsDataError(`Hồ sơ nghiên cứu ${date} không phải JSON hợp lệ: ${(err as Error).message}`);
+  }
 }
 
 export function listScripts(): Array<{ name: string; path: string; updated: string }> {

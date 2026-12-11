@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { requireUser, verifyCsrf, auditAction, rateLimit } from "@/lib/auth";
+import { requireUser, verifyCsrf, auditAction, rateLimit, verifyAdminPassword } from "@/lib/auth";
 import { buildCleanupPlan, executeCleanup, type CleanupScope } from "@/lib/cleanup";
 
 export const runtime = "nodejs";
@@ -44,7 +44,9 @@ export async function POST(request: Request) {
     if (!(await verifyCsrf(parsed.data.csrf))) {
       return NextResponse.json({ error: "CSRF không hợp lệ" }, { status: 403 });
     }
-    if (parsed.data.password !== "123") {
+    // The confirmation password is the real admin password (scrypt hash in
+    // settings). A shared literal protected nothing (B-29).
+    if (!verifyAdminPassword(parsed.data.password)) {
       auditAction(actor, "cleanup_rejected", "api/cleanup", "invalid cleanup password");
       return NextResponse.json({ error: "Mật khẩu xác nhận không đúng." }, { status: 403 });
     }

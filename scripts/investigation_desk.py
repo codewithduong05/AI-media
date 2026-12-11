@@ -16,8 +16,10 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
+import tempfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -71,16 +73,37 @@ def load(date: str) -> dict[str, Any]:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def save(date: str, store: dict[str, Any], force: bool = False) -> Path:
+def save(date: str, store: dict[str, Any], force: bool = False, update: bool = False) -> Path:
+    """Ghi store ra file.
+
+    - force=True: ghi đè rõ ràng theo ý người dùng (--force).
+    - update=True: cập nhật tại chỗ file đã load (dùng cho cmd_status), vẫn ghi atomic
+      nhưng không bị chặn bởi quy tắc "không ghi đè" của research intake.
+    - mặc định: từ chối ghi nếu file đã tồn tại.
+    """
     d = day_dir(date)
     d.mkdir(parents=True, exist_ok=True)
     path = candidates_path(date)
-    if path.exists() and not force:
+    if path.exists() and not force and not update:
         raise FileExistsError(
             f"{path} already exists. Refusing to overwrite. Pass --force only after explicit approval."
         )
     store["updated_at"] = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
-    path.write_text(json.dumps(store, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    payload = json.dumps(store, ensure_ascii=False, indent=2) + "\n"
+    # B-12: ghi qua file tạm cùng thư mục rồi os.replace — crash giữa chừng không hỏng file cũ.
+    fd, tmp_name = tempfile.mkstemp(prefix=".candidates-", suffix=".tmp", dir=str(d))
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            fh.write(payload)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(tmp_name, path)
+    except BaseException:
+        try:
+            os.unlink(tmp_name)
+        except OSError:
+            pass
+        raise
     return path
 
 
@@ -187,22 +210,45 @@ def cmd_add(args: argparse.Namespace) -> int:
     raw = json.loads(Path(args.file).read_text(encoding="utf-8"))
     items = raw if isinstance(raw, list) else [raw]
     existing = {c["candidate_id"] for c in store["candidates"]}
+
+    # B-12: chuẩn hoá + validate TOÀN BỘ batch trước khi mutate store.
+    # Nếu có item lỗi → không ghi gì, không mất các item hợp lệ đã xử lý trước đó.
+    prepared: list[dict[str, Any]] = []
+    all_errors: list[str] = []
+    seen_in_batch: set[str] = set()
     for item in items:
-        if item["candidate_id"] in existing:
-            print(f"SKIP duplicate candidate_id: {item['candidate_id']}")
+        cid = item.get("candidate_id", "?")
+        if cid in existing or cid in seen_in_batch:
+            print(f"SKIP duplicate candidate_id: {cid}")
             continue
+        normalized = dict(item)
         for group in ("original_sources", "corroborating_sources", "official_sources"):
-            item[group] = [normalize_source(s) for s in item.get(group, [])]
-        item["independent_origin_count"] = independent_origins(item)
-        item.setdefault("status_history", [])
-        add_history(item, "created", "initial research intake")
-        errors = validate_candidate(item)
+            normalized[group] = [normalize_source(s) for s in item.get(group, [])]
+        normalized["independent_origin_count"] = independent_origins(normalized)
+        normalized.setdefault("status_history", [])
+        errors = validate_candidate(normalized)
         if errors:
-            print(f"INVALID {item['candidate_id']}: " + "; ".join(errors), file=sys.stderr)
-            return 2
-        store["candidates"].append(item)
-        existing.add(item["candidate_id"])
-    p = save(args.date, store, force=True)
+            all_errors.append(f"INVALID {cid}: " + "; ".join(errors))
+            continue
+        add_history(normalized, "created", "initial research intake")
+        prepared.append(normalized)
+        seen_in_batch.add(cid)
+
+    if all_errors:
+        for msg in all_errors:
+            print(msg, file=sys.stderr)
+        print("BATCH REJECTED: không ghi file; dữ liệu cũ giữ nguyên.", file=sys.stderr)
+        return 2
+    if not prepared:
+        print("NO NEW CANDIDATES: không có item mới để ghi.", file=sys.stderr)
+        return 0
+
+    store["candidates"].extend(prepared)
+    try:
+        p = save(args.date, store, force=bool(getattr(args, "force", False)))
+    except FileExistsError as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 2
     print(f"UPDATED: {p} | total {len(store['candidates'])} candidates")
     return 0
 
@@ -237,7 +283,7 @@ def cmd_status(args: argparse.Namespace) -> int:
             "auto-promoted to a script.",
             file=sys.stderr,
         )
-    p = save(args.date, store, force=True)
+    p = save(args.date, store, update=True)
     print(f"{p}: {args.candidate_id} -> {new}")
     return 0
 
@@ -260,7 +306,9 @@ def build_parser() -> argparse.ArgumentParser:
     pi = sub.add_parser("init", help="create empty candidates.json for a date")
     pi.add_argument("date"); pi.set_defaults(func=cmd_init)
     pa = sub.add_parser("add", help="add candidate(s) from a JSON file")
-    pa.add_argument("date"); pa.add_argument("file"); pa.set_defaults(func=cmd_add)
+    pa.add_argument("date"); pa.add_argument("file")
+    pa.add_argument("--force", action="store_true", help="explicitly allow overwriting an existing day file")
+    pa.set_defaults(func=cmd_add)
     ps = sub.add_parser("status", help="change candidate status with history")
     ps.add_argument("date"); ps.add_argument("candidate_id")
     ps.add_argument("action", choices=["verify", "hold", "approve", "reject"])

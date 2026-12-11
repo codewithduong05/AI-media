@@ -1,0 +1,938 @@
+[
+  {
+    "candidate_id": "SN20261210-YO-vn-tajikistan",
+    "event_title": "Việt Nam và Tajikistan ký tuyên bố chung về tiếp tục phát triển quan hệ hữu nghị và hợp tác toàn diện, cùng có lợi trong kỷ nguyên mới (Hà Nội, 09/12/2026)",
+    "category": "Việt Nam / Đối ngoại",
+    "priority_score": 5,
+    "original_sources": [
+      {
+        "publisher": "VietnamPlus/VNA",
+        "country": "VN",
+        "title": "Vietnam, Tajikistan issue joint statement on continued development of friendly relations, cooperation",
+        "url": "https://en.vietnamplus.vn/vietnam-tajikistan-issue-joint-statement-on-continued-development-of-friendly-relations-cooperation-post356909.vnp",
+        "published_at": "2026-12-09T13:49:17Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "văn bản tuyên bố chung do Thông tấn xã Việt Nam dịch và đăng; đã mở và đọc toàn văn 10 mục. Trang ghi published 20:49:17+07:00, modified 21:05:46+07:00. Giờ scan 13:49Z khớp 20:49 giờ VN.",
+        "note": "Xác nhận: Tổng Thư ký Tô Lâm và Tổng thống Tajikistan Emomali Rahmon hội đàm 09/12 trong chuyến thăm 08–10/12; ký tuyên bố chung tại Hà Nội 09/12/2026, ba ngôn ngữ Việt–Tajik–Nga có giá trị như nhau. Toàn văn gồm 9 nhóm hợp tác + kết luận: (1) chính trị, (2) quốc phòng/an ninh, (3) kinh tế–thương mại–đầu tư, (4) nông nghiệp/an ninh lương thực, (5) vận tải/logistics/kết nối, (6) năng lượng/xanh/nước/khí hậu, (7) khoa học–công nghệ–chuyển đổi số, (8) văn hóa/giáo dục/du lịch/giao lưu nhân dân, (9) hợp tác quốc tế/khu vực. Có Ủy ban chung về hợp tác kinh tế–thương mại theo Điều 7 Thỏa thuận 19/01/1999; lộ trình hợp tác song phương; ưu tiên công nghiệp, chế biến nguyên liệu, dệt may, nông nghiệp, doanh nghiệp nhỏ và vừa. Đề cập Hồi nghị Hà Nội (Công ước Liên Hợp Quốc về chống tội phạm mạng), tiến trình Dushanbe về chống khủng bố, Dushanbe Water Process và hội nghị sông băng 29–31/05/2025."
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "VOV",
+        "country": "VN",
+        "title": "Vietnam, Tajikistan sign joint statement to advance bilateral relations",
+        "url": "https://english.vov.vn/en/politics/diplomacy/vietnam-tajikistan-sign-joint-statement-to-advance-bilateral-relations-post1357076.vov",
+        "published_at": "2026-12-09T10:40:11Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": false,
+        "source_type": "cơ quan truyền thông nhà nước đưa lại cùng một văn bản tuyên bố chung; đã mở và đọc. Trang ghi 'Wednesday, 17:40, 09/12/2026' = 10:40Z.",
+        "republished_from": "VNA tuyên bố chung 09/12/2026 (một nguồn gốc)",
+        "wire_derived": true,
+        "counts_as_independent": false,
+        "note": "Xác nhận hai nhà lãnh đạo ký tuyên bố chung; thêm chi tiết 'giai đoạn mới trước thềm kỷ niệm 35 năm quan hệ ngoại giao vào năm 2027', gọi cơ chế kinh tế là 'Intergovernmental Commission'. Không cộng thành nguồn độc lập thứ hai."
+      },
+      {
+        "publisher": "VTV24 (YouTube)",
+        "country": "VN",
+        "title": "Bản tin Thời sự toàn cảnh 09/12 đưa tin Tổng thống Tajikistan thăm Việt Nam",
+        "url": "https://www.youtube.com/watch?v=9KAyA64UJ8Q9",
+        "published_at": "2026-12-09T13:36:08Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video bản tin từ lượt quét YouTube; KHÔNG mở lại nội dung video ở bước research, chỉ lưu URL/tiêu đề/giờ từ scan",
+        "republished_from": "Cùng sự kiện tuyên bố chung 09/12 (một nguồn gốc)",
+        "wire_derived": true,
+        "counts_as_independent": false,
+        "note": "Không trích nội dung video; không dùng hình ảnh lãnh đạo/cờ khi chưa rõ quyền."
+      }
+    ],
+    "official_sources": [
+      {
+        "publisher": "VietnamPlus/VNA",
+        "country": "VN",
+        "title": "Vietnam, Tajikistan issue joint statement on continued development of friendly relations, cooperation",
+        "url": "https://en.vietnamplus.vn/vietnam-tajikistan-issue-joint-statement-on-continued-development-of-friendly-relations-cooperation-post356909.vnp",
+        "published_at": "2026-12-09T13:49:17Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "toàn văn tuyên bố chung (đã mở và đọc)",
+        "wire_derived": false,
+        "counts_as_independent": false
+      }
+    ],
+    "unresolved_questions": [
+      "Chỉ có bản dịch tiếng Anh của VNA; chưa mở bản tiếng Việt của tuyên bố chung. Khi trích cam kết, bám sát 9 nhóm đã đọc, không thêm nội dung ngoài văn bản.",
+      "Không gọi đây là 'nâng cấp quan hệ lên đối tác chiến lược'. Văn bản dùng cụm 'tiếp tục phát triển quan hệ hữu nghị và hợp tác toàn diện, cùng có lợi trong kỷ nguyên mới'; VOV ghi 'giai đoạn mới' trước thềm kỷ niệm 35 năm năm 2027 — không có văn bản xác nhận cấp bậc mới.",
+      "Gợi ý '4 trụ hợp tác' (thương mại, đầu tư, kết nối vận tải, nông nghiệp) trong daily-pack là lựa chọn góc kể của biên tập; toàn văn có 9 nhóm hợp tác + kết luận. Không trình bày 4 trụ như cấu trúc chính thức của tuyên bố.",
+      "Không tự thêm số liệu thương mại/đầu tư: văn bản chỉ ghi quan hệ 'phát triển dần' và 'còn nhiều tiềm năng chưa khai thác', không nêu con số.",
+      "Ảnh lãnh đạo, cờ, ảnh chụp lễ ký trên VOV/VietnamPlus: chưa rõ giấy phép sử dụng lại → KHÔNG copy vào video; dùng bản đồ và sơ đồ tự dựng trên nền #0E1013."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Cách gọi cấp bậc quan hệ",
+        "versions": [
+          {
+            "value": "tiêu đề ứng viên/daily-pack: 'nâng cấp hợp tác toàn diện'",
+            "source": "data/scans/2026-12-10/youtube/candidates.json · SN20261210-YO-vn-tajikistan"
+          },
+          {
+            "value": "'tiếp tục phát triển quan hệ hữu nghị và hợp tác toàn diện, cùng có lợi trong kỷ nguyên mới'",
+            "source": "VietnamPlus/VNA toàn văn tuyên bố chung (đã mở)"
+          },
+          {
+            "value": "'mở ra một giai đoạn mới trong quan hệ song phương', trước thềm kỷ niệm 35 năm thiết lập quan hệ ngoại giao năm 2027",
+            "source": "VOV (đã mở)"
+          }
+        ],
+        "handling": "Giữ cả ba. Dùng ngôn ngữ văn bản chính thức; cấm viết 'nâng cấp lên đối tác chiến lược/đối tác toàn diện' khi chưa có văn bản xác nhận cấp bậc mới."
+      },
+      {
+        "topic": "Tên cơ chế hợp tác kinh tế – thương mại",
+        "versions": [
+          {
+            "value": "Ủy ban chung về hợp tác Kinh tế và Thương mại (Joint Commission), theo Điều 7 Thỏa thuận 19/01/1999",
+            "source": "VietnamPlus/VNA toàn văn (đã mở)"
+          },
+          {
+            "value": "Ủy ban Liên chính phủ về hợp tác Kinh tế và Thương mại (Intergovernmental Commission)",
+            "source": "VOV (đã mở)"
+          }
+        ],
+        "handling": "Giữ cả hai; khi kể dùng 'ủy ban chung/liên chính phủ về hợp tác kinh tế – thương mại' và không gán tên riêng khi chưa có bản tiếng Việt."
+      },
+      {
+        "topic": "Số nhóm nội dung hợp tác",
+        "versions": [
+          {
+            "value": "4 nhóm gợi ý: thương mại, đầu tư, kết nối vận tải, nông nghiệp",
+            "source": "daily-pack-2026-12-10.md / editorial_angle trong scan"
+          },
+          {
+            "value": "9 nhóm trong toàn văn + mục kết luận",
+            "source": "VietnamPlus/VNA toàn văn (đã mở)"
+          }
+        ],
+        "handling": "Giữ cả hai; ghi rõ 4 nhóm là góc kể biên tập chọn lọc, không phải danh mục chính thức của tuyên bố."
+      }
+    ],
+    "verification_status": "confirmed",
+    "editorial_angle": "Dùng bản đồ tự dựng đặt Việt Nam và Tajikistan trên trục Trung Á, giải thích vì sao hai nước cách xa nhau nhưng cùng tham gia ASEAN/SCO và vì sao thương mại, vận tải, nông nghiệp được chọn làm trụ hợp tác. Kể theo cấu trúc: chuyện gì xảy ra (ký tuyên bố) → bằng chứng (toàn văn VNA + VOV) → vì sao quan trọng (thị trường Trung Á, kết nối vận tải) → điều cần theo dõi (lộ trình hợp tác, ủy ban chung, kỷ niệm 35 năm 2027). Không đọc lại thông cáo, không gộp với tin đối ngoại khác cùng ngày.",
+    "recommended_style": "explainer",
+    "publication_status": "researching",
+    "safety_note": "GREEN — đối ngoại, ngữ cảnh báo chí rõ. Không dùng ảnh người thật/cờ khi chưa rõ quyền; dùng bản đồ/sơ đồ tự dựng. Giữ ticker tắt (không liên quan giá vàng/thời tiết/xăng). Subtitle bám sát lời đọc.",
+    "research_trace": "Đã mở và đọc trực tiếp: VietnamPlus post356909 (toàn văn tuyên bố chung, metadata published 20:49:17+07:00, modified 21:05:46+07:00); VOV post1357076 (17:40 09/12 giờ VN). Đối chiếu scan: data/scans/2026-12-10/youtube/candidates.json SN20261210-YO-vn-tajikistan; daily-pack-2026-12-10.md đề tài 1. Không mở video VTV24."
+  },
+  {
+    "candidate_id": "SN20261210-YO-uk-cyber-plan",
+    "event_title": "Anh công bố Kế hoạch hành động an ninh mạng quốc gia (National Cyber Action Plan) tại Plexal, 09/12/2026",
+    "category": "Công nghệ quốc tế / An ninh mạng",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "BBC News",
+        "country": "GB",
+        "title": "Extra powers to target hackers in UK cyber crime action plan",
+        "url": "https://www.bbc.com/news/articles/c962prvj77pmo",
+        "published_at": "2026-12-09T08:31:36Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": false,
+        "source_type": "báo độc lập; đã mở và đọc bài (tác giả Joe Tidy, Tom McArthur). Trang ghi '9 hours ago' lúc truy cập.",
+        "note": "Xác nhận: Cyber Risk Orders (CRO) cho phép cảnh sát/tòa án hạn chế hoạt động trực tuyến của nghi phạm; cải cách Computer Misuse Act; cấm trả tiền chuộc có mục tiêu; Bộ trưởng An ninh Dan Jarvis nói kế hoạch có 40 điểm. BBC dẫn ước tính chính phủ: tấn công mạng tiêu hao gần 15 tỷ bảng Anh/năm, 43% doanh nghiệp bị ảnh hưởng năm 2025. Đây là nguồn đã mở thứ nhất (báo độc lập)."
+      },
+      {
+        "publisher": "IT Pro",
+        "country": "GB",
+        "title": "Everything you need to know about the UK government's new National Cyber Action Plan",
+        "url": "https://www.itpro.com/cybersecurity/everything-you-need-to-know-about-the-uk-governments-new-national-cyber-action-plan",
+        "published_at": "2026-12-09T11:20:57Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": false,
+        "source_type": "báo công nghệ độc lập; đã mở và đọc bài (Emma Woollacott, 'Published 9 December 2026'). Đây là URL chuẩn thay cho link Google News aggregator trong scan.",
+        "note": "Xác nhận: cấm trả chuộc cho cơ quan công quyền và nhà cung cấp hạ tầng trọng yếu; báo cáo bắt buộc với doanh nghiệp vừa và lớn; CRO được ví như 'Asbo cho tin tặc'; cải cách Computer Misuse Act với biện pháp bào chữa theo luật định; 2,5 tỷ bảng cho năng lực mạng của Bộ Quốc phòng; 194 triệu bảng (gồm 60 triệu cho Cyber Shield) và trung tâm AI Cyber Security Excellence ở Manchester; Cyber Growth Leader. Đây là nguồn đã mở thứ hai (báo độc lập)."
+      },
+      {
+        "publisher": "GOV.UK (Cabinet Office)",
+        "country": "GB",
+        "title": "Security Minister issues Call to Action at a moment of 'national reckoning' on cyber security, as government launches National Cyber Action Plan",
+        "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
+        "published_at": "2026-12-09T06:00:08Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "thông cáo chính thức; đã mở và đọc. URL chuẩn thay cho link Google News aggregator trong scan.",
+        "note": "Xác nhận: hơn 40 biện pháp; 'world-first' cấm trả tiền chuộc cho khu vực công và nhà cung cấp hạ tầng trọng yếu; báo cáo ransomware bắt buộc với doanh nghiệp vừa/lớn; cải cách Computer Misuse Act; Cyber Risk Order; Cyber Shield dùng AI (60 triệu bảng); trung tâm xuất sắc AI an ninh mạng ở Manchester; 194 triệu bảng từ ngân sách; 2,5 tỷ bảng/4 năm cho Bộ Quốc phòng; NCSC Early Warning Service và diễn tập phục hồi."
+      },
+      {
+        "publisher": "GOV.UK (Cabinet Office)",
+        "country": "GB",
+        "title": "Security Minister launches National Cyber Action Plan (bài phát biểu)",
+        "url": "https://www.gov.uk/government/speeches/security-minister-launches-national-cyber-action-plan",
+        "published_at": "2026-12-09T10:46:26Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "văn bản phát biểu chính thức tại Plexal; đã mở và đọc",
+        "note": "Xác nhận ngôn ngữ lập pháp: 'we are legislating ... in the forthcoming National Security Bill', bắt buộc báo cáo với doanh nghiệp vừa/lớn kể cả ý định trả chuộc, cấm thanh toán với khu vực công và CNI; 'National Exposure and Real-Time Vulnerability Centre' và UK Cyber Shield. Khẳng định đây là kế hoạch/đề xuất lập pháp, chưa phải luật đã có hiệu lực."
+      },
+      {
+        "publisher": "GOV.UK (Cabinet Office)",
+        "country": "GB",
+        "title": "National Cyber Action Plan (trang ấn phẩm)",
+        "url": "https://www.gov.uk/government/publications/national-cyber-action-plan",
+        "published_at": "2026-12-09T09:17:00Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "trang ấn phẩm chính thức; đã mở và đọc",
+        "note": "Xác nhận tài liệu NCAP được công bố 09/12/2026; nội dung hướng tới phòng thủ và khả năng chống chịu trong 'kỷ nguyên AI'."
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "BBC News (YouTube)",
+        "country": "GB",
+        "title": "Video bản tin BBC về Kế hoạch hành động an ninh mạng quốc gia (6BlugVgqUOM)",
+        "url": "https://www.youtube.com/watch?v=6BlugVgqUOM",
+        "published_at": "2026-12-09T19:27:37Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video hãng tin từ lượt quét; KHÔNG mở lại nội dung video ở bước research, chỉ lưu URL/tiêu đề/giờ từ scan",
+        "note": "Không dùng footage BBC/Getty làm hình ảnh hiện trường; dùng card tự dựng."
+      },
+      {
+        "publisher": "GOV.UK (Google News aggregator)",
+        "country": "GB",
+        "title": "Link trung gian dẫn tới thông cáo GOV.UK trong scan 09/12",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcHZMOHEzaElFR1VzUDlNd00zbzh2V2hBTy16aWNsNzBxa1dIU0NHRWdUZzd4OU93b2wwSHNKZkhvWUxXYXBXUnptbEZaRGFySGt0dlgxbUFid2t4a0N1RHliUVVCbGFIcFBTbUdVUlY3X0NhY0V0QlpvRDVUVExFZFJGNVV4YlBIOVdMRlRqYXU3UTFrcU9PY1JBQlA5b1lXa0lrVGZQd2NqSlVKTkg2Z0xNV1ZwX3RQYkdlYmRXeWZPb0MzUTdmRURiQ1RTa3MtM09lUWh1eHBGODhJWEtRbWJIc2RMbEdPT0I5b0FZU2w3YjBQcF9NWmxFLTlRRDAzRVMxQkhjTQ?oc=5",
+        "published_at": "2026-12-09T07:00:00Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "Google News aggregator — link trung gian trong scan; đã thay bằng 3 URL GOV.UK chuẩn ở original_sources/official_sources",
+        "republished_from": "GOV.UK press release 09/12 (một nguồn gốc)",
+        "wire_derived": true,
+        "counts_as_independent": false,
+        "note": "Không tính nguồn độc lập; giữ URL để truy vết lượt quét."
+      },
+      {
+        "publisher": "IT Pro (Google News aggregator)",
+        "country": "GB",
+        "title": "Link trung gian dẫn tới bài IT Pro trong scan 09/12",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdHlGQldvb19XSU9xLXljT2dRQkcxRUloMEg0VHZCdE51WGZ2NE1HWU5LMDNNd2xRVWVlR2E3OXZPdlAtbXJvRmtXZWtfOVFkU3o5eTJoTE8wUlliLUltWjA1M1J5alpxdTQ4QzRJMHpvcU9Xa2VIcWE2SV81dWlQc0UyeDQ2UkVFV2l1cU4wS1ZsNHRERmVlaFV2b2FCcllxOVJTUXctczZxTzVHTXFWT05GS1QtTDlUejc4?oc=5",
+        "published_at": "2026-12-09T11:00:00Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "Google News aggregator — link trung gian trong scan; đã thay bằng URL chuẩn itpro.com ở original_sources",
+        "republished_from": "IT Pro article 09/12 (một nguồn gốc)",
+        "wire_derived": true,
+        "counts_as_independent": false,
+        "note": "Không tính nguồn độc lập; giữ URL để truy vết lượt quét."
+      }
+    ],
+    "official_sources": [
+      {
+        "publisher": "GOV.UK (Cabinet Office)",
+        "country": "GB",
+        "title": "Security Minister issues Call to Action ... National Cyber Action Plan",
+        "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
+        "published_at": "2026-12-09T06:00:08Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "thông cáo chính thức (đã mở)",
+        "wire_derived": false,
+        "counts_as_independent": false
+      },
+      {
+        "publisher": "GOV.UK (Cabinet Office)",
+        "country": "GB",
+        "title": "Security Minister launches National Cyber Action Plan (bài phát biểu)",
+        "url": "https://www.gov.uk/government/speeches/security-minister-launches-national-cyber-action-plan",
+        "published_at": "2026-12-09T10:46:26Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "văn bản phát biểu chính thức (đã mở)",
+        "wire_derived": false,
+        "counts_as_independent": false
+      },
+      {
+        "publisher": "GOV.UK (Cabinet Office)",
+        "country": "GB",
+        "title": "National Cyber Action Plan (trang ấn phẩm)",
+        "url": "https://www.gov.uk/government/publications/national-cyber-action-plan",
+        "published_at": "2026-12-09T09:17:00Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "trang ấn phẩm chính thức (đã mở)",
+        "wire_derived": false,
+        "counts_as_independent": false
+      }
+    ],
+    "unresolved_questions": [
+      "Cấm trả tiền chuộc CHỈ áp dụng cho cơ quan công quyền và nhà cung cấp hạ tầng trọng yếu (CNI); doanh nghiệp vừa và lớn bị bắt buộc báo cáo vụ việc và ý định trả chuộc. KHÔNG viết 'cấm trả chuộc cho mọi doanh nghiệp' hay 'phạt doanh nghiệp' khi chưa đọc văn bản luật.",
+      "Các biện pháp nằm trong kế hoạch và dự luật National Security Bill sắp tới (theo bài phát biểu của Bộ trưởng) — chưa có hiệu lực. Dùng 'sẽ/dự kiến/đề xuất', không dùng 'đã cấm/đã có hiệu lực'.",
+      "Cáo buộc của Bộ trưởng Dan Jarvis (BBC đưa) rằng tác nhân nhà nước Iran 'rất có khả năng' đứng sau cuộc tấn công mạng vào thiết bị công nghiệp tháng 7/2026 làm gián đoạn một công ty Anh — đây là tuyên bố một phía, KHÔNG gộp thành 'Anh bị Iran tấn công' hay sự kiện riêng; nếu nhắc phải ghi rõ 'Bộ trưởng nói'.",
+      "Ước tính gần 15 tỷ bảng/năm và 43% doanh nghiệp gặp sự cố năm 2025 là ước tính của chính phủ Anh do BBC dẫn — ghi rõ nguồn, không trình bày là số liệu kiểm chứng độc lập.",
+      "Video BBC có đoạn về Woolworths (Úc) bị tấn công — KHÔNG gộp thành sự kiện Anh; nếu dùng văn bản BBC article thì bỏ đoạn đó.",
+      "Không dùng footage BBC/Getty hay ảnh doanh nghiệp khi chưa rõ quyền; dùng card/sơ đồ tự dựng. Không đưa chi tiết kỹ thuật kiểu hướng dẫn tấn công."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Số biện pháp trong kế hoạch",
+        "versions": [
+          {
+            "value": "hơn 40 biện pháp ('more than 40 measures')",
+            "source": "GOV.UK press release (đã mở)"
+          },
+          {
+            "value": "kế hoạch 40 điểm ('40-point plan')",
+            "source": "BBC News c962prvj77pmo (đã mở)"
+          },
+          {
+            "value": "40 biện pháp",
+            "source": "IT Pro article (đã mở)"
+          }
+        ],
+        "handling": "Giữ cả ba; dùng 'hơn 40 biện pháp' theo văn bản GOV.UK, không khẳng định con số chính xác 40."
+      },
+      {
+        "topic": "Thời điểm công bố/đăng tải",
+        "versions": [
+          {
+            "value": "2026-12-09T07:00:00Z (giờ aggregator trong scan)",
+            "source": "data/scans/2026-12-10/youtube/sources.json"
+          },
+          {
+            "value": "2026-12-09T06:00:08Z (press release); 09:17Z (trang ấn phẩm); 10:46:26Z (bài phát biểu)",
+            "source": "3 URL GOV.UK chuẩn đã mở"
+          },
+          {
+            "value": "2026-12-09T08:31:36Z (bài BBC); 11:20:57Z (bài IT Pro)",
+            "source": "BBC News và IT Pro đã mở"
+          }
+        ],
+        "handling": "Giữ các mốc; khi kể dùng ngày 09/12, không trích giờ phát hành chính xác."
+      },
+      {
+        "topic": "Phạm vi cấm trả tiền chuộc",
+        "versions": [
+          {
+            "value": "cơ quan công quyền + nhà cung cấp hạ tầng trọng yếu; báo cáo bắt buộc với doanh nghiệp vừa/lớn",
+            "source": "GOV.UK press release + bài phát biểu + IT Pro (đã mở)"
+          },
+          {
+            "value": "'bệnh viện, trường học, hội đồng, nhà máy điện, công ty tàu hỏa' sẽ bị cấm trả — BBC dẫn kế hoạch công bố 03/12",
+            "source": "BBC News c962prvj77pmo và BBC c804wv23dk5yo (03/12)"
+          }
+        ],
+        "handling": "Giữ cả hai; không mở rộng thành 'cấm với mọi doanh nghiệp tư nhân'. Phân biệt kế hoạch 09/12 với bài báo dò trước ngày 03/12."
+      },
+      {
+        "topic": "Trạng thái hiệu lực",
+        "versions": [
+          {
+            "value": "'we are legislating ... in the forthcoming National Security Bill' (đang lập pháp, chưa có hiệu lực)",
+            "source": "GOV.UK bài phát biểu chính thức (đã mở)"
+          },
+          {
+            "value": "tiêu đề quét: 'siết với tin tặc' dễ hiểu là đã siết",
+            "source": "data/scans/2026-12-10/youtube/candidates.json"
+          }
+        ],
+        "handling": "Giữ cả hai; diễn đạt là kế hoạch/đề xuất lập pháp, không viết như luật đã có hiệu lực."
+      }
+    ],
+    "verification_status": "confirmed",
+    "editorial_angle": "Ba lớp từ GOV.UK + 2 báo độc lập: (1) doanh nghiệp tự phòng — đăng ký NCSC Early Warning, diễn tập phục hồi; (2) cảnh sát/tòa án thêm quyền — Cyber Risk Order và cải cách Computer Misuse Act; (3) vì sao AI làm tấn công tăng — Cyber Shield 60 triệu bảng, trung tâm Manchester, và cảnh báo của Microsoft về AI. Chốt bằng 3 việc doanh nghiệp nhỏ nên kiểm tra. Không hướng dẫn kỹ thuật tấn công; tách riêng cáo buộc Iran nếu nhắc.",
+    "recommended_style": "explainer",
+    "publication_status": "researching",
+    "safety_note": "YELLOW — nhóm 'tội phạm mạng / nội dung nguy hiểm' nhưng ngữ cảnh là tin tức + giáo dục phòng tránh nên không loại. Diễn đạt trung tính, không mô tả cách tấn công, không phóng đại 'khủng bố mạng'. Preview bắt buộc watermark REVIEW ONLY; nếu /youtube-safe-check trả RED thì dừng render bản xuất bản. Ticker tắt.",
+    "research_trace": "Đã mở và đọc trực tiếp: BBC News c962prvj77pmo; IT Pro everything-you-need-to-know...; GOV.UK press release, speech và publications page. Thay 2 link Google News aggregator bằng URL chuẩn. Đối chiếu scan: data/scans/2026-12-10/youtube/candidates.json SN20261210-YO-uk-cyber-plan; daily-pack-2026-12-10.md đề tài 2. Không mở video BBC 6BlugVgqUOM."
+  },
+  {
+    "candidate_id": "SN20261210-YO-eu-giam-phu-thuoc-trung-quoc",
+    "event_title": "Ủy ban Châu Âu thông qua gói DiversifyEU nhằm đa dạng hóa chuỗi cung ứng, giảm phụ thuộc vào Trung Quốc (09/12/2026)",
+    "category": "Kinh tế quốc tế / EU",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "European Commission",
+        "country": "EU",
+        "title": "Commission proposes comprehensive package to make EU supply chains more resilient and strengthen its trade toolbox (DiversifyEU)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720",
+        "published_at": "2026-12-09T00:00:00Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "thông cáo chính thức Ủy ban Châu Âu, ngày 09/12/2026; đã mở và đọc",
+        "note": "Xác nhận: gói DiversifyEU gồm 3 trụ — Diversification Instrument (khung lập pháp mới cho hàng hóa và dịch vụ), Trade defence (nhanh và hiệu quả hơn), ReadyEU (phản ứng nhanh trước biện pháp kinh tế leo thang, có cơ chế đoàn kết). Đây là ĐỀ XUẤT của Ủy ban, chưa có hiệu lực; cần sự thông qua của Nghị viện/Hội đồng. Không viết 'EU đã cấm'."
+      },
+      {
+        "publisher": "European Commission",
+        "country": "EU",
+        "title": "Commission advances supply diversification through 19 new strategic projects for strategic raw materials in third countries and OCTs",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2712",
+        "published_at": "2026-12-08T00:00:00Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "thông cáo chính thức Ủy ban Châu Âu, ngày 08/12/2026; đã mở và đọc",
+        "note": "Xác nhận con số 19 dự án chiến lược được chọn từ 68 hồ sơ đầy đủ, theo Critical Raw Materials Act; 19 dự án này nằm ở Argentina, Australia, Canada, Namibia, Na Uy, Nam Phi, Albania, Tanzania, Anh; cộng thêm 32 dự án ở nước thứ ba (13 năm 2025 + 19 năm 2026) và 46 dự án trong EU (09/10/2026). Mục tiêu 2030: không quá 65% tiêu thụ hàng năm của một nguyên liệu chiến lược đến từ một nước thứ ba. QUAN TRỌNG: đây là quyết định ngày 08/12, KHÔNG phải nội dung đề xuất DiversifyEU ngày 09/12."
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Reuters (YouTube)",
+        "country": "GB",
+        "title": "Video Reuters về đề xuất đa dạng hóa chuỗi cung ứng của EU (Qf3upUrafQU)",
+        "url": "https://www.youtube.com/watch?v=Qf3upUrafQU",
+        "published_at": "2026-12-09T16:22:32Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video hãng tin từ scan; KHÔNG mở lại nội dung ở bước research",
+        "note": "Chỉ ghi nhận có hãng tin độc lập đưa cùng sự kiện."
+      },
+      {
+        "publisher": "DW News (YouTube)",
+        "country": "DE",
+        "title": "Video DW về đề xuất giảm phụ thuộc Trung Quốc (r_OJHCjQ8a0)",
+        "url": "https://www.youtube.com/watch?v=r_OJHCjQ8a0",
+        "published_at": "2026-12-09T17:00:25Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video hãng tin từ scan; KHÔNG mở lại nội dung ở bước research",
+        "note": "Chỉ ghi nhận có phòng biên tập thứ hai đưa cùng sự kiện."
+      },
+      {
+        "publisher": "Politico (Google News aggregator)",
+        "country": "US",
+        "title": "EU moves to loosen China's grip on supply chains (link trung gian)",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDY4RTg3R3d1R1pnZ3NhTk1BMFF3R29acTlaS3ZXMlp0eVBETlJ4eWt5N2d4VWYxenZYdDNJU2FxaXNEUDdQR1gzU254bDZtNDhQRWE4am4tUlotMFBnNHZ0a2hzNEktcHA1NnphX3c3NG80OWZKUlYwdTBUb0E3Sm5DZGtHVWx2UDBV?oc=5",
+        "published_at": "2026-12-09T14:00:00Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "Google News aggregator — link trung gian, KHÔNG tính nguồn độc lập riêng",
+        "republished_from": "Politico article 09/12",
+        "wire_derived": true,
+        "counts_as_independent": false,
+        "note": "Giữ URL để truy vết; đã dùng thông cáo EC làm nguồn chính."
+      }
+    ],
+    "official_sources": [
+      {
+        "publisher": "European Commission",
+        "country": "EU",
+        "title": "DiversifyEU package press release (09/12/2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720",
+        "published_at": "2026-12-09T00:00:00Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "thông cáo chính thức (đã mở)",
+        "wire_derived": false,
+        "counts_as_independent": false
+      },
+      {
+        "publisher": "European Commission",
+        "country": "EU",
+        "title": "19 strategic raw material projects press release (08/12/2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2712",
+        "published_at": "2026-12-08T00:00:00Z",
+        "accessed_at": "2026-12-09T20:02:19Z",
+        "is_official": true,
+        "source_type": "thông cáo chính thức (đã mở)",
+        "wire_derived": false,
+        "counts_as_independent": false
+      }
+    ],
+    "unresolved_questions": [
+      "Đây là đề xuất của Ủy ban Châu Âu, chưa có hiệu lực; không viết 'EU đã cấm/đã giảm phụ thuộc'. Cần theo dõi tiến trình lập pháp tại Nghị viện và Hội đồng.",
+      "Con số 19 dự án khoáng sản thuộc quyết định ngày 08/12 theo Critical Raw Materials Act, KHÔNG phải một phần của gói DiversifyEU công bố 09/12 — phải tách mốc nếu đưa vào kịch bản.",
+      "Thông cáo EC 09/12 không nêu trực tiếp tên 'Trung Quốc' trong các trích đoạn đã đọc; diễn đạt 'giảm phụ thuộc vào nguồn cung rủi ro cao' và chỉ gắn Trung Quốc khi có nguồn rõ (Reuters dẫn 'for more than half of the cases, this was China').",
+      "Chưa mở video Reuters/DW hay bài Politico ở bước research; chỉ có thông cáo EC làm bằng chứng trực tiếp.",
+      "Không dùng ảnh/footage Reuters, DW, EC khi chưa rõ quyền; dùng sơ đồ chuỗi cung ứng tự dựng."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Mốc và nội dung của con số 19 dự án",
+        "versions": [
+          {
+            "value": "19 dự án nguyên liệu chiến lược được chọn ngày 08/12/2026 từ 68 hồ sơ (CRMA)",
+            "source": "EC ip_26_2712 (đã mở)"
+          },
+          {
+            "value": "gói DiversifyEU được thông qua 09/12/2026 gồm 3 trụ, không kèm danh sách 19 dự án trong thông cáo đã đọc",
+            "source": "EC ip_26_2720 (đã mở)"
+          }
+        ],
+        "handling": "Giữ cả hai, tách mốc 08/12 và 09/12; không gộp thành một sự kiện hay gán 19 dự án cho DiversifyEU."
+      },
+      {
+        "topic": "Cách gọi mục tiêu giảm phụ thuộc",
+        "versions": [
+          {
+            "value": "'giảm phụ thuộc Trung Quốc' (tiêu đề scan/daily-pack)",
+            "source": "data/scans/2026-12-10/youtube/candidates.json SN20261210-YO-eu-giam-phu-thuoc-trung-quoc"
+          },
+          {
+            "value": "'đa dạng hóa chuỗi cung ứng rủi ro cao', mục tiêu 2030 không quá 65% từ một nước thứ ba",
+            "source": "EC ip_26_2720 + ip_26_2712 (đã mở)"
+          }
+        ],
+        "handling": "Giữ cả hai; dùng ngôn ngữ 'đa dạng hóa/giảm rủi ro' của văn bản EC, không viết 'EU đã cấm Trung Quốc'."
+      }
+    ],
+    "verification_status": "confirmed",
+    "editorial_angle": "Giải thích de-risking bằng sơ đồ chuỗi cung ứng: nguyên liệu → chế biến → linh kiện, chỉ ra điểm EU muốn thay đổi và phân biệt rõ đề xuất 09/12 với danh sách 19 dự án 08/12. Dự phòng cho lịch 11/12; không gộp với đề tài an ninh mạng Anh.",
+    "recommended_style": "explainer",
+    "publication_status": "on_hold",
+    "safety_note": "Kinh tế/chính sách, trung tính. Không đưa con số khi chưa đối chiếu văn bản EC (đã đối chiếu 08/12 và 09/12); không dùng footage bản quyền; ticker tắt.",
+    "research_trace": "Đã mở và đọc trực tiếp: EC ip_26_2720 (DiversifyEU, 09/12) và EC ip_26_2712 (19 strategic projects, 08/12). Đối chiếu scan: SN20261210-YO-eu-giam-phu-thuoc-trung-quoc; daily-pack-2026-12-10.md mục bị loại (để lại cho 11/12)."
+  },
+  {
+    "candidate_id": "SN20261210-YO-houthi-riyadh",
+    "event_title": "Houthi bắn trúng khu vực gần tháp Kingdom Tower ở Riyadh; giới chức Saudi nói ít nhất 13 người bị thương",
+    "category": "Chính trị quốc tế / Trung Đông",
+    "priority_score": 5,
+    "original_sources": [
+      {
+        "publisher": "BBC News (YouTube)",
+        "country": "GB",
+        "title": "Video bản tin về vụ bắn trúng gần Kingdom Tower, Riyadh (D8FhTbwAXH4D8FhTbwAXH4)",
+        "url": "https://www.youtube.com/watch?v=D8FhTbwAXH4D8FhTbwAXH4",
+        "published_at": "2026-12-09T10:55:55Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video hãng tin từ lượt quét; KHÔNG mở lại nội dung ở bước research",
+        "note": "Scan ghi BBC nêu rõ chưa biết tòa nhà trúng trực tiếp hay trúng mảnh vỡ từ tên lửa bị đánh chặn."
+      },
+      {
+        "publisher": "Reuters (YouTube)",
+        "country": "GB",
+        "title": "Video Reuters về vụ Riyadh (ClE5Dyv7sTAClE5Dyv7sTA)",
+        "url": "https://www.youtube.com/watch?v=ClE5Dyv7sTAClE5Dyv7sTA",
+        "published_at": "2026-12-09T14:29:33Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video hãng tin từ lượt quét; KHÔNG mở lại nội dung ở bước research",
+        "note": "Scan dẫn Reuters: giới chức Saudi nói 'at least 13 injured'."
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Reuters (Google News aggregator)",
+        "country": "GB",
+        "title": "Link trung gian Reuters trong scan 09/12",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+        "published_at": "2026-12-09T15:00:00Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "Google News aggregator — link trung gian, KHÔNG tính nguồn độc lập riêng",
+        "republished_from": "Reuters wire 09/12",
+        "wire_derived": true,
+        "counts_as_independent": false,
+        "note": "Giữ URL để truy vết; chưa mở bài gốc."
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Con số 13 người bị thương mới chỉ là thông báo của giới chức Saudi; chưa có kiểm chứng độc lập tại hiện trường → giữ ở mức 'giới chức Saudi nói'.",
+      "Chưa rõ tòa nhà bị trúng trực tiếp hay chỉ trúng mảnh vỡ từ tên lửa bị đánh chặn (BBC nêu rõ). Không khẳng định 'bắn trúng tháp' như sự thật đã định danh.",
+      "Không dùng hình ảnh hiện trường chưa rõ bản quyền; dựng sơ đồ Riyadh + mốc 'vụ thứ ba trong một tuần' chỉ khi có nguồn xác nhận mốc này.",
+      "Giữ làm ứng viên dự phòng; không đưa vào sản xuất khi chưa mở bài gốc và chưa xác nhận số liệu."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Cơ chế gây thương tích",
+        "versions": [
+          {
+            "value": "bắn trúng tháp Kingdom Tower",
+            "source": "tiêu đề ứng viên trong data/scans/2026-12-10/youtube/candidates.json"
+          },
+          {
+            "value": "chưa rõ trúng trực tiếp hay trúng mảnh vỡ từ tên lửa bị đánh chặn",
+            "source": "BBC (ghi nhận trong scan, chưa mở lại bài)"
+          }
+        ],
+        "handling": "Giữ cả hai; dùng 'gần tháp Kingdom Tower' và nêu rõ điều chưa biết."
+      },
+      {
+        "topic": "Số người bị thương",
+        "versions": [
+          {
+            "value": "ít nhất 13 người (giới chức Saudi, theo Reuters)",
+            "source": "Reuters qua scan/aggregator, chưa mở bài gốc"
+          },
+          {
+            "value": "chưa có kiểm chứng độc lập tại hiện trường",
+            "source": "ghi chú của daily-pack-2026-12-10.md"
+          }
+        ],
+        "handling": "Giữ cả hai; không tự nâng thành số liệu confirmed."
+      }
+    ],
+    "verification_status": "attributed_claim",
+    "editorial_angle": "Giải thích vì sao một tòa nhà biểu tượng ở Riyadh trở thành mục tiêu và phân biệt thông báo của giới chức Saudi với kiểm chứng độc lập; dùng sơ đồ tự dựng, không ảnh hiện trường.",
+    "recommended_style": "explainer",
+    "publication_status": "on_hold",
+    "safety_note": "YELLOW — ngữ cảnh xung đột; kiểm cả hình ảnh lẫn thuyết minh. Chưa đủ để đưa vào bản tin; chờ mở bài gốc và đối chiếu số liệu.",
+    "research_trace": "Chưa mở bài gốc ở lượt research này; dùng dữ liệu data/scans/2026-12-10/youtube/candidates.json SN20261210-YO-houthi-riyadh và daily-pack-2026-12-10.md (giữ dự phòng)."
+  },
+  {
+    "candidate_id": "SN20261210-YO-pak-afghan-mine",
+    "event_title": "Pakistan và Afghanistan bắn qua lại sau vụ tấn công mỏ vàng đồng Reko Diq; thương vong và cáo buộc hai bên còn tranh cãi",
+    "category": "Chính trị quốc tế / Nam Á",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "Reuters (YouTube)",
+        "country": "GB",
+        "title": "Video Reuters về đụng độ biên giới sau vụ mỏ Reko Diq (aKIWp_BgAxEa)",
+        "url": "https://www.youtube.com/watch?v=aKIWp_BgAxEa",
+        "published_at": "2026-12-09T17:40:00Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video hãng tin từ lượt quét; KHÔNG mở lại nội dung ở bước research",
+        "note": "Scan ghi Reuters nêu cả hai bên tự nhận đã tấn công."
+      },
+      {
+        "publisher": "DW News (YouTube)",
+        "country": "DE",
+        "title": "Video DW về cáo buộc Taliban Afghanistan hỗ trợ vụ mỏ (54kmmnRkmXY)",
+        "url": "https://www.youtube.com/watch?v=54kmmnRkmXY",
+        "published_at": "2026-12-09T19:00:09Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video hãng tin từ lượt quét; KHÔNG mở lại nội dung ở bước research",
+        "note": "Cáo buộc 'Taliban Afghanistan hỗ trợ' là lời Islamabad, chưa kiểm chứng độc lập."
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Reuters (Google News aggregator)",
+        "country": "GB",
+        "title": "Link trung gian Reuters trong scan 09/12",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+        "published_at": "2026-12-09T16:00:00Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "Google News aggregator — link trung gian, KHÔNG tính nguồn độc lập riêng",
+        "republished_from": "Reuters wire 09/12",
+        "wire_derived": true,
+        "counts_as_independent": false,
+        "note": "Giữ URL để truy vết; chưa mở bài gốc."
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Số thương vong hai bên đang bị tranh cãi; không chọn một con số.",
+      "Cáo buộc 'Taliban Afghanistan hỗ trợ' là lời của Islamabad, chưa có kiểm chứng độc lập.",
+      "Không gọi đây là 'chiến tranh' khi chưa có định danh chính thức.",
+      "08/12 đã có scan cùng cụm nhưng chưa có sản phẩm; giữ dự phòng, chờ mở bài gốc và đối chiếu."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Thương vong hai bên",
+        "versions": [
+          {
+            "value": "số liệu do phía Pakistan công bố",
+            "source": "DW/Reuters qua scan 09/12 (chưa mở bài gốc)"
+          },
+          {
+            "value": "số liệu do phía Afghanistan công bố",
+            "source": "DW/Reuters qua scan 09/12 (chưa mở bài gốc)"
+          }
+        ],
+        "handling": "Giữ cả hai, không tự chọn; khi kể ghi rõ 'mỗi bên nói' nếu có nguồn đã mở."
+      },
+      {
+        "topic": "Vai trò của Taliban Afghanistan",
+        "versions": [
+          {
+            "value": "Islamabad cáo buộc Taliban Afghanistan hỗ trợ vụ tấn công mỏ",
+            "source": "DW (ghi nhận trong scan)"
+          },
+          {
+            "value": "chưa có kiểm chứng độc lập",
+            "source": "ghi chú của scan/daily-pack"
+          }
+        ],
+        "handling": "Giữ cả hai; dùng 'Islamabad cáo buộc', không trình bày là sự thật."
+      }
+    ],
+    "verification_status": "attributed_claim",
+    "editorial_angle": "Vẽ sơ đồ Reko Diq ở Balochistan → cáo buộc tuyệt đường → không kích qua biên giới; phân biệt tuyên bố hai bên. Chưa sản xuất khi chưa mở bài gốc.",
+    "recommended_style": "explainer",
+    "publication_status": "on_hold",
+    "safety_note": "YELLOW — ngữ cảnh xung đột; kiểm cả hình ảnh lẫn thuyết minh; không dùng ảnh hiện trường chưa rõ quyền.",
+    "research_trace": "Chưa mở bài gốc ở lượt research này; dùng data/scans/2026-12-10/youtube/candidates.json SN20261210-YO-pak-afghan-mine và daily-pack-2026-12-10.md (dự phòng)."
+  },
+  {
+    "candidate_id": "SN20261210-YO-iran-nghi-mot-ngay",
+    "event_title": "Iran cho nghỉ một ngày trên toàn quốc để tiết kiệm nhiên liệu và kìm cúm (giải thích của giới chức)",
+    "category": "Xã hội quốc tế / Iran",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "BBC News (YouTube)",
+        "country": "GB",
+        "title": "BBC Newscast về ngày nghỉ toàn quốc ở Iran (Q294dnZMrT4Q)",
+        "url": "https://www.youtube.com/watch?v=Q294dnZMrT4Q",
+        "published_at": "2026-12-09T18:30:07Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video hãng tin từ lượt quét; KHÔNG mở lại nội dung ở bước research",
+        "note": "Scan ghi BBC nêu lý do do giới chức Iran đưa ra."
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "CBS News (Google News aggregator)",
+        "country": "US",
+        "title": "Link trung gian CBS trong scan 09/12",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw?oc=5",
+        "published_at": "2026-12-09T12:00:00Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "Google News aggregator — link trung gian, KHÔNG tính nguồn độc lập riêng",
+        "republished_from": "CBS News article 09/12",
+        "wire_derived": true,
+        "counts_as_independent": false,
+        "note": "Giữ URL để truy vết; chưa mở bài gốc."
+      },
+      {
+        "publisher": "Radio Free Europe/Radio Liberty (Google News aggregator)",
+        "country": "US",
+        "title": "Link trung gian RFE/RL trong scan 09/12",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQamVPTjFfeEM3Z1V4N2tJTWRfLUlGM1RYYjlwNFZDVm1ReUQ0dGlMY1NEcDdqbnNVRUthbEMwVUtYVjhFVTNIMkpiZFdndWI3U09HM2haNXJuM0pMeTNJdThWcnZlY3BjVEJycDRIbXF4TGtpNWk2VGtBd21EeHd4eXRIb1XSAYcBQVVfeYFMTTZpRGMySTNtUk1jeTM1SlFyY1VYRWgyTnJvOVdrLUNiU2NTMXVHRzU0b2ZUQnd6Mzlid000Vk5LM04tVDRHR3BmRWh0b2R4dk5rdXkxV0tVYjBYdUIwV2k0bERRRDlmOTNzMk5hQ202T1lXUnlROFF2djM0dFN4azlldVpXMFFV?oc=5",
+        "published_at": "2026-12-09T14:00:00Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "Google News aggregator — link trung gian, KHÔNG tính nguồn độc lập riêng",
+        "republished_from": "RFE/RL article 09/12",
+        "wire_derived": true,
+        "counts_as_independent": false,
+        "note": "Giữ URL để truy vết; chưa mở bài gốc."
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Lý do 'thiếu nhiên liệu' và 'dịch cúm' là giải thích của giới chức Iran; chưa có số liệu độc lập về mức độ thiếu hụt.",
+      "Không suy rộng thành 'khủng hoảng năng lượng toàn Iran' hay gắn với tuyên bố Hormuz đã có hồ sơ C-03 ngày 08/12.",
+      "relevance_score 1/5 — ít liên quan Việt Nam; giữ dự phòng, không ưu tiên sản xuất."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Lý do ngày nghỉ",
+        "versions": [
+          {
+            "value": "tiết kiệm nhiên liệu",
+            "source": "giới chức Iran, theo BBC (ghi nhận trong scan)"
+          },
+          {
+            "value": "kìm dịch cúm",
+            "source": "giới chức Iran, theo BBC (ghi nhận trong scan)"
+          }
+        ],
+        "handling": "Giữ cả hai, ghi rõ đây là giải thích của giới chức; chưa có số liệu xác nhận mức độ."
+      }
+    ],
+    "verification_status": "attributed_claim",
+    "editorial_angle": "Giải thích cơ chế 'ngày nghỉ tiết kiệm năng lượng': cơ quan/trường học đóng cửa, điện và nhiên liệu được ưu tiên — chỉ kể bằng dữ kiện đã đăng, không suy diễn khủng hoảng.",
+    "recommended_style": "explainer",
+    "publication_status": "on_hold",
+    "safety_note": "Xã hội quốc tế; chỉ dùng dữ kiện đã đăng, không dùng ảnh mạng xã hội làm bằng chứng; ticker tắt.",
+    "research_trace": "Chưa mở bài gốc ở lượt research này; dùng data/scans/2026-12-10/youtube/candidates.json SN20261210-YO-iran-nghi-mot-ngay và daily-pack-2026-12-10.md."
+  },
+  {
+    "candidate_id": "SN20261210-YO-rubio-ukraine-venezuela",
+    "event_title": "Ngoại trưởng Mỹ Rubio phát ngôn tại họp báo cuối năm về Ukraine, NATO và Venezuela",
+    "category": "Chính trị quốc tế / Hoa Kỳ",
+    "priority_score": 4,
+    "original_sources": [
+      {
+        "publisher": "Reuters (YouTube, LIVE)",
+        "country": "GB",
+        "title": "Video LIVE cuộc họp báo của Ngoại trưởng Rubio (KNklqwzOsvY)",
+        "url": "https://www.youtube.com/watch?v=KNklqwzOsvY",
+        "published_at": "2026-12-09T17:38:39Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video hãng tin từ lượt quét; KHÔNG mở lại nội dung ở bước research",
+        "note": "Scan ghi Reuters phát LIVE toàn phần cuộc họp báo."
+      },
+      {
+        "publisher": "Al Jazeera English (YouTube)",
+        "country": "QA",
+        "title": "Video trích đoạn phát ngôn Ukraine/Venezuela của Rubio (Z7iOONr2nM8Z)",
+        "url": "https://www.youtube.com/watch?v=Z7iOONr2nM8Z",
+        "published_at": "2026-12-09T18:43:05Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video hãng tin từ lượt quét; KHÔNG mở lại nội dung ở bước research",
+        "note": "Cùng một cuộc họp báo; KHÔNG cộng thành nguồn độc lập thứ hai."
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Al Jazeera English (YouTube short)",
+        "country": "QA",
+        "title": "Short 'Rubio urges Zelensky gratitude' (Ed7q_43fMfU)",
+        "url": "https://www.youtube.com/shorts/Ed7q_43fMfU",
+        "published_at": "2026-12-09T19:32:00Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "short cắt từ cùng cuộc họp báo; KHÔNG tính nguồn độc lập",
+        "republished_from": "Rubio họp báo 09/12 (một nguồn gốc)",
+        "wire_derived": true,
+        "counts_as_independent": false,
+        "note": "Giữ URL để truy vết."
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Chỉ là phát ngôn của Ngoại trưởng Mỹ trong cuộc họp báo; không viết như quyết định chính sách mới.",
+      "Nhận xét về Venezuela nằm trong cùng phát ngôn — tách riêng nếu đưa vào kịch bản.",
+      "Chưa mở video LIVE hay bài gốc ở bước research; chỉ có dữ liệu scan.",
+      "Không gộp các video của cùng một cuộc họp báo thành nhiều nguồn độc lập."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Ba thông điệp trong một phát ngôn",
+        "versions": [
+          {
+            "value": "Ukraine: chiến tranh còn kéo dài, Mỹ thúc đẩy đàm phán",
+            "source": "scan SN20261210-YO-rubio-ukraine-venezuela"
+          },
+          {
+            "value": "Venezuela: nhận xét nằm trong cùng cuộc họp báo",
+            "source": "scan SN20261210-YO-rubio-ukraine-venezuela"
+          }
+        ],
+        "handling": "Giữ cả hai, tách riêng thành hai mục nếu đưa vào kịch bản; không gộp thành một thông điệp duy nhất."
+      }
+    ],
+    "verification_status": "attributed_claim",
+    "editorial_angle": "Phân biệt ba thông điệp trong một cuộc họp báo (Ukraine, NATO, Venezuela); chỉ kể phát ngôn có video gốc. Chưa sản xuất khi chưa mở video.",
+    "recommended_style": "breaking",
+    "publication_status": "on_hold",
+    "safety_note": "YELLOW — ngữ cảnh chính trị/chiến tranh; kiểm cả hình ảnh lẫn thuyết minh; không dùng footage chưa rõ quyền.",
+    "research_trace": "Chưa mở bài gốc ở lượt research này; dùng data/scans/2026-12-10/youtube/candidates.json SN20261210-YO-rubio-ukraine-venezuela và daily-pack-2026-12-10.md."
+  },
+  {
+    "candidate_id": "SN20261210-YO-cyclone-kaani-sri-lanka",
+    "event_title": "Bão Kaani và mưa lớn ảnh hưởng hơn 23.000 người ở Sri Lanka (theo giới chức Sri Lanka)",
+    "category": "Thiên tai quốc tế",
+    "priority_score": 3,
+    "original_sources": [
+      {
+        "publisher": "Reuters (YouTube)",
+        "country": "GB",
+        "title": "Video Reuters về bão Kaani/Sri Lanka (13M8bLFca-o)",
+        "url": "https://www.youtube.com/watch?v=13M8bLFca-o",
+        "published_at": "2026-12-09T17:29:23Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video hãng tin từ lượt quét; KHÔNG mở lại nội dung ở bước research",
+        "note": "Scan dẫn Reuters/Anadolu cùng nêu 'more than 23,000 affected'."
+      }
+    ],
+    "corroborating_sources": [
+      {
+        "publisher": "Anadolu Ajansı (Google News aggregator)",
+        "country": "TR",
+        "title": "Link trung gian Anadolu trong scan 09/12",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2xwWFVSeDFaMkNWeXFCY0ZoMEtQMjNLcjdLcXg5VGN2ZGZGdC1URzMtY2RxVGlPakQ3T01vbFBDZjFMSl8xZ1pDaFhadlVmODl2S1lGYm03LURGUnVlaU1KcExVQ055a19ET1BWMDdodjB2bExzYUJ2aFUtU3NWOGFSN0J4dTF5d2pkVjhKazY5clZIb0E?oc=5",
+        "published_at": "2026-12-09T13:00:00Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "Google News aggregator — link trung gian, KHÔNG tính nguồn độc lập riêng",
+        "republished_from": "Anadolu article 09/12",
+        "wire_derived": true,
+        "counts_as_independent": false,
+        "note": "Giữ URL để truy vết; chưa mở bài gốc."
+      }
+    ],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Số 23.000 là theo giới chức Sri Lanka; không tự nâng lên số nạn nhân hay số người chết.",
+      "Bão vẫn ở ngoài khơi theo một số nguồn — cần phân biệt mưa lớn trên đất liền và đường đi của bão.",
+      "relevance_score 1/5; giữ dự phòng."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Vị trí bão và mưa",
+        "versions": [
+          {
+            "value": "bão Kaani ảnh hưởng Sri Lanka",
+            "source": "tiêu đề ứng viên trong scan"
+          },
+          {
+            "value": "bão vẫn ở ngoài khơi theo một số nguồn; mưa lớn gây ngập trên đất liền",
+            "source": "ghi chú của scan SN20261210-YO-cyclone-kaani-sri-lanka"
+          }
+        ],
+        "handling": "Giữ cả hai; dùng bản đồ tự dựng để chỉ khác biệt, không nói 'bão đã đổ bộ' khi chưa xác nhận."
+      }
+    ],
+    "verification_status": "attributed_claim",
+    "editorial_angle": "Dùng bản đồ tự dựng chỉ khác biệt giữa 'bão ở ngoài khơi' và 'mưa gây ngập trên đất liền'; chỉ kể số liệu đã có nguồn.",
+    "recommended_style": "breaking",
+    "publication_status": "on_hold",
+    "safety_note": "Thiên tai; không dùng ảnh hiện trường chưa rõ quyền; ticker tắt.",
+    "research_trace": "Chưa mở bài gốc ở lượt research này; dùng data/scans/2026-12-10/youtube/candidates.json SN20261210-YO-cyclone-kaani-sri-lanka và daily-pack-2026-12-10.md."
+  },
+  {
+    "candidate_id": "SN20261210-YO-vn-trien-lam-quoc-phong",
+    "event_title": "Triển lãm Quốc phòng Việt Nam 2026 khai mạc 10/12; số liệu quy mô từ ban tổ chức chưa có nguồn đối chiếu",
+    "category": "Việt Nam / Quốc phòng",
+    "priority_score": 3,
+    "original_sources": [
+      {
+        "publisher": "VTV24 (YouTube)",
+        "country": "VN",
+        "title": "Video VTV24 về Triển lãm Quốc phòng 2026 (y2_iJODDBYMy2_iJODDBYM)",
+        "url": "https://www.youtube.com/watch?v=y2_iJODDBYMy2_iJODDBYM",
+        "published_at": "2026-12-09T14:30:03Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video bản tin từ lượt quét; KHÔNG mở lại nội dung ở bước research",
+        "note": "Mọi con số (124.000 m², 80 đoàn, 44 quốc gia, 48 chủng loại) đều từ ban tổ chức qua VTV24."
+      },
+      {
+        "publisher": "VTV24 (YouTube, video trải nghiệm)",
+        "country": "VN",
+        "title": "VTV24 trải nghiệm triển lãm (hEDnUhP7OdEhEDnUhP7OdE)",
+        "url": "https://www.youtube.com/watch?v=hEDnUhP7OdEhEDnUhP7OdE",
+        "published_at": "2026-12-09T05:30:00Z",
+        "accessed_at": "2026-12-09T19:48:18Z",
+        "is_official": false,
+        "source_type": "video bản tin từ lượt quét; KHÔNG mở lại nội dung ở bước research",
+        "note": "Cùng nguồn gốc ban tổ chức; không cộng thành nguồn độc lập thứ hai."
+      }
+    ],
+    "corroborating_sources": [],
+    "official_sources": [],
+    "unresolved_questions": [
+      "Mọi con số (124.000 m², 80 đoàn khách từ 44 quốc gia, 48 chủng loại khí tài) đều từ ban tổ chức qua VTV24 — cần VNA/Bộ Quốc phòng xác nhận trước khi đưa vào kịch bản.",
+      "Không dùng hình ảnh khí tài từ video VTV24 khi chưa rõ quyền; dựng infographic từ số liệu đã xác minh.",
+      "Sự kiện diễn ra ngày 10/12 — cập nhật sau khai mạc nếu có số liệu mới.",
+      "Đã có script hướng dẫn đăng ký tham quan (data/scripts/hong-dang-ky-tham-quan-tri-thao-quoc-phong.md) → trùng cụm; không tạo sản phẩm mới khi chưa có giá trị mới."
+    ],
+    "factual_conflicts": [
+      {
+        "topic": "Quy mô triển lãm",
+        "versions": [
+          {
+            "value": "124.000 m², 80 đoàn khách, 44 quốc gia, 48 chủng loại khí tài (ban tổ chức qua VTV24)",
+            "source": "data/scans/2026-12-10/youtube/candidates.json SN20261210-YO-vn-trien-lam-quoc-phong"
+          },
+          {
+            "value": "chưa có VNA/Bộ Quốc phòng xác nhận",
+            "source": "ghi chú của daily-pack-2026-12-10.md"
+          }
+        ],
+        "handling": "Giữ cả hai; không trình bày số liệu ban tổ chức như số liệu đã kiểm chứng."
+      }
+    ],
+    "verification_status": "attributed_claim",
+    "editorial_angle": "Giải thích 'tự chủ nghiên cứu và phát triển' khác với 'sao chép': bảng phân loại khí tài và mốc triển lãm, không quảng cáo vũ khí. Chỉ sản xuất khi có số liệu đã xác minh và giá trị mới so với script cũ.",
+    "recommended_style": "explainer",
+    "publication_status": "on_hold",
+    "safety_note": "Quốc phòng; không quảng cáo vũ khí, không dùng ảnh khí tài chưa rõ quyền; ticker tắt.",
+    "research_trace": "Chưa mở bài gốc ở lượt research này; dùng data/scans/2026-12-10/youtube/candidates.json SN20261210-YO-vn-trien-lam-quoc-phong và daily-pack-2026-12-10.md (trùng cụm script cũ)."
+  }
+]

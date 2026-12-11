@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import path from "node:path";
 import type { ChannelId, WorkflowId } from "./types";
 
@@ -141,20 +142,49 @@ const ALLOWED_OUTPUT_PREFIXES = [
   "web/data/web",
 ];
 
+/**
+ * Resolve symlink cho phần đã tồn tại gần nhất của `target`, rồi nối phần
+ * hậu tố chưa tồn tại (file có thể chưa được tạo) lên trên kết quả thật.
+ * Trả về target gốc nếu không phân giải được (base chưa tồn tại).
+ */
+function realpathNearest(target: string): string {
+  let current = target;
+  const suffix: string[] = [];
+  for (;;) {
+    try {
+      const real = fs.realpathSync.native(current);
+      return suffix.length ? path.join(real, ...suffix.reverse()) : real;
+    } catch {
+      const parent = path.dirname(current);
+      if (parent === current) return target;
+      suffix.push(path.basename(current));
+      current = parent;
+    }
+  }
+}
+
 export function safeRelativePath(input: string, base = REPO_ROOT): string {
   const resolvedBase = path.resolve(base);
   const candidate = path.resolve(resolvedBase, input);
   if (candidate !== resolvedBase && !candidate.startsWith(resolvedBase + path.sep)) {
     throw new Error("Path nằm ngoài repository");
   }
-  const rel = path.relative(resolvedBase, candidate);
+  // Chống symlink escape (B-38/T-18): so sánh chuỗi thuần bỏ qua symlink
+  // trong data/, output/... trỏ ra ngoài repo. Kiểm tra lại trên đường dẫn
+  // thật (realpath của base — kể cả /tmp -> /private/tmp — và của candidate).
+  const realBase = realpathNearest(resolvedBase);
+  const realCandidate = realpathNearest(candidate);
+  if (realCandidate !== realBase && !realCandidate.startsWith(realBase + path.sep)) {
+    throw new Error("Path nằm ngoài repository");
+  }
+  const rel = path.relative(realBase, realCandidate);
   if (rel.split(path.sep).some((segment) => segment === "..")) {
     throw new Error("Path traversal bị chặn");
   }
   if (!ALLOWED_OUTPUT_PREFIXES.some((prefix) => rel === prefix || rel.startsWith(prefix + path.sep))) {
     throw new Error("Chỉ truy cập output/, data/, reports/");
   }
-  return candidate;
+  return realCandidate;
 }
 
 const SECRET_PATTERNS = [

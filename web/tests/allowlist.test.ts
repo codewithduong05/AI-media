@@ -1,3 +1,6 @@
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   validateWorkflow,
@@ -46,6 +49,37 @@ describe("path guard", () => {
     expect(() => safeRelativePath("../../etc/passwd")).toThrow();
     expect(() => safeRelativePath("opencode.jsonc")).toThrow();
     expect(safeRelativePath("data/research/2026-12-07/candidates.json")).toContain("data/research");
+  });
+
+  it("blocks symlink escape outside the repo (tmp-link -> outside)", () => {
+    const base = fs.mkdtempSync(path.join(os.tmpdir(), "allowlist-base-"));
+    const outside = fs.mkdtempSync(path.join(os.tmpdir(), "allowlist-outside-"));
+    try {
+      fs.mkdirSync(path.join(base, "data"), { recursive: true });
+      fs.writeFileSync(path.join(outside, "secret.txt"), "secret");
+      fs.symlinkSync(outside, path.join(base, "data", "tmp-link"), "dir");
+      // Symlink trỏ ra ngoài repo phải bị từ chối dù prefix chuỗi trông hợp lệ.
+      expect(() => safeRelativePath("data/tmp-link/secret.txt", base)).toThrow(/ngoài repository/);
+      expect(() => safeRelativePath("data/tmp-link", base)).toThrow();
+      // Path thường trong thư mục thật vẫn qua.
+      fs.writeFileSync(path.join(base, "data", "ok.json"), "{}");
+      expect(safeRelativePath("data/ok.json", base)).toContain("ok.json");
+      expect(safeRelativePath("data/2026-12-11/candidates.json", base)).toContain("candidates.json");
+    } finally {
+      fs.rmSync(base, { recursive: true, force: true });
+      fs.rmSync(outside, { recursive: true, force: true });
+    }
+  });
+
+  it("allows a symlink that stays inside the repo", () => {
+    const base = fs.mkdtempSync(path.join(os.tmpdir(), "allowlist-base-"));
+    try {
+      fs.mkdirSync(path.join(base, "data", "real"), { recursive: true });
+      fs.symlinkSync(path.join(base, "data", "real"), path.join(base, "data", "alias"), "dir");
+      expect(safeRelativePath("data/alias/file.json", base)).toContain("file.json");
+    } finally {
+      fs.rmSync(base, { recursive: true, force: true });
+    }
   });
 });
 

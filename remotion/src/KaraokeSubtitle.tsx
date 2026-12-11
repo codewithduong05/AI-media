@@ -1,5 +1,6 @@
 import React from 'react';
-import { interpolate, useCurrentFrame, useVideoConfig } from 'remotion';
+import { useCurrentFrame, useVideoConfig } from 'remotion';
+import { subtitleFadeOpacity } from './subtitleTiming';
 
 /**
  * Karaoke-style Vietnamese subtitle.
@@ -43,10 +44,7 @@ export type KaraokeSubtitleProps = {
 };
 
 const fade = (frame: number, from: number, to: number, len = 6) =>
-  interpolate(frame, [from, from + len, to - len, to], [0, 1, 1, 0], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-  });
+  subtitleFadeOpacity(frame, from, to, len);
 
 export const KaraokeSubtitle: React.FC<KaraokeSubtitleProps> = ({
   segments,

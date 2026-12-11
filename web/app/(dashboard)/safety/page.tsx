@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { renderApprovalTarget } from "@/lib/approvals";
 
 const SLOTS = [
   "YouTube title", "Thumbnail text", "Hook 0–5 giây", "Voice-over", "Subtitle",
@@ -37,10 +38,17 @@ export default function SafetyPage() {
   }, [selected]);
 
   async function recordApproval(kind: "script" | "render", note: string) {
+    // Render approvals must use the same canonical target as /api/jobs (slug),
+    // not the safety report path, otherwise production render stays locked (B-30).
+    const target = kind === "render" ? renderApprovalTarget(selected) : selected;
+    if (!target) {
+      setError("Chọn một báo cáo safety trước khi duyệt.");
+      return;
+    }
     const res = await fetch("/api/approvals", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ kind, target: selected, note, csrf }),
+      body: JSON.stringify({ kind, target, note, csrf }),
     });
     const d = await res.json().catch(() => ({}));
     if (!res.ok) setError(d.error ?? "Lỗi");

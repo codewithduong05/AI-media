@@ -22,22 +22,41 @@ def normalize(value: str) -> str:
     return re.sub(r"\s+", " ", (value or "").strip().lower().replace("\ufeff", ""))
 
 
+def _is_thousands_group(text: str, separator: str) -> bool:
+    """True when `text` uses `separator` as a thousands separator (1,234,567).
+
+    Requires at least one separator, digit groups only, a leading group of 1-3
+    digits and every following group exactly 3 digits. This is what stops
+    `1,234` (English YouTube CSV) from being read as 1.234 (B-16).
+    """
+    groups = text.split(separator)
+    if len(groups) < 2 or not all(group.isdigit() for group in groups):
+        return False
+    if not 1 <= len(groups[0]) <= 3:
+        return False
+    return all(len(group) == 3 for group in groups[1:])
+
+
 def parse_decimal(value: Any) -> Decimal | None:
     if value is None:
         return None
     text = str(value).strip().replace("\u00a0", "").replace(" ", "")
     if not text or text in {"-", "—", "–", "n/a", "N/A"}:
         return None
-    # YouTube CSV exports commonly use a period for decimals. Support a comma
-    # decimal separator too, without guessing when both separators are present.
-    if "," in text and "." not in text:
-        text = text.replace(",", ".")
-    elif "," in text and "." in text:
-        # Last separator is treated as decimal separator; the other is grouping.
+    # Separator rules, applied per column value (no locale guessing beyond this):
+    # - both "." and ",": whichever comes last is the decimal separator;
+    # - only ",": thousands when grouped as 1,234 / 1,234,567, else decimal;
+    # - only ".": decimal (YouTube Studio English exports), unchanged.
+    if "," in text and "." in text:
         if text.rfind(",") > text.rfind("."):
             text = text.replace(".", "").replace(",", ".")
         else:
             text = text.replace(",", "")
+    elif "," in text:
+        if _is_thousands_group(text, ","):
+            text = text.replace(",", "")
+        else:
+            text = text.replace(",", ".")
     try:
         return Decimal(text)
     except InvalidOperation:
