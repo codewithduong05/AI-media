@@ -1,0 +1,41 @@
+{
+  "status": "NEEDS_REVIEW",
+  "checkedAt": "2026-12-10T15:58:29.286Z",
+  "renderPath": "shorts/short-46-tai-sao-khuay-ca-phe-thi-xoay-lai-di-xuong-day-coc/output/short-46-tai-sao-khuay-ca-phe-thi-xoay-lai-di-xuong-day-coc-AutoShort46TaiSaoKhuayCaPheThiXoayLaiDiXuongDayCoc-preview-2026-12-10T15-58-08-124Z.mp4",
+  "evidence": {
+    "ok": true,
+    "width": 540,
+    "height": 960,
+    "fps": "30/1",
+    "durationSec": 45,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeBytes": 1363358
+  },
+  "checklist": [
+    {
+      "label": "Độ phân giải 1080×1920",
+      "checked": false
+    },
+    {
+      "label": "Có video stream",
+      "checked": true
+    },
+    {
+      "label": "Có audio stream",
+      "checked": true
+    },
+    {
+      "label": "Frame rate 30 fps",
+      "checked": false
+    },
+    {
+      "label": "Thời lượng 30–60s",
+      "checked": true
+    },
+    {
+      "label": "File MP4 hợp lệ",
+      "checked": true
+    }
+  ]
+}

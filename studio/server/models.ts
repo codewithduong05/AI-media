@@ -1,6 +1,6 @@
 import { createCipheriv, createDecipheriv, createHash, randomBytes } from "node:crypto";
 import { spawnSync } from "node:child_process";
-import { promises as fs } from "node:fs";
+import { promises as fs, readFileSync } from "node:fs";
 import path from "node:path";
 import type { Express } from "express";
 
@@ -538,11 +538,13 @@ export function registerModelsRoutes(app: Express, repoRoot: string) {
           const r = await fetchWithTimeout(`${endpoint}/api/generate`, {
             method: "POST",
             headers: { "content-type": "application/json" },
-            body: JSON.stringify({ model: modelId, prompt, stream: false, options: { num_predict: 120 } }),
-          }, 30_000);
+            // qwen3.5 là thinking model: phải tắt think nếu không `response` sẽ rỗng.
+            body: JSON.stringify({ model: modelId, prompt, stream: false, think: false, options: { num_predict: 300, temperature: 0.3 } }),
+          }, 120_000);
           const json = (await r.json()) as Record<string, any>;
           if (!r.ok) throw new Error(json?.error || `Ollama HTTP ${r.status}`);
-          output = String(json?.response ?? "");
+          output = String(json?.response ?? "").trim() || String(json?.thinking ?? "").trim();
+          if (!output) throw new Error("Ollama trả nội dung rỗng (kiểm tra think/thinking)");
         } else if (provider === "openrouter" || provider === "302ai" || provider === "openai-compatible") {
           const base = provider === "openrouter" ? "https://openrouter.ai/api/v1" : provider === "302ai" ? "https://api.302.ai/v1" : (cred?.baseUrl ?? "").replace(/\/+$/, "");
           const r = await fetchWithTimeout(`${base}/chat/completions`, {
@@ -645,6 +647,20 @@ export function parseOpenCodeUsageEvent(line: string): OpenCodeUsageDelta | unde
     total: num(tokens.total) || input + output,
     costUsd: num(part.cost ?? event.cost ?? event.properties?.cost),
   };
+}
+
+/** Endpoint Ollama đang cấu hình (mặc định localhost:11434). */
+export function getOllamaBaseUrl(): string {
+  // Đọc đồng bộ từ file cấu hình đã lưu để pipeline dùng cùng endpoint với Models Center.
+  try {
+    const raw = readFileSync(dataFile(process.cwd()), "utf8") as string;
+    const parsed = JSON.parse(raw) as StoredData;
+    const base = parsed.credentials?.ollama?.baseUrl;
+    if (typeof base === "string" && base.trim()) return base.trim().replace(/\/+$/, "");
+  } catch {
+    // Không có cấu hình -> dùng mặc định.
+  }
+  return "http://127.0.0.1:11434";
 }
 
 export async function resolveZeroCostModelForTask(repoRoot: string, task: string): Promise<CatalogModel | null> {

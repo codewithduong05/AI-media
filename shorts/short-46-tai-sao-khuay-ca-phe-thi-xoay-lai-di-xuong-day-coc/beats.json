@@ -1,0 +1,696 @@
+{
+  "id": "short-46-tai-sao-khuay-ca-phe-thi-xoay-lai-di-xuong-day-coc",
+  "title": "Tại sao khuấy cà phê thì xoáy lại đi xuống đáy cốc?",
+  "language": "vi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 45
+  },
+  "voiceStatus": "local:vieneu:Hải Đăng@1.05+whisper-vi-align",
+  "notes": "Thời điểm narration từ storyboard là ước tính; hãy duyệt lại sau khi tạo giọng đọc.",
+  "vo": [
+    {
+      "beat": "HOOK",
+      "sceneId": "scene-1",
+      "text": "Bạn có bao giờ thắc mắc tại sao khi khuấy cà phê, dòng xoáy lại tuôn xuống đáy cốc thay vì bay lên? Câu trả lời nằm ở mật độ. Khi bạn khuấy, các hạt cà phê mịn và đường tan chậm tạo thành một khối nặng hơn nước xung quanh. Lực ly tâm từ chuyển động xoay sẽ đẩy những phần tử này ra ngoài và chìm dần. Đồng thời, dòng xoáy hình thành một cột không khí nhẹ ở giữa, khiến áp suất tại đáy cốc giảm xuống. Kết quả là nước từ các vùng áp suất cao bên cạnh sẽ chảy vào填补 chỗ trống, kéo theo hạt cà phê cùng đi xuống. Đó chính là lý do tạo nên hiện tượng kỳ thú này ngay trong tách cà phê của bạn.",
+      "start": 0,
+      "end": 28.52,
+      "words": [
+        {
+          "w": "Bạn",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "w": "có",
+          "start": 0.24,
+          "end": 0.36
+        },
+        {
+          "w": "bao",
+          "start": 0.36,
+          "end": 0.48
+        },
+        {
+          "w": "giờ",
+          "start": 0.48,
+          "end": 0.58
+        },
+        {
+          "w": "thắc",
+          "start": 0.707,
+          "end": 0.833
+        },
+        {
+          "w": "mắc",
+          "start": 0.833,
+          "end": 0.96
+        },
+        {
+          "w": "tại",
+          "start": 0.96,
+          "end": 1.08
+        },
+        {
+          "w": "sao",
+          "start": 1.08,
+          "end": 1.32
+        },
+        {
+          "w": "khi",
+          "start": 1.32,
+          "end": 1.5
+        },
+        {
+          "w": "khuấy",
+          "start": 1.57,
+          "end": 1.64
+        },
+        {
+          "w": "cà",
+          "start": 1.64,
+          "end": 1.8
+        },
+        {
+          "w": "phê,",
+          "start": 1.8,
+          "end": 2.04
+        },
+        {
+          "w": "dòng",
+          "start": 2.353,
+          "end": 2.667
+        },
+        {
+          "w": "xoáy",
+          "start": 2.667,
+          "end": 2.98
+        },
+        {
+          "w": "lại",
+          "start": 2.98,
+          "end": 3.14
+        },
+        {
+          "w": "tuôn",
+          "start": 3.25,
+          "end": 3.36
+        },
+        {
+          "w": "xuống",
+          "start": 3.36,
+          "end": 3.62
+        },
+        {
+          "w": "đáy",
+          "start": 3.775,
+          "end": 3.93
+        },
+        {
+          "w": "cốc",
+          "start": 3.93,
+          "end": 4.085
+        },
+        {
+          "w": "thay",
+          "start": 4.085,
+          "end": 4.24
+        },
+        {
+          "w": "vì",
+          "start": 4.24,
+          "end": 4.34
+        },
+        {
+          "w": "bay",
+          "start": 4.41,
+          "end": 4.48
+        },
+        {
+          "w": "lên?",
+          "start": 4.48,
+          "end": 4.7
+        },
+        {
+          "w": "Câu",
+          "start": 5.18,
+          "end": 5.3
+        },
+        {
+          "w": "trả",
+          "start": 5.3,
+          "end": 5.4
+        },
+        {
+          "w": "lời",
+          "start": 5.4,
+          "end": 5.56
+        },
+        {
+          "w": "nằm",
+          "start": 5.56,
+          "end": 5.84
+        },
+        {
+          "w": "ở",
+          "start": 5.84,
+          "end": 6.06
+        },
+        {
+          "w": "mật",
+          "start": 6.14,
+          "end": 6.22
+        },
+        {
+          "w": "độ.",
+          "start": 6.22,
+          "end": 6.34
+        },
+        {
+          "w": "Khi",
+          "start": 6.94,
+          "end": 7
+        },
+        {
+          "w": "bạn",
+          "start": 7,
+          "end": 7.1
+        },
+        {
+          "w": "khuấy,",
+          "start": 7.267,
+          "end": 7.433
+        },
+        {
+          "w": "các",
+          "start": 7.433,
+          "end": 7.6
+        },
+        {
+          "w": "hạt",
+          "start": 7.6,
+          "end": 7.72
+        },
+        {
+          "w": "cà",
+          "start": 7.72,
+          "end": 7.86
+        },
+        {
+          "w": "phê",
+          "start": 7.86,
+          "end": 8
+        },
+        {
+          "w": "mịn",
+          "start": 8.14,
+          "end": 8.28
+        },
+        {
+          "w": "và",
+          "start": 8.28,
+          "end": 8.4
+        },
+        {
+          "w": "đường",
+          "start": 8.4,
+          "end": 8.58
+        },
+        {
+          "w": "tan",
+          "start": 8.58,
+          "end": 8.76
+        },
+        {
+          "w": "chậm",
+          "start": 9.07,
+          "end": 9.38
+        },
+        {
+          "w": "tạo",
+          "start": 9.38,
+          "end": 9.46
+        },
+        {
+          "w": "thành",
+          "start": 9.46,
+          "end": 9.56
+        },
+        {
+          "w": "một",
+          "start": 9.56,
+          "end": 9.74
+        },
+        {
+          "w": "khối",
+          "start": 9.74,
+          "end": 10
+        },
+        {
+          "w": "nặng",
+          "start": 10,
+          "end": 10.24
+        },
+        {
+          "w": "hơn",
+          "start": 10.24,
+          "end": 10.38
+        },
+        {
+          "w": "nước",
+          "start": 10.38,
+          "end": 10.52
+        },
+        {
+          "w": "xung",
+          "start": 10.61,
+          "end": 10.7
+        },
+        {
+          "w": "quanh.",
+          "start": 10.7,
+          "end": 11
+        },
+        {
+          "w": "Lực",
+          "start": 11.48,
+          "end": 11.62
+        },
+        {
+          "w": "ly",
+          "start": 11.713,
+          "end": 11.807
+        },
+        {
+          "w": "tâm",
+          "start": 11.807,
+          "end": 11.9
+        },
+        {
+          "w": "từ",
+          "start": 11.9,
+          "end": 12.04
+        },
+        {
+          "w": "chuyển",
+          "start": 12.04,
+          "end": 12.24
+        },
+        {
+          "w": "động",
+          "start": 12.24,
+          "end": 12.4
+        },
+        {
+          "w": "xoay",
+          "start": 12.52,
+          "end": 12.64
+        },
+        {
+          "w": "sẽ",
+          "start": 12.64,
+          "end": 12.78
+        },
+        {
+          "w": "đẩy",
+          "start": 12.78,
+          "end": 13.02
+        },
+        {
+          "w": "những",
+          "start": 13.02,
+          "end": 13.1
+        },
+        {
+          "w": "phần",
+          "start": 13.1,
+          "end": 13.26
+        },
+        {
+          "w": "tử",
+          "start": 13.33,
+          "end": 13.4
+        },
+        {
+          "w": "này",
+          "start": 13.4,
+          "end": 13.56
+        },
+        {
+          "w": "ra",
+          "start": 13.66,
+          "end": 13.76
+        },
+        {
+          "w": "ngoài",
+          "start": 13.76,
+          "end": 14
+        },
+        {
+          "w": "và",
+          "start": 14,
+          "end": 14.12
+        },
+        {
+          "w": "chìm",
+          "start": 14.2,
+          "end": 14.28
+        },
+        {
+          "w": "dần.",
+          "start": 14.28,
+          "end": 14.54
+        },
+        {
+          "w": "Đồng",
+          "start": 14.98,
+          "end": 15.06
+        },
+        {
+          "w": "thời,",
+          "start": 15.06,
+          "end": 15.2
+        },
+        {
+          "w": "dòng",
+          "start": 15.46,
+          "end": 15.72
+        },
+        {
+          "w": "xoáy",
+          "start": 15.72,
+          "end": 15.98
+        },
+        {
+          "w": "hình",
+          "start": 15.98,
+          "end": 16.08
+        },
+        {
+          "w": "thành",
+          "start": 16.08,
+          "end": 16.24
+        },
+        {
+          "w": "một",
+          "start": 16.24,
+          "end": 16.42
+        },
+        {
+          "w": "cột",
+          "start": 16.42,
+          "end": 16.58
+        },
+        {
+          "w": "không",
+          "start": 16.58,
+          "end": 16.72
+        },
+        {
+          "w": "khí",
+          "start": 16.72,
+          "end": 16.86
+        },
+        {
+          "w": "nhẹ",
+          "start": 16.86,
+          "end": 17.04
+        },
+        {
+          "w": "ở",
+          "start": 17.04,
+          "end": 17.26
+        },
+        {
+          "w": "giữa,",
+          "start": 17.26,
+          "end": 17.48
+        },
+        {
+          "w": "khiến",
+          "start": 17.7,
+          "end": 17.92
+        },
+        {
+          "w": "áp",
+          "start": 17.92,
+          "end": 18.08
+        },
+        {
+          "w": "suất",
+          "start": 18.16,
+          "end": 18.24
+        },
+        {
+          "w": "tại",
+          "start": 18.24,
+          "end": 18.38
+        },
+        {
+          "w": "đáy",
+          "start": 18.513,
+          "end": 18.647
+        },
+        {
+          "w": "cốc",
+          "start": 18.647,
+          "end": 18.78
+        },
+        {
+          "w": "giảm",
+          "start": 18.78,
+          "end": 19.06
+        },
+        {
+          "w": "xuống.",
+          "start": 19.06,
+          "end": 19.3
+        },
+        {
+          "w": "Kết",
+          "start": 19.82,
+          "end": 19.96
+        },
+        {
+          "w": "quả",
+          "start": 19.96,
+          "end": 20.14
+        },
+        {
+          "w": "là",
+          "start": 20.14,
+          "end": 20.32
+        },
+        {
+          "w": "nước",
+          "start": 20.39,
+          "end": 20.46
+        },
+        {
+          "w": "từ",
+          "start": 20.46,
+          "end": 20.7
+        },
+        {
+          "w": "các",
+          "start": 20.7,
+          "end": 20.82
+        },
+        {
+          "w": "vùng",
+          "start": 20.82,
+          "end": 21.02
+        },
+        {
+          "w": "áp",
+          "start": 21.02,
+          "end": 21.16
+        },
+        {
+          "w": "suất",
+          "start": 21.24,
+          "end": 21.32
+        },
+        {
+          "w": "cao",
+          "start": 21.32,
+          "end": 21.6
+        },
+        {
+          "w": "bên",
+          "start": 21.6,
+          "end": 21.66
+        },
+        {
+          "w": "cạnh",
+          "start": 21.66,
+          "end": 21.9
+        },
+        {
+          "w": "sẽ",
+          "start": 21.9,
+          "end": 22.12
+        },
+        {
+          "w": "chảy",
+          "start": 22.12,
+          "end": 22.32
+        },
+        {
+          "w": "vào填补",
+          "start": 22.36,
+          "end": 22.4
+        },
+        {
+          "w": "chỗ",
+          "start": 22.4,
+          "end": 22.5
+        },
+        {
+          "w": "trống,",
+          "start": 22.62,
+          "end": 22.74
+        },
+        {
+          "w": "kéo",
+          "start": 22.74,
+          "end": 23.28
+        },
+        {
+          "w": "theo",
+          "start": 23.28,
+          "end": 23.4
+        },
+        {
+          "w": "hạt",
+          "start": 23.4,
+          "end": 23.58
+        },
+        {
+          "w": "cà",
+          "start": 23.58,
+          "end": 23.72
+        },
+        {
+          "w": "phê",
+          "start": 23.72,
+          "end": 23.88
+        },
+        {
+          "w": "cùng",
+          "start": 23.88,
+          "end": 24.04
+        },
+        {
+          "w": "đi",
+          "start": 24.04,
+          "end": 24.16
+        },
+        {
+          "w": "xuống.",
+          "start": 24.16,
+          "end": 24.42
+        },
+        {
+          "w": "Đó",
+          "start": 24.42,
+          "end": 25.04
+        },
+        {
+          "w": "chính",
+          "start": 25.04,
+          "end": 25.14
+        },
+        {
+          "w": "là",
+          "start": 25.14,
+          "end": 25.32
+        },
+        {
+          "w": "lý",
+          "start": 25.32,
+          "end": 25.48
+        },
+        {
+          "w": "do",
+          "start": 25.48,
+          "end": 25.6
+        },
+        {
+          "w": "tạo",
+          "start": 25.6,
+          "end": 25.84
+        },
+        {
+          "w": "nên",
+          "start": 25.84,
+          "end": 25.94
+        },
+        {
+          "w": "hiện",
+          "start": 25.94,
+          "end": 26.08
+        },
+        {
+          "w": "tượng",
+          "start": 26.08,
+          "end": 26.32
+        },
+        {
+          "w": "kỳ",
+          "start": 26.32,
+          "end": 26.54
+        },
+        {
+          "w": "thú",
+          "start": 26.54,
+          "end": 26.72
+        },
+        {
+          "w": "này",
+          "start": 26.72,
+          "end": 26.94
+        },
+        {
+          "w": "ngay",
+          "start": 26.94,
+          "end": 27.48
+        },
+        {
+          "w": "trong",
+          "start": 27.48,
+          "end": 27.58
+        },
+        {
+          "w": "tách",
+          "start": 27.58,
+          "end": 27.74
+        },
+        {
+          "w": "cà",
+          "start": 27.74,
+          "end": 27.88
+        },
+        {
+          "w": "phê",
+          "start": 27.88,
+          "end": 28.08
+        },
+        {
+          "w": "của",
+          "start": 28.08,
+          "end": 28.2
+        },
+        {
+          "w": "bạn.",
+          "start": 28.2,
+          "end": 28.36
+        }
+      ]
+    }
+  ],
+  "beats": [],
+  "composition": "AutoShort46TaiSaoKhuayCaPheThiXoayLaiDiXuongDayCoc"
+}

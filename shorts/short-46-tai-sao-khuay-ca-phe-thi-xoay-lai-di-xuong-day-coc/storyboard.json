@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "targetRuntimeSec": 45,
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "HOOK",
+      "startSec": 0,
+      "durationSec": 45,
+      "narration": "Bạn có bao giờ thắc mắc tại sao khi khuấy cà phê, dòng xoáy lại tuôn xuống đáy cốc thay vì bay lên? Câu trả lời nằm ở mật độ. Khi bạn khuấy, các hạt cà phê mịn và đường tan chậm tạo thành một khối nặng hơn nước xung quanh. Lực ly tâm từ chuyển động xoay sẽ đẩy những phần tử này ra ngoài và chìm dần. Đồng thời, dòng xoáy hình thành một cột không khí nhẹ ở giữa, khiến áp suất tại đáy cốc giảm xuống. Kết quả là nước từ các vùng áp suất cao bên cạnh sẽ chảy vào填补 chỗ trống, kéo theo hạt cà phê cùng đi xuống. Đó chính là lý do tạo nên hiện tượng kỳ thú này ngay trong tách cà phê của bạn.",
+      "onScreen": "Bạn có bao giờ thắc mắc tại sao khi khuấy cà phê, dòng xoáy lại tuôn x",
+      "objective": "Hook gây tò mò",
+      "visualDescription": "Minh họa 2D cho: Bạn có bao giờ thắc mắc tại sao khi khuấy cà phê, dòng xoáy lại tuôn xuống đáy cốc thay vì",
+      "visualType": "diagram",
+      "motion": "fade + slide nhẹ theo nhịp lời dẫn",
+      "assetPath": "",
+      "status": "ready"
+    }
+  ],
+  "updatedAt": "2026-12-10T15:57:30.385Z"
+}

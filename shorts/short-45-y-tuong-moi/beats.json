@@ -1,0 +1,1056 @@
+{
+  "id": "short-45-y-tuong-moi",
+  "title": "Ý TƯỞNG MỚI",
+  "language": "vi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 45
+  },
+  "voiceStatus": "local:vieneu:Hải Đăng@1.05+whisper-vi-align",
+  "notes": "Thời điểm narration từ storyboard là ước tính; hãy duyệt lại sau khi tạo giọng đọc.",
+  "vo": [
+    {
+      "beat": "HOOK",
+      "sceneId": "scene-1",
+      "text": "TẠI SAO CỬA LÒ VI SÓNG CÓ LƯỚI KIM LOẠI NHƯNG BẠN VẪN NHÌN THẤY THỨC ĂN? Bạn có bao giờ thắc mắc?",
+      "start": 0,
+      "end": 4.87,
+      "words": [
+        {
+          "w": "TẠI",
+          "start": 0,
+          "end": 0.12
+        },
+        {
+          "w": "SAO",
+          "start": 0.12,
+          "end": 0.32
+        },
+        {
+          "w": "CỬA",
+          "start": 0.32,
+          "end": 0.58
+        },
+        {
+          "w": "LÒ",
+          "start": 0.63,
+          "end": 0.68
+        },
+        {
+          "w": "VI",
+          "start": 0.68,
+          "end": 0.88
+        },
+        {
+          "w": "SÓNG",
+          "start": 0.993,
+          "end": 1.107
+        },
+        {
+          "w": "CÓ",
+          "start": 1.107,
+          "end": 1.22
+        },
+        {
+          "w": "LƯỚI",
+          "start": 1.22,
+          "end": 1.32
+        },
+        {
+          "w": "KIM",
+          "start": 1.32,
+          "end": 1.48
+        },
+        {
+          "w": "LOẠI",
+          "start": 1.48,
+          "end": 1.76
+        },
+        {
+          "w": "NHƯNG",
+          "start": 2.02,
+          "end": 2.12
+        },
+        {
+          "w": "BẠN",
+          "start": 2.12,
+          "end": 2.28
+        },
+        {
+          "w": "VẪN",
+          "start": 2.28,
+          "end": 2.44
+        },
+        {
+          "w": "NHÌN",
+          "start": 2.44,
+          "end": 2.66
+        },
+        {
+          "w": "THẤY",
+          "start": 2.66,
+          "end": 2.78
+        },
+        {
+          "w": "THỨC",
+          "start": 2.78,
+          "end": 2.96
+        },
+        {
+          "w": "ĂN?",
+          "start": 2.96,
+          "end": 3.06
+        },
+        {
+          "w": "Bạn",
+          "start": 3.64,
+          "end": 3.82
+        },
+        {
+          "w": "có",
+          "start": 3.82,
+          "end": 3.96
+        },
+        {
+          "w": "bao",
+          "start": 3.96,
+          "end": 4.1
+        },
+        {
+          "w": "giờ",
+          "start": 4.1,
+          "end": 4.26
+        },
+        {
+          "w": "thắc",
+          "start": 4.26,
+          "end": 4.52
+        },
+        {
+          "w": "mắc?",
+          "start": 4.52,
+          "end": 4.68
+        }
+      ]
+    },
+    {
+      "beat": "PHẦN 2",
+      "sceneId": "scene-2",
+      "text": "Cửa lò vi sóng đầy những lỗ nhỏ li ti, nhưng tại sao sóng làm nóng thức ăn lại không thoát ra ngoài? Bí mật nằm ở một thứ gọi là bước sóng.",
+      "start": 8,
+      "end": 14.96,
+      "words": [
+        {
+          "w": "Cửa",
+          "start": 8,
+          "end": 8.2
+        },
+        {
+          "w": "lò",
+          "start": 8.316,
+          "end": 8.432
+        },
+        {
+          "w": "vi",
+          "start": 8.432,
+          "end": 8.548
+        },
+        {
+          "w": "sóng",
+          "start": 8.548,
+          "end": 8.664
+        },
+        {
+          "w": "đầy",
+          "start": 8.664,
+          "end": 8.78
+        },
+        {
+          "w": "những",
+          "start": 8.78,
+          "end": 8.98
+        },
+        {
+          "w": "lỗ",
+          "start": 9.04,
+          "end": 9.1
+        },
+        {
+          "w": "nhỏ",
+          "start": 9.1,
+          "end": 9.28
+        },
+        {
+          "w": "li",
+          "start": 9.573,
+          "end": 9.867
+        },
+        {
+          "w": "ti,",
+          "start": 9.867,
+          "end": 10.16
+        },
+        {
+          "w": "nhưng",
+          "start": 10.16,
+          "end": 10.26
+        },
+        {
+          "w": "tại",
+          "start": 10.26,
+          "end": 10.4
+        },
+        {
+          "w": "sao",
+          "start": 10.4,
+          "end": 10.58
+        },
+        {
+          "w": "sóng",
+          "start": 10.7,
+          "end": 10.82
+        },
+        {
+          "w": "làm",
+          "start": 10.82,
+          "end": 11.02
+        },
+        {
+          "w": "nóng",
+          "start": 11.02,
+          "end": 11.34
+        },
+        {
+          "w": "thức",
+          "start": 11.34,
+          "end": 11.46
+        },
+        {
+          "w": "ăn",
+          "start": 11.46,
+          "end": 11.58
+        },
+        {
+          "w": "lại",
+          "start": 11.58,
+          "end": 11.86
+        },
+        {
+          "w": "không",
+          "start": 11.86,
+          "end": 12.04
+        },
+        {
+          "w": "thoát",
+          "start": 12.04,
+          "end": 12.22
+        },
+        {
+          "w": "ra",
+          "start": 12.27,
+          "end": 12.32
+        },
+        {
+          "w": "ngoài?",
+          "start": 12.32,
+          "end": 12.6
+        },
+        {
+          "w": "Bí",
+          "start": 13.16,
+          "end": 13.32
+        },
+        {
+          "w": "mật",
+          "start": 13.32,
+          "end": 13.48
+        },
+        {
+          "w": "nằm",
+          "start": 13.48,
+          "end": 13.64
+        },
+        {
+          "w": "ở",
+          "start": 13.64,
+          "end": 13.74
+        },
+        {
+          "w": "một",
+          "start": 13.74,
+          "end": 13.84
+        },
+        {
+          "w": "thứ",
+          "start": 13.84,
+          "end": 14
+        },
+        {
+          "w": "gọi",
+          "start": 14,
+          "end": 14.2
+        },
+        {
+          "w": "là",
+          "start": 14.2,
+          "end": 14.38
+        },
+        {
+          "w": "bước",
+          "start": 14.38,
+          "end": 14.48
+        },
+        {
+          "w": "sóng.",
+          "start": 14.48,
+          "end": 14.78
+        }
+      ]
+    },
+    {
+      "beat": "PHẦN 3",
+      "sceneId": "scene-3",
+      "text": "Sóng vi ba trong lò thường có bước sóng khoảng 12 centimet. Trong khi đó, những lỗ trên tấm lưới kim loại nhỏ hơn rất nhiều so với bước sóng này.",
+      "start": 15,
+      "end": 22.02,
+      "words": [
+        {
+          "w": "Sóng",
+          "start": 15.26,
+          "end": 15.56
+        },
+        {
+          "w": "vi",
+          "start": 15.56,
+          "end": 15.56
+        },
+        {
+          "w": "ba",
+          "start": 15.56,
+          "end": 15.56
+        },
+        {
+          "w": "trong",
+          "start": 15.56,
+          "end": 15.78
+        },
+        {
+          "w": "lò",
+          "start": 15.86,
+          "end": 15.94
+        },
+        {
+          "w": "thường",
+          "start": 15.94,
+          "end": 16.16
+        },
+        {
+          "w": "có",
+          "start": 16.16,
+          "end": 16.34
+        },
+        {
+          "w": "bước",
+          "start": 16.34,
+          "end": 16.48
+        },
+        {
+          "w": "sóng",
+          "start": 16.57,
+          "end": 16.66
+        },
+        {
+          "w": "khoảng",
+          "start": 16.66,
+          "end": 16.86
+        },
+        {
+          "w": "12",
+          "start": 16.86,
+          "end": 17.18
+        },
+        {
+          "w": "centimet.",
+          "start": 17.62,
+          "end": 18.06
+        },
+        {
+          "w": "Trong",
+          "start": 18.06,
+          "end": 18.16
+        },
+        {
+          "w": "khi",
+          "start": 18.16,
+          "end": 18.3
+        },
+        {
+          "w": "đó,",
+          "start": 18.3,
+          "end": 18.5
+        },
+        {
+          "w": "những",
+          "start": 18.9,
+          "end": 18.98
+        },
+        {
+          "w": "lỗ",
+          "start": 18.98,
+          "end": 19.18
+        },
+        {
+          "w": "trên",
+          "start": 19.18,
+          "end": 19.36
+        },
+        {
+          "w": "tấm",
+          "start": 19.5,
+          "end": 19.64
+        },
+        {
+          "w": "lưới",
+          "start": 19.64,
+          "end": 19.78
+        },
+        {
+          "w": "kim",
+          "start": 19.78,
+          "end": 19.92
+        },
+        {
+          "w": "loại",
+          "start": 19.92,
+          "end": 20.14
+        },
+        {
+          "w": "nhỏ",
+          "start": 20.14,
+          "end": 20.32
+        },
+        {
+          "w": "hơn",
+          "start": 20.32,
+          "end": 20.52
+        },
+        {
+          "w": "rất",
+          "start": 20.52,
+          "end": 20.68
+        },
+        {
+          "w": "nhiều",
+          "start": 20.68,
+          "end": 20.94
+        },
+        {
+          "w": "so",
+          "start": 20.94,
+          "end": 21.2
+        },
+        {
+          "w": "với",
+          "start": 21.2,
+          "end": 21.3
+        },
+        {
+          "w": "bước",
+          "start": 21.3,
+          "end": 21.48
+        },
+        {
+          "w": "sóng",
+          "start": 21.55,
+          "end": 21.62
+        },
+        {
+          "w": "này.",
+          "start": 21.62,
+          "end": 21.8
+        }
+      ]
+    },
+    {
+      "beat": "PHẦN 4",
+      "sceneId": "scene-4",
+      "text": "Vì vậy, tấm lưới hoạt động như một lớp chắn, giúp giữ năng lượng vi ba bên trong lò. Nhưng ánh sáng nhìn thấy lại khác!",
+      "start": 23,
+      "end": 28.48,
+      "words": [
+        {
+          "w": "Vì",
+          "start": 23,
+          "end": 23.18
+        },
+        {
+          "w": "vậy,",
+          "start": 23.18,
+          "end": 23.32
+        },
+        {
+          "w": "tấm",
+          "start": 23.42,
+          "end": 23.58
+        },
+        {
+          "w": "lưới",
+          "start": 23.58,
+          "end": 23.7
+        },
+        {
+          "w": "hoạt",
+          "start": 23.7,
+          "end": 23.9
+        },
+        {
+          "w": "động",
+          "start": 23.9,
+          "end": 24.02
+        },
+        {
+          "w": "như",
+          "start": 24.02,
+          "end": 24.18
+        },
+        {
+          "w": "một",
+          "start": 24.18,
+          "end": 24.36
+        },
+        {
+          "w": "lớp",
+          "start": 24.36,
+          "end": 24.5
+        },
+        {
+          "w": "chắn,",
+          "start": 24.85,
+          "end": 25.2
+        },
+        {
+          "w": "giúp",
+          "start": 25.2,
+          "end": 25.34
+        },
+        {
+          "w": "giữ",
+          "start": 25.34,
+          "end": 25.54
+        },
+        {
+          "w": "năng",
+          "start": 25.54,
+          "end": 25.72
+        },
+        {
+          "w": "lượng",
+          "start": 25.72,
+          "end": 25.9
+        },
+        {
+          "w": "vi",
+          "start": 26,
+          "end": 26.1
+        },
+        {
+          "w": "ba",
+          "start": 26.1,
+          "end": 26.2
+        },
+        {
+          "w": "bên",
+          "start": 26.2,
+          "end": 26.36
+        },
+        {
+          "w": "trong",
+          "start": 26.36,
+          "end": 26.52
+        },
+        {
+          "w": "lò.",
+          "start": 26.84,
+          "end": 27.16
+        },
+        {
+          "w": "Nhưng",
+          "start": 27.16,
+          "end": 27.22
+        },
+        {
+          "w": "ánh",
+          "start": 27.28,
+          "end": 27.34
+        },
+        {
+          "w": "sáng",
+          "start": 27.34,
+          "end": 27.56
+        },
+        {
+          "w": "nhìn",
+          "start": 27.56,
+          "end": 27.76
+        },
+        {
+          "w": "thấy",
+          "start": 27.76,
+          "end": 27.9
+        },
+        {
+          "w": "lại",
+          "start": 27.9,
+          "end": 28.02
+        },
+        {
+          "w": "khác!",
+          "start": 28.02,
+          "end": 28.22
+        }
+      ]
+    },
+    {
+      "beat": "PHẦN 5",
+      "sceneId": "scene-5",
+      "text": "Bước sóng của ánh sáng nhỏ hơn kích thước các lỗ lưới hàng nghìn lần. Vì thế, ánh sáng vẫn lọt qua và bạn có thể nhìn thấy thức ăn bên trong.",
+      "start": 30,
+      "end": 36.47,
+      "words": [
+        {
+          "w": "Bước",
+          "start": 30,
+          "end": 30.24
+        },
+        {
+          "w": "sóng",
+          "start": 30.31,
+          "end": 30.38
+        },
+        {
+          "w": "của",
+          "start": 30.38,
+          "end": 30.5
+        },
+        {
+          "w": "ánh",
+          "start": 30.55,
+          "end": 30.6
+        },
+        {
+          "w": "sáng",
+          "start": 30.6,
+          "end": 30.82
+        },
+        {
+          "w": "nhỏ",
+          "start": 30.82,
+          "end": 31
+        },
+        {
+          "w": "hơn",
+          "start": 31,
+          "end": 31.18
+        },
+        {
+          "w": "kích",
+          "start": 31.18,
+          "end": 31.4
+        },
+        {
+          "w": "thước",
+          "start": 31.4,
+          "end": 31.58
+        },
+        {
+          "w": "các",
+          "start": 31.58,
+          "end": 31.7
+        },
+        {
+          "w": "lỗ",
+          "start": 31.7,
+          "end": 31.82
+        },
+        {
+          "w": "lưới",
+          "start": 31.82,
+          "end": 32.02
+        },
+        {
+          "w": "hàng",
+          "start": 32.02,
+          "end": 32.16
+        },
+        {
+          "w": "nghìn",
+          "start": 32.16,
+          "end": 32.36
+        },
+        {
+          "w": "lần.",
+          "start": 32.36,
+          "end": 32.54
+        },
+        {
+          "w": "Vì",
+          "start": 32.94,
+          "end": 33.2
+        },
+        {
+          "w": "thế,",
+          "start": 33.2,
+          "end": 33.36
+        },
+        {
+          "w": "ánh",
+          "start": 33.47,
+          "end": 33.58
+        },
+        {
+          "w": "sáng",
+          "start": 33.58,
+          "end": 33.82
+        },
+        {
+          "w": "vẫn",
+          "start": 33.82,
+          "end": 33.92
+        },
+        {
+          "w": "lọt",
+          "start": 33.92,
+          "end": 34.22
+        },
+        {
+          "w": "qua",
+          "start": 34.22,
+          "end": 34.38
+        },
+        {
+          "w": "và",
+          "start": 34.38,
+          "end": 34.86
+        },
+        {
+          "w": "bạn",
+          "start": 34.86,
+          "end": 35.06
+        },
+        {
+          "w": "có",
+          "start": 35.06,
+          "end": 35.22
+        },
+        {
+          "w": "thể",
+          "start": 35.22,
+          "end": 35.32
+        },
+        {
+          "w": "nhìn",
+          "start": 35.32,
+          "end": 35.5
+        },
+        {
+          "w": "thấy",
+          "start": 35.5,
+          "end": 35.6
+        },
+        {
+          "w": "thức",
+          "start": 35.6,
+          "end": 35.72
+        },
+        {
+          "w": "ăn",
+          "start": 35.72,
+          "end": 35.84
+        },
+        {
+          "w": "bên",
+          "start": 35.84,
+          "end": 35.96
+        },
+        {
+          "w": "trong.",
+          "start": 35.96,
+          "end": 36.2
+        }
+      ]
+    },
+    {
+      "beat": "KẾT",
+      "sceneId": "scene-6",
+      "text": "Cùng là sóng điện từ, nhưng chỉ khác bước sóng đã tạo nên hai kết quả hoàn toàn trái ngược! Đó là một thiết kế khoa học thú vị ngay trong căn bếp của bạn.",
+      "start": 38,
+      "end": 44.65,
+      "words": [
+        {
+          "w": "Cùng",
+          "start": 38,
+          "end": 38.2
+        },
+        {
+          "w": "là",
+          "start": 38.2,
+          "end": 38.32
+        },
+        {
+          "w": "sóng",
+          "start": 38.41,
+          "end": 38.5
+        },
+        {
+          "w": "điện",
+          "start": 38.5,
+          "end": 38.66
+        },
+        {
+          "w": "từ,",
+          "start": 38.66,
+          "end": 38.84
+        },
+        {
+          "w": "nhưng",
+          "start": 39.3,
+          "end": 39.38
+        },
+        {
+          "w": "chỉ",
+          "start": 39.38,
+          "end": 39.54
+        },
+        {
+          "w": "khác",
+          "start": 39.54,
+          "end": 39.7
+        },
+        {
+          "w": "bước",
+          "start": 39.7,
+          "end": 39.88
+        },
+        {
+          "w": "sóng",
+          "start": 39.97,
+          "end": 40.06
+        },
+        {
+          "w": "đã",
+          "start": 40.06,
+          "end": 40.24
+        },
+        {
+          "w": "tạo",
+          "start": 40.24,
+          "end": 40.4
+        },
+        {
+          "w": "nên",
+          "start": 40.4,
+          "end": 40.5
+        },
+        {
+          "w": "hai",
+          "start": 40.5,
+          "end": 40.72
+        },
+        {
+          "w": "kết",
+          "start": 40.72,
+          "end": 40.9
+        },
+        {
+          "w": "quả",
+          "start": 40.9,
+          "end": 41
+        },
+        {
+          "w": "hoàn",
+          "start": 41,
+          "end": 41.26
+        },
+        {
+          "w": "toàn",
+          "start": 41.26,
+          "end": 41.5
+        },
+        {
+          "w": "trái",
+          "start": 41.5,
+          "end": 41.66
+        },
+        {
+          "w": "ngược!",
+          "start": 41.66,
+          "end": 41.88
+        },
+        {
+          "w": "Đó",
+          "start": 42.32,
+          "end": 42.42
+        },
+        {
+          "w": "là",
+          "start": 42.42,
+          "end": 42.54
+        },
+        {
+          "w": "một",
+          "start": 42.54,
+          "end": 42.66
+        },
+        {
+          "w": "thiết",
+          "start": 42.66,
+          "end": 42.86
+        },
+        {
+          "w": "kế",
+          "start": 42.86,
+          "end": 43.02
+        },
+        {
+          "w": "khoa",
+          "start": 43.08,
+          "end": 43.14
+        },
+        {
+          "w": "học",
+          "start": 43.14,
+          "end": 43.26
+        },
+        {
+          "w": "thú",
+          "start": 43.26,
+          "end": 43.46
+        },
+        {
+          "w": "vị",
+          "start": 43.46,
+          "end": 43.6
+        },
+        {
+          "w": "ngay",
+          "start": 43.6,
+          "end": 43.86
+        },
+        {
+          "w": "trong",
+          "start": 43.86,
+          "end": 43.96
+        },
+        {
+          "w": "căn",
+          "start": 44.08,
+          "end": 44.2
+        },
+        {
+          "w": "bếp",
+          "start": 44.2,
+          "end": 44.26
+        },
+        {
+          "w": "của",
+          "start": 44.26,
+          "end": 44.36
+        },
+        {
+          "w": "bạn.",
+          "start": 44.36,
+          "end": 44.48
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "scene-1",
+      "title": "HOOK",
+      "start": 0,
+      "end": 8,
+      "narration": "TẠI SAO CỬA LÒ VI SÓNG CÓ LƯỚI KIM LOẠI NHƯNG BẠN VẪN NHÌN THẤY THỨC ĂN? [0–5s | HOOK]\n\nBạn có bao giờ thắc mắc?",
+      "onScreen": "TẠI SAO CỬA LÒ VI SÓNG CÓ LƯỚI KIM LOẠI NHƯNG BẠN VẪN NHÌN THẤY THỨC Ă",
+      "objective": "Hook gây tò mò",
+      "visualDescription": "Minh họa 2D cho: TẠI SAO CỬA LÒ VI SÓNG CÓ LƯỚI KIM LOẠI NHƯNG BẠN VẪN NHÌN THẤY THỨC ĂN? [0–5s | HOOK]\n\nBạ",
+      "visualType": "diagram",
+      "motion": "fade + slide nhẹ theo nhịp lời dẫn",
+      "assetPath": "",
+      "status": "ready"
+    },
+    {
+      "id": "scene-2",
+      "title": "PHẦN 2",
+      "start": 8,
+      "end": 15,
+      "narration": "Cửa lò vi sóng đầy những lỗ nhỏ li ti, nhưng tại sao sóng làm nóng thức ăn lại không thoát ra ngoài? [5–15s | GIẢI THÍCH]\n\nBí mật nằm ở một thứ gọi là bước sóng.",
+      "onScreen": "Cửa lò vi sóng đầy những lỗ nhỏ li ti, nhưng tại sao sóng làm nóng thứ",
+      "objective": "Giải thích trực quan",
+      "visualDescription": "Minh họa 2D cho: Cửa lò vi sóng đầy những lỗ nhỏ li ti, nhưng tại sao sóng làm nóng thức ăn lại không thoát",
+      "visualType": "diagram",
+      "motion": "fade + slide nhẹ theo nhịp lời dẫn",
+      "assetPath": "",
+      "status": "ready"
+    },
+    {
+      "id": "scene-3",
+      "title": "PHẦN 3",
+      "start": 15,
+      "end": 23,
+      "narration": "Sóng vi ba trong lò thường có bước sóng khoảng 12 centimet. [15–28s | KHÁM PHÁ]\n\nTrong khi đó, những lỗ trên tấm lưới kim loại nhỏ hơn rất nhiều so với bước sóng này.",
+      "onScreen": "Sóng vi ba trong lò thường có bước sóng khoảng 12 centimet. [15–28s |",
+      "objective": "Giải thích trực quan",
+      "visualDescription": "Minh họa 2D cho: Sóng vi ba trong lò thường có bước sóng khoảng 12 centimet. [15–28s | KHÁM PHÁ]\n\nTrong khi",
+      "visualType": "diagram",
+      "motion": "fade + slide nhẹ theo nhịp lời dẫn",
+      "assetPath": "",
+      "status": "ready"
+    },
+    {
+      "id": "scene-4",
+      "title": "PHẦN 4",
+      "start": 23,
+      "end": 30,
+      "narration": "Vì vậy, tấm lưới hoạt động như một lớp chắn, giúp giữ năng lượng vi ba bên trong lò. [28–38s | CÚ BẤT NGỜ]\n\nNhưng ánh sáng nhìn thấy lại khác!",
+      "onScreen": "Vì vậy, tấm lưới hoạt động như một lớp chắn, giúp giữ năng lượng vi ba",
+      "objective": "Giải thích trực quan",
+      "visualDescription": "Minh họa 2D cho: Vì vậy, tấm lưới hoạt động như một lớp chắn, giúp giữ năng lượng vi ba bên trong lò. [28–3",
+      "visualType": "diagram",
+      "motion": "fade + slide nhẹ theo nhịp lời dẫn",
+      "assetPath": "",
+      "status": "ready"
+    },
+    {
+      "id": "scene-5",
+      "title": "PHẦN 5",
+      "start": 30,
+      "end": 38,
+      "narration": "Bước sóng của ánh sáng nhỏ hơn kích thước các lỗ lưới hàng nghìn lần. Vì thế, ánh sáng vẫn lọt qua và bạn có thể nhìn thấy thức ăn bên trong.",
+      "onScreen": "Bước sóng của ánh sáng nhỏ hơn kích thước các lỗ lưới hàng nghìn lần.",
+      "objective": "Giải thích trực quan",
+      "visualDescription": "Minh họa 2D cho: Bước sóng của ánh sáng nhỏ hơn kích thước các lỗ lưới hàng nghìn lần. Vì thế, ánh sáng vẫn",
+      "visualType": "diagram",
+      "motion": "fade + slide nhẹ theo nhịp lời dẫn",
+      "assetPath": "",
+      "status": "ready"
+    },
+    {
+      "id": "scene-6",
+      "title": "KẾT",
+      "start": 38,
+      "end": 45,
+      "narration": "[38–45s | KẾT]\n\nCùng là sóng điện từ, nhưng chỉ khác bước sóng đã tạo nên hai kết quả hoàn toàn trái ngược! Đó là một thiết kế khoa học thú vị ngay trong căn bếp của bạn.",
+      "onScreen": "[38–45s | KẾT]\n\nCùng là sóng điện từ, nhưng chỉ khác bước sóng đã tạo",
+      "objective": "Kết luận ngắn gọn",
+      "visualDescription": "Minh họa 2D cho: [38–45s | KẾT]\n\nCùng là sóng điện từ, nhưng chỉ khác bước sóng đã tạo nên hai kết quả hoàn",
+      "visualType": "diagram",
+      "motion": "fade + slide nhẹ theo nhịp lời dẫn",
+      "assetPath": "",
+      "status": "ready"
+    }
+  ],
+  "composition": "AutoShort45YTuongMoi"
+}

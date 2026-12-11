@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-09T20:28:52.435Z",
+  "detectedAt": "2026-12-11T02:05:50.638Z",
   "node": {
     "available": true,
     "version": "v22.18.0"
@@ -43,6 +43,6 @@
   },
   "opencode": {
     "available": true,
-    "version": "opencode v2.4.5"
+    "version": "opencode v2.5.1"
   }
 }

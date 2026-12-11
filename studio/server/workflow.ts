@@ -108,18 +108,16 @@ export function registerWorkflowRoutes(app: Express, repoRoot: string) {
   app.post("/api/projects/:track/:slug/workflow/advance", async (req, res, next) => {
     try {
       const state = await loadWorkflowState(repoRoot, req.params.track, req.params.slug);
-      if (state.status !== "completed" || state.currentStage === "COMPLETED") {
-        res.status(409).json({ error: `Stage ${state.currentStage} (status=${state.status}) chưa hoàn thành qua controller, không thể nhảy bước.` });
+      const last = state.history[state.history.length - 1];
+      const stageDone = last?.stage === state.currentStage && last.status === "completed";
+      if (!stageDone || state.currentStage === "COMPLETED") {
+        res.status(409).json({ error: `Stage ${state.currentStage} chưa được controller xác nhận hoàn thành (status=${state.status}). Hãy chạy stage qua Pipeline.` });
         return;
       }
       const idx = WORKFLOW_STAGES.indexOf(state.currentStage);
       const nextStage = WORKFLOW_STAGES[Math.min(idx + 1, WORKFLOW_STAGES.length - 1)];
       const now = new Date().toISOString();
-      const last = state.history[state.history.length - 1];
-      if (last && !last.finishedAt) {
-        last.status = "completed";
-        last.finishedAt = now;
-      }
+      // `last` đã được khai báo ở đầu handler và xác nhận stageDone.
       state.currentStage = nextStage;
       state.status = nextStage === "COMPLETED" ? "completed" : APPROVAL_STAGES.has(nextStage) ? "waiting_approval" : "queued";
       state.history.push({ stage: nextStage, status: state.status, startedAt: now, ...(nextStage === "COMPLETED" ? { finishedAt: now } : {}) });
@@ -133,6 +131,10 @@ export function registerWorkflowRoutes(app: Express, repoRoot: string) {
   app.post("/api/projects/:track/:slug/workflow/approve", async (req, res, next) => {
     try {
       const state = await loadWorkflowState(repoRoot, req.params.track, req.params.slug);
+      if (!APPROVAL_STAGES.has(state.currentStage)) {
+        res.status(409).json({ error: `Stage ${state.currentStage} không phải Approval Gate — không thể duyệt bước này.` });
+        return;
+      }
       if (state.currentStage === "SCRIPT_APPROVAL") state.approvals.script = true;
       else if (state.currentStage === "STORYBOARD_APPROVAL") state.approvals.storyboard = true;
       else if (state.currentStage === "FINAL_APPROVAL") state.approvals.final = true;
@@ -145,8 +147,10 @@ export function registerWorkflowRoutes(app: Express, repoRoot: string) {
         last.finishedAt = now;
       }
       state.currentStage = nextStage;
-      state.status = nextStage === "COMPLETED" ? "completed" : "queued";
+      state.status = nextStage === "COMPLETED" ? "completed" : APPROVAL_STAGES.has(nextStage) ? "waiting_approval" : "queued";
       state.history.push({ stage: nextStage, status: state.status, startedAt: now });
+      // Lưu ý: để chạy tiếp pipeline, frontend gọi POST /pipeline/continue.
+
       await saveWorkflowState(repoRoot, state);
       res.json({ workflow: state });
     } catch (error) {

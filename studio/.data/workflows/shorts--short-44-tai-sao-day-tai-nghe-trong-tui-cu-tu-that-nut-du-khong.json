@@ -1,7 +1,7 @@
 {
   "track": "shorts",
   "slug": "short-44-tai-sao-day-tai-nghe-trong-tui-cu-tu-that-nut-du-khong",
-  "currentStage": "RESEARCH",
+  "currentStage": "VISUAL_DIRECTION",
   "status": "failed",
   "approvals": {
     "script": false,
@@ -10,10 +10,49 @@
   },
   "history": [
     {
+      "stage": "IDEA_DISCOVERY",
+      "status": "completed",
+      "startedAt": "2026-12-09T19:54:22.992Z",
+      "finishedAt": "2026-12-09T19:54:41.858Z"
+    },
+    {
       "stage": "RESEARCH",
-      "status": "queued",
-      "startedAt": "2026-12-09T20:07:31.764Z"
+      "status": "completed",
+      "startedAt": "2026-12-09T20:07:31.764Z",
+      "finishedAt": "2026-12-10T00:40:37.355Z",
+      "error": "Hai lần đầu abort (timeout 90s); lần 3 giữ nguyên 2 nguồn đã kiểm chứng."
+    },
+    {
+      "stage": "SCRIPT_GENERATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T00:40:47.126Z",
+      "finishedAt": "2026-12-10T00:41:04.000Z"
+    },
+    {
+      "stage": "SCRIPT_REVIEW",
+      "status": "completed",
+      "startedAt": "2026-12-10T00:45:00.000Z",
+      "finishedAt": "2026-12-10T00:45:53.085Z"
+    },
+    {
+      "stage": "SCRIPT_APPROVAL",
+      "status": "waiting_approval",
+      "startedAt": "2026-12-10T00:45:53.085Z"
+    },
+    {
+      "stage": "VISUAL_DIRECTION",
+      "status": "failed",
+      "startedAt": "2026-12-10T00:58:54.607Z",
+      "finishedAt": "2026-12-10T00:58:54.620Z",
+      "error": "Storyboard chưa có scenes. Hãy soạn storyboard trước khi sinh scene."
+    },
+    {
+      "stage": "VISUAL_DIRECTION",
+      "status": "failed",
+      "startedAt": "2026-12-10T15:39:31.231Z",
+      "finishedAt": "2026-12-10T15:39:31.706Z",
+      "error": "Storyboard chưa có scenes. Hãy soạn storyboard trước khi sinh scene."
     }
   ],
-  "updatedAt": "2026-12-09T20:09:02.953Z"
+  "updatedAt": "2026-12-10T15:39:31.706Z"
 }

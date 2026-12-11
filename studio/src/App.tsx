@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Activity, Boxes, ChevronRight, CircleHelp, Clapperboard, Cpu, FolderOpen, GitBranch, History, LayoutDashboard, Lightbulb, LoaderCircle, Settings, UserRound, Volume2 } from "lucide-react";
 import { api } from "./api";
 import type { DashboardData, Idea, JobRecord, ProjectDetail, ProjectSummary } from "./types";
@@ -36,13 +36,19 @@ export default function App() {
   const [offline, setOffline] = useState("");
   const [agentOnline, setAgentOnline] = useState(false);
   const [toast, setToast] = useState<{ message: string; error: boolean } | null>(null);
+  const toastTimer = useRef<number | undefined>(undefined);
+  const refreshInFlight = useRef<Promise<void> | null>(null);
 
   const notify = useCallback((message: string, error = false) => {
     setToast({ message, error });
-    window.setTimeout(() => setToast((current) => current?.message === message ? null : current), 5000);
+    if (toastTimer.current) window.clearTimeout(toastTimer.current);
+    toastTimer.current = window.setTimeout(() => setToast(null), 5000);
   }, []);
 
-  const refresh = useCallback(async () => {
+  const refresh = useCallback((): Promise<void> => {
+    // Gộp các lần refresh đồng thời để response cũ không ghi đè state mới (H2).
+    if (refreshInFlight.current) return refreshInFlight.current;
+    refreshInFlight.current = (async () => {
     try {
       const [dashboardResult, ideasResult, projectResult, jobResult, agentResult] = await Promise.all([
         api<{ summary: DashboardData["summary"]; recentProjects: ProjectSummary[]; activity: DashboardData["activity"]; integrations: DashboardData["integrations"]; capabilities: DashboardData["capabilities"] }>("/api/dashboard"),
@@ -52,7 +58,9 @@ export default function App() {
       setDashboard(dashboardResult); setIdeas(ideasResult.ideas); setProjects(projectResult.projects); setJobs(jobResult.jobs); setAgentOnline(agentResult.online); setOffline("");
     } catch (error) {
       setOffline((error as Error).message || "Không thể kết nối tới Studio server.");
-    } finally { setLoading(false); }
+    } finally { setLoading(false); refreshInFlight.current = null; }
+    })();
+    return refreshInFlight.current;
   }, []);
 
   const refreshLibraries = useCallback(async (target: "media" | "renders") => {
@@ -64,11 +72,16 @@ export default function App() {
 
   useEffect(() => {
     void refresh();
+    let refreshTimer: number | undefined;
     const source = new EventSource("/api/jobs/stream");
-    source.addEventListener("job", () => { void refresh(); });
+    // Chỉ emit khi job kết thúc nhưng vẫn throttle đề phòng nhiều job cùng lúc (H1).
+    source.addEventListener("job", () => {
+      if (refreshTimer) window.clearTimeout(refreshTimer);
+      refreshTimer = window.setTimeout(() => { void refresh(); }, 800);
+    });
     source.onerror = () => { /* native EventSource reconnects while the local API is available */ };
     const poll = window.setInterval(() => { void refresh(); }, 15000);
-    return () => { source.close(); window.clearInterval(poll); };
+    return () => { source.close(); window.clearInterval(poll); if (refreshTimer) window.clearTimeout(refreshTimer); };
   }, [refresh]);
 
   useEffect(() => {
@@ -82,7 +95,11 @@ export default function App() {
       setSelectedProjectTab(initialTab); setSelectedProject(result.project); setPage("workspace");
     } catch (error) { notify((error as Error).message, true); }
   }, [notify]);
-  const navigate = (target: string) => { setPage(target as NavKey); if (target !== "workspace") { setSelectedProject(null); setSelectedProjectTab(undefined); } };
+  const navigate = (target: string) => {
+    const key: NavKey = navItems.some((item) => item.key === target) ? target as NavKey : "dashboard";
+    setPage(key);
+    if (key !== "workspace") { setSelectedProject(null); setSelectedProjectTab(undefined); }
+  };
   const backToProjects = () => { setPage("projects"); setSelectedProject(null); setSelectedProjectTab(undefined); };
   const sidebarGroups = [...new Set(navItems.map((item) => item.group))];
 
@@ -100,7 +117,7 @@ export default function App() {
       {offline && <div className="offline-banner"><CircleHelp size={17} /><span><strong>Không kết nối được Studio API.</strong><small>{offline} · chạy `cd studio && npm run dev` từ thư mục dự án.</small></span><button onClick={() => void refresh()}>Thử lại</button></div>}
       <div className="page-content">
         {page === "dashboard" && <Dashboard data={dashboard} onNavigate={navigate} onOpenProject={(project) => void openProject(project)} />}
-        {page === "ideas" && <IdeaLab ideas={ideas} onRefresh={refresh} onOpenProject={(project) => void openProject(project)} notify={notify} canAiResearch={Boolean(dashboard?.capabilities.aiResearch)} />}
+        {page === "ideas" && <IdeaLab ideas={ideas} onRefresh={refresh} onOpenProject={(project) => void openProject(project)} notify={notify} canAiResearch={Boolean(dashboard?.capabilities.aiResearchOllama)} />}
         {page === "projects" && <ProjectList projects={projects} onOpen={(project) => void openProject(project)} onNewIdea={() => setPage("ideas")} />}
         {page === "workspace" && <ProjectWorkspace project={selectedProject} initialTab={selectedProjectTab} allRenders={renders} onRefresh={refresh} onBack={backToProjects} notify={notify} />}
         {page === "pipeline" && <PipelineView data={dashboard} projects={projects} jobs={jobs} onOpenProject={(project, tab) => { void openProject(project, tab); }} onRefresh={refresh} notify={notify} />}

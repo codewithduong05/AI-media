@@ -1,0 +1,41 @@
+{
+  "status": "NEEDS_REVIEW",
+  "checkedAt": "2026-12-10T16:23:56.502Z",
+  "renderPath": "shorts/short-45-y-tuong-moi/output/short-45-y-tuong-moi-AutoShort45YTuongMoi-preview-2026-12-10T16-04-58-317Z.mp4",
+  "evidence": {
+    "ok": true,
+    "width": 540,
+    "height": 960,
+    "fps": "30/1",
+    "durationSec": 45,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeBytes": 2019072
+  },
+  "checklist": [
+    {
+      "label": "Độ phân giải 1080×1920",
+      "checked": false
+    },
+    {
+      "label": "Có video stream",
+      "checked": true
+    },
+    {
+      "label": "Có audio stream",
+      "checked": true
+    },
+    {
+      "label": "Frame rate 30 fps",
+      "checked": false
+    },
+    {
+      "label": "Thời lượng 30–60s",
+      "checked": true
+    },
+    {
+      "label": "File MP4 hợp lệ",
+      "checked": true
+    }
+  ]
+}

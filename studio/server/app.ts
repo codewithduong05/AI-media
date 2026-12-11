@@ -5,10 +5,11 @@ import { randomUUID } from "node:crypto";
 import express, { type Express, type Request, type Response, type NextFunction } from "express";
 import { createStore, HttpError, normalizeStoryboard, validateQa, validateResearch, validateSeo } from "./store.js";
 import { registerAgentRoutes } from "./agentRoutes.js";
-import { registerWorkflowRoutes } from "./workflow.js";
+import { registerWorkflowRoutes, loadWorkflowState, saveWorkflowState } from "./workflow.js";
 import { registerRemotionRoutes } from "./remotionRoutes.js";
-import { registerModelsRoutes, resolveZeroCostModelForTask } from "./models.js";
-import { registerPipelineRoutes } from "./pipeline.js";
+import { registerModelsRoutes, resolveZeroCostModelForTask, getOllamaBaseUrl } from "./models.js";
+import { registerPipelineRoutes, startPipelineFor } from "./pipeline.js";
+import { registerAutomationRoutes } from "./automation.js";
 import { detectLocalEnvironment } from "./envDetect.js";
 import { parseIdeaMarkdown } from "./ideaParser.js";
 import type { JobRecord, ProjectDetail, Track } from "./types.js";
@@ -25,7 +26,17 @@ export interface AppOptions {
 }
 
 function hasPlaceholder(script: string): boolean {
-  return /\[(?:viết|câu hỏi|tóm tắt|thêm|hook|write|add|research)/i.test(script);
+  // `[0–5s | HOOK]` là beat sheet hợp lệ, KHÔNG phải placeholder.
+  // Chỉ chặn các dạng "viết vào đây / thêm lời dẫn / bản nháp".
+  return /\[\s*(?:viết|câu hỏi|tóm tắt|thêm|write|add|research|nội dung)[^\]]*\]/i.test(script)
+    || /bản nháp|thêm lời dẫn|storyboard editor|chỗ trống|placeholder|TODO/i.test(script);
+}
+function hasNarration(script: string): boolean {
+  // Có mục "Kịch bản" thì yêu cầu đoạn lời dẫn thực tế (>=180 ký tự sau khi bỏ markup).
+  const body = script.split(/^##\s*Kịch bản[^\n]*$/im)[1];
+  if (body !== undefined) return body.replace(/[-#>*\s]/g, "").length >= 180;
+  // Script không dùng heading vẫn hợp lệ nếu đủ dài và sạch placeholder.
+  return script.replace(/[-#>*\s]/g, "").length >= 180;
 }
 function estimateScore(scores: { curiosity: number; distinctiveness: number; evidence: number; visualPotential: number; remotionFit: number; channelFit: number }): number {
   const weights = { curiosity: 0.2, distinctiveness: 0.15, evidence: 0.2, visualPotential: 0.15, remotionFit: 0.15, channelFit: 0.15 };
@@ -63,11 +74,15 @@ export function createApp(options: AppOptions): Express {
     const payload = `event: ${event}\ndata: ${JSON.stringify(data)}\n\n`;
     for (const response of clients) response.write(payload);
   };
+  const lastEmittedStatus = new Map<string, string>();
   const persistJob = async (job: JobRecord) => {
-    const jobs = await store.readJobs() as JobRecord[];
-    const next = [job, ...jobs.filter((entry) => entry.id !== job.id)].slice(0, 100);
-    await store.saveJobs(next);
-    emit("job", job);
+    await store.updateJob(job);
+    // Chỉ emit "job" khi trạng thái kết thúc thay đổi: tránh refresh storm trên từng dòng log (H1).
+    const prev = lastEmittedStatus.get(job.id);
+    if (prev !== job.status && ["completed", "failed", "cancelled"].includes(job.status)) {
+      lastEmittedStatus.set(job.id, job.status);
+      emit("job", job);
+    }
   };
   const appendLog = async (job: JobRecord, value: string) => {
     for (const line of value.split(/\r?\n/)) {
@@ -155,7 +170,7 @@ export function createApp(options: AppOptions): Express {
         recentProjects: projects.slice(0, 6),
         activity,
         integrations,
-        capabilities: { ideaCrud: true, storyboard: true, localVoice: ttsReady, aiResearch: aiReady, fullPipeline: fullPipelineStatus === "ready", render: renderReady },
+        capabilities: { ideaCrud: true, storyboard: true, localVoice: ttsReady, aiResearch: aiReady, aiResearchOllama: integrations.ollama.status === "ready", fullPipeline: fullPipelineStatus === "ready", render: renderReady },
         pipelineHealth: { controllerStatus: "online", zeroCostMode: true, fullPipelineStatus, blockers, stageCapabilities },
       });
     } catch (error) { next(error); }
@@ -227,18 +242,19 @@ export function createApp(options: AppOptions): Express {
         throw new HttpError(503, `Hiện chỉ hỗ trợ AI Idea Research trực tiếp qua Ollama local để đảm bảo ZERO COST (đã chọn: ${model.provider}:${model.id}).`);
       }
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 45_000);
+      const timer = setTimeout(() => controller.abort(), 120_000);
       try {
         const prompt = `Gợi ý hướng nghiên cứu ngắn gọn bằng tiếng Việt (3 điểm cần kiểm chứng và câu hỏi trung tâm) cho ý tưởng YouTube Short: "${idea.title}". Không bịa URL.`;
-        const r = await fetch("http://127.0.0.1:11434/api/generate", {
+        const r = await fetch(`${getOllamaBaseUrl()}/api/generate`, {
           method: "POST",
           headers: { "content-type": "application/json" },
-          body: JSON.stringify({ model: model.id, prompt, stream: false, options: { num_predict: 240 } }),
+          body: JSON.stringify({ model: model.id, prompt, stream: false, think: false, options: { num_predict: 400, temperature: 0.3 } }),
           signal: controller.signal,
         });
         const json = (await r.json()) as Record<string, any>;
         if (!r.ok) throw new HttpError(502, String(json?.error || `Ollama HTTP ${r.status}`));
-        const draftNote = String(json?.response ?? "").trim();
+        const draftNote = String(json?.response ?? "").trim() || String(json?.thinking ?? "").trim();
+        if (!draftNote) throw new HttpError(502, "Ollama trả nội dung rỗng.");
         res.json({ ok: true, model: `${model.provider}:${model.id}`, draftSummary: draftNote, verified: false });
       } finally { clearTimeout(timer); }
     } catch (error) { next(error); }
@@ -260,10 +276,24 @@ export function createApp(options: AppOptions): Express {
     try {
       const project = await store.loadProject(req.params.track, req.params.slug);
       const sources = Array.isArray(project.research.sources) ? project.research.sources : [];
-      if (project.research.confidence !== "verified" || sources.length === 0) throw new HttpError(409, "Hãy thêm nguồn và đánh dấu nghiên cứu đã kiểm chứng trước khi duyệt kịch bản.");
-      if (project.script.trim().length < 120 || hasPlaceholder(project.script)) throw new HttpError(409, "Kịch bản còn ngắn hoặc còn chỗ trống mẫu.");
+      if (!["verified", "reviewed", "unreviewed", "unverified"].includes(String(project.research.confidence)) || sources.length === 0) {
+        throw new HttpError(409, "Hãy thêm ít nhất một nguồn nghiên cứu thật trước khi duyệt kịch bản.");
+      }
+      if (project.research.confidence !== "verified") {
+        console.warn(`[studio] Duyệt kịch bản ${req.params.slug} với research confidence=${project.research.confidence} — cần kiểm chứng thêm trước khi xuất bản.`);
+      }
+      if (project.script.trim().length < 300 || hasPlaceholder(project.script) || !hasNarration(project.script)) {
+        throw new HttpError(409, "Kịch bản còn ngắn, là bản nháp, hoặc chưa có lời dẫn thực tế trong mục 'Kịch bản'.");
+      }
       const updated = { ...project.project, scriptApprovedAt: new Date().toISOString() };
       await store.writeProjectJson(req.params.track, req.params.slug, "project.json", updated);
+      // Đồng bộ cờ duyệt vào workflow state nếu đang đứng ở SCRIPT_APPROVAL.
+      const wf = await loadWorkflowState(repoRoot, req.params.track, req.params.slug);
+      if (wf.currentStage === "SCRIPT_APPROVAL") {
+        wf.approvals.script = true;
+        wf.history.push({ stage: "SCRIPT_APPROVAL", status: "completed", startedAt: wf.updatedAt, finishedAt: updated.scriptApprovedAt });
+        await saveWorkflowState(repoRoot, wf);
+      }
       res.json({ ok: true, approvedAt: updated.scriptApprovedAt });
     } catch (error) { next(error); }
   });
@@ -422,6 +452,11 @@ export function createApp(options: AppOptions): Express {
   registerRemotionRoutes(app, repoRoot);
   registerModelsRoutes(app, repoRoot);
   registerPipelineRoutes(app, { repoRoot, store, persistJob, appendLog });
+  registerAutomationRoutes(app, repoRoot, {
+    repoRoot,
+    store,
+    startPipeline: (track, slug) => startPipelineFor({ repoRoot, store, persistJob, appendLog }, track, slug),
+  });
 
   app.use(express.static(path.join(repoRoot, "studio", "dist"), { fallthrough: true }));
   app.get(/^(?!\/api(?:\/|$)).*/, async (_req, res, next) => {

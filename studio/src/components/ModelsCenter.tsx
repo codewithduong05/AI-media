@@ -380,9 +380,9 @@ export function ModelsCenter({ notify }: { notify: (message: string, error?: boo
                     <td style={{ padding: "0.45rem" }}>{m.capabilities.join(", ")}</td>
                     <td style={{ padding: "0.45rem" }}>{m.contextWindow ? m.contextWindow.toLocaleString() : "—"}</td>
                     <td style={{ padding: "0.45rem", display: "flex", gap: "0.35rem", flexWrap: "wrap" }}>
-                      <button className="btn-secondary" disabled={testingKey === `${m.provider}:${m.id}`} onClick={() => void handleTestModel(m.provider, m.id)}>
+                      {m.provider !== "opencode" && <button className="btn-secondary" disabled={testingKey === `${m.provider}:${m.id}`} onClick={() => void handleTestModel(m.provider, m.id)} title={m.provider === "opencode" ? "OpenCode chỉ test qua chạy pipeline" : undefined}>
                         {testingKey === `${m.provider}:${m.id}` ? "Testing..." : "Test"}
-                      </button>
+                      </button>}
                       <button className="btn-secondary" onClick={() => void saveRouter({ ...router, defaultModel: `${m.provider}:${m.id}` })}>
                         Đặt mặc định
                       </button>

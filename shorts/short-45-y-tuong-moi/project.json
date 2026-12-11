@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "track": "shorts",
+  "slug": "short-45-y-tuong-moi",
+  "title": "Ý TƯỞNG MỚI",
+  "topic": "Ý TƯỞNG MỚI",
+  "ideaId": "a6856962-4c70-4367-bd04-385477287231",
+  "status": "draft",
+  "targetRuntimeSec": 45,
+  "language": "vi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "visualMode": "remotion-2d",
+  "createdAt": "2026-12-10T15:43:40.771Z",
+  "updatedAt": "2026-12-10T16:40:15.919Z",
+  "compositionId": "AutoShort45YTuongMoi"
+}

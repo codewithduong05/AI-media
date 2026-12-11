@@ -1,0 +1,33 @@
+1
+00:00:00,000 --> 00:00:04,740
+TẠI SAO CỬA LÒ VI SÓNG CÓ LƯỚI KIM LOẠI NHƯNG BẠN VẪN NHÌN THẤY THỨC ĂN? [0–5s | HOOK]
+
+Bạn có bao giờ thắc mắc?
+
+2
+00:00:08,000 --> 00:00:14,960
+Cửa lò vi sóng đầy những lỗ nhỏ li ti, nhưng tại sao sóng làm nóng thức ăn lại không thoát ra ngoài? [5–15s | GIẢI THÍCH]
+
+Bí mật nằm ở một thứ gọi là bước sóng.
+
+3
+00:00:15,000 --> 00:00:22,970
+Sóng vi ba trong lò thường có bước sóng khoảng 12 centimet. [15–28s | KHÁM PHÁ]
+
+Trong khi đó, những lỗ trên tấm lưới kim loại nhỏ hơn rất nhiều so với bước sóng này.
+
+4
+00:00:23,000 --> 00:00:29,960
+Vì vậy, tấm lưới hoạt động như một lớp chắn, giúp giữ năng lượng vi ba bên trong lò. [28–38s | CÚ BẤT NGỜ]
+
+Nhưng ánh sáng nhìn thấy lại khác!
+
+5
+00:00:30,000 --> 00:00:36,470
+Bước sóng của ánh sáng nhỏ hơn kích thước các lỗ lưới hàng nghìn lần. Vì thế, ánh sáng vẫn lọt qua và bạn có thể nhìn thấy thức ăn bên trong.
+
+6
+00:00:38,000 --> 00:00:44,970
+[38–45s | KẾT]
+
+Cùng là sóng điện từ, nhưng chỉ khác bước sóng đã tạo nên hai kết quả hoàn toàn trái ngược! Đó là một thiết kế khoa học thú vị ngay trong căn bếp của bạn.

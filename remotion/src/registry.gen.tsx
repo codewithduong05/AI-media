@@ -51,23 +51,25 @@ import Shot47, { compositionConfig as cfg47 } from './shots/short-4/Short4Reflog
 import Shot48, { compositionConfig as cfg48 } from './shots/short-40/Short40Glass';
 import Shot49, { compositionConfig as cfg49 } from './shots/short-41/Short41Iron';
 import Shot50, { compositionConfig as cfg50 } from './shots/short-42/Short42Trap';
-import Shot51, { compositionConfig as cfg51 } from './shots/short-5/Short5Monty';
-import Shot52, { compositionConfig as cfg52 } from './shots/short-6/Short6Sheet';
-import Shot53, { compositionConfig as cfg53 } from './shots/short-7/Short7Kids';
-import Shot54, { compositionConfig as cfg54 } from './shots/short-8/Short8Phish';
-import Shot55, { compositionConfig as cfg55 } from './shots/short-9/Short9Chords';
-import Shot56, { compositionConfig as cfg56 } from './shots/short-gas-explosion/ShortGasExplosion';
-import Shot57, { compositionConfig as cfg57 } from './shots/sumerian-hybrid/SumerianHybrid';
-import Shot58, { compositionConfig as cfg58 } from './shots/sumerian-underworld/SumerianUnderworld';
-import Shot59, { compositionConfig as cfg59 } from './shots/topic1/Short1Mirror';
-import Shot60, { compositionConfig as cfg60 } from './shots/topic2/Short2Phosphor';
-import Shot61, { compositionConfig as cfg61 } from './shots/topic3/Short3Flicker';
-import Shot62, { compositionConfig as cfg62 } from './shots/topic4/Short4Candle';
-import Shot63, { compositionConfig as cfg63 } from './shots/vox-1/Vox1Coffee';
-import Shot64, { compositionConfig as cfg64 } from './shots/yoruba-01/Yoruba01';
-import Shot65, { compositionConfig as cfg65 } from './shots/yoruba-01/YorubaPreview';
-import Shot66, { compositionConfig as cfg66 } from './shots/zoroastrian-01/Zoroastrian01';
-import Shot67, { compositionConfig as cfg67 } from './shots/zoroastrian-01/ZoroastrianPreview';
+import Shot51, { compositionConfig as cfg51 } from './shots/short-45-y-tuong-moi/AutoShort45YTuongMoi';
+import Shot52, { compositionConfig as cfg52 } from './shots/short-46-tai-sao-khuay-ca-phe-thi-xoay-lai-di-xuong-day-coc/AutoShort46TaiSaoKhuayCaPheThiXoayLaiDiXuongDayCoc';
+import Shot53, { compositionConfig as cfg53 } from './shots/short-5/Short5Monty';
+import Shot54, { compositionConfig as cfg54 } from './shots/short-6/Short6Sheet';
+import Shot55, { compositionConfig as cfg55 } from './shots/short-7/Short7Kids';
+import Shot56, { compositionConfig as cfg56 } from './shots/short-8/Short8Phish';
+import Shot57, { compositionConfig as cfg57 } from './shots/short-9/Short9Chords';
+import Shot58, { compositionConfig as cfg58 } from './shots/short-gas-explosion/ShortGasExplosion';
+import Shot59, { compositionConfig as cfg59 } from './shots/sumerian-hybrid/SumerianHybrid';
+import Shot60, { compositionConfig as cfg60 } from './shots/sumerian-underworld/SumerianUnderworld';
+import Shot61, { compositionConfig as cfg61 } from './shots/topic1/Short1Mirror';
+import Shot62, { compositionConfig as cfg62 } from './shots/topic2/Short2Phosphor';
+import Shot63, { compositionConfig as cfg63 } from './shots/topic3/Short3Flicker';
+import Shot64, { compositionConfig as cfg64 } from './shots/topic4/Short4Candle';
+import Shot65, { compositionConfig as cfg65 } from './shots/vox-1/Vox1Coffee';
+import Shot66, { compositionConfig as cfg66 } from './shots/yoruba-01/Yoruba01';
+import Shot67, { compositionConfig as cfg67 } from './shots/yoruba-01/YorubaPreview';
+import Shot68, { compositionConfig as cfg68 } from './shots/zoroastrian-01/Zoroastrian01';
+import Shot69, { compositionConfig as cfg69 } from './shots/zoroastrian-01/ZoroastrianPreview';
 
 export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot0 as React.FC, config: cfg0 },
@@ -138,4 +140,6 @@ export const shots: { Comp: React.FC; config: any }[] = [
   { Comp: Shot65 as React.FC, config: cfg65 },
   { Comp: Shot66 as React.FC, config: cfg66 },
   { Comp: Shot67 as React.FC, config: cfg67 },
+  { Comp: Shot68 as React.FC, config: cfg68 },
+  { Comp: Shot69 as React.FC, config: cfg69 },
 ];

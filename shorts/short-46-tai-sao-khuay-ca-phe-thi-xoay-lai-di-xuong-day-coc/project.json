@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "track": "shorts",
+  "slug": "short-46-tai-sao-khuay-ca-phe-thi-xoay-lai-di-xuong-day-coc",
+  "title": "Tại sao khuấy cà phê thì xoáy lại đi xuống đáy cốc?",
+  "topic": "Tại sao khuấy cà phê thì xoáy lại đi xuống đáy cốc?",
+  "ideaId": "250c0684-bf69-4986-bb2e-e4424a2f24c1",
+  "status": "draft",
+  "targetRuntimeSec": 45,
+  "language": "vi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "visualMode": "remotion-2d",
+  "createdAt": "2026-12-10T15:55:29.635Z",
+  "updatedAt": "2026-12-10T15:58:08.079Z",
+  "compositionId": "AutoShort46TaiSaoKhuayCaPheThiXoayLaiDiXuongDayCoc"
+}

@@ -145,7 +145,9 @@ export function createStore(options: StoreOptions) {
 
   async function assertInsideRepo(candidate: string): Promise<string> {
     const realRoot = await fs.realpath(repoRoot);
-    const realCandidate = await fs.realpath(candidate);
+    // realpath() ném ENOENT nếu file chưa tồn tại (vd voice.wav trước khi TTS chạy).
+    // Fallback về path.resolve để vẫn kiểm tra traversal mà không gây log nhiễu/lỗi giả.
+    const realCandidate = await fs.realpath(candidate).catch(() => path.resolve(candidate));
     if (!within(realRoot, realCandidate)) throw new HttpError(400, "Đường dẫn nằm ngoài workspace.");
     return realCandidate;
   }
@@ -175,6 +177,16 @@ export function createStore(options: StoreOptions) {
     return data.jobs;
   }
   async function saveJobs(jobs: unknown[]): Promise<void> { return withJobsLock(() => writeJson(jobsPath, { schemaVersion: 1, jobs: jobs.slice(-100) })); }
+  /** Cập nhật 1 job dưới cùng lock với saveJobs để không mất log khi ghi đồng thời. */
+  async function updateJob(job: unknown): Promise<any[]> {
+    return withJobsLock(async () => {
+      const raw = await readJson(jobsPath, { schemaVersion: 1, jobs: [] });
+      const jobs = Array.isArray(raw.jobs) ? raw.jobs : [];
+      const next = [job, ...jobs.filter((entry: any) => entry?.id !== (job as any)?.id)].slice(0, 100);
+      await writeJson(jobsPath, { schemaVersion: 1, jobs: next });
+      return next;
+    });
+  }
 
   async function listProjects(): Promise<ProjectSummary[]> {
     const result: ProjectSummary[] = [];
@@ -446,7 +458,7 @@ export function createStore(options: StoreOptions) {
     return realPath;
   }
 
-  return { repoRoot, dataDir, ideasPath, jobsPath, readIdeas, saveIdeas, readJobs, saveJobs, listProjects, findRenders, findProjectRenders, createIdea, updateIdea, deleteIdea, createProjectFromIdea, loadProject, writeProjectJson, writeScript, readProjectFile, scanMedia, readAllowedFile, projectDir, assertInsideRepo };
+  return { repoRoot, dataDir, ideasPath, jobsPath, readIdeas, saveIdeas, readJobs, saveJobs, updateJob, listProjects, findRenders, findProjectRenders, createIdea, updateIdea, deleteIdea, createProjectFromIdea, loadProject, writeProjectJson, writeScript, readProjectFile, scanMedia, readAllowedFile, projectDir, assertInsideRepo };
 }
 
 export function normalizeStoryboard(raw: unknown, targetRuntimeSec: number): Storyboard {

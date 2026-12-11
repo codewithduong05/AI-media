@@ -1,0 +1,159 @@
+{
+  "track": "shorts",
+  "slug": "short-45-y-tuong-moi",
+  "currentStage": "REMOTION_IMPLEMENTATION",
+  "status": "completed",
+  "approvals": {
+    "script": true,
+    "storyboard": true,
+    "final": false
+  },
+  "history": [
+    {
+      "stage": "RESEARCH",
+      "status": "queued",
+      "startedAt": "2026-12-10T15:43:49.296Z"
+    },
+    {
+      "stage": "RESEARCH",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:43:49.296Z",
+      "finishedAt": "2026-12-10T15:45:14.928Z"
+    },
+    {
+      "stage": "SCRIPT_GENERATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:45:14.929Z",
+      "finishedAt": "2026-12-10T15:45:34.339Z"
+    },
+    {
+      "stage": "SCRIPT_REVIEW",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:45:34.340Z",
+      "finishedAt": "2026-12-10T15:45:50.281Z"
+    },
+    {
+      "stage": "SCRIPT_APPROVAL",
+      "status": "waiting_approval",
+      "startedAt": "2026-12-10T15:45:50.283Z"
+    },
+    {
+      "stage": "SCRIPT_APPROVAL",
+      "status": "waiting_approval",
+      "startedAt": "2026-12-10T15:48:53.828Z"
+    },
+    {
+      "stage": "SCRIPT_APPROVAL",
+      "status": "waiting_approval",
+      "startedAt": "2026-12-10T15:49:29.748Z"
+    },
+    {
+      "stage": "SCRIPT_APPROVAL",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:03:41.448Z",
+      "finishedAt": "2026-12-10T16:03:41.448Z"
+    },
+    {
+      "stage": "VISUAL_DIRECTION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:03:41.451Z",
+      "finishedAt": "2026-12-10T16:03:41.960Z"
+    },
+    {
+      "stage": "SCENE_GENERATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:03:41.960Z",
+      "finishedAt": "2026-12-10T16:03:41.966Z"
+    },
+    {
+      "stage": "STORYBOARD_APPROVAL",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:03:41.966Z",
+      "finishedAt": "2026-12-10T16:03:41.966Z"
+    },
+    {
+      "stage": "ASSET_PREPARATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:03:41.967Z",
+      "finishedAt": "2026-12-10T16:03:41.975Z"
+    },
+    {
+      "stage": "VOICE_GENERATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:03:41.975Z",
+      "finishedAt": "2026-12-10T16:04:58.212Z"
+    },
+    {
+      "stage": "AUDIO_ALIGNMENT",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:04:58.213Z",
+      "finishedAt": "2026-12-10T16:04:58.219Z"
+    },
+    {
+      "stage": "REMOTION_IMPLEMENTATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:04:58.220Z",
+      "finishedAt": "2026-12-10T16:04:58.276Z"
+    },
+    {
+      "stage": "PREVIEW_RENDER",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:04:58.276Z",
+      "finishedAt": "2026-12-10T16:05:18.158Z"
+    },
+    {
+      "stage": "VISUAL_QA",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:05:18.159Z",
+      "finishedAt": "2026-12-10T16:05:18.200Z"
+    },
+    {
+      "stage": "FINAL_APPROVAL",
+      "status": "waiting_approval",
+      "startedAt": "2026-12-10T16:05:18.201Z"
+    },
+    {
+      "stage": "REMOTION_IMPLEMENTATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:26:14.174Z",
+      "finishedAt": "2026-12-10T16:26:14.254Z"
+    },
+    {
+      "stage": "REMOTION_IMPLEMENTATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:26:56.622Z",
+      "finishedAt": "2026-12-10T16:26:56.671Z"
+    },
+    {
+      "stage": "REMOTION_IMPLEMENTATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:29:19.806Z",
+      "finishedAt": "2026-12-10T16:29:19.870Z"
+    },
+    {
+      "stage": "REMOTION_IMPLEMENTATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:31:55.539Z",
+      "finishedAt": "2026-12-10T16:31:55.590Z"
+    },
+    {
+      "stage": "REMOTION_IMPLEMENTATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:33:39.055Z",
+      "finishedAt": "2026-12-10T16:33:39.118Z"
+    },
+    {
+      "stage": "VOICE_GENERATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:38:10.055Z",
+      "finishedAt": "2026-12-10T16:39:13.408Z"
+    },
+    {
+      "stage": "REMOTION_IMPLEMENTATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T16:40:15.854Z",
+      "finishedAt": "2026-12-10T16:40:15.921Z"
+    }
+  ],
+  "updatedAt": "2026-12-10T16:40:15.921Z"
+}

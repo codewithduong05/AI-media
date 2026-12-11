@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:28,520
+Bạn có bao giờ thắc mắc tại sao khi khuấy cà phê, dòng xoáy lại tuôn xuống đáy cốc thay vì bay lên? Câu trả lời nằm ở mật độ. Khi bạn khuấy, các hạt cà phê mịn và đường tan chậm tạo thành một khối nặng hơn nước xung quanh. Lực ly tâm từ chuyển động xoay sẽ đẩy những phần tử này ra ngoài và chìm dần. Đồng thời, dòng xoáy hình thành một cột không khí nhẹ ở giữa, khiến áp suất tại đáy cốc giảm xuống. Kết quả là nước từ các vùng áp suất cao bên cạnh sẽ chảy vào填补 chỗ trống, kéo theo hạt cà phê cùng đi xuống. Đó chính là lý do tạo nên hiện tượng kỳ thú này ngay trong tách cà phê của bạn.

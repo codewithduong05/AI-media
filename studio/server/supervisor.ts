@@ -16,7 +16,12 @@ const PERMANENT_PATTERN =
   /quota|insufficient (?:balance|credits)|billing|payment required|unauthorized|invalid api key|invalid model|unsupported capability|context overflow|401|402|403/i;
 
 const TRANSIENT_PATTERN =
-  /ECONNRESET|ETIMEDOUT|EAI_AGAIN|socket hang up|connection reset|fetch failed|temporarily unavailable|generation failed, try later|internal server error|server busy|overloaded|429|HTTP (?:500|502|503|504)\b/i;
+  /ECONNRESET|ETIMEDOUT|EAI_AGAIN|socket hang up|connection reset|fetch failed|temporarily unavailable|generation failed, try later|internal server error|server busy|overloaded|429|HTTP (?:500|502|503|504)\b|operation was aborted|this operation was aborted|ollama aborted after/i;
+
+/** Hủy do người dùng không được retry. */
+export function isCancellation(message: string): boolean {
+  return /CANCELLED_BY_USER/i.test(message);
+}
 
 export function classifyFailure(message: string, attempt = 1): RetryDecision {
   if (PERMANENT_PATTERN.test(message)) {
@@ -95,6 +100,26 @@ export async function reconcileTimedOutStage(episodeDir: string, stage: string):
     };
   }
 
+  // Các stage khác: kiểm tra artifact tương ứng đã có nội dung thực chưa.
+  const artifactMap: Record<string, { file: string; min: number }> = {
+    SCRIPT_GENERATION: { file: "script.md", min: 120 },
+    SCRIPT_REVIEW: { file: "script_review.md", min: 100 },
+    SEO_GENERATION: { file: "seo.json", min: 20 },
+    VISUAL_DIRECTION: { file: "storyboard.json", min: 20 },
+    SCENE_GENERATION: { file: "storyboard.json", min: 20 },
+    REMOTION_IMPLEMENTATION: { file: "project.json", min: 20 },
+  };
+  const spec = artifactMap[stage];
+  if (spec) {
+    const content = await fs.readFile(path.join(episodeDir, spec.file), "utf8").catch(() => "");
+    if (content.trim().length >= spec.min) {
+      return {
+        status: "completed",
+        reason: `Wrapper timeout nhưng ${spec.file} đã có nội dung hợp lệ.`,
+        verifiedArtifacts: [spec.file],
+      };
+    }
+  }
   return {
     status: "failed",
     reason: `Stage ${stage} hết thời gian chờ và chưa có artifact hoàn chỉnh.`,

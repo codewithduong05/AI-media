@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowLeft, ArrowUp, AudioLines, Check, CircleAlert, FileCheck2, FileText, Film, ListChecks, Plus, Save, SearchCheck, Sparkles, Trash2, Video, WandSparkles } from "lucide-react";
 import { api, fileUrl, formatDate } from "../api";
 import type { JobRecord, ProjectDetail, Scene } from "../types";
@@ -17,28 +17,49 @@ function emptyScene(startSec: number): Scene {
   return { id: crypto.randomUUID(), title: "Cảnh mới", startSec, durationSec: 5, narration: "", onScreen: "", objective: "", visualDescription: "", visualType: "diagram", motion: "", assetPath: "", status: "draft" };
 }
 function parseList(value: string) { return value.split(/\r?\n/).map((item) => item.trim()).filter(Boolean); }
+/** Pipeline QA có thể trả checklist dạng object — luôn chuẩn hóa về mảng cho UI. */
+function normalizeQa(qa: ProjectDetail["qa"] | undefined) {
+  const raw = qa ?? { status: "NOT_STARTED", checklist: [], notes: "" };
+  const checklist = Array.isArray(raw.checklist)
+    ? raw.checklist
+    : Object.entries(raw.checklist ?? {}).map(([label, checked]) => ({ label, checked: Boolean(checked) }));
+  return { ...raw, checklist } as ProjectDetail["qa"];
+}
 export function ProjectWorkspace({ project, initialTab, allRenders, onRefresh, onBack, notify }: { project: ProjectDetail | null; initialTab?: string; allRenders: Array<{ name: string; path: string; bytes: number; updatedAt: string }>; onRefresh: () => Promise<void>; onBack: () => void; notify: (message: string, error?: boolean) => void }) {
   const [tab, setTab] = useState<Tab>("brief");
   const [detail, setDetail] = useState<ProjectDetail | null>(project);
   const [scriptDraft, setScriptDraft] = useState(project?.script ?? "");
   const [researchDraft, setResearchDraft] = useState(project?.research ?? { summary: "", confidence: "unverified" as const, sources: [], verificationNotes: "" });
   const [storyboardDraft, setStoryboardDraft] = useState<Scene[]>(project?.storyboard.scenes ?? []);
-  const [qaDraft, setQaDraft] = useState(project?.qa ?? { status: "NOT_STARTED", checklist: [], notes: "" });
+  const [qaDraft, setQaDraft] = useState(normalizeQa(project?.qa));
   const [seoDraft, setSeoDraft] = useState(project?.seo ?? { titleOptions: [], description: "", hashtags: [], tags: [], thumbnailText: "", thumbnailPrompt: "" });
   const [busy, setBusy] = useState(false);
   const [jobs, setJobs] = useState<JobRecord[]>(project?.jobs ?? []);
+  const pollFailed = useRef(false);
+  const dirty = useRef(false);
 
   useEffect(() => {
-    setDetail(project); setScriptDraft(project?.script ?? ""); setResearchDraft(project?.research ?? { summary: "", confidence: "unverified", sources: [], verificationNotes: "" });
-    setStoryboardDraft(project?.storyboard.scenes ?? []); setQaDraft(project?.qa ?? { status: "NOT_STARTED", checklist: [], notes: "" }); setSeoDraft(project?.seo ?? { titleOptions: [], description: "", hashtags: [], tags: [], thumbnailText: "", thumbnailPrompt: "" }); setJobs(project?.jobs ?? []); setTab((tabs.some((item) => item.key === initialTab) ? initialTab : "brief") as Tab);
-  }, [project?.track, project?.slug, project?.updatedAt, initialTab]);
+    setDetail(project);
+    // Không đè các bản nháp đang chỉnh dù server vừa cập nhật (H3).
+    if (!dirty.current && !busy) {
+      setScriptDraft(project?.script ?? "");
+      setResearchDraft(project?.research ?? { summary: "", confidence: "unverified", sources: [], verificationNotes: "" });
+      setStoryboardDraft(project?.storyboard.scenes ?? []);
+      setQaDraft(normalizeQa(project?.qa));
+      setSeoDraft(project?.seo ?? { titleOptions: [], description: "", hashtags: [], tags: [], thumbnailText: "", thumbnailPrompt: "" });
+    }
+    setJobs(project?.jobs ?? []);
+    setTab((tabs.some((item) => item.key === initialTab) ? initialTab : "brief") as Tab);
+  }, [project?.track, project?.slug, project?.updatedAt, initialTab, busy]);
 
   useEffect(() => {
     if (!project) return;
     let live = true;
     const load = async () => {
-      try { const result = await api<{ project: ProjectDetail }>(`/api/projects/${project.track}/${project.slug}`); if (live) { setDetail(result.project); setJobs(result.project.jobs); } }
-      catch (error) { if (live) notify((error as Error).message, true); }
+      try {
+        const result = await api<{ project: ProjectDetail }>(`/api/projects/${project.track}/${project.slug}`);
+        if (live) { setDetail({ ...result.project, qa: normalizeQa(result.project.qa) }); setJobs(result.project.jobs); pollFailed.current = false; }
+      } catch (error) { if (live && !pollFailed.current) { pollFailed.current = true; notify((error as Error).message, true); } }
     };
     void load();
     const timer = window.setInterval(() => { void load(); }, 4000);
@@ -50,6 +71,7 @@ export function ProjectWorkspace({ project, initialTab, allRenders, onRefresh, o
     setBusy(true);
     try {
       await api(url, { method, body: JSON.stringify(body) });
+      dirty.current = false;
       await onRefresh();
       const refreshed = await api<{ project: ProjectDetail }>(`/api/projects/${detail.track}/${detail.slug}`);
       setDetail(refreshed.project); setJobs(refreshed.project.jobs); notify(success);
@@ -65,7 +87,7 @@ export function ProjectWorkspace({ project, initialTab, allRenders, onRefresh, o
 
   const sourceCount = Array.isArray(researchDraft.sources) ? researchDraft.sources.length : 0;
   const voiceLines = Array.isArray(detail.beats.vo) ? detail.beats.vo as Array<Record<string, any>> : [];
-  const hasAudio = detail.track === "shorts" && Boolean(detail.beats.voiceStatus?.startsWith("local:vieneu")) || jobs.some((job) => job.status === "completed");
+  const hasAudio = (detail.track === "shorts" && Boolean(detail.beats.voiceStatus?.startsWith("local:vieneu"))) || jobs.some((job) => job.type === "vietnamese-tts" && job.status === "completed");
   const endTime = storyboardDraft.reduce((max, scene) => Math.max(max, scene.startSec + scene.durationSec), 0);
   const warnings = storyboardDraft.flatMap((scene) => [
     !scene.visualDescription.trim() ? `${scene.title}: thiếu mô tả hình ảnh` : "",

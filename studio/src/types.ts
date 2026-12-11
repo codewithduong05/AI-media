@@ -67,7 +67,7 @@ export interface ProjectDetail extends ProjectSummary {
 }
 export interface JobRecord {
   id: string;
-  type: "vietnamese-tts";
+  type: string;
   track: Track;
   projectSlug: string;
   title: string;
@@ -84,7 +84,7 @@ export interface DashboardData {
   recentProjects: ProjectSummary[];
   activity: Array<{ id: string; title: string; detail: string; at: string; type: string }>;
   integrations: Record<string, Integration>;
-  capabilities: { ideaCrud: boolean; storyboard: boolean; localVoice: boolean; aiResearch: boolean; fullPipeline: boolean; render: boolean };
+  capabilities: { ideaCrud: boolean; storyboard: boolean; localVoice: boolean; aiResearch: boolean; aiResearchOllama?: boolean; fullPipeline: boolean; render: boolean };
   pipelineHealth?: {
     controllerStatus: "online" | "offline";
     zeroCostMode: boolean;
@@ -92,4 +92,22 @@ export interface DashboardData {
     blockers: string[];
     stageCapabilities: Record<string, { ready: boolean; detail: string }>;
   };
+}
+
+export type WorkflowStage =
+  | "IDEA_DISCOVERY" | "RESEARCH" | "SCRIPT_GENERATION" | "SCRIPT_REVIEW" | "SCRIPT_APPROVAL"
+  | "VISUAL_DIRECTION" | "SCENE_GENERATION" | "STORYBOARD_APPROVAL" | "ASSET_PREPARATION"
+  | "VOICE_GENERATION" | "AUDIO_ALIGNMENT" | "REMOTION_IMPLEMENTATION" | "PREVIEW_RENDER"
+  | "VISUAL_QA" | "FINAL_RENDER" | "TECHNICAL_QA" | "FINAL_APPROVAL" | "SEO_GENERATION"
+  | "PACKAGE" | "COMPLETED";
+export type WorkflowStatus = "queued" | "running" | "waiting_approval" | "paused" | "retrying" | "failed" | "cancelled" | "completed";
+export interface StageHistoryEntry { stage: WorkflowStage; status: WorkflowStatus; startedAt: string; finishedAt?: string; error?: string; }
+export interface WorkflowState {
+  track: string;
+  slug: string;
+  currentStage: WorkflowStage;
+  status: WorkflowStatus;
+  approvals: { script: boolean; storyboard: boolean; final: boolean };
+  history: StageHistoryEntry[];
+  updatedAt: string;
 }

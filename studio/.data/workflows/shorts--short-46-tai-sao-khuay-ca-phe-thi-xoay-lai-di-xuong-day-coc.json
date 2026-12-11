@@ -1,0 +1,102 @@
+{
+  "track": "shorts",
+  "slug": "short-46-tai-sao-khuay-ca-phe-thi-xoay-lai-di-xuong-day-coc",
+  "currentStage": "FINAL_APPROVAL",
+  "status": "waiting_approval",
+  "approvals": {
+    "script": true,
+    "storyboard": true,
+    "final": false
+  },
+  "history": [
+    {
+      "stage": "RESEARCH",
+      "status": "queued",
+      "startedAt": "2026-12-10T15:55:29.647Z"
+    },
+    {
+      "stage": "RESEARCH",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:55:29.647Z",
+      "finishedAt": "2026-12-10T15:56:53.637Z"
+    },
+    {
+      "stage": "SCRIPT_GENERATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:56:53.638Z",
+      "finishedAt": "2026-12-10T15:57:11.912Z"
+    },
+    {
+      "stage": "SCRIPT_REVIEW",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:57:11.912Z",
+      "finishedAt": "2026-12-10T15:57:30.351Z"
+    },
+    {
+      "stage": "SCRIPT_APPROVAL",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:57:30.353Z",
+      "finishedAt": "2026-12-10T15:57:30.353Z"
+    },
+    {
+      "stage": "VISUAL_DIRECTION",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:57:30.357Z",
+      "finishedAt": "2026-12-10T15:57:30.388Z"
+    },
+    {
+      "stage": "SCENE_GENERATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:57:30.388Z",
+      "finishedAt": "2026-12-10T15:57:30.400Z"
+    },
+    {
+      "stage": "STORYBOARD_APPROVAL",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:57:30.400Z",
+      "finishedAt": "2026-12-10T15:57:30.400Z"
+    },
+    {
+      "stage": "ASSET_PREPARATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:57:30.402Z",
+      "finishedAt": "2026-12-10T15:57:30.410Z"
+    },
+    {
+      "stage": "VOICE_GENERATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:57:30.411Z",
+      "finishedAt": "2026-12-10T15:58:07.982Z"
+    },
+    {
+      "stage": "AUDIO_ALIGNMENT",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:58:07.983Z",
+      "finishedAt": "2026-12-10T15:58:07.991Z"
+    },
+    {
+      "stage": "REMOTION_IMPLEMENTATION",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:58:07.991Z",
+      "finishedAt": "2026-12-10T15:58:08.082Z"
+    },
+    {
+      "stage": "PREVIEW_RENDER",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:58:08.082Z",
+      "finishedAt": "2026-12-10T15:58:29.250Z"
+    },
+    {
+      "stage": "VISUAL_QA",
+      "status": "completed",
+      "startedAt": "2026-12-10T15:58:29.250Z",
+      "finishedAt": "2026-12-10T15:58:29.288Z"
+    },
+    {
+      "stage": "FINAL_APPROVAL",
+      "status": "waiting_approval",
+      "startedAt": "2026-12-10T15:58:29.288Z"
+    }
+  ],
+  "updatedAt": "2026-12-10T15:58:29.288Z"
+}

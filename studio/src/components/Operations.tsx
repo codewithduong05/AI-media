@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
-import { AlertTriangle, AudioLines, CircleCheck, Clock3, FileVideo2, Filter, FolderOpen, Image, RefreshCw, Settings2, Workflow } from "lucide-react";
-import type { DashboardData, Integration, JobRecord, ProjectSummary } from "../types";
+import { AlertTriangle, AudioLines, CheckCircle2, CircleCheck, Clock3, FileVideo2, Filter, FolderOpen, Image, Pause, Play, RefreshCw, Settings2, Workflow } from "lucide-react";
+import type { DashboardData, Integration, JobRecord, ProjectSummary, WorkflowState } from "../types";
 import { api, fileUrl, formatDate, formatSize } from "../api";
 import { Badge, Card, EmptyState, PageHeader, SectionTitle } from "./ui";
 import { ModelsCenter } from "./ModelsCenter";
@@ -13,7 +13,45 @@ export function PipelineView({ data, projects, jobs, onOpenProject, onRefresh, n
   const [selectedJob, setSelectedJob] = useState<string | null>(running[0]?.id ?? jobs[0]?.id ?? null);
   const [selectedSlug, setSelectedSlug] = useState<string>(projects[0] ? `${projects[0].track}/${projects[0].slug}` : "");
   const [busy, setBusy] = useState(false);
+  const [workflow, setWorkflow] = useState<WorkflowState | null>(null);
+  const [autoMode, setAutoMode] = useState<{ enabled: boolean; autoApprove: boolean; stopBeforeFinalRender: boolean } | null>(null);
+  const [ideaTitle, setIdeaTitle] = useState("");
   const job = jobs.find((item) => item.id === selectedJob) ?? jobs[0];
+
+  useEffect(() => {
+    void api<{ autoMode: typeof autoMode }>("/api/automation/auto-mode")
+      .then((result) => setAutoMode(result.autoMode))
+      .catch(() => undefined);
+  }, []);
+
+  const createIdeaAndRun = async () => {
+    if (ideaTitle.trim().length < 12) { notify?.("Nhập tiêu đề ý tưởng ít nhất 12 ký tự.", true); return; }
+    setBusy(true);
+    try {
+      const result = await api<{ project: { track: string; slug: string }; jobId: string }>("/api/automation/new-idea-and-run", {
+        method: "POST",
+        body: JSON.stringify({ title: ideaTitle.trim(), targetRuntimeSec: 45, category: "Khoa học" }),
+      });
+      setIdeaTitle("");
+      notify?.(`Đã tạo ${result.project.slug} và khởi chạy pipeline tự động.`);
+      await onRefresh?.();
+    } catch (err) { notify?.((err as Error).message, true); }
+    finally { setBusy(false); }
+  };
+
+  const toggleAutoMode = async () => {
+    if (!autoMode) return;
+    setBusy(true);
+    try {
+      const result = await api<{ autoMode: typeof autoMode }>("/api/automation/auto-mode", {
+        method: "PUT",
+        body: JSON.stringify({ enabled: !autoMode.enabled }),
+      });
+      setAutoMode(result.autoMode);
+      notify?.(result.autoMode.enabled ? "Đã BẬT chế độ tự động (tự duyệt script/storyboard, dừng trước render full)." : "Đã TẮT chế độ tự động.");
+    } catch (err) { notify?.((err as Error).message, true); }
+    finally { setBusy(false); }
+  };
 
   const activeTarget = projects.find((p) => `${p.track}/${p.slug}` === selectedSlug) ?? projects[0];
   const health = data?.pipelineHealth;
@@ -21,12 +59,38 @@ export function PipelineView({ data, projects, jobs, onOpenProject, onRefresh, n
   const blockers = health?.blockers ?? [];
   const activeProjectRunning = Boolean(activeTarget && running.some((j) => j.projectSlug === activeTarget.slug));
 
-  const triggerPipeline = async (action: "run" | "resume" | "cancel") => {
+  // Đọc workflow state thật từ server để điều khiển approve/pause/resume chính xác.
+  useEffect(() => {
+    if (!activeTarget) { setWorkflow(null); return; }
+    let live = true;
+    void api<{ workflow: WorkflowState }>(`/api/projects/${activeTarget.track}/${activeTarget.slug}/workflow`)
+      .then((result) => { if (live) setWorkflow(result.workflow); })
+      .catch(() => { if (live) setWorkflow(null); });
+    return () => { live = false; };
+  }, [activeTarget?.track, activeTarget?.slug, jobs]);
+
+  const isApproval = Boolean(workflow && ["SCRIPT_APPROVAL", "STORYBOARD_APPROVAL", "FINAL_APPROVAL"].includes(workflow.currentStage));
+
+  const triggerPipeline = async (action: "run" | "resume" | "cancel" | "continue" | "pause") => {
     if (!activeTarget) { notify?.("Chưa có tập nào được chọn.", true); return; }
     setBusy(true);
     try {
-      await api(`/api/projects/${activeTarget.track}/${activeTarget.slug}/pipeline/${action}`, { method: "POST" });
-      notify?.(action === "run" ? `Đã khởi chạy pipeline cho ${activeTarget.slug}.` : action === "resume" ? `Đã resume pipeline cho ${activeTarget.slug}.` : `Đã gửi yêu cầu hủy ${activeTarget.slug}.`);
+      if (action === "pause") {
+        await api(`/api/projects/${activeTarget.track}/${activeTarget.slug}/workflow/pause`, { method: "POST" });
+        notify?.(`Đã tạm dừng workflow ${activeTarget.slug}.`);
+      } else if (action === "continue") {
+        await api(`/api/projects/${activeTarget.track}/${activeTarget.slug}/workflow/approve`, { method: "POST" });
+        await api(`/api/projects/${activeTarget.track}/${activeTarget.slug}/pipeline/continue`, { method: "POST" });
+        notify?.(`Đã duyệt và tiếp tục pipeline ${activeTarget.slug}.`);
+      } else {
+        await api(`/api/projects/${activeTarget.track}/${activeTarget.slug}/pipeline/${action}`, { method: "POST" });
+        const messages = {
+          run: `Đã khởi chạy pipeline cho ${activeTarget.slug}.`,
+          resume: `Đã đặt lại trạng thái chờ cho ${activeTarget.slug}. Nhấn "Chạy toàn bộ" để tiếp tục.`,
+          cancel: `Đã gửi yêu cầu hủy ${activeTarget.slug}.`,
+        };
+        notify?.(messages[action]);
+      }
       await onRefresh?.();
     } catch (err) {
       notify?.((err as Error).message, true);
@@ -37,7 +101,9 @@ export function PipelineView({ data, projects, jobs, onOpenProject, onRefresh, n
 
   return <>
     <PageHeader eyebrow="PRODUCTION CONTROL" title="Quy trình sản xuất" description="Trạng thái thực tế của Controller, Integrations và từng công đoạn (ZERO COST MODE)." actions={<button className="button button-quiet" onClick={() => void onRefresh?.()}><RefreshCw size={15} /> Làm mới</button>} />
+    <Card className="auto-idea-card"><div style={{ flex: 1 }}><span className="eyebrow">AUTO MODE · Ý TƯỞNG MỚI</span><h2>Tạo ý tưởng → tự chạy đến preview 45s</h2><p>Hệ thống tựResearch, viết script, sinh storyboard, TTS, TSX và render preview. Dừng trước render bản cuối để bạn duyệt preview (theo quy tắc repo).</p><div className="auto-idea-row"><input className="input" value={ideaTitle} onChange={(e) => setIdeaTitle(e.target.value)} placeholder="VD: Tại sao nước xoáy lại chảy xuống đáy cốc?" /><button className="button button-primary" disabled={busy} onClick={() => void createIdeaAndRun()}>Tạo &amp; tự chạy</button><button className={`button button-quiet ${autoMode?.enabled ? "active" : ""}`} disabled={busy} onClick={() => void toggleAutoMode()}>Auto: {autoMode?.enabled ? "BẬT" : "TẮT"}</button></div></div></Card>
     <Card className="pipeline-callout"><div className="pipeline-callout-icon"><Workflow size={21} /></div><div style={{ flex: 1 }}><h2>{fullStatus === "ready" ? "Pipeline tự động sẵn sàng (ZERO COST)" : fullStatus === "partially_ready" ? "Controller online — Pipeline chưa đầy đủ" : "Controller online — Pipeline đang bị chặn"}</h2><p>{activeTarget ? `Tập đang chọn: ${activeTarget.title} (${activeTarget.track}/${activeTarget.slug}).` : "Chưa có tập nào. Hãy duyệt một ý tưởng trong Kho ý tưởng và tạo brief tập trước."}{data?.summary.jobsFailed ? ` Có ${data.summary.jobsFailed} tác vụ lỗi trong lịch sử.` : ""}</p>{blockers.length > 0 && <ul style={{ margin: "0.4rem 0", paddingLeft: "1.2rem", fontSize: "0.82rem", color: "#fbbf24" }}>{blockers.map((b, i) => <li key={i}>{b}</li>)}</ul>}<div style={{ display: "flex", gap: "0.5rem", marginTop: "0.5rem", flexWrap: "wrap", alignItems: "center" }}><select className="input select-auto" value={selectedSlug || (activeTarget ? `${activeTarget.track}/${activeTarget.slug}` : "")} onChange={(e) => setSelectedSlug(e.target.value)}>{projects.map((p) => <option key={`${p.track}/${p.slug}`} value={`${p.track}/${p.slug}`}>{p.title} ({p.track}/{p.slug})</option>)}</select><button className="button button-primary" disabled={busy || !activeTarget || fullStatus !== "ready"} title={fullStatus !== "ready" ? "Full pipeline chưa đủ executor cho mọi công đoạn; dùng Không gian video để chạy từng bước sẵn có." : "Chạy toàn bộ pipeline"} onClick={() => void triggerPipeline("run")}>Chạy toàn bộ</button><button className="button button-quiet" disabled={busy || !activeTarget} onClick={() => void triggerPipeline("resume")}>Resume</button><button className="button button-quiet" disabled={busy || !activeTarget || !activeProjectRunning} onClick={() => void triggerPipeline("cancel")}>Hủy</button></div></div></Card>
+    {workflow && <Card className="pipeline-workflow"><SectionTitle title="Trạng thái Workflow" action={<Badge value={workflow.status} />} /><div className="workflow-current"><span className="eyebrow">STAGE HIỆN TẠI</span><strong>{workflow.currentStage}</strong><small>Cập nhật {formatDate(workflow.updatedAt)} · {workflow.history.length} mục lịch sử</small></div>{isApproval && <div className="workflow-approval"><CheckCircle2 size={16} /><span>Đang chờ duyệt <strong>{workflow.currentStage}</strong>. Xác nhận để pipeline chạy tiếp các bước sau.</span><button className="button button-primary button-small" disabled={busy} onClick={() => void triggerPipeline("continue")}>Duyệt &amp; tiếp tục</button></div>}<div className="workflow-actions"><button className="button button-quiet button-small" disabled={busy || !["running", "queued", "retrying"].includes(workflow.status)} onClick={() => void triggerPipeline("pause")}><Pause size={14} /> Tạm dừng</button><button className="button button-quiet button-small" disabled={busy || workflow.status !== "paused"} onClick={() => void triggerPipeline("resume")}><Play size={14} /> Đặt lại chờ</button></div><details className="workflow-history"><summary>Xem lịch sử {workflow.history.length} bước</summary><ol>{workflow.history.slice(-12).reverse().map((entry, index) => <li key={`${entry.stage}-${entry.startedAt}-${index}`}><strong>{entry.stage}</strong> · <Badge value={entry.status} /> <small>{formatDate(entry.startedAt)}{entry.error ? ` · ${entry.error}` : ""}</small></li>)}</ol></details></Card>}
     <div className="pipeline-grid"><Card><SectionTitle title="Tiến độ theo tập" /><div className="pipeline-projects">{projects.length ? projects.map((project) => <div className="pipeline-project" key={`${project.track}:${project.slug}`}><button className="pipeline-project-title" onClick={() => onOpenProject(project, "brief")}><span><strong>{project.title}</strong><small>{project.slug}</small></span><span className="progress-label">{Math.round(Object.values(project.stages).filter((stage) => stage === "ready" || stage === "needs_review").length / stages.length * 100)}%</span></button><div className="progress-track"><div style={{ width: `${Math.round(Object.values(project.stages).filter((stage) => stage === "ready" || stage === "needs_review").length / stages.length * 100)}%` }} /></div><div className="stage-list">{stages.map((stage) => <span key={stage} className="stage-chip"><i className={`stage-pip ${project.stages[stage]}`} />{stageLabels[stage]} <small>{project.stages[stage] === "ready" ? "OK" : project.stages[stage] === "needs_review" ? "Review" : project.stages[stage] === "blocked" ? "Chưa có" : "—"}</small></span>)}</div></div>) : <EmptyState icon={Workflow} title="Chưa có tập" detail="Duyệt ý tưởng để tạo một brief video." />}</div></Card>
       <Card><SectionTitle title="Tác vụ local" action={<Badge value={running.length ? "running" : "pending"} />} /><p className="muted-copy">Tác vụ được khởi chạy bằng thao tác rõ ràng của bạn. TTS dùng engine local đã cấu hình.</p>{jobs.length ? <><div className="job-selector">{jobs.slice(0, 10).map((item) => <button className={item.id === selectedJob ? "active" : ""} key={item.id} onClick={() => setSelectedJob(item.id)}><span><strong>{item.title}</strong><small>{item.projectSlug}</small></span><Badge value={item.status} /></button>)}</div>{job && <div className="pipeline-job-detail"><div className="job-detail-head"><div><strong>{job.title}</strong><small>Bắt đầu {formatDate(job.startedAt)}{job.endedAt ? ` · Kết thúc ${formatDate(job.endedAt)}` : ""}</small></div><Badge value={job.status} /></div>{job.error && <div className="job-error">{job.error}</div>}<pre className="log-box">{job.logs.slice(-80).join("\n") || "Đang chờ log…"}</pre></div>}</> : <EmptyState icon={Clock3} title="Chưa có tác vụ" detail="Tác vụ TTS xuất hiện sau khi duyệt script và bấm Tạo giọng đọc." />}</Card>
     </div>
@@ -63,7 +129,7 @@ export function FileLibrary({ mode, items, renders }: { mode: "media" | "renders
   return <>
     <PageHeader eyebrow={mode === "renders" ? "OUTPUT · VERSION HISTORY" : "MEDIA · ASSET CATALOG"} title={label} description={mode === "renders" ? "Danh sách file render từ remotion/out. Studio không ghi đè hoặc xóa bản cũ." : "Media được quét từ media/library, media/projects và thư mục dự án."} />
     <div className="project-filters"><div className="search-wrap"><Filter size={15} /><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Tìm theo tên hoặc đường dẫn" /></div><select className="input select-auto" value={type} onChange={(e) => setType(e.target.value)}><option value="all">Mọi định dạng</option>{kinds.map((kind) => <option key={kind} value={kind}>{kind.toUpperCase()}</option>)}</select><span className="muted-copy">{rows.length} tệp</span></div>
-    {rows.length ? <div className="media-grid">{rows.map((item) => <Card className="media-card" key={item.path}><div className={`media-preview media-${item.type.toLowerCase()}`}>{preview(item)}</div><div className="media-card-body"><div className="media-card-title"><span><strong>{item.name}</strong><small>{item.path}</small></span><Badge value={item.type.toLowerCase() === "mp4" ? "needs_review" : "pending"} className="format-badge">{item.type}</Badge></div><div className="media-meta"><span>{formatSize(item.bytes)}</span><span>{formatDate(item.updatedAt)}</span></div></div></Card>)}</div> : <Card><EmptyState icon={mode === "renders" ? FileVideo2 : Image} title={source.length ? "Không có kết quả khớp" : "Chưa tìm thấy tệp media"} detail={source.length ? "Đổi từ khóa hoặc chọn định dạng khác." : mode === "renders" ? "Bản render sẽ xuất hiện ở remotion/out sau khi bạn tự chạy bước render." : "Thêm asset vào thư viện dùng chung hoặc thư mục dự án video."} /></Card>}
+    {rows.length ? <div className="media-grid">{rows.map((item) => <Card className="media-card" key={item.path}><div className={`media-preview media-${item.type.toLowerCase()}`}>{preview(item)}</div><div className="media-card-body"><div className="media-card-title"><span><strong>{item.name}</strong><small>{item.path}</small></span><Badge value="ready" className="format-badge">{item.type}</Badge></div><div className="media-meta"><span>{formatSize(item.bytes)}</span><span>{formatDate(item.updatedAt)}</span></div></div></Card>)}</div> : <Card><EmptyState icon={mode === "renders" ? FileVideo2 : Image} title={source.length ? "Không có kết quả khớp" : "Chưa tìm thấy tệp media"} detail={source.length ? "Đổi từ khóa hoặc chọn định dạng khác." : mode === "renders" ? "Bản render sẽ xuất hiện ở remotion/out sau khi bạn tự chạy bước render." : "Thêm asset vào thư viện dùng chung hoặc thư mục dự án video."} /></Card>}
   </>;
 }
 
