@@ -1,0 +1,19 @@
+{
+  "track": "vox-shorts",
+  "slug": "vox-1-coffee",
+  "currentStage": "RESEARCH",
+  "status": "cancelled",
+  "approvals": {
+    "script": false,
+    "storyboard": false,
+    "final": false
+  },
+  "history": [
+    {
+      "stage": "RESEARCH",
+      "status": "queued",
+      "startedAt": "2026-12-09T19:30:18.310Z"
+    }
+  ],
+  "updatedAt": "2026-12-09T19:30:18.311Z"
+}

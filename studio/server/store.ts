@@ -63,16 +63,22 @@ function validateIdea(raw: unknown, existing?: Idea): Omit<Idea, "id" | "created
   const scores = Object.fromEntries(scoreKeys.map((key) => [key, boundedNumber(scoresRaw[key] ?? 3, `scores.${key}`, 1, 5, true)])) as unknown as IdeaScores;
   const sourcesRaw = raw.sources ?? existing?.sources ?? [];
   if (!Array.isArray(sourcesRaw) || sourcesRaw.length > 100) throw new HttpError(400, "Danh sách nguồn không hợp lệ.");
-  const sources: IdeaSource[] = sourcesRaw.map((source, i) => {
+  const sources: IdeaSource[] = [];
+  for (let i = 0; i < sourcesRaw.length; i++) {
+    const source = sourcesRaw[i];
     if (!isObject(source)) throw new HttpError(400, `Nguồn ${i + 1} không hợp lệ.`);
-    const url = text(source.url, `sources[${i}].url`, 2048, true);
+    const claimRaw = typeof source.claim === "string" ? source.claim.trim() : "";
+    const urlRaw = typeof source.url === "string" ? source.url.trim() : "";
+    if (!claimRaw && !urlRaw) continue;
+    if (!urlRaw) throw new HttpError(400, `Nguồn ${i + 1} đã nhập luận điểm nhưng thiếu URL tham khảo (http:// hoặc https://).`);
+    const url = text(urlRaw, `sources[${i}].url`, 2048, true);
     let parsed: URL;
     try { parsed = new URL(url); } catch { throw new HttpError(400, `URL nguồn ${i + 1} không hợp lệ.`); }
     if (!(["http:", "https:"].includes(parsed.protocol))) throw new HttpError(400, "Nguồn chỉ chấp nhận URL HTTP hoặc HTTPS.");
     const accessedAt = text(source.accessedAt ?? "", `sources[${i}].accessedAt`, 40);
     if (accessedAt && Number.isNaN(Date.parse(accessedAt))) throw new HttpError(400, `Ngày truy cập nguồn ${i + 1} không hợp lệ.`);
-    return { claim: text(source.claim ?? "", `sources[${i}].claim`, 1000), url: parsed.toString(), accessedAt };
-  });
+    sources.push({ claim: text(claimRaw, `sources[${i}].claim`, 1000), url: parsed.toString(), accessedAt });
+  }
   return {
     title: text(raw.title ?? existing?.title, "Tiêu đề", 180, true),
     hook: text(raw.hook ?? existing?.hook ?? "", "Hook", 600),
@@ -110,6 +116,7 @@ async function readJson<T>(filePath: string, fallback: T): Promise<T> {
   try { return JSON.parse(await fs.readFile(filePath, "utf8")) as T; }
   catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") return fallback;
+    if (error instanceof SyntaxError) throw new HttpError(500, `Tệp dữ liệu ${path.basename(filePath)} bị lỗi JSON; dữ liệu gốc được giữ nguyên.`);
     throw error;
   }
 }
@@ -123,6 +130,18 @@ export function createStore(options: StoreOptions) {
   const dataDir = path.resolve(options.dataDir ?? path.join(repoRoot, "studio", "data"));
   const ideasPath = path.join(dataDir, "ideas.json");
   const jobsPath = path.join(dataDir, "jobs.json");
+  let ideasQueue: Promise<unknown> = Promise.resolve();
+  let jobsQueue: Promise<unknown> = Promise.resolve();
+  function withIdeasLock<T>(fn: () => Promise<T>): Promise<T> {
+    const run = ideasQueue.then(fn, fn);
+    ideasQueue = run.then(() => undefined, () => undefined);
+    return run;
+  }
+  function withJobsLock<T>(fn: () => Promise<T>): Promise<T> {
+    const run = jobsQueue.then(fn, fn);
+    jobsQueue = run.then(() => undefined, () => undefined);
+    return run;
+  }
 
   async function assertInsideRepo(candidate: string): Promise<string> {
     const realRoot = await fs.realpath(repoRoot);
@@ -155,7 +174,7 @@ export function createStore(options: StoreOptions) {
     if (data.schemaVersion !== 1 || !Array.isArray(data.jobs)) return [];
     return data.jobs;
   }
-  async function saveJobs(jobs: unknown[]): Promise<void> { await writeJson(jobsPath, { schemaVersion: 1, jobs: jobs.slice(-100) }); }
+  async function saveJobs(jobs: unknown[]): Promise<void> { return withJobsLock(() => writeJson(jobsPath, { schemaVersion: 1, jobs: jobs.slice(-100) })); }
 
   async function listProjects(): Promise<ProjectSummary[]> {
     const result: ProjectSummary[] = [];
@@ -252,90 +271,98 @@ export function createStore(options: StoreOptions) {
   }
 
   async function createIdea(raw: unknown): Promise<Idea> {
-    const fields = validateIdea(raw);
-    const now = new Date().toISOString();
-    const idea: Idea = { ...fields, id: randomUUID(), projectSlug: null, createdAt: now, updatedAt: now };
-    const ideas = await readIdeas();
-    ideas.unshift(idea);
-    await saveIdeas(ideas);
-    return idea;
+    return withIdeasLock(async () => {
+      const fields = validateIdea(raw);
+      const now = new Date().toISOString();
+      const idea: Idea = { ...fields, id: randomUUID(), projectSlug: null, createdAt: now, updatedAt: now };
+      const ideas = await readIdeas();
+      ideas.unshift(idea);
+      await saveIdeas(ideas);
+      return idea;
+    });
   }
   async function updateIdea(id: string, raw: unknown): Promise<Idea> {
-    const ideas = await readIdeas();
-    const index = ideas.findIndex((idea) => idea.id === id);
-    if (index < 0) throw new HttpError(404, "Không tìm thấy ý tưởng.");
-    if (!isObject(raw)) throw new HttpError(400, "Dữ liệu cập nhật không hợp lệ.");
-    if (ideas[index].projectSlug && raw.status !== undefined && raw.status !== "converted") throw new HttpError(409, "Ý tưởng đã chuyển thành tập không thể quay lại trạng thái trước.");
-    const fields = validateIdea({ ...ideas[index], ...raw, scores: { ...ideas[index].scores, ...(isObject(raw.scores) ? raw.scores : {}) } }, ideas[index]);
-    ideas[index] = { ...ideas[index], ...fields, updatedAt: new Date().toISOString() };
-    await saveIdeas(ideas);
-    return ideas[index];
+    return withIdeasLock(async () => {
+      const ideas = await readIdeas();
+      const index = ideas.findIndex((idea) => idea.id === id);
+      if (index < 0) throw new HttpError(404, "Không tìm thấy ý tưởng.");
+      if (!isObject(raw)) throw new HttpError(400, "Dữ liệu cập nhật không hợp lệ.");
+      if (ideas[index].projectSlug && raw.status !== undefined && raw.status !== "converted") throw new HttpError(409, "Ý tưởng đã chuyển thành tập không thể quay lại trạng thái trước.");
+      const fields = validateIdea({ ...ideas[index], ...raw, scores: { ...ideas[index].scores, ...(isObject(raw.scores) ? raw.scores : {}) } }, ideas[index]);
+      ideas[index] = { ...ideas[index], ...fields, updatedAt: new Date().toISOString() };
+      await saveIdeas(ideas);
+      return ideas[index];
+    });
   }
   async function deleteIdea(id: string): Promise<void> {
-    const ideas = await readIdeas();
-    const next = ideas.filter((idea) => idea.id !== id);
-    if (next.length === ideas.length) throw new HttpError(404, "Không tìm thấy ý tưởng.");
-    await saveIdeas(next);
+    return withIdeasLock(async () => {
+      const ideas = await readIdeas();
+      const next = ideas.filter((idea) => idea.id !== id);
+      if (next.length === ideas.length) throw new HttpError(404, "Không tìm thấy ý tưởng.");
+      await saveIdeas(next);
+    });
   }
 
   async function createProjectFromIdea(id: string): Promise<ProjectSummary> {
-    const ideas = await readIdeas();
-    const index = ideas.findIndex((idea) => idea.id === id);
-    if (index < 0) throw new HttpError(404, "Không tìm thấy ý tưởng.");
-    const idea = ideas[index];
-    if (idea.projectSlug) throw new HttpError(409, "Ý tưởng này đã được chuyển thành tập.");
-    if (idea.status !== "approved") throw new HttpError(409, "Hãy duyệt ý tưởng trước khi tạo tập.");
-    const shortsRoot = path.join(repoRoot, "shorts");
-    await fs.mkdir(shortsRoot, { recursive: true });
-    await assertInsideRepo(shortsRoot);
-    const shotRoot = path.join(repoRoot, "remotion", "src", "shots");
-    const ids = new Set<number>();
-    for (const base of [shortsRoot, shotRoot]) {
-      for (const entry of await fs.readdir(base, { withFileTypes: true }).catch(() => [])) {
-        const n = entry.name.match(/^short-(\d+)(?:-|$)/)?.[1];
-        if (n) ids.add(Number(n));
+    return withIdeasLock(async () => {
+      const ideas = await readIdeas();
+      const index = ideas.findIndex((idea) => idea.id === id);
+      if (index < 0) throw new HttpError(404, "Không tìm thấy ý tưởng.");
+      const idea = ideas[index];
+      if (idea.projectSlug) throw new HttpError(409, "Ý tưởng này đã được chuyển thành tập.");
+      if (idea.status !== "approved") throw new HttpError(409, "Hãy duyệt ý tưởng trước khi tạo tập.");
+      const shortsRoot = path.join(repoRoot, "shorts");
+      await fs.mkdir(shortsRoot, { recursive: true });
+      await assertInsideRepo(shortsRoot);
+      const shotRoot = path.join(repoRoot, "remotion", "src", "shots");
+      const ids = new Set<number>();
+      for (const base of [shortsRoot, shotRoot]) {
+        for (const entry of await fs.readdir(base, { withFileTypes: true }).catch(() => [])) {
+          const n = entry.name.match(/^short-(\d+)(?:-|$)/)?.[1];
+          if (n) ids.add(Number(n));
+        }
       }
-    }
-    let number = 1;
-    while (ids.has(number)) number++;
-    const slug = `short-${number}-${slugPart(idea.title)}`;
-    const dir = path.join(shortsRoot, slug);
-    try { await fs.mkdir(dir, { recursive: false }); }
-    catch (error) {
-      if ((error as NodeJS.ErrnoException).code === "EEXIST") throw new HttpError(409, "Thư mục tập đã tồn tại, dữ liệu cũ được giữ nguyên.");
-      throw error;
-    }
-    const now = new Date().toISOString();
-    const project = { schemaVersion: 1, track: "shorts", slug, title: idea.title, topic: idea.title, ideaId: idea.id, status: "draft", targetRuntimeSec: idea.targetRuntimeSec, language: "vi", format: { width: 1080, height: 1920, fps: 30 }, visualMode: "remotion-2d", createdAt: now, updatedAt: now };
-    const research = { schemaVersion: 1, summary: idea.summary, centralQuestion: idea.centralQuestion, confidence: idea.sources.length ? "unreviewed" : "unverified", sources: idea.sources, verificationNotes: idea.verificationNotes, accessedAt: now };
-    const storyboard: Storyboard = { schemaVersion: 1, targetRuntimeSec: idea.targetRuntimeSec, scenes: [], updatedAt: now };
-    const qa = { schemaVersion: 1, status: "NOT_STARTED", checklist: ["Khung hình đầu rõ ý và dùng được làm thumbnail", "Chữ đọc được ở kích thước điện thoại", "Hình minh họa giải thích đúng nội dung", "Caption khớp lời đọc", "Âm thanh cân bằng, không clipping", "Đã xem frame cuối và kiểm tra loop"] .map((label) => ({ label, checked: false })), reviewedAt: null, notes: "" };
-    const seo = { schemaVersion: 1, titleOptions: [], description: "", hashtags: [], tags: [], thumbnailText: "", thumbnailPrompt: "" };
-    const beats = { id: slug, title: idea.title, language: "vi", format: { width: 1080, height: 1920, fps: 30, durationSec: idea.targetRuntimeSec }, voiceStatus: "not-generated", notes: "Thời điểm narration từ storyboard là ước tính; hãy duyệt lại sau khi tạo giọng đọc.", vo: [], beats: [] };
-    const script = `# ${idea.title}\n\n## Trạng thái\nBản nháp — kiểm chứng nguồn trước khi khóa kịch bản.\n\n## Hook\n${idea.hook || "[Viết hook sau khi hoàn tất nghiên cứu]"}\n\n## Câu hỏi trung tâm\n${idea.centralQuestion || "[Câu hỏi video cần trả lời]"}\n\n## Tóm tắt\n${idea.summary || "[Tóm tắt lập luận sau khi kiểm chứng nguồn]"}\n\n## Kịch bản / beat sheet\nThêm lời dẫn trong Storyboard Editor; kiểm tra mọi con số và mốc thời gian với nguồn đã lưu.\n`;
-    try {
-      await Promise.all([
-        writeJson(path.join(dir, "project.json"), project),
-        writeJson(path.join(dir, "research.json"), research),
-        writeJson(path.join(dir, "storyboard.json"), storyboard),
-        writeJson(path.join(dir, "qa.json"), qa),
-        writeJson(path.join(dir, "seo.json"), seo),
-        writeJson(path.join(dir, "beats.json"), beats),
-        writeJson(path.join(dir, "assets_manifest.json"), { schemaVersion: 1, assets: [] }),
-        writeAtomic(path.join(dir, "script.md"), script),
-        writeJson(path.join(dir, "idea-link.json"), { ideaId: idea.id, ideaTitle: idea.title, createdAt: now }),
-      ]);
-      const updated = { ...idea, status: "converted" as const, projectSlug: slug, updatedAt: now };
-      ideas[index] = updated;
-      await saveIdeas(ideas);
-    } catch (error) {
-      await fs.rm(dir, { recursive: true, force: true });
-      throw error;
-    }
-    const projects = await listProjects();
-    const created = projects.find((item) => item.track === "shorts" && item.slug === slug);
-    if (!created) throw new Error("Project created but could not be indexed.");
-    return created;
+      let number = 1;
+      while (ids.has(number)) number++;
+      const slug = `short-${number}-${slugPart(idea.title)}`;
+      const dir = path.join(shortsRoot, slug);
+      try { await fs.mkdir(dir, { recursive: false }); }
+      catch (error) {
+        if ((error as NodeJS.ErrnoException).code === "EEXIST") throw new HttpError(409, "Thư mục tập đã tồn tại, dữ liệu cũ được giữ nguyên.");
+        throw error;
+      }
+      const now = new Date().toISOString();
+      const project = { schemaVersion: 1, track: "shorts", slug, title: idea.title, topic: idea.title, ideaId: idea.id, status: "draft", targetRuntimeSec: idea.targetRuntimeSec, language: "vi", format: { width: 1080, height: 1920, fps: 30 }, visualMode: "remotion-2d", createdAt: now, updatedAt: now };
+      const research = { schemaVersion: 1, summary: idea.summary, centralQuestion: idea.centralQuestion, confidence: idea.sources.length ? "unreviewed" : "unverified", sources: idea.sources, verificationNotes: idea.verificationNotes, accessedAt: now };
+      const storyboard: Storyboard = { schemaVersion: 1, targetRuntimeSec: idea.targetRuntimeSec, scenes: [], updatedAt: now };
+      const qa = { schemaVersion: 1, status: "NOT_STARTED", checklist: ["Khung hình đầu rõ ý và dùng được làm thumbnail", "Chữ đọc được ở kích thước điện thoại", "Hình minh họa giải thích đúng nội dung", "Caption khớp lời đọc", "Âm thanh cân bằng, không clipping", "Đã xem frame cuối và kiểm tra loop"] .map((label) => ({ label, checked: false })), reviewedAt: null, notes: "" };
+      const seo = { schemaVersion: 1, titleOptions: [], description: "", hashtags: [], tags: [], thumbnailText: "", thumbnailPrompt: "" };
+      const beats = { id: slug, title: idea.title, language: "vi", format: { width: 1080, height: 1920, fps: 30, durationSec: idea.targetRuntimeSec }, voiceStatus: "not-generated", notes: "Thời điểm narration từ storyboard là ước tính; hãy duyệt lại sau khi tạo giọng đọc.", vo: [], beats: [] };
+      const script = `# ${idea.title}\n\n## Trạng thái\nBản nháp — kiểm chứng nguồn trước khi khóa kịch bản.\n\n## Hook\n${idea.hook || "[Viết hook sau khi hoàn tất nghiên cứu]"}\n\n## Câu hỏi trung tâm\n${idea.centralQuestion || "[Câu hỏi video cần trả lời]"}\n\n## Tóm tắt\n${idea.summary || "[Tóm tắt lập luận sau khi kiểm chứng nguồn]"}\n\n## Kịch bản / beat sheet\nThêm lời dẫn trong Storyboard Editor; kiểm tra mọi con số và mốc thời gian với nguồn đã lưu.\n`;
+      try {
+        await Promise.all([
+          writeJson(path.join(dir, "project.json"), project),
+          writeJson(path.join(dir, "research.json"), research),
+          writeJson(path.join(dir, "storyboard.json"), storyboard),
+          writeJson(path.join(dir, "qa.json"), qa),
+          writeJson(path.join(dir, "seo.json"), seo),
+          writeJson(path.join(dir, "beats.json"), beats),
+          writeJson(path.join(dir, "assets_manifest.json"), { schemaVersion: 1, assets: [] }),
+          writeAtomic(path.join(dir, "script.md"), script),
+          writeJson(path.join(dir, "idea-link.json"), { ideaId: idea.id, ideaTitle: idea.title, createdAt: now }),
+        ]);
+        const updated = { ...idea, status: "converted" as const, projectSlug: slug, updatedAt: now };
+        ideas[index] = updated;
+        await saveIdeas(ideas);
+      } catch (error) {
+        await fs.rm(dir, { recursive: true, force: true });
+        throw error;
+      }
+      const projects = await listProjects();
+      const created = projects.find((item) => item.track === "shorts" && item.slug === slug);
+      if (!created) throw new Error("Project created but could not be indexed.");
+      return created;
+    });
   }
 
   async function loadProject(trackInput: string, slugInput: string): Promise<ProjectDetail> {

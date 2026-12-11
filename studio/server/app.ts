@@ -1,13 +1,18 @@
-import { spawn, spawnSync, type ChildProcess } from "node:child_process";
+import { spawn, type ChildProcess } from "node:child_process";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import { randomUUID } from "node:crypto";
 import express, { type Express, type Request, type Response, type NextFunction } from "express";
 import { createStore, HttpError, normalizeStoryboard, validateQa, validateResearch, validateSeo } from "./store.js";
+import { registerAgentRoutes } from "./agentRoutes.js";
+import { registerWorkflowRoutes } from "./workflow.js";
+import { registerRemotionRoutes } from "./remotionRoutes.js";
+import { registerModelsRoutes, resolveZeroCostModelForTask } from "./models.js";
+import { registerPipelineRoutes } from "./pipeline.js";
+import { detectLocalEnvironment } from "./envDetect.js";
+import { parseIdeaMarkdown } from "./ideaParser.js";
 import type { JobRecord, ProjectDetail, Track } from "./types.js";
 
-const DEFAULT_TTS_PYTHON = "/Users/duongdev/.pyenv/versions/tts-env/bin/python";
-const DEFAULT_TTS_SCRIPT = "/Users/duongdev/Desktop/2026/yt/a.py";
 const contentTypes: Record<string, string> = {
   ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".gif": "image/gif", ".svg": "image/svg+xml",
   ".mp3": "audio/mpeg", ".wav": "audio/wav", ".m4a": "audio/mp4", ".mp4": "video/mp4", ".mov": "video/quicktime", ".webm": "video/webm",
@@ -28,17 +33,6 @@ function estimateScore(scores: { curiosity: number; distinctiveness: number; evi
   return Math.round(total * 20);
 }
 
-async function checkCommand(command: string, args: string[] = ["--version"]): Promise<{ available: boolean; version?: string }> {
-  const result = spawnSync(command, args, { encoding: "utf8", timeout: 2500, windowsHide: true });
-  if ((result.error as NodeJS.ErrnoException | undefined)?.code === "ENOENT") return { available: false };
-  if (result.error) return { available: false };
-  const version = `${result.stdout ?? ""}${result.stderr ?? ""}`.split(/\r?\n/).map((line) => line.trim()).find(Boolean);
-  return { available: result.status === 0 || result.status === null, ...(version ? { version: version.slice(0, 140) } : {}) };
-}
-async function fileExists(filePath: string): Promise<boolean> {
-  try { await fs.access(filePath); return true; } catch { return false; }
-}
-
 export function createApp(options: AppOptions): Express {
   const app = express();
   const repoRoot = path.resolve(options.repoRoot);
@@ -54,11 +48,15 @@ export function createApp(options: AppOptions): Express {
     if (!origin || ["GET", "HEAD", "OPTIONS"].includes(req.method)) return next();
     try {
       const parsed = new URL(origin);
-      const localHost = ["127.0.0.1", "localhost", "[::1]"].includes(parsed.hostname);
-      const localPort = [process.env.STUDIO_PORT ?? "3100", process.env.STUDIO_VITE_PORT ?? "5173"].includes(parsed.port);
-      if (localHost && localPort) return next();
+      const localHost = ["127.0.0.1", "localhost", "[::1]", "::1"].includes(parsed.hostname);
+      const requestHostHeader = req.get("host") ?? "";
+      const requestPort = requestHostHeader.includes(":") ? requestHostHeader.split(":").pop() ?? "" : "";
+      const allowedPorts = new Set([process.env.STUDIO_PORT ?? "3100", process.env.STUDIO_VITE_PORT ?? "5173", requestPort].filter(Boolean));
+      const defaultPort = parsed.protocol === "http:" ? "80" : parsed.protocol === "https:" ? "443" : "";
+      const originPort = parsed.port || defaultPort;
+      if (localHost && allowedPorts.has(originPort)) return next();
     } catch { /* rejected below */ }
-    res.status(403).json({ error: "Yêu cầu ghi chỉ được phép từ Studio local." });
+    res.status(403).json({ error: `Yêu cầu ghi từ origin "${origin}" bị từ chối (chỉ cho phép loopback trên cổng Studio local).` });
   });
 
   const emit = (event: string, data: unknown) => {
@@ -82,21 +80,26 @@ export function createApp(options: AppOptions): Express {
   };
 
   async function integrationStatus() {
-    const [node, python, ffmpeg, ffprobe, opencode, remotionInstalled, ttsPython, ttsScript] = await Promise.all([
-      checkCommand("node"), checkCommand("python3"), checkCommand("ffmpeg", ["-version"]), checkCommand("ffprobe", ["-version"]), checkCommand("opencode"),
-      fileExists(path.join(repoRoot, "remotion", "node_modules", ".bin", "remotion")),
-      fileExists(process.env.SHORTS_TTS_PYTHON || DEFAULT_TTS_PYTHON),
-      fileExists(process.env.SHORTS_TTS_SCRIPT || DEFAULT_TTS_SCRIPT),
-    ]);
+    const env = await detectLocalEnvironment(repoRoot);
     return {
-      node: { status: node.available ? "ready" : "missing", detail: node.version ?? "Node.js chưa cài." },
-      python: { status: python.available ? "ready" : "missing", detail: python.version ?? "Python 3 chưa cài." },
-      ffmpeg: { status: ffmpeg.available ? "ready" : "missing", detail: ffmpeg.available ? "FFmpeg / FFprobe" : "Chưa tìm thấy FFmpeg." },
-      ffprobe: { status: ffprobe.available ? "ready" : "missing", detail: ffprobe.available ? "Đọc metadata media" : "Chưa tìm thấy FFprobe." },
-      remotion: { status: remotionInstalled ? "ready" : "setup", detail: remotionInstalled ? "Remotion đã cài trong remotion/." : "Chưa cài dependency của Remotion." },
-      opencode: { status: opencode.available ? "setup" : "missing", detail: opencode.available ? "Đã tìm thấy CLI; chưa xác minh model miễn phí nên AI chưa bật." : "Chưa tìm thấy OpenCode CLI." },
-      tts: { status: ttsPython && ttsScript && ffmpeg.available ? "ready" : "setup", detail: ttsPython && ttsScript && ffmpeg.available ? "VieNeu local · Hải Đăng · tốc độ 1.05" : "Cần cấu hình SHORTS_TTS_PYTHON, SHORTS_TTS_SCRIPT và FFmpeg." },
-      wikimedia: { status: "setup", detail: "MCP tìm ảnh dùng trong phiên trợ lý; chưa được kết nối trực tiếp vào Studio." },
+      node: { status: env.node.available ? "ready" : "missing", detail: env.node.version ?? "Node.js chưa cài." },
+      python: { status: env.python.available ? "ready" : "missing", detail: env.python.version ?? "Python 3 chưa cài." },
+      ffmpeg: { status: env.ffmpeg.available ? "ready" : "missing", detail: env.ffmpeg.available ? "FFmpeg / FFprobe" : "Chưa tìm thấy FFmpeg." },
+      ffprobe: { status: env.ffprobe.available ? "ready" : "missing", detail: env.ffprobe.available ? "Đọc metadata media" : "Chưa tìm thấy FFprobe." },
+      remotion: { status: env.remotion.available ? "ready" : "setup", detail: env.remotion.available ? "Remotion đã cài trong remotion/." : "Chưa cài dependency của Remotion." },
+      ollama: { status: env.ollama.available ? "ready" : "missing", detail: env.ollama.available ? "Ollama local inference (ZERO COST)" : "Chưa tìm thấy Ollama." },
+      opencode: { status: env.opencode.available ? "ready" : "missing", detail: env.opencode.available ? (env.opencode.version ?? "OpenCode CLI sẵn sàng") : "Chưa tìm thấy OpenCode CLI." },
+      tts: {
+        status: env.ttsPython.available && env.ttsScript.available && env.vieneuWrapper.available && env.ffmpeg.available ? "ready" : "setup",
+        detail: env.ttsPython.available && env.ttsScript.available && env.vieneuWrapper.available && env.ffmpeg.available
+          ? `VieNeu local · ${env.ttsScript.voiceName} · tốc độ ${env.ttsScript.speed}`
+          : "Thiếu Python tts-env, script TTS hoặc tools/gen_voice_vieneu.py.",
+      },
+      alignment: {
+        status: env.ttsPython.hasFasterWhisper ? "ready" : "setup",
+        detail: env.ttsPython.hasFasterWhisper ? "faster-whisper (vi) sẵn sàng" : "Chưa phát hiện faster-whisper trong Python TTS.",
+      },
+      wikimedia: { status: "setup", detail: "MCP tìm ảnh dùng trong phiên trợ lý; kiểm tra asset cục bộ qua controller." },
     };
   }
 
@@ -124,12 +127,55 @@ export function createApp(options: AppOptions): Express {
         ...ideas.slice(0, 8).map((idea) => ({ id: idea.id, title: idea.title, detail: `Ý tưởng · ${idea.status}`, at: idea.updatedAt, type: "idea" })),
         ...projects.slice(0, 8).map((project) => ({ id: `${project.track}:${project.slug}`, title: project.title, detail: `Tập · ${project.status}`, at: project.updatedAt, type: "project" })),
       ].sort((a, b) => b.at.localeCompare(a.at)).slice(0, 8);
-      res.json({ summary, recentProjects: projects.slice(0, 6), activity, integrations, capabilities: { ideaCrud: true, storyboard: true, localVoice: integrations.tts.status === "ready", aiResearch: false, fullPipeline: false, render: false } });
+      const aiReady = integrations.ollama.status === "ready" || integrations.opencode.status === "ready";
+      const ttsReady = integrations.tts.status === "ready";
+      const alignReady = integrations.alignment.status === "ready";
+      const renderReady = integrations.remotion.status === "ready" && integrations.ffmpeg.status === "ready";
+      const stageCapabilities = {
+        research: { ready: aiReady, detail: aiReady ? "Ollama / OpenCode ZERO COST" : "Cần Ollama hoặc OpenCode Free" },
+        script: { ready: aiReady, detail: aiReady ? "Ollama / OpenCode ZERO COST" : "Cần Ollama hoặc OpenCode Free" },
+        storyboard: { ready: aiReady, detail: aiReady ? "Ollama / OpenCode ZERO COST" : "Cần Ollama hoặc OpenCode Free" },
+        voice: { ready: ttsReady, detail: integrations.tts.detail },
+        alignment: { ready: alignReady, detail: integrations.alignment.detail },
+        assets: { ready: true, detail: "Kiểm tra & dùng assets cục bộ / media library" },
+        remotion: { ready: renderReady, detail: renderReady ? "Auto TSX Generator + gen-registry.mjs" : integrations.remotion.detail },
+        render: { ready: renderReady, detail: renderReady ? "Remotion render-one + FFprobe" : integrations.remotion.detail },
+        qa: { ready: integrations.ffprobe.status === "ready", detail: integrations.ffprobe.detail },
+        seo: { ready: aiReady, detail: aiReady ? "Ollama / OpenCode ZERO COST" : "Cần Ollama hoặc OpenCode Free" },
+        package: { ready: true, detail: "Đóng gói package/manifest.json" },
+      };
+      const blockers: string[] = [];
+      if (!aiReady) blockers.push("Chưa có model AI ZERO COST (Ollama hoặc OpenCode Free)");
+      if (!ttsReady) blockers.push(integrations.tts.detail);
+      if (!alignReady) blockers.push(integrations.alignment.detail);
+      if (!renderReady) blockers.push("Remotion hoặc FFmpeg chưa sẵn sàng");
+      const fullPipelineStatus = blockers.length === 0 ? "ready" : aiReady && renderReady ? "partially_ready" : "blocked";
+      res.json({
+        summary,
+        recentProjects: projects.slice(0, 6),
+        activity,
+        integrations,
+        capabilities: { ideaCrud: true, storyboard: true, localVoice: ttsReady, aiResearch: aiReady, fullPipeline: fullPipelineStatus === "ready", render: renderReady },
+        pipelineHealth: { controllerStatus: "online", zeroCostMode: true, fullPipelineStatus, blockers, stageCapabilities },
+      });
     } catch (error) { next(error); }
   });
 
   app.get("/api/integrations", async (_req, res, next) => {
     try { res.json({ integrations: await integrationStatus() }); } catch (error) { next(error); }
+  });
+  app.get("/api/environment", async (_req, res, next) => {
+    try { res.json({ environment: await detectLocalEnvironment(repoRoot) }); } catch (error) { next(error); }
+  });
+  app.post("/api/environment/detect", async (_req, res, next) => {
+    try { res.json({ environment: await detectLocalEnvironment(repoRoot) }); } catch (error) { next(error); }
+  });
+  app.post("/api/ideas/parse", async (req, res, next) => {
+    try {
+      const rawText = typeof req.body?.text === "string" ? req.body.text : "";
+      if (!rawText.trim()) throw new HttpError(400, "Hãy dán nội dung ý tưởng trước khi phân tích.");
+      res.json({ parsed: parseIdeaMarkdown(rawText) });
+    } catch (error) { next(error); }
   });
 
   app.get("/api/ideas", async (req, res, next) => {
@@ -150,6 +196,52 @@ export function createApp(options: AppOptions): Express {
   });
   app.delete("/api/ideas/:id", async (req, res, next) => {
     try { await store.deleteIdea(req.params.id); res.status(204).end(); } catch (error) { next(error); }
+  });
+  app.post("/api/ideas/:id/approve", async (req, res, next) => {
+    try {
+      const ideas = await store.readIdeas();
+      const idea = ideas.find((item) => item.id === req.params.id);
+      if (!idea) throw new HttpError(404, "Không tìm thấy ý tưởng.");
+      if (idea.projectSlug) throw new HttpError(409, "Ý tưởng đã chuyển thành tập.");
+      const blockers: string[] = [];
+      if (!idea.title.trim()) blockers.push("Thiếu tiêu đề");
+      if (!idea.hook.trim()) blockers.push("Thiếu hook mở đầu");
+      if (!idea.centralQuestion.trim()) blockers.push("Thiếu câu hỏi trung tâm");
+      if (blockers.length > 0) {
+        throw new HttpError(400, `Chưa đủ điều kiện duyệt ý tưởng: ${blockers.join(", ")}.`);
+      }
+      const updated = await store.updateIdea(idea.id, { status: "approved" });
+      res.json({ idea: updated, approvedAt: updated.updatedAt });
+    } catch (error) { next(error); }
+  });
+  app.post("/api/ideas/:id/research", async (req, res, next) => {
+    try {
+      const ideas = await store.readIdeas();
+      const idea = ideas.find((item) => item.id === req.params.id);
+      if (!idea) throw new HttpError(404, "Không tìm thấy ý tưởng.");
+      const model = await resolveZeroCostModelForTask(repoRoot, "idea_research");
+      if (!model) {
+        throw new HttpError(503, "Chưa có model ZERO_COST_MODE (Ollama local hoặc OpenCode Free). Hãy quét Local trong AI Models Center.");
+      }
+      if (model.provider !== "ollama") {
+        throw new HttpError(503, `Hiện chỉ hỗ trợ AI Idea Research trực tiếp qua Ollama local để đảm bảo ZERO COST (đã chọn: ${model.provider}:${model.id}).`);
+      }
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 45_000);
+      try {
+        const prompt = `Gợi ý hướng nghiên cứu ngắn gọn bằng tiếng Việt (3 điểm cần kiểm chứng và câu hỏi trung tâm) cho ý tưởng YouTube Short: "${idea.title}". Không bịa URL.`;
+        const r = await fetch("http://127.0.0.1:11434/api/generate", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ model: model.id, prompt, stream: false, options: { num_predict: 240 } }),
+          signal: controller.signal,
+        });
+        const json = (await r.json()) as Record<string, any>;
+        if (!r.ok) throw new HttpError(502, String(json?.error || `Ollama HTTP ${r.status}`));
+        const draftNote = String(json?.response ?? "").trim();
+        res.json({ ok: true, model: `${model.provider}:${model.id}`, draftSummary: draftNote, verified: false });
+      } finally { clearTimeout(timer); }
+    } catch (error) { next(error); }
   });
   app.post("/api/ideas/:id/create-project", async (req, res, next) => {
     try { res.status(201).json({ project: await store.createProjectFromIdea(req.params.id) }); } catch (error) { next(error); }
@@ -225,13 +317,14 @@ export function createApp(options: AppOptions): Express {
       if (detail.beats.vo.some((line: Record<string, unknown>) => typeof line.text !== "string" || !line.text.trim() || !Number.isFinite(Number(line.start)))) throw new HttpError(409, "Một số dòng narration thiếu lời hoặc thời điểm bắt đầu.");
       const active = (await store.readJobs() as JobRecord[]).find((job) => job.projectSlug === slug && job.status === "running");
       if (active) throw new HttpError(409, "Tập này đã có tác vụ đang chạy.");
-      const integrations = await integrationStatus();
-      if (integrations.tts.status !== "ready") throw new HttpError(503, integrations.tts.detail);
+      const env = await detectLocalEnvironment(repoRoot);
+      if (!env.ttsPython.available || !env.ttsScript.available || !env.vieneuWrapper.available || !env.ffmpeg.available) {
+        throw new HttpError(503, "Thiếu Python tts-env, script TTS hoặc tools/gen_voice_vieneu.py.");
+      }
       const beatsPath = await store.readProjectFile(track, slug, "beats.json");
-      const python = process.env.SHORTS_TTS_PYTHON || DEFAULT_TTS_PYTHON;
-      const ttsScript = process.env.SHORTS_TTS_SCRIPT || DEFAULT_TTS_SCRIPT;
-      const script = path.join(repoRoot, "tools", "gen_voice_vieneu.py");
-      if (!(await fileExists(script))) throw new HttpError(503, "Không tìm thấy công cụ TTS trong tools/.");
+      const python = env.ttsPython.path!;
+      const ttsScript = env.ttsScript.path!;
+      const script = env.vieneuWrapper.path!;
       const job: JobRecord = { id: randomUUID(), type: "vietnamese-tts", track: track as Track, projectSlug: slug, title: `Tạo giọng đọc · ${detail.title}`, status: "running", startedAt: new Date().toISOString(), logs: [] };
       await persistJob(job);
       const child = spawn(python, [script, "--beats", beatsPath, "--speed", "1.05", "--language", "vi", "--tts-python", python, "--tts-script", ttsScript], {
@@ -323,6 +416,12 @@ export function createApp(options: AppOptions): Express {
       res.json({ channel: { name: "ĐỦ THỨ HAY", slogan: "Thế giới rộng, chuyện gì cũng hay.", language: "Tiếng Việt", format: "9:16 · 1080×1920 · 30 fps", targetRuntimeSec: "30–60 giây" }, voice: { name: voice, speed: Number(speed), engine: "VieNeu-TTS · local", source: "tools/voice_config.py" }, videoBrandSource: "brand.md + remotion/src/brand.ts", palette, editableBrand: false });
     } catch (error) { next(error); }
   });
+
+  registerAgentRoutes(app);
+  registerWorkflowRoutes(app, repoRoot);
+  registerRemotionRoutes(app, repoRoot);
+  registerModelsRoutes(app, repoRoot);
+  registerPipelineRoutes(app, { repoRoot, store, persistJob, appendLog });
 
   app.use(express.static(path.join(repoRoot, "studio", "dist"), { fallthrough: true }));
   app.get(/^(?!\/api(?:\/|$)).*/, async (_req, res, next) => {

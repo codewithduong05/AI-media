@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "summary": "- Khi bị rung lắc, sợi dây liên tục cuộn, xoay và giao nhau.\n- Đầu dây tự do có thể luồn qua phía trên hoặc phía dưới những đoạn dây khác.\n- Những chuyển động ngẫu nhiên này tạo ra vòng lặp và nút thắt.\n- Dây càng dài, mềm và được khuấy động đủ lâu thì khả năng hình thành nút càng tăng.\n- Một nghiên cứu vật lý đã quan sát được 120 loại nút thắt khác nhau trong các thí nghiệm.",
+  "confidence": "verified",
+  "sources": [
+    {
+      "claim": "Spontaneous knotting of an agitated string",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2034230/?utm_source=chatgpt.com",
+      "accessedAt": "2026-12-10"
+    },
+    {
+      "claim": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17911269/?utm_source=chatgpt.com",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "verificationNotes": "- Thí nghiệm có đại diện cho dây tai nghe thực tế không?\n- Độ dài và độ mềm nào khiến dây dễ tạo nút hơn?\n- Có nghiên cứu độc lập nào kiểm tra hiện tượng trong điều kiện sử dụng hằng ngày không?",
+  "accessedAt": "2026-12-09T19:56:48.654Z"
+}

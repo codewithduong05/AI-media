@@ -1,0 +1,48 @@
+{
+  "detectedAt": "2026-12-09T20:28:52.435Z",
+  "node": {
+    "available": true,
+    "version": "v22.18.0"
+  },
+  "python": {
+    "available": true,
+    "path": "/opt/homebrew/Caskroom/miniforge/base/bin/python3",
+    "version": "Python 3.12.11"
+  },
+  "ttsPython": {
+    "available": true,
+    "path": "/Users/duongdev/.pyenv/versions/tts-env/bin/python",
+    "hasFasterWhisper": true
+  },
+  "ttsScript": {
+    "available": true,
+    "path": "/Users/duongdev/Desktop/2026/yt/a.py",
+    "voiceName": "Hải Đăng",
+    "speed": 1.05
+  },
+  "vieneuWrapper": {
+    "available": true,
+    "path": "/Users/duongdev/Desktop/yt/claude-faceless-shorts-creator-vietnam/tools/gen_voice_vieneu.py"
+  },
+  "ffmpeg": {
+    "available": true,
+    "path": "/opt/homebrew/bin/ffmpeg",
+    "version": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "ffprobe": {
+    "available": true,
+    "path": "/opt/homebrew/bin/ffprobe"
+  },
+  "remotion": {
+    "available": true,
+    "path": "/Users/duongdev/Desktop/yt/claude-faceless-shorts-creator-vietnam/remotion/node_modules/.bin/remotion"
+  },
+  "ollama": {
+    "available": true,
+    "version": "ollama version is 0.40.21"
+  },
+  "opencode": {
+    "available": true,
+    "version": "opencode v2.4.5"
+  }
+}

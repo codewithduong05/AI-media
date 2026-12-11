@@ -1,0 +1,19 @@
+{
+  "track": "shorts",
+  "slug": "short-44-tai-sao-day-tai-nghe-trong-tui-cu-tu-that-nut-du-khong",
+  "currentStage": "RESEARCH",
+  "status": "failed",
+  "approvals": {
+    "script": false,
+    "storyboard": false,
+    "final": false
+  },
+  "history": [
+    {
+      "stage": "RESEARCH",
+      "status": "queued",
+      "startedAt": "2026-12-09T20:07:31.764Z"
+    }
+  ],
+  "updatedAt": "2026-12-09T20:09:02.953Z"
+}

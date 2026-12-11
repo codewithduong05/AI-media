@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "summary": "- Bên trong có đèn LED và cảm biến ánh sáng.\n- Khi không có khói, tia sáng không chiếu trực tiếp vào cảm biến.\n- Khi khói đi vào, các hạt khói làm tán xạ ánh sáng.\n- Cảm biến nhận được ánh sáng và kích hoạt chuông báo.",
+  "centralQuestion": "Đầu báo khói sử dụng ánh sáng để phát hiện những hạt khói trong không khí như thế nào?",
+  "confidence": "unverified",
+  "sources": [],
+  "verificationNotes": "",
+  "accessedAt": "2026-12-09T19:48:10.511Z"
+}

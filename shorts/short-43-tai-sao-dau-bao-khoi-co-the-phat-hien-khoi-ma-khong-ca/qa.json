@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "status": "NOT_STARTED",
+  "checklist": [
+    {
+      "label": "Khung hình đầu rõ ý và dùng được làm thumbnail",
+      "checked": false
+    },
+    {
+      "label": "Chữ đọc được ở kích thước điện thoại",
+      "checked": false
+    },
+    {
+      "label": "Hình minh họa giải thích đúng nội dung",
+      "checked": false
+    },
+    {
+      "label": "Caption khớp lời đọc",
+      "checked": false
+    },
+    {
+      "label": "Âm thanh cân bằng, không clipping",
+      "checked": false
+    },
+    {
+      "label": "Đã xem frame cuối và kiểm tra loop",
+      "checked": false
+    }
+  ],
+  "reviewedAt": null,
+  "notes": ""
+}

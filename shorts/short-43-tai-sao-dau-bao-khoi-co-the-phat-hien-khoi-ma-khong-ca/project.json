@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "track": "shorts",
+  "slug": "short-43-tai-sao-dau-bao-khoi-co-the-phat-hien-khoi-ma-khong-ca",
+  "title": "Tại Sao Đầu Báo Khói Có Thể Phát Hiện Khói Mà Không Cần Chạm Vào Nó?",
+  "topic": "Tại Sao Đầu Báo Khói Có Thể Phát Hiện Khói Mà Không Cần Chạm Vào Nó?",
+  "ideaId": "7acf1a35-4be4-43eb-9211-bf9831c995e9",
+  "status": "draft",
+  "targetRuntimeSec": 45,
+  "language": "vi",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "visualMode": "remotion-2d",
+  "createdAt": "2026-12-09T19:48:10.511Z",
+  "updatedAt": "2026-12-09T19:48:10.511Z"
+}

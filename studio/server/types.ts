@@ -18,6 +18,8 @@ export interface IdeaSource {
   claim: string;
   url: string;
   accessedAt: string;
+  verificationStatus?: "unverified" | "verified" | "disputed";
+  verifiedAt?: string;
 }
 
 export interface IdeaScores {
@@ -77,7 +79,7 @@ export type JobStatus = "running" | "completed" | "failed" | "cancelled" | "inte
 
 export interface JobRecord {
   id: string;
-  type: "vietnamese-tts";
+  type: string;
   track: Track;
   projectSlug: string;
   title: string;

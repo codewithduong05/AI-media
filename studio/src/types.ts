@@ -2,7 +2,7 @@ export type IdeaStatus = "inbox" | "research" | "approved" | "converted" | "paus
 export type Track = "shorts" | "ai-shorts" | "vox-shorts";
 export type ScoreKey = "curiosity" | "distinctiveness" | "evidence" | "visualPotential" | "remotionFit" | "channelFit";
 
-export interface IdeaSource { claim: string; url: string; accessedAt: string; }
+export interface IdeaSource { claim: string; url: string; accessedAt: string; verificationStatus?: "unverified" | "verified" | "disputed"; verifiedAt?: string; }
 export interface IdeaScores extends Record<ScoreKey, number> {}
 export interface Idea {
   id: string;
@@ -85,4 +85,11 @@ export interface DashboardData {
   activity: Array<{ id: string; title: string; detail: string; at: string; type: string }>;
   integrations: Record<string, Integration>;
   capabilities: { ideaCrud: boolean; storyboard: boolean; localVoice: boolean; aiResearch: boolean; fullPipeline: boolean; render: boolean };
+  pipelineHealth?: {
+    controllerStatus: "online" | "offline";
+    zeroCostMode: boolean;
+    fullPipelineStatus: "ready" | "partially_ready" | "blocked";
+    blockers: string[];
+    stageCapabilities: Record<string, { ready: boolean; detail: string }>;
+  };
 }

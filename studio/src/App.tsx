@@ -34,6 +34,7 @@ export default function App() {
   const [selectedProjectTab, setSelectedProjectTab] = useState<string | undefined>(undefined);
   const [loading, setLoading] = useState(true);
   const [offline, setOffline] = useState("");
+  const [agentOnline, setAgentOnline] = useState(false);
   const [toast, setToast] = useState<{ message: string; error: boolean } | null>(null);
 
   const notify = useCallback((message: string, error = false) => {
@@ -43,11 +44,12 @@ export default function App() {
 
   const refresh = useCallback(async () => {
     try {
-      const [dashboardResult, ideasResult, projectResult, jobResult] = await Promise.all([
+      const [dashboardResult, ideasResult, projectResult, jobResult, agentResult] = await Promise.all([
         api<{ summary: DashboardData["summary"]; recentProjects: ProjectSummary[]; activity: DashboardData["activity"]; integrations: DashboardData["integrations"]; capabilities: DashboardData["capabilities"] }>("/api/dashboard"),
         api<{ ideas: Idea[] }>("/api/ideas"), api<{ projects: ProjectSummary[] }>("/api/projects"), api<{ jobs: JobRecord[] }>("/api/jobs"),
+        api<{ online: boolean }>("/api/agent/status").catch(() => ({ online: false })),
       ]);
-      setDashboard(dashboardResult); setIdeas(ideasResult.ideas); setProjects(projectResult.projects); setJobs(jobResult.jobs); setOffline("");
+      setDashboard(dashboardResult); setIdeas(ideasResult.ideas); setProjects(projectResult.projects); setJobs(jobResult.jobs); setAgentOnline(agentResult.online); setOffline("");
     } catch (error) {
       setOffline((error as Error).message || "Không thể kết nối tới Studio server.");
     } finally { setLoading(false); }
@@ -94,14 +96,14 @@ export default function App() {
       <div className="sidebar-bottom"><div className="offline-note"><span className="status-light" /><span><strong>Local only</strong><small>127.0.0.1 · không public</small></span></div><div className="sidebar-version"><Boxes size={14} /> Studio 1.0 <span>•</span> VI</div></div>
     </aside>
     <main className="main-area">
-      <div className="topbar"><div className="breadcrumb"><span>Workspace</span><ChevronRight size={14} /><strong>{selectedProject && page === "workspace" ? selectedProject.title : pageNames[page]}</strong></div><div className="topbar-right"><span className="local-indicator"><span /> Local Studio</span><button className="topbar-icon" onClick={() => void refresh()} title="Làm mới dữ liệu"><Activity size={16} /></button><button className="avatar" title="ĐỦ THỨ HAY"><UserRound size={15} /></button></div></div>
+      <div className="topbar"><div className="breadcrumb"><span>Workspace</span><ChevronRight size={14} /><strong>{selectedProject && page === "workspace" ? selectedProject.title : pageNames[page]}</strong></div><div className="topbar-right"><span className="local-indicator"><span /> {agentOnline ? "Mac Agent: Online" : "Mac Agent: Offline"}</span><button className="topbar-icon" onClick={() => void refresh()} title="Làm mới dữ liệu"><Activity size={16} /></button><button className="avatar" title="ĐỦ THỨ HAY"><UserRound size={15} /></button></div></div>
       {offline && <div className="offline-banner"><CircleHelp size={17} /><span><strong>Không kết nối được Studio API.</strong><small>{offline} · chạy `cd studio && npm run dev` từ thư mục dự án.</small></span><button onClick={() => void refresh()}>Thử lại</button></div>}
       <div className="page-content">
         {page === "dashboard" && <Dashboard data={dashboard} onNavigate={navigate} onOpenProject={(project) => void openProject(project)} />}
-        {page === "ideas" && <IdeaLab ideas={ideas} onRefresh={refresh} onOpenProject={(project) => void openProject(project)} notify={notify} />}
+        {page === "ideas" && <IdeaLab ideas={ideas} onRefresh={refresh} onOpenProject={(project) => void openProject(project)} notify={notify} canAiResearch={Boolean(dashboard?.capabilities.aiResearch)} />}
         {page === "projects" && <ProjectList projects={projects} onOpen={(project) => void openProject(project)} onNewIdea={() => setPage("ideas")} />}
         {page === "workspace" && <ProjectWorkspace project={selectedProject} initialTab={selectedProjectTab} allRenders={renders} onRefresh={refresh} onBack={backToProjects} notify={notify} />}
-        {page === "pipeline" && <PipelineView data={dashboard} projects={projects} jobs={jobs} onOpenProject={(project, tab) => { void openProject(project, tab); }} />}
+        {page === "pipeline" && <PipelineView data={dashboard} projects={projects} jobs={jobs} onOpenProject={(project, tab) => { void openProject(project, tab); }} onRefresh={refresh} notify={notify} />}
         {page === "media" && <FileLibrary mode="media" items={media} renders={[]} />}
         {page === "renders" && <FileLibrary mode="renders" items={[]} renders={renders} />}
         {(page === "models" || page === "voice" || page === "settings") && <SettingsView section={page} integrations={dashboard?.integrations ?? {}} notify={notify} />}
