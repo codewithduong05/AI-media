@@ -53,3 +53,13 @@ MindoMation Local Studio listening at http://127.0.0.1:3099
 > tsx server/index.ts
 
 MindoMation Local Studio listening at http://127.0.0.1:3099
+
+> mindomation-local-studio@1.0.0 start
+> tsx server/index.ts
+
+MindoMation Local Studio listening at http://127.0.0.1:3099
+
+> mindomation-local-studio@1.0.0 start
+> tsx server/index.ts
+
+MindoMation Local Studio listening at http://127.0.0.1:3099

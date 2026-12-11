@@ -1,0 +1,27 @@
+{
+  "slug": "why-do-we-have-leap-years",
+  "title": "Why Do We Have Leap Years?",
+  "topic": "A year isn't actually 365 days. We're missing almost 6 hours!",
+  "description": "",
+  "targetRuntime": 40,
+  "language": "en-US",
+  "compositionId": "why-do-we-have-leap-years",
+  "status": "in_progress",
+  "archived": false,
+  "createdAt": "2026-12-10T17:33:50.480Z",
+  "updatedAt": "2026-12-10T17:46:38.421Z",
+  "stages": {
+    "topic_input": "completed",
+    "research": "completed",
+    "script_writing": "failed",
+    "script_review": "pending",
+    "visual_direction": "pending",
+    "scene_generation": "pending",
+    "tts_generation": "pending",
+    "remotion_implementation": "pending",
+    "video_rendering": "pending",
+    "quality_assurance": "pending",
+    "seo_generation": "pending",
+    "completed": "pending"
+  }
+}

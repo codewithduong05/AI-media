@@ -1,0 +1,11 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "sha256": "bcf0063a9894ae94a5234fa9f6745b28043d2abba6a886455880c8bb16abd572",
+      "path": "script-versions/v1-bcf0063a98.md",
+      "reason": "before script writing",
+      "created_at": "2026-12-10T17:36:37.302Z"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "episode_slug": "why-do-we-have-leap-years",
+  "updated_at": "2026-12-10T17:46:38.361Z",
+  "stages": {
+    "research": {
+      "stage_id": "research",
+      "status": "completed",
+      "started_at": "2026-12-10T17:33:56.415Z",
+      "attempts": 1,
+      "input_hash": "32c74227708e374b3a32d9807ba71c787c3d407da212417bffe4b160cd21b100",
+      "output_files": [
+        "episodes/why-do-we-have-leap-years/research.md"
+      ],
+      "tool_used": "opencode",
+      "validation_results": [
+        {
+          "id": "research_ledger",
+          "status": "PASS",
+          "evidence": "Claim/source ledger: present; 15 source URL(s); confirmed-claim section present."
+        }
+      ],
+      "dependency_stages": [],
+      "last_outcome": "executed",
+      "completed_at": "2026-12-10T17:36:37.283Z",
+      "execution_time_ms": 160868
+    },
+    "script_writing": {
+      "stage_id": "script_writing",
+      "status": "failed",
+      "started_at": "2026-12-10T17:36:37.303Z",
+      "attempts": 1,
+      "input_hash": "15bd2287c32555e06dc4edc93066aa5043c1e8b1fa7924ab9f5d3601643e42b7",
+      "output_files": [],
+      "tool_used": "opencode",
+      "validation_results": [
+        {
+          "id": "stage_execution",
+          "status": "FAIL",
+          "evidence": "[timeout] Process exceeded 600000ms; sending SIGTERM to its process group."
+        }
+      ],
+      "dependency_stages": [
+        "research"
+      ],
+      "last_outcome": "executed",
+      "completed_at": "2026-12-10T17:46:38.355Z",
+      "error": "[timeout] Process exceeded 600000ms; sending SIGTERM to its process group.",
+      "execution_time_ms": 601052
+    }
+  },
+  "history": [
+    {
+      "stage_id": "research",
+      "status": "running",
+      "timestamp": "2026-12-10T17:33:56.415Z"
+    },
+    {
+      "stage_id": "research",
+      "status": "completed",
+      "timestamp": "2026-12-10T17:36:37.283Z",
+      "job_id": "5b66fdde-1446-48b0-92f4-dbf6f110d9cf"
+    },
+    {
+      "stage_id": "script_writing",
+      "status": "running",
+      "timestamp": "2026-12-10T17:36:37.303Z"
+    },
+    {
+      "stage_id": "script_writing",
+      "status": "failed",
+      "timestamp": "2026-12-10T17:46:38.355Z",
+      "message": "[timeout] Process exceeded 600000ms; sending SIGTERM to its process group.",
+      "job_id": "005c03d5-c5eb-4b22-9106-99e11cf153d9"
+    }
+  ]
+}
